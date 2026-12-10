@@ -13,6 +13,7 @@ const SCOPES = [
    subs:[['plants','Plants','plants'],['fungi','Fungi & slime moulds','fungi'],['microbes','Microbes & viruses','microbes']]},
   {k:'inanimate', l:'Inanimate', ring:3, acc:'#3d4fe0', h:'The inanimate world', p:'The outer ring: things that do not live. Physics and chemistry at their edges, from lightning and earthquakes to strange matter and the far end of space.',
    subs:[['phenomena','Natural phenomena','phenomena','From phenomenon to superstition'],['disasters','Disasters','phenomena'],['climate','Weather & climate','climate'],['matter','Matter & materials','matter'],['cosmos','Space & cosmos','cosmos']]},
+  {k:'watch', l:'Watch list', ring:0, acc:'#c2185b'},
   {k:'globe', l:'Globe', ring:0, acc:'#0e8fb0'},
   {k:'next', l:"What's next", ring:0, acc:'#d99a00'}
 ];
@@ -20,8 +21,9 @@ const ANIMAL_FILES = ['sky','land','water','insects','parasites'];
 const PTYPES = {sky:{l:'Sky and light',c:'#3d4fe0'}, weather:{l:'Weather',c:'#2a7fb8'}, earth:{l:'Earth',c:'#8a5a2b'}, water:{l:'Water',c:'#138a8a'}, sound:{l:'Sound',c:'#7a4bc2'}, disaster:{l:'Disasters',c:'#c0392b'}};
 
 const rings = n => `<svg class="rings" viewBox="0 0 24 24" aria-hidden="true">${[3,2,1].map(i => `<circle cx="12" cy="12" r="${i*3.6}" ${i===n ? (i===1 ? 'fill="currentColor"' : 'fill="none" stroke="currentColor" stroke-width="2.8"') : 'fill="none" stroke="currentColor" stroke-width="1.2" opacity=".5"'}/>`).join('')}</svg>`;
+const PLAY_ICON = '<svg class="rings" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 8l6 4-6 4z" fill="currentColor"/></svg>';
 const GLOBE_ICON = '<svg class="rings" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.2" ry="10"/><path d="M2 12h20M4 7h16M4 17h16"/></svg>';
-tabsEl.innerHTML = SCOPES.map(s => `<a href="#${s.k}" data-tab="${s.k}">${s.ring ? rings(s.ring) : s.k === 'globe' ? GLOBE_ICON : ''}${esc(s.l)}</a>`).join('');
+tabsEl.innerHTML = SCOPES.map(s => `<a href="#${s.k}" data-tab="${s.k}">${s.ring ? rings(s.ring) : s.k === 'globe' ? GLOBE_ICON : s.k === 'watch' ? PLAY_ICON : ''}${esc(s.l)}</a>`).join('');
 const tabs = [...tabsEl.querySelectorAll('a')];
 
 const cache = {};
@@ -87,6 +89,7 @@ function openItem(list, i, onKnow) {
   dlg.querySelector('.ibox').scrollTop = 0;
 }
 dlg.addEventListener('click', ev => {
+  if (dlg._wi != null) { if (ev.target.closest('.x')) dlg.close(); return; }  /* the watch list handles its own dialog */
   const g = ev.target.closest('[data-go]'); if (g) return openItem(view.list, view.i + +g.dataset.go, view.onKnow);
   if (ev.target.closest('.x')) return dlg.close();
   const k = ev.target.closest('.know'); if (!k) return;
@@ -95,7 +98,7 @@ dlg.addEventListener('click', ev => {
   k.setAttribute('aria-pressed', on); k.title = on ? 'Known: click to unmark' : 'Mark as known';
   view.onKnow?.(id, on);
 });
-dlg.addEventListener('keydown', ev => { if (ev.key === 'ArrowRight' && view.i < view.list.length - 1) openItem(view.list, view.i + 1, view.onKnow); if (ev.key === 'ArrowLeft' && view.i) openItem(view.list, view.i - 1, view.onKnow); });
+dlg.addEventListener('keydown', ev => { if (dlg._wi != null) { if (ev.key === 'ArrowRight') dlg._play(dlg._wi + 1); if (ev.key === 'ArrowLeft' && dlg._wi) dlg._play(dlg._wi - 1); return; } if (ev.key === 'ArrowRight' && view.i < view.list.length - 1) openItem(view.list, view.i + 1, view.onKnow); if (ev.key === 'ArrowLeft' && view.i) openItem(view.list, view.i - 1, view.onKnow); });
 
 async function collection(scope, sub, head) {
   const [k, label, file, ptitle] = sub;
@@ -180,6 +183,89 @@ async function scopePage(scope, subKey) {
     return;
   }
   return collection(scope, sub, head);
+}
+
+/* Watch list: videos about the strangest things, ranked by novelty score (data/watchlist.json, built by tools/watchlist.py).
+   A ✓ marks a video watched; watched ones dim and sink. "New" = about something not yet in the universe: the novelty-hunt queue. */
+const WKEY = 'hnu-watched';
+const watched = new Set(JSON.parse(localStorage.getItem(WKEY) || '[]'));
+const saveWatched = () => localStorage.setItem(WKEY, JSON.stringify([...watched]));
+const ytId = u => (u.match(/(?:youtube\.com\/(?:watch\?.*v=|shorts\/|embed\/|live\/)|youtu\.be\/)([\w-]{11})/) || [])[1];
+const mmss = s => `${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`;
+const vid = v => v.url + '#' + (v.start || 0);
+const PARTS = [['surprise','Surprise','How hard it is to believe'],['extreme','Extremity','How far at the edge of its kind'],['obscure','Obscurity','How unlikely you have heard of it'],['rare','Rarity','How rare or one-of-a-kind it is']];
+const ws = {s: 'all', n: false, w: 'all', q: '', more: 120};
+async function watch() {
+  const d = await load('watchlist');
+  if (!d) return main.innerHTML = '<p class="empty">The watch list is still being gathered.</p>';
+  const V = d.videos;
+  const SC = [['all','All'],['human','Human'],['living','Living'],['inanimate','Inanimate']];
+  main.innerHTML = `<div class="band"><h2>Watch list</h2><p>${esc(d.intro)}</p></div>
+  ${chips('wsc', SC.map(([k,l]) => [k, l, k === 'all' ? V.length : V.filter(v => v.scope === k).length]), v => ws.s === v)}
+  <div class="tools"><input id="q" type="search" placeholder="Search videos…" aria-label="Search videos" value="${esc(ws.q)}"><button class="chip" id="wnew" aria-pressed="${ws.n}">New to the universe <small>${V.filter(v => !v.item).length}</small></button><span class="count" id="count"></span></div>
+  <div class="prog"><div class="bar"><i id="pbar"></i></div><span id="ptext"></span><span class="sub" id="wf" style="margin:0">${[['all','All'],['todo','To watch'],['done','Watched']].map(([v,l]) => `<button class="chip" data-v="${v}" aria-pressed="${ws.w===v}">${l}</button>`).join('')}</span></div>
+  <ol class="wl" id="wl"></ol><div class="wmore" id="wmore"></div>`;
+  let shown = [];
+  const prog = () => { const n = V.filter(v => watched.has(vid(v))).length; document.getElementById('pbar').style.width = (100*n/V.length) + '%'; document.getElementById('ptext').textContent = `You have watched ${n} of ${V.length}`; };
+  const row = v => {
+    const id = ytId(v.url), on = watched.has(vid(v)), short = /shorts\//.test(v.url);
+    const th = id ? `https://i.ytimg.com/vi/${id}/mqdefault.jpg` : '';
+    const meta = [v.channel, v.mins ? (v.mins < 1 ? Math.round(v.mins*60) + ' s' : Math.round(v.mins) + ' min') : '', short ? 'Short' : '', v.start ? 'from ' + mmss(v.start) : ''].filter(Boolean).join(' · ');
+    return `<li class="wv${on ? ' known' : ''}" data-id="${esc(vid(v))}" tabindex="0" role="button" aria-label="Play ${esc(v.title)}"><span class="rk">${v.rank}</span>
+      <span class="wth">${th ? `<img src="${th}" alt="" loading="lazy" onerror="this.remove()">` : ''}<span class="play" aria-hidden="true">▶</span></span>
+      <span class="wb"><span class="wsub">${esc(v.subject)}${v.item ? '' : ' <span class="newb">New</span>'}</span><span class="wt">${esc(v.title)}</span><span class="meta">${esc(meta)}</span><span class="hook">${esc(v.why)}</span></span>
+      <span class="wsc" title="Novelty score out of 100"><b>${v.score}</b><small>novelty</small></span><button class="know" aria-pressed="${on}" aria-label="Watched" title="${on ? 'Watched: click to unmark' : 'Mark as watched'}">✓</button></li>`;
+  };
+  const draw = () => {
+    const L = V.filter(v => (ws.s === 'all' || v.scope === ws.s) && (!ws.n || !v.item) && (ws.w === 'all' || (ws.w === 'done') === watched.has(vid(v))) && (!ws.q || JSON.stringify(v).toLowerCase().includes(ws.q)));
+    L.sort((a, b) => watched.has(vid(a)) - watched.has(vid(b)) || a.rank - b.rank);
+    shown = L;
+    document.getElementById('count').textContent = `${L.length} of ${V.length}`;
+    document.getElementById('wl').innerHTML = L.length ? L.slice(0, ws.more).map(row).join('') : '<p class="empty">Nothing matches.</p>';
+    document.getElementById('wmore').innerHTML = L.length > ws.more ? `<button class="chip" id="wm">Show ${Math.min(120, L.length - ws.more)} more</button>` : '';
+    prog();
+  };
+  const toggle = (key, on) => { on ? watched.add(key) : watched.delete(key); saveWatched(); };
+  const play = i => {
+    const v = shown[i]; if (!v) return;
+    const m = embed(v), on = watched.has(vid(v));
+    const bars = PARTS.map(([k, l, h]) => `<div class="wp" title="${esc(h)}"><span>${l}</span><span class="bar"><i style="width:${(v.parts?.[k] || 0) * 4}%"></i></span><b>${v.parts?.[k] ?? '–'}/25</b></div>`).join('');
+    const raters = Object.entries(v.raters || {}).map(([r, n]) => `${r === 'codex' ? 'ChatGPT' : r === 'gemini' ? 'Gemini' : r} ${n}`).join(' · ');
+    const link = v.item ? `<a class="chip" href="#${esc(v.sec)}" data-focus="${esc(v.item)}">In the universe: ${esc(v.item.split('|')[1])}</a>` : '<span class="chip newc">Not in the universe yet</span>';
+    dlg.innerHTML = `<div class="ibox"><div class="ibar"><button class="nav" data-wgo="-1" aria-label="Previous" ${i ? '' : 'disabled'}>‹</button><span>#${v.rank} · ${i + 1} / ${shown.length}</span><button class="nav" data-wgo="1" aria-label="Next" ${i < shown.length - 1 ? '' : 'disabled'}>›</button><button class="know" data-w aria-pressed="${on}" aria-label="Watched" title="${on ? 'Watched: click to unmark' : 'Mark as watched'}">✓</button><button class="nav x" aria-label="Close">×</button></div>
+    ${m.frame ? `<div class="vwrap${m.tall ? ' tall' : ''}"><iframe src="${esc(m.frame)}" title="${esc(v.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>` : ''}
+    <div class="ib"><div class="isec">${esc(v.topic || '')}</div><h2>${esc(v.subject)}</h2><div class="meta">${esc(v.title)} · ${esc(v.channel || '')}</div><p class="hook">${esc(v.why)}</p>
+    <div class="wscore"><div class="wbig"><b>${v.score}</b><small>novelty / 100</small></div><div class="wparts">${bars}${raters ? `<div class="meta">Scored by ${esc(raters)}</div>` : ''}</div></div>
+    <div class="links"><a class="chip" href="${esc(m.open)}" target="_blank" rel="noopener">▶ Open on ${esc(m.site)}${v.start ? ' at ' + mmss(v.start) : ''}</a>${link}</div></div></div>`;
+    dlg._wi = i; dlg._play = play;
+    if (!dlg.open) dlg.showModal();
+    dlg.querySelector('.ibox').scrollTop = 0;
+  };
+  dlg.onclick = ev => {
+    if (dlg._wi == null) return;
+    const g = ev.target.closest('[data-wgo]'); if (g) return play(dlg._wi + +g.dataset.wgo);
+    const a = ev.target.closest('[data-focus]'); if (a) { focusId = a.dataset.focus; dlg.close(); return; }
+    const k = ev.target.closest('[data-w]'); if (!k) return;
+    const key = vid(shown[dlg._wi]), on = !watched.has(key); toggle(key, on);
+    k.setAttribute('aria-pressed', on); k.title = on ? 'Watched: click to unmark' : 'Mark as watched';
+  };
+  onDlgClose = () => { dlg._wi = null; if (document.getElementById('wl')) draw(); };
+  const wl = document.getElementById('wl');
+  const openRow = r => play(shown.findIndex(v => vid(v) === r.dataset.id));
+  wl.onclick = ev => {
+    const r = ev.target.closest('.wv'); if (!r) return;
+    const b = ev.target.closest('.know'); if (!b) return openRow(r);
+    const on = !watched.has(r.dataset.id); toggle(r.dataset.id, on);
+    r.classList.toggle('known', on); b.setAttribute('aria-pressed', on); prog();
+    clearTimeout(wl._t); wl._t = setTimeout(draw, 700);
+  };
+  wl.onkeydown = ev => { if ((ev.key === 'Enter' || ev.key === ' ') && ev.target.classList.contains('wv')) { ev.preventDefault(); openRow(ev.target); } };
+  document.getElementById('wmore').onclick = ev => { if (ev.target.closest('#wm')) { ws.more += 120; draw(); } };
+  document.getElementById('wsc').onclick = e => { const b = e.target.closest('[data-v]'); if (!b) return; ws.s = b.dataset.v; ws.more = 120; document.querySelectorAll('#wsc .chip').forEach(c => c.setAttribute('aria-pressed', c.dataset.v === ws.s)); draw(); };
+  document.getElementById('wnew').onclick = e => { ws.n = !ws.n; e.currentTarget.setAttribute('aria-pressed', ws.n); ws.more = 120; draw(); };
+  document.getElementById('wf').onclick = e => { const b = e.target.closest('[data-v]'); if (!b) return; ws.w = b.dataset.v; document.querySelectorAll('#wf .chip').forEach(c => c.setAttribute('aria-pressed', c.dataset.v === ws.w)); draw(); };
+  const q = document.getElementById('q'); q.addEventListener('input', () => { ws.q = q.value.trim().toLowerCase(); ws.more = 120; draw(); });
+  draw();
 }
 
 async function next() {
@@ -293,8 +379,8 @@ function route() {
   document.documentElement.style.setProperty('--acc', scope.acc);
   st.q = ''; st.f = null; st.r = null; st.k = 'all';
   document.body.classList.toggle('on-globe', scope.k === 'globe');
-  onDlgClose = null;
-  if (scope.k === 'next') next(); else if (scope.k === 'globe') globe(rest.join('-')); else scopePage(scope, rest.join('-'));
+  onDlgClose = null; dlg._wi = null; dlg.onclick = null;
+  if (scope.k === 'next') next(); else if (scope.k === 'watch') watch(); else if (scope.k === 'globe') globe(rest.join('-')); else scopePage(scope, rest.join('-'));
 }
 window.addEventListener('hashchange', () => { if (gmap && !location.hash.startsWith('#globe')) { gmap.remove(); gmap = null; } route(); });
 route();
