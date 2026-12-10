@@ -1,0 +1,1525 @@
+{
+ "title": "Strange festivals",
+ "types": {
+  "vow": {
+   "l": "Vow, plague or disaster",
+   "c": "#e2331b",
+   "d": "A community survives something and promises to remember: Yanshui (cholera, 1885), Phuket's vegetarian festival (malaria), Cheung Chau's buns (plague), Oberammergau (a 1633 plague vow). Modern crises do it too: MassKara and Panagbenga were born from disaster."
+  },
+  "story": {
+   "l": "Re-enacts a story",
+   "c": "#2f3fd0",
+   "d": "A legend or real event acted out every year: Ivrea's revolt, Haro's border dispute, Haxey's lost hood, Kırkpınar's forty wrestlers. Truth is optional, the story only needs to explain the act."
+  },
+  "accident": {
+   "l": "Accident made annual",
+   "c": "#f2b705",
+   "d": "Something happened once and people did it again: a food fight (Tomatina), a wedding (Oktoberfest), rain on a ceremony (Lyon), a bonfire on a beach (Burning Man)."
+  },
+  "season": {
+   "l": "Season and survival",
+   "c": "#1f9d6b",
+   "d": "Rain, harvest, floods, the end of winter, fertility. Burning winter (Fallas, Böögg, Busó), firing rockets at the rain god, moving a king above the flood. Practical needs dressed in ritual."
+  },
+  "chaos": {
+   "l": "Licensed chaos",
+   "c": "#b23a9b",
+   "d": "A day when violence, mockery or mess is allowed, so the rest of the year stays calm: grudge fights (Takanakuy, Mwaka Kogwa), satire (Fallas, Lewes, Gai Jatra), water and flour wars."
+  },
+  "invented": {
+   "l": "Invented on purpose",
+   "c": "#e07b13",
+   "d": "Made up by a town, a hotel, a newspaper, a pub or a government, often to bring visitors: radish carving, mud, monkey buffets, groundhogs. Many later grow an older origin story."
+  },
+  "dead": {
+   "l": "Living with the dead",
+   "c": "#5d5a6b",
+   "d": "Ways to keep the dead close: exhuming and dressing them (Ma'nene), dancing with their bones (Famadihana), kites to reach them (Sumpango), skulls given cigarettes (Ñatitas)."
+  }
+ },
+ "entries": [
+  {
+   "name": "La Tomatina",
+   "where": "Buñol, Spain",
+   "region": "Europe",
+   "when": "Last Wed of Aug",
+   "month": 8,
+   "type": "accident",
+   "what": "About 20,000 people pelt each other with 120 tonnes of overripe tomatoes for one hour.",
+   "origin": "In 1945 young men crashed a parade of giant puppets, a scuffle broke out and they grabbed tomatoes from a stall. They came back next year with their own. Banned in the 1950s, it was won back after a mock tomato funeral in 1957."
+  },
+  {
+   "name": "El Colacho (baby jumping)",
+   "where": "Castrillo de Murcia, Spain",
+   "region": "Europe",
+   "when": "Sunday after Corpus Christi",
+   "month": 6,
+   "type": "story",
+   "what": "A man dressed as the devil leaps over rows of babies laid on mattresses in the street.",
+   "origin": "Recorded since 1620: the devil jumping over the babies is said to take their original sin with him and protect them. The Church has asked priests to keep their distance."
+  },
+  {
+   "name": "Las Fallas",
+   "where": "Valencia, Spain",
+   "region": "Europe",
+   "when": "15 to 19 Mar",
+   "month": 3,
+   "type": "season",
+   "what": "Hundreds of giant satirical sculptures, some taller than houses, are built all year and burned on one night.",
+   "origin": "Carpenters burned their winter scraps and candle holders on the day of their patron, St Joseph. The bonfires grew into effigies mocking politicians and celebrities. UNESCO listed."
+  },
+  {
+   "name": "Els Enfarinats",
+   "where": "Ibi, Spain",
+   "region": "Europe",
+   "when": "28 Dec",
+   "month": 12,
+   "type": "chaos",
+   "what": "Married men stage a mock coup, 'rule' the town for a day and fight a war with flour, eggs and firecrackers.",
+   "origin": "Held on the Day of the Holy Innocents (Spain's April Fools) for about 200 years. The fines they impose go to charity."
+  },
+  {
+   "name": "Batalla del Vino",
+   "where": "Haro, Spain",
+   "region": "Europe",
+   "when": "29 Jun",
+   "month": 6,
+   "type": "story",
+   "what": "Thousands in white climb a hill and drench each other with wine from buckets, bottles and water pistols until everyone is purple.",
+   "origin": "Haro had to mark its boundary with a neighbouring town every year after a land dispute. The march to the cliffs turned into a wine fight."
+  },
+  {
+   "name": "Near-death festival",
+   "where": "Santa Marta de Ribarteme, Spain",
+   "region": "Europe",
+   "when": "29 Jul",
+   "month": 7,
+   "type": "vow",
+   "what": "People who nearly died that year are carried in open coffins by their relatives in a procession to the church.",
+   "origin": "A thank-you to St Martha, patron of resurrection, for surviving illness or accidents."
+  },
+  {
+   "name": "Cascamorras",
+   "where": "Guadix, Spain",
+   "region": "Europe",
+   "when": "6 to 9 Sep",
+   "month": 9,
+   "type": "story",
+   "what": "A clown-like figure is chased and smeared with black oil by crowds from two towns.",
+   "origin": "Both towns claimed a statue of the Virgin found in 1490. Guadix sends its envoy to 'steal' it from Baza every year, and fails."
+  },
+  {
+   "name": "Running of the bulls",
+   "where": "Pamplona, Spain",
+   "region": "Europe",
+   "when": "7 to 14 Jul",
+   "month": 7,
+   "type": "season",
+   "what": "Runners sprint in front of six bulls through 850 metres of narrow streets to the bullring.",
+   "origin": "It began as the practical job of moving bulls from corrals to the ring. Hemingway's 1926 novel turned it into a global rite of passage."
+  },
+  {
+   "name": "Cooper's Hill cheese rolling",
+   "where": "Gloucestershire, England",
+   "region": "Europe",
+   "when": "Late May bank holiday",
+   "month": 5,
+   "type": "season",
+   "what": "People hurl themselves down a hill too steep to stand on, chasing a 4 kg wheel of Double Gloucester.",
+   "origin": "First written about in 1826 as already old. It may have been tied to grazing rights on the hill. Injuries are part of the legend."
+  },
+  {
+   "name": "Up Helly Aa",
+   "where": "Lerwick, Shetland",
+   "region": "Europe",
+   "when": "Last Tue of Jan",
+   "month": 1,
+   "type": "invented",
+   "what": "Around 1,000 men in Viking costume march with torches and set fire to a replica Viking longship.",
+   "origin": "Invented in the 1880s to replace a rowdy custom of dragging burning tar barrels through town. The Vikings were a Victorian romantic idea. Women joined the squads in 2023."
+  },
+  {
+   "name": "Ottery tar barrels",
+   "where": "Ottery St Mary, England",
+   "region": "Europe",
+   "when": "5 Nov",
+   "month": 11,
+   "type": "chaos",
+   "what": "Locals run through packed streets carrying flaming barrels of tar on their shoulders.",
+   "origin": "Centuries old, possibly a way to fumigate houses or mark Bonfire Night. Each pub sponsors a barrel."
+  },
+  {
+   "name": "The Burryman",
+   "where": "South Queensferry, Scotland",
+   "region": "Europe",
+   "when": "Second Fri of Aug",
+   "month": 8,
+   "type": "season",
+   "what": "A man covered head to toe in sticky burdock burrs walks the town for nine hours, given whisky through a straw.",
+   "origin": "Nobody knows why. Theories range from a scapegoat for bad luck to a fishing charm. That mystery is part of its pull."
+  },
+  {
+   "name": "Haxey Hood",
+   "where": "Haxey, England",
+   "region": "Europe",
+   "when": "6 Jan",
+   "month": 1,
+   "type": "story",
+   "what": "A giant scrum of hundreds pushes a leather tube across fields to one of four pubs, sometimes for hours.",
+   "origin": "Legend says in the 1300s Lady de Mowbray's hood blew away and 13 farm workers chased it. She was so amused she gave land for a yearly re-enactment."
+  },
+  {
+   "name": "Ashbourne Shrovetide football",
+   "where": "Ashbourne, England",
+   "region": "Europe",
+   "when": "Shrove Tue and Ash Wed",
+   "month": 2,
+   "type": "story",
+   "what": "The whole town plays one football game over two days. The goals are 5 km apart and there are almost no rules.",
+   "origin": "Played since at least 1667. Shops board up their windows. The town is split into Up'ards and Down'ards by the river."
+  },
+  {
+   "name": "Gurning championship",
+   "where": "Egremont, England",
+   "region": "Europe",
+   "when": "Sep (Crab Fair)",
+   "month": 9,
+   "type": "invented",
+   "what": "Contestants pull the ugliest possible face through a horse collar.",
+   "origin": "Part of a fair chartered in 1267. Champions have had their teeth removed to gurn better."
+  },
+  {
+   "name": "Bog snorkelling",
+   "where": "Llanwrtyd Wells, Wales",
+   "region": "Europe",
+   "when": "Aug",
+   "month": 8,
+   "type": "invented",
+   "what": "Swimmers in snorkels and flippers race two lengths of a muddy peat-bog trench without using normal strokes.",
+   "origin": "Dreamed up in the town's pub in the 1980s. The same town invented the Man versus Horse marathon after a pub argument in 1980."
+  },
+  {
+   "name": "Lewes Bonfire Night",
+   "where": "Lewes, England",
+   "region": "Europe",
+   "when": "5 Nov",
+   "month": 11,
+   "type": "chaos",
+   "what": "Rival bonfire societies parade with burning crosses and blow up giant effigies of current public figures.",
+   "origin": "Marks the 1605 Gunpowder Plot and 17 Protestant martyrs burned in Lewes in the 1550s. The effigies of the year's villains keep it topical."
+  },
+  {
+   "name": "Wife carrying",
+   "where": "Sonkajärvi, Finland",
+   "region": "Europe",
+   "when": "Early Jul",
+   "month": 7,
+   "type": "invented",
+   "what": "Men race an obstacle course with a woman on their back. The prize is her weight in beer.",
+   "origin": "Started in 1992, based on a legend of a 19th century bandit, Ronkainen, who tested recruits by making them carry heavy sacks, or stolen women."
+  },
+  {
+   "name": "Air guitar world championship",
+   "where": "Oulu, Finland",
+   "region": "Europe",
+   "when": "Aug",
+   "month": 8,
+   "type": "invented",
+   "what": "Performers from around the world play guitars that don't exist, judged on technique and stage presence.",
+   "origin": "Started in 1996 as a joke side event at a music festival. Its motto: wars would end if everyone played air guitar."
+  },
+  {
+   "name": "Battle of the Oranges",
+   "where": "Ivrea, Italy",
+   "region": "Europe",
+   "when": "Carnival, 3 days before Lent",
+   "month": 2,
+   "type": "story",
+   "what": "Teams on foot pelt cart riders with oranges. The streets end knee-deep in pulp.",
+   "origin": "Re-enacts a medieval revolt: a miller's daughter beheaded the tyrant who claimed her on her wedding night. Beans were thrown first, oranges took over in the 1800s."
+  },
+  {
+   "name": "Palio di Siena",
+   "where": "Siena, Italy",
+   "region": "Europe",
+   "when": "2 Jul and 16 Aug",
+   "month": 7,
+   "type": "story",
+   "what": "Bareback riders race three laps of the town square in about 90 seconds, for the honour of their neighbourhood.",
+   "origin": "Run since the Middle Ages by the 17 contrade (city wards), who plot, bribe and celebrate all year. A horse can win without its rider."
+  },
+  {
+   "name": "Calcio Storico",
+   "where": "Florence, Italy",
+   "region": "Europe",
+   "when": "June, final 24 Jun",
+   "month": 6,
+   "type": "story",
+   "what": "A brutal mix of football, rugby and wrestling between four quarters of the city, in 16th century costume.",
+   "origin": "Most famously played in 1530 in defiance of the army besieging Florence. Revived in 1930."
+  },
+  {
+   "name": "Corsa dei Ceri",
+   "where": "Gubbio, Italy",
+   "region": "Europe",
+   "when": "15 May",
+   "month": 5,
+   "type": "vow",
+   "what": "Three teams run up a mountain carrying 4 metre wooden pillars topped with saints, at full speed.",
+   "origin": "Honours the town's patron saint, credited with saving Gubbio from attack in the 1100s. One of Italy's oldest folk events."
+  },
+  {
+   "name": "Busójárás",
+   "where": "Mohács, Hungary",
+   "region": "Europe",
+   "when": "Late Feb, before Lent",
+   "month": 2,
+   "type": "season",
+   "what": "Men in horned wooden masks and sheepskins roam the town with rattles and cannons to scare winter away.",
+   "origin": "Probably older end-of-winter rites. The local legend says the masks were made to frighten off Ottoman invaders. UNESCO listed."
+  },
+  {
+   "name": "Kukeri (Surva)",
+   "where": "Pernik, Bulgaria",
+   "region": "Europe",
+   "when": "Late Jan",
+   "month": 1,
+   "type": "season",
+   "what": "Thousands of dancers in huge furry costumes and bells weighing up to 80 kg stomp to chase off evil spirits.",
+   "origin": "Pre-Christian rites for fertility and the new year, surviving in Bulgarian villages."
+  },
+  {
+   "name": "Krampus runs",
+   "where": "Austria and Bavaria",
+   "region": "Europe",
+   "when": "Around 5 Dec",
+   "month": 12,
+   "type": "season",
+   "what": "Men in hand-carved demon masks and fur run through towns rattling chains and swatting people.",
+   "origin": "Krampus is St Nicholas's dark companion who punishes bad children, an Alpine pre-Christian figure kept alongside the saint."
+  },
+  {
+   "name": "Carnival of Binche",
+   "where": "Binche, Belgium",
+   "region": "Europe",
+   "when": "Shrove Tue",
+   "month": 2,
+   "type": "story",
+   "what": "Hundreds of Gilles in wax masks and ostrich feather hats dance from dawn and throw oranges at the crowd.",
+   "origin": "Linked to a 1549 royal feast. Only men born locally can be Gilles. UNESCO listed."
+  },
+  {
+   "name": "Kattenstoet (cat parade)",
+   "where": "Ypres, Belgium",
+   "region": "Europe",
+   "when": "May, every 3 years",
+   "month": 5,
+   "type": "story",
+   "what": "A parade of giant cats ends with a jester throwing toy cats from the belfry tower to the crowd.",
+   "origin": "In the Middle Ages live cats were thrown from the tower, possibly once the stored cloth they guarded against mice was sold. Real cats stopped in 1817."
+  },
+  {
+   "name": "Morgestraich",
+   "where": "Basel, Switzerland",
+   "region": "Europe",
+   "when": "4 am, Monday after Ash Wed",
+   "month": 3,
+   "type": "season",
+   "what": "At 4 am every light in the city goes out and thousands of masked pipers and drummers march behind glowing painted lanterns.",
+   "origin": "The start of Basel's Protestant carnival, which runs after Lent begins. The lanterns carry satire of the year's events."
+  },
+  {
+   "name": "Sechseläuten",
+   "where": "Zurich, Switzerland",
+   "region": "Europe",
+   "when": "Third Mon of Apr",
+   "month": 4,
+   "type": "season",
+   "what": "A snowman effigy stuffed with fireworks is burned. How long until its head explodes predicts the summer.",
+   "origin": "A guild festival marking the end of winter working hours, when the bell rang six o'clock."
+  },
+  {
+   "name": "Rouketopolemos (rocket war)",
+   "where": "Vrontados, Chios, Greece",
+   "region": "Europe",
+   "when": "Easter Saturday night",
+   "month": 4,
+   "type": "story",
+   "what": "Two rival churches fire tens of thousands of homemade rockets at each other's bell towers during the Easter service.",
+   "origin": "Said to date from Ottoman times, when cannons were banned and rockets were used instead. The goal is to hit the other church's bell."
+  },
+  {
+   "name": "Flour war",
+   "where": "Galaxidi, Greece",
+   "region": "Europe",
+   "when": "Clean Monday",
+   "month": 3,
+   "type": "chaos",
+   "what": "The town drowns in coloured flour thrown by thousands; houses are covered in plastic.",
+   "origin": "Started in the 1800s, when Greeks used Lent's first day to mock their Ottoman rulers in disguise."
+  },
+  {
+   "name": "São João",
+   "where": "Porto, Portugal",
+   "region": "Europe",
+   "when": "Night of 23 Jun",
+   "month": 6,
+   "type": "chaos",
+   "what": "The whole city hits strangers on the head with squeaky plastic hammers, eats sardines and releases paper lanterns.",
+   "origin": "Midsummer rites for St John. People once hit each other with leeks and garlic; plastic hammers took over in the 1960s."
+  },
+  {
+   "name": "Festa dos Tabuleiros",
+   "where": "Tomar, Portugal",
+   "region": "Europe",
+   "when": "July, every 4 years (next 2027)",
+   "month": 7,
+   "type": "vow",
+   "what": "Hundreds of women carry towers of bread on their heads as tall as themselves, topped with a crown or dove.",
+   "origin": "A medieval feast of the Holy Spirit, when bread was blessed and shared with the poor."
+  },
+  {
+   "name": "Śmigus-dyngus",
+   "where": "Poland",
+   "region": "Europe",
+   "when": "Easter Monday",
+   "month": 4,
+   "type": "chaos",
+   "what": "A national water fight: anyone can be soaked with buckets and water pistols.",
+   "origin": "Old spring cleansing and courting rites; boys once drenched the girls they liked."
+  },
+  {
+   "name": "Maslenitsa",
+   "where": "Russia",
+   "region": "Europe",
+   "when": "Week before Lent",
+   "month": 2,
+   "type": "season",
+   "what": "A week of pancakes, sledding and organised fist fights, ending with burning a straw effigy of winter.",
+   "origin": "Pre-Christian sun festival absorbed into the Orthodox calendar. Pancakes stand for the returning sun."
+  },
+  {
+   "name": "Elfstedentocht",
+   "where": "Friesland, Netherlands",
+   "region": "Europe",
+   "when": "Only when the ice is thick enough",
+   "month": 1,
+   "type": "season",
+   "what": "A 200 km skating race through eleven towns, held only when the canals freeze hard enough.",
+   "origin": "First held in 1909. It has happened only 15 times, the last in 1997, so the whole country waits each winter."
+  },
+  {
+   "name": "Þorrablót",
+   "where": "Iceland",
+   "region": "Europe",
+   "when": "Late Jan to Feb",
+   "month": 2,
+   "type": "story",
+   "what": "Midwinter feasts of fermented shark, sour ram's testicles and sheep's head, washed down with schnapps.",
+   "origin": "A pagan midwinter sacrifice revived by 19th century nationalists and turned into a food ritual of the old preserving methods."
+  },
+  {
+   "name": "Surströmming premiere",
+   "where": "Northern Sweden",
+   "region": "Europe",
+   "when": "Third Thu of Aug",
+   "month": 8,
+   "type": "invented",
+   "what": "Families open tins of fermented Baltic herring outdoors and eat it with potatoes and flatbread.",
+   "origin": "A law in the 1940s set the first sales day to stop unready fish being sold. The date stuck as a party long after the rule went."
+  },
+  {
+   "name": "Puck Fair",
+   "where": "Killorglin, Ireland",
+   "region": "Europe",
+   "when": "10 to 12 Aug",
+   "month": 8,
+   "type": "story",
+   "what": "A wild mountain goat is crowned king and kept on a high stand above the town for three days of fair.",
+   "origin": "Legend says a goat warned the town of Cromwell's army. It is one of Ireland's oldest fairs."
+  },
+  {
+   "name": "Fête des Lumières",
+   "where": "Lyon, France",
+   "region": "Europe",
+   "when": "Around 8 Dec",
+   "month": 12,
+   "type": "accident",
+   "what": "Four nights of light art on every building, and candles in every window.",
+   "origin": "In 1852 a statue of the Virgin was to be inaugurated, but rain stopped the fireworks. People put candles in their windows instead, and did it again every year."
+  },
+  {
+   "name": "Fête du Citron",
+   "where": "Menton, France",
+   "region": "Europe",
+   "when": "Feb",
+   "month": 2,
+   "type": "invented",
+   "what": "Giant sculptures and parade floats built from tonnes of lemons and oranges.",
+   "origin": "Started by a hotelier in the late 1920s and 1930s to attract winter tourists to the Riviera."
+  },
+  {
+   "name": "Oktoberfest",
+   "where": "Munich, Germany",
+   "region": "Europe",
+   "when": "Late Sep to early Oct",
+   "month": 9,
+   "type": "accident",
+   "what": "Six million visitors drink beer in tents the size of hangars.",
+   "origin": "It began as a horse race celebrating a royal wedding in 1810. People liked it so much they repeated it."
+  },
+  {
+   "name": "Kırkpınar oil wrestling",
+   "where": "Edirne, Turkey",
+   "region": "Europe",
+   "when": "Late Jun or Jul",
+   "month": 7,
+   "type": "story",
+   "what": "Wrestlers in leather trousers, covered in olive oil, grapple on grass. Bouts once had no time limit.",
+   "origin": "Said to date from 1346, when 40 soldiers wrestled until two died; a spring rose where they were buried. Often called the world's oldest running sports event."
+  },
+  {
+   "name": "Oberammergau Passion Play",
+   "where": "Oberammergau, Germany",
+   "region": "Europe",
+   "when": "Every 10 years (next 2030)",
+   "month": 5,
+   "type": "vow",
+   "what": "Half the village performs a five-hour play of Christ's death, all summer, for half a million visitors.",
+   "origin": "In 1633 the village vowed to perform it every ten years if spared from plague. It has kept the vow ever since."
+  },
+  {
+   "name": "Noche de Rábanos",
+   "where": "Oaxaca, Mexico",
+   "region": "Americas",
+   "when": "23 Dec",
+   "month": 12,
+   "type": "invented",
+   "what": "Artists carve giant radishes into nativity scenes, saints and dancers for one night only.",
+   "origin": "Market vendors started carving radishes to attract Christmas shoppers. The city made it a contest in 1897."
+  },
+  {
+   "name": "Tultepec pyrotechnic festival",
+   "where": "Tultepec, Mexico",
+   "region": "Americas",
+   "when": "Around 8 Mar",
+   "month": 3,
+   "type": "vow",
+   "what": "Bulls made of fireworks are carried through crowds, spraying sparks and rockets in every direction.",
+   "origin": "Honours St John of God, patron of the town's fireworks makers, who hope for his protection in a dangerous trade."
+  },
+  {
+   "name": "Day of the Dead parade",
+   "where": "Mexico City, Mexico",
+   "region": "Americas",
+   "when": "Late Oct to 2 Nov",
+   "month": 11,
+   "type": "dead",
+   "what": "A huge parade of skeleton giants and marigolds through the capital.",
+   "origin": "The Day of the Dead is ancient, but this parade was invented for the 2015 James Bond film Spectre. Tourists asked for it, so the city created it in 2016."
+  },
+  {
+   "name": "Danza de los Voladores",
+   "where": "Papantla, Mexico",
+   "region": "Americas",
+   "when": "Year round, big in June",
+   "month": 6,
+   "type": "season",
+   "what": "Four men tied by ropes spin upside down from a 30 metre pole while a fifth plays flute on top.",
+   "origin": "A Totonac rain ritual: thirteen turns each times four flyers makes 52, the years of the old Mesoamerican calendar cycle."
+  },
+  {
+   "name": "Giant kites of Sumpango",
+   "where": "Sumpango, Guatemala",
+   "region": "Americas",
+   "when": "1 Nov",
+   "month": 11,
+   "type": "dead",
+   "what": "Kites up to 20 metres wide, made of tissue paper, are flown over the cemetery.",
+   "origin": "Kites are believed to carry messages to the dead and keep evil spirits away from the graves."
+  },
+  {
+   "name": "Tinku",
+   "where": "Macha, Bolivia",
+   "region": "Americas",
+   "when": "Early May",
+   "month": 5,
+   "type": "season",
+   "what": "Men and women from rival communities fight with fists in ritual combat.",
+   "origin": "Andean tradition: spilled blood is an offering to Pachamama, Mother Earth, for a good harvest."
+  },
+  {
+   "name": "Fiesta de las Ñatitas",
+   "where": "La Paz, Bolivia",
+   "region": "Americas",
+   "when": "8 Nov",
+   "month": 11,
+   "type": "dead",
+   "what": "Human skulls kept at home are crowned with flowers and given cigarettes, coca leaves and music at the cemetery.",
+   "origin": "Andean belief that a skull protects its household; families keep them for generations and thank them once a year."
+  },
+  {
+   "name": "Takanakuy",
+   "where": "Chumbivilcas, Peru",
+   "region": "Americas",
+   "when": "25 Dec",
+   "month": 12,
+   "type": "chaos",
+   "what": "On Christmas Day, people settle the year's grudges with refereed fist fights, then drink together.",
+   "origin": "In remote Andes towns with little police or courts, a public fight cleared the air before the new year."
+  },
+  {
+   "name": "Inti Raymi",
+   "where": "Cusco, Peru",
+   "region": "Americas",
+   "when": "24 Jun",
+   "month": 6,
+   "type": "story",
+   "what": "A huge staged Inca sun ceremony at the Sacsayhuamán ruins, with an actor as the Inca emperor.",
+   "origin": "The real festival was banned by the Spanish in 1572. A local writer revived it in 1944, rebuilt from colonial chronicles."
+  },
+  {
+   "name": "Boi-Bumbá",
+   "where": "Parintins, Brazil",
+   "region": "Americas",
+   "when": "Last weekend of Jun",
+   "month": 6,
+   "type": "story",
+   "what": "Two teams, red and blue, compete with enormous animatronic shows in a purpose-built arena on an Amazon island.",
+   "origin": "Re-tells a folk tale of a slave who killed his master's ox for his pregnant wife's craving; a shaman brings it back to life. The whole town is split in two."
+  },
+  {
+   "name": "Parrandas",
+   "where": "Remedios, Cuba",
+   "region": "Americas",
+   "when": "24 Dec",
+   "month": 12,
+   "type": "accident",
+   "what": "Two neighbourhoods battle with giant light floats and fireworks all night.",
+   "origin": "In 1820 a priest asked children to make noise to wake people for midnight mass. The noise became a rivalry."
+  },
+  {
+   "name": "Año Viejo",
+   "where": "Ecuador",
+   "region": "Americas",
+   "when": "31 Dec",
+   "month": 12,
+   "type": "chaos",
+   "what": "Life-size dummies of the year's villains are burned at midnight; men dressed as their 'widows' beg for coins.",
+   "origin": "Burning the old year away dates from colonial times. The dummies mock politicians, footballers and cartoon characters."
+  },
+  {
+   "name": "Groundhog Day",
+   "where": "Punxsutawney, USA",
+   "region": "Americas",
+   "when": "2 Feb",
+   "month": 2,
+   "type": "invented",
+   "what": "Men in top hats pull a groundhog from a stump to predict whether spring comes early.",
+   "origin": "German settlers brought a Candlemas weather legend about badgers. A newspaper editor and his club made it a ceremony in 1887. The 1993 film made it famous."
+  },
+  {
+   "name": "Burning Man",
+   "where": "Nevada, USA",
+   "region": "Americas",
+   "when": "Late Aug",
+   "month": 8,
+   "type": "accident",
+   "what": "A temporary city of 70,000 in the desert, built around art, and the burning of a giant wooden man.",
+   "origin": "In 1986 Larry Harvey and a friend burned a 2.4 metre figure on a San Francisco beach. Strangers joined, and it grew."
+  },
+  {
+   "name": "Nathan's hot dog contest",
+   "where": "Coney Island, USA",
+   "region": "Americas",
+   "when": "4 Jul",
+   "month": 7,
+   "type": "invented",
+   "what": "Competitive eaters swallow as many hot dogs as they can in ten minutes.",
+   "origin": "Its story of a 1916 contest between immigrants was made up by a publicist, who later admitted it. The fake history helped it feel traditional."
+  },
+  {
+   "name": "Frozen Dead Guy Days",
+   "where": "Colorado, USA",
+   "region": "Americas",
+   "when": "Mar",
+   "month": 3,
+   "type": "invented",
+   "what": "Coffin races, frozen t-shirt contests and polar plunges in honour of a cryogenically frozen grandfather.",
+   "origin": "A Norwegian man's body was kept frozen in a shed in Nederland by his family. The town turned the story into a festival in 2002."
+  },
+  {
+   "name": "Mike the Headless Chicken",
+   "where": "Fruita, USA",
+   "region": "Americas",
+   "when": "Jun",
+   "month": 6,
+   "type": "invented",
+   "what": "Races, games and chicken dishes for a chicken that lived 18 months without a head.",
+   "origin": "In 1945 a farmer's botched slaughter left Mike alive and touring as a sideshow. The town launched the festival in 1999."
+  },
+  {
+   "name": "Bathtub race",
+   "where": "Nanaimo, Canada",
+   "region": "Americas",
+   "when": "Jul",
+   "month": 7,
+   "type": "invented",
+   "what": "Motorised bathtubs race across 58 km of open sea.",
+   "origin": "Invented in 1967 as a centennial stunt."
+  },
+  {
+   "name": "Fèt Gede",
+   "where": "Haiti",
+   "region": "Americas",
+   "when": "1 to 2 Nov",
+   "month": 11,
+   "type": "dead",
+   "what": "Followers of Vodou honour the Gede spirits of the dead, who are bawdy, joking and dressed in black and purple.",
+   "origin": "West African ancestor worship blended with the Catholic Day of the Dead."
+  },
+  {
+   "name": "Hadaka Matsuri",
+   "where": "Saidaiji, Okayama, Japan",
+   "region": "East Asia",
+   "when": "Third Sat of Feb",
+   "month": 2,
+   "type": "season",
+   "what": "About 10,000 men in loincloths fight in the dark to catch two lucky sticks thrown by a priest.",
+   "origin": "Held for about 500 years. Catching a stick brings a year of luck. Women first joined a similar festival in 2024."
+  },
+  {
+   "name": "Hōnen Matsuri",
+   "where": "Komaki, Japan",
+   "region": "East Asia",
+   "when": "15 Mar",
+   "month": 3,
+   "type": "season",
+   "what": "A 2.5 metre wooden phallus is carried through the streets for a good harvest and fertility.",
+   "origin": "An ancient fertility rite at a shrine dedicated to the male principle. A new phallus is carved every year."
+  },
+  {
+   "name": "Nakizumo (crying sumo)",
+   "where": "Tokyo and others, Japan",
+   "region": "East Asia",
+   "when": "Apr",
+   "month": 4,
+   "type": "season",
+   "what": "Sumo wrestlers hold babies and try to make them cry. The first to cry wins.",
+   "origin": "A crying baby is believed to grow up healthy and scare away demons. Held for about 400 years."
+  },
+  {
+   "name": "Onbashira",
+   "where": "Suwa, Japan",
+   "region": "East Asia",
+   "when": "Every 6 years (next 2028)",
+   "month": 4,
+   "type": "season",
+   "what": "Men ride giant tree trunks down steep slopes and into rivers, then raise them as pillars at the shrine.",
+   "origin": "Held for about 1,200 years to renew the shrine's sacred pillars. People have died riding the logs."
+  },
+  {
+   "name": "Namahage",
+   "where": "Oga, Japan",
+   "region": "East Asia",
+   "when": "31 Dec",
+   "month": 12,
+   "type": "season",
+   "what": "Men dressed as ogres with knives burst into homes, scaring lazy children and asking if anyone has misbehaved.",
+   "origin": "They are mountain gods who visit at the new year to cleanse and bless households. UNESCO listed."
+  },
+  {
+   "name": "Danjiri Matsuri",
+   "where": "Kishiwada, Japan",
+   "region": "East Asia",
+   "when": "Sep",
+   "month": 9,
+   "type": "vow",
+   "what": "Four tonne wooden floats are pulled at a run around tight corners, with a man dancing on the roof.",
+   "origin": "Started in 1703 when a lord prayed for a good harvest. The corner turns are the dangerous highlight."
+  },
+  {
+   "name": "Nozawa fire festival",
+   "where": "Nozawa Onsen, Japan",
+   "region": "East Asia",
+   "when": "15 Jan",
+   "month": 1,
+   "type": "chaos",
+   "what": "Villagers attack a wooden shrine with torches while men aged 25 and 42 defend it, then the shrine is burned.",
+   "origin": "25 and 42 are unlucky ages in Japan. Defending the shrine is meant to burn away bad luck."
+  },
+  {
+   "name": "Kanto Matsuri",
+   "where": "Akita, Japan",
+   "region": "East Asia",
+   "when": "3 to 6 Aug",
+   "month": 8,
+   "type": "season",
+   "what": "Performers balance 12 metre bamboo poles hung with 46 lanterns on their foreheads, hips and shoulders.",
+   "origin": "The lantern poles look like ears of rice, a prayer for a good harvest. Dates back to the 1700s."
+  },
+  {
+   "name": "Omizutori",
+   "where": "Nara, Japan",
+   "region": "East Asia",
+   "when": "1 to 14 Mar",
+   "month": 3,
+   "type": "vow",
+   "what": "Monks run huge burning torches along a temple balcony, showering the crowd with embers believed to bring good health.",
+   "origin": "Held every year since 752, without a single break, as a rite of repentance for the nation."
+  },
+  {
+   "name": "Sapporo Snow Festival",
+   "where": "Sapporo, Japan",
+   "region": "East Asia",
+   "when": "Early Feb",
+   "month": 2,
+   "type": "accident",
+   "what": "Hundreds of snow and ice sculptures, some the size of buildings.",
+   "origin": "In 1950 high school students built six snow statues in a park. It now draws two million visitors."
+  },
+  {
+   "name": "Boryeong Mud Festival",
+   "where": "Boryeong, South Korea",
+   "region": "East Asia",
+   "when": "Jul",
+   "month": 7,
+   "type": "invented",
+   "what": "Mud wrestling, mud slides and mud baths on the beach.",
+   "origin": "Launched in 1998 to market cosmetics made from the area's mineral mud. It became one of Korea's biggest festivals."
+  },
+  {
+   "name": "Hwacheon ice festival",
+   "where": "Hwacheon, South Korea",
+   "region": "East Asia",
+   "when": "Jan",
+   "month": 1,
+   "type": "invented",
+   "what": "People catch trout through holes in a frozen river, and some in freezing water with bare hands.",
+   "origin": "Invented in 2003 to bring winter visitors to a rural county."
+  },
+  {
+   "name": "Jindo sea parting",
+   "where": "Jindo, South Korea",
+   "region": "East Asia",
+   "when": "Spring tides, Mar to Jun",
+   "month": 4,
+   "type": "story",
+   "what": "An exceptionally low tide opens a 2.8 km path through the sea, and thousands walk across.",
+   "origin": "A legend of grandmother Ppong, left behind on the island by tigers, whose prayers made the sea split."
+  },
+  {
+   "name": "Pingxi sky lanterns",
+   "where": "Pingxi, Taiwan",
+   "region": "East Asia",
+   "when": "Lantern Festival (15th of 1st lunar month)",
+   "month": 2,
+   "type": "story",
+   "what": "Thousands of paper lanterns with written wishes are released together into the night sky.",
+   "origin": "Villagers who fled bandits to the hills used lanterns to signal that the village was safe again."
+  },
+  {
+   "name": "Yanshui beehive fireworks",
+   "where": "Yanshui, Taiwan",
+   "region": "East Asia",
+   "when": "Lantern Festival",
+   "month": 2,
+   "type": "vow",
+   "what": "Thousands of bottle rockets are fired from 'beehive' towers straight into the crowd. Helmets are required.",
+   "origin": "In 1885 a cholera epidemic hit the town. People paraded the war god Guan Yu and set off fireworks to chase the disease away."
+  },
+  {
+   "name": "Bombing Master Handan",
+   "where": "Taitung, Taiwan",
+   "region": "East Asia",
+   "when": "Lantern Festival",
+   "month": 2,
+   "type": "story",
+   "what": "A shirtless man playing a god stands on a sedan chair while crowds throw firecrackers at him.",
+   "origin": "Handan is a god of wealth who is said to dislike the cold, so people warm him with explosions."
+  },
+  {
+   "name": "Ghost grappling",
+   "where": "Toucheng, Taiwan",
+   "region": "East Asia",
+   "when": "End of Ghost Month (Aug or Sep)",
+   "month": 9,
+   "type": "dead",
+   "what": "Teams climb greased poles to a tower of food offerings left for wandering ghosts, and grab the prizes.",
+   "origin": "Banned in 1894 after deaths, revived in 1991 with safety rules."
+  },
+  {
+   "name": "Burning the King Boat",
+   "where": "Donggang, Taiwan",
+   "region": "East Asia",
+   "when": "Autumn, every 3 years (next 2027)",
+   "month": 10,
+   "type": "vow",
+   "what": "A full-size, hand-built wooden ship is burned on the beach to send plague gods out to sea.",
+   "origin": "An old southern Chinese practice to carry epidemics away from the town."
+  },
+  {
+   "name": "Cheung Chau bun festival",
+   "where": "Cheung Chau, Hong Kong",
+   "region": "East Asia",
+   "when": "Buddha's Birthday (May)",
+   "month": 5,
+   "type": "vow",
+   "what": "Climbers race up a 14 metre tower of buns at midnight, grabbing as many as they can.",
+   "origin": "Started after a plague in the 1700s. A tower collapse in 1978 stopped it; it came back in 2005 with steel towers and harnesses."
+  },
+  {
+   "name": "Dai water splashing",
+   "where": "Xishuangbanna, China",
+   "region": "East Asia",
+   "when": "Mid Apr",
+   "month": 4,
+   "type": "season",
+   "what": "The Dai people's new year: a town-wide water fight, dragon boat races and rockets.",
+   "origin": "Shares its roots with Thailand's Songkran: water washes away the old year's bad luck."
+  },
+  {
+   "name": "Songkran",
+   "where": "Thailand",
+   "region": "Southeast Asia",
+   "when": "13 to 15 Apr",
+   "month": 4,
+   "type": "season",
+   "what": "The whole country turns into a water fight with buckets, hoses and water guns.",
+   "origin": "Thai New Year. Gently pouring water over elders' hands and Buddha statues washed away bad luck; the street fights grew from that."
+  },
+  {
+   "name": "Phi Ta Khon",
+   "where": "Dan Sai, Thailand",
+   "region": "Southeast Asia",
+   "when": "Jun or Jul",
+   "month": 6,
+   "type": "story",
+   "what": "Villagers in ghost masks made from rice steamers and coconut husks dance through town waving wooden phalluses.",
+   "origin": "From a Buddhist story: spirits were so happy at a prince's return that they joined his procession."
+  },
+  {
+   "name": "Monkey Buffet",
+   "where": "Lopburi, Thailand",
+   "region": "Southeast Asia",
+   "when": "Last Sun of Nov",
+   "month": 11,
+   "type": "invented",
+   "what": "A banquet of fruit and sweets is laid out for 3,000 monkeys that live among the ruins.",
+   "origin": "Invented by a local hotel owner in 1989 to thank the monkeys for bringing tourists."
+  },
+  {
+   "name": "Bun Bang Fai rocket festival",
+   "where": "Yasothon, Thailand",
+   "region": "Southeast Asia",
+   "when": "May",
+   "month": 5,
+   "type": "season",
+   "what": "Teams launch huge homemade rockets to provoke the rain god; losers are thrown in the mud.",
+   "origin": "An old Lao and Isan rite to remind the sky god Phaya Thaen to send the rains before planting."
+  },
+  {
+   "name": "Phuket Vegetarian Festival",
+   "where": "Phuket, Thailand",
+   "region": "Southeast Asia",
+   "when": "9th lunar month (Sep or Oct)",
+   "month": 10,
+   "type": "vow",
+   "what": "Spirit mediums pierce their cheeks with swords, umbrellas and bicycles while walking in trance.",
+   "origin": "In 1825 a Chinese opera troupe fell ill with malaria and recovered after a strict vegetarian diet and rites for the Nine Emperor Gods."
+  },
+  {
+   "name": "Yi Peng",
+   "where": "Chiang Mai, Thailand",
+   "region": "Southeast Asia",
+   "when": "Full moon of Nov",
+   "month": 11,
+   "type": "season",
+   "what": "Thousands of sky lanterns float up together, and krathong floats are set on the river.",
+   "origin": "Lanna Buddhist rite of letting go of bad luck. Now mostly at ticketed mass releases."
+  },
+  {
+   "name": "Taunggyi balloon festival",
+   "where": "Taunggyi, Myanmar",
+   "region": "Southeast Asia",
+   "when": "Full moon of Nov",
+   "month": 11,
+   "type": "season",
+   "what": "Huge hot air balloons carrying fireworks are launched; some catch fire and explode over the crowd.",
+   "origin": "A Buddhist festival of lights; the balloons are offerings to a sacred pagoda in the sky."
+  },
+  {
+   "name": "Pasola",
+   "where": "Sumba, Indonesia",
+   "region": "Southeast Asia",
+   "when": "Feb or Mar",
+   "month": 3,
+   "type": "season",
+   "what": "Hundreds of horsemen throw wooden spears at each other. Blood spilled is believed to make the land fertile.",
+   "origin": "Priests decide the day by the arrival of nyale sea worms on the beach."
+  },
+  {
+   "name": "Ma'nene",
+   "where": "Toraja, Indonesia",
+   "region": "Southeast Asia",
+   "when": "Aug",
+   "month": 8,
+   "type": "dead",
+   "what": "Families exhume their mummified dead, clean them, change their clothes and walk them through the village.",
+   "origin": "Toraja believe the dead stay part of the family; the ritual honours them after the harvest."
+  },
+  {
+   "name": "Ogoh-ogoh",
+   "where": "Bali, Indonesia",
+   "region": "Southeast Asia",
+   "when": "Night before Nyepi (Mar)",
+   "month": 3,
+   "type": "invented",
+   "what": "Giant monster effigies are paraded and burned, followed by a day of total silence when the island shuts down.",
+   "origin": "Nyepi is old, but the ogoh-ogoh monsters only spread widely in the 1980s. They now feel ancient."
+  },
+  {
+   "name": "Kasada",
+   "where": "Mount Bromo, Indonesia",
+   "region": "Southeast Asia",
+   "when": "Jun or Jul",
+   "month": 6,
+   "type": "vow",
+   "what": "Tenggerese villagers throw offerings into an active volcano crater, while others climb down to catch them.",
+   "origin": "Legend of a couple who were granted children only after promising their youngest to the volcano."
+  },
+  {
+   "name": "Perang Pandan",
+   "where": "Tenganan, Bali",
+   "region": "Southeast Asia",
+   "when": "Jun",
+   "month": 6,
+   "type": "chaos",
+   "what": "Men duel with bundles of thorny pandan leaves until they bleed, then the wounds are treated with herbs.",
+   "origin": "A blood offering to Indra, god of war, in one of Bali's oldest villages."
+  },
+  {
+   "name": "Thaipusam",
+   "where": "Batu Caves, Malaysia",
+   "region": "Southeast Asia",
+   "when": "Jan or Feb",
+   "month": 1,
+   "type": "vow",
+   "what": "Devotees carry heavy steel frames hooked into their skin up 272 steps to a cave temple.",
+   "origin": "A Tamil Hindu festival for Murugan, bigger in Malaysia and Singapore than in India itself."
+  },
+  {
+   "name": "Pahiyas",
+   "where": "Lucban, Philippines",
+   "region": "Southeast Asia",
+   "when": "15 May",
+   "month": 5,
+   "type": "season",
+   "what": "Houses are covered in colourful rice wafers, fruit and vegetables, which are then eaten.",
+   "origin": "A harvest thank-you to San Isidro, patron of farmers."
+  },
+  {
+   "name": "MassKara",
+   "where": "Bacolod, Philippines",
+   "region": "Southeast Asia",
+   "when": "Oct",
+   "month": 10,
+   "type": "invented",
+   "what": "Dancers in smiling masks fill the streets for a month.",
+   "origin": "Created in 1980, a year of crisis: sugar prices crashed and a ferry disaster killed hundreds of locals. The smiles were deliberate."
+  },
+  {
+   "name": "Moriones",
+   "where": "Marinduque, Philippines",
+   "region": "Southeast Asia",
+   "when": "Holy Week",
+   "month": 3,
+   "type": "story",
+   "what": "Men in masks of Roman soldiers roam the island all week, ending in the story of a centurion who converts.",
+   "origin": "Re-enacts the legend of Longinus, the soldier who pierced Christ's side and was healed by his blood."
+  },
+  {
+   "name": "Chém lợn",
+   "where": "Ném Thượng, Vietnam",
+   "region": "Southeast Asia",
+   "when": "6th day of 1st lunar month",
+   "month": 2,
+   "type": "story",
+   "what": "A pig was sacrificed with a single sword stroke in front of the village; now done behind screens.",
+   "origin": "Honours a general who raised pigs to feed his troops. Public slaughter was restricted after protests."
+  },
+  {
+   "name": "Lathmar Holi",
+   "where": "Barsana, India",
+   "region": "South & West Asia",
+   "when": "Days before Holi (Mar)",
+   "month": 3,
+   "type": "story",
+   "what": "Women beat men with long sticks while the men hide behind shields.",
+   "origin": "Re-enacts Krishna teasing Radha and her friends, who chased him out of their village."
+  },
+  {
+   "name": "Gotmar Mela",
+   "where": "Pandhurna, India",
+   "region": "South & West Asia",
+   "when": "Aug or Sep",
+   "month": 9,
+   "type": "chaos",
+   "what": "Two villages hurl stones at each other across a river to grab a flag from a tree in the middle. Injuries are common.",
+   "origin": "Legend of a boy from one village who eloped with a girl from the other; the villagers stoned them as they crossed the river."
+  },
+  {
+   "name": "Kumbh Mela",
+   "where": "India",
+   "region": "South & West Asia",
+   "when": "Every 12 years per city (Nashik 2027)",
+   "month": 7,
+   "type": "story",
+   "what": "The largest human gathering on Earth: tens of millions bathe in sacred rivers, led by naked ash-covered ascetics.",
+   "origin": "From the myth of gods and demons fighting over a pot of immortal nectar, which spilled drops at four places."
+  },
+  {
+   "name": "Thrissur Pooram",
+   "where": "Thrissur, India",
+   "region": "South & West Asia",
+   "when": "Apr or May",
+   "month": 4,
+   "type": "invented",
+   "what": "Rival temples bring 30 decorated elephants each and compete by swapping colourful parasols, then fireworks.",
+   "origin": "Started around 1798 by a local ruler, after some temples were shut out of another festival."
+  },
+  {
+   "name": "Hornbill Festival",
+   "where": "Kohima, India",
+   "region": "South & West Asia",
+   "when": "1 to 10 Dec",
+   "month": 12,
+   "type": "invented",
+   "what": "Nagaland's tribes gather for war dances, chili eating contests and log drums.",
+   "origin": "Created by the state government in 2000 to bring tribes together and attract visitors."
+  },
+  {
+   "name": "Kambala",
+   "where": "Karnataka, India",
+   "region": "South & West Asia",
+   "when": "Nov to Mar",
+   "month": 1,
+   "type": "season",
+   "what": "Pairs of buffaloes race through muddy paddy fields, driven by a runner holding on behind.",
+   "origin": "Farmers' thanks for the harvest, once a display of strong animals."
+  },
+  {
+   "name": "Gai Jatra",
+   "where": "Kathmandu, Nepal",
+   "region": "South & West Asia",
+   "when": "Aug or Sep",
+   "month": 8,
+   "type": "dead",
+   "what": "Families who lost someone that year parade with cows, and satire of the powerful is allowed.",
+   "origin": "In the 1600s a king created it to show his grieving queen that every family loses someone."
+  },
+  {
+   "name": "Kukur Tihar",
+   "where": "Nepal",
+   "region": "South & West Asia",
+   "when": "Oct or Nov",
+   "month": 11,
+   "type": "season",
+   "what": "Every dog in the country gets a flower garland, a red tika and a feast.",
+   "origin": "Part of Tihar, honouring dogs as messengers of Yama, god of death."
+  },
+  {
+   "name": "Bisket Jatra",
+   "where": "Bhaktapur, Nepal",
+   "region": "South & West Asia",
+   "when": "Nepali New Year (Apr)",
+   "month": 4,
+   "type": "story",
+   "what": "Rival halves of the town fight a tug of war with a giant chariot, then pull down a huge pole.",
+   "origin": "Legend of a princess whose husbands kept dying on their wedding night, killed by two snakes."
+  },
+  {
+   "name": "Chaharshanbe Suri",
+   "where": "Iran",
+   "region": "South & West Asia",
+   "when": "Last Tue night before Nowruz (Mar)",
+   "month": 3,
+   "type": "season",
+   "what": "People jump over bonfires singing 'my yellowness to you, your redness to me'.",
+   "origin": "A Zoroastrian fire rite that survived 1,400 years of Islamic rule by becoming a family custom."
+  },
+  {
+   "name": "Buzkashi",
+   "where": "Afghanistan and Central Asia",
+   "region": "South & West Asia",
+   "when": "Winter and Nowruz",
+   "month": 3,
+   "type": "season",
+   "what": "Horsemen fight to carry a headless goat carcass to a goal.",
+   "origin": "A Central Asian nomad game said to go back to the Mongol era."
+  },
+  {
+   "name": "Camel wrestling",
+   "where": "Selçuk, Turkey",
+   "region": "South & West Asia",
+   "when": "Jan",
+   "month": 1,
+   "type": "season",
+   "what": "Male camels in rut wrestle while thousands picnic; a camel loses when it runs away.",
+   "origin": "Nomads' winter custom, staged during mating season when camels fight anyway."
+  },
+  {
+   "name": "Hamar bull jumping",
+   "where": "Omo Valley, Ethiopia",
+   "region": "Africa",
+   "when": "After the harvest",
+   "month": 9,
+   "type": "season",
+   "what": "A young man must run naked across the backs of a line of bulls to become an adult.",
+   "origin": "A Hamar coming of age rite. Women relatives ask to be whipped to show their support."
+  },
+  {
+   "name": "Argungu Fishing Festival",
+   "where": "Kebbi, Nigeria",
+   "region": "Africa",
+   "when": "Feb or Mar",
+   "month": 3,
+   "type": "story",
+   "what": "Thousands of men jump into a river at once to catch the biggest fish by hand, with gourds and nets.",
+   "origin": "Marks a 1934 peace between two rival kingdoms. It paused for years and returned in 2020."
+  },
+  {
+   "name": "Crépissage of Djenné",
+   "where": "Djenné, Mali",
+   "region": "Africa",
+   "when": "Spring",
+   "month": 4,
+   "type": "season",
+   "what": "The whole town replasters the world's largest mud building, its great mosque, in one day, racing in teams.",
+   "origin": "Rain erodes the mud every year. The repair became a festival of competing neighbourhoods."
+  },
+  {
+   "name": "Gerewol",
+   "where": "Niger and Chad",
+   "region": "Africa",
+   "when": "End of rainy season (Sep)",
+   "month": 9,
+   "type": "season",
+   "what": "Wodaabe men in makeup dance for hours, showing the whites of their eyes and teeth; women choose the most beautiful.",
+   "origin": "A courtship gathering of nomadic herders, when the clans meet after the rains."
+  },
+  {
+   "name": "Imilchil marriage festival",
+   "where": "Imilchil, Morocco",
+   "region": "Africa",
+   "when": "Sep",
+   "month": 9,
+   "type": "story",
+   "what": "Berber tribes gather and young people choose partners, sometimes marrying on the spot.",
+   "origin": "Legend of two lovers from feuding tribes whose tears formed two lakes."
+  },
+  {
+   "name": "Sun festival",
+   "where": "Abu Simbel, Egypt",
+   "region": "Africa",
+   "when": "22 Feb and 22 Oct",
+   "month": 2,
+   "type": "season",
+   "what": "Sunlight shoots 60 metres into the temple and lights up the statues in its inner room.",
+   "origin": "Built that way by Ramesses II over 3,000 years ago. The temple was moved in the 1960s, shifting the dates by a day."
+  },
+  {
+   "name": "Kuomboka",
+   "where": "Barotseland, Zambia",
+   "region": "Africa",
+   "when": "Mar or Apr",
+   "month": 4,
+   "type": "season",
+   "what": "The Lozi king travels by giant royal barge to higher ground as the Zambezi floods, paddled by 100 men.",
+   "origin": "A real yearly move away from the floodplain that became a royal ceremony."
+  },
+  {
+   "name": "Famadihana",
+   "where": "Madagascar",
+   "region": "Africa",
+   "when": "Jul to Sep, every few years",
+   "month": 8,
+   "type": "dead",
+   "what": "Families take their ancestors' remains from the tomb, rewrap them in fresh silk and dance with them.",
+   "origin": "Ancestors are believed to join the dead fully only when their bodies decay; until then, families keep them close."
+  },
+  {
+   "name": "Mwaka Kogwa",
+   "where": "Makunduchi, Zanzibar",
+   "region": "Africa",
+   "when": "Jul",
+   "month": 7,
+   "type": "chaos",
+   "what": "Men beat each other with banana stalks to settle grudges, then a hut is burned for good luck.",
+   "origin": "Persian new year customs carried by traders over centuries."
+  },
+  {
+   "name": "Aboakyer",
+   "where": "Winneba, Ghana",
+   "region": "Africa",
+   "when": "May",
+   "month": 5,
+   "type": "story",
+   "what": "Two companies race into the bush to catch a live antelope with bare hands and present it to the chief.",
+   "origin": "The god once demanded a human sacrifice; the people asked to give an animal instead."
+  },
+  {
+   "name": "Voodoo Day",
+   "where": "Ouidah, Benin",
+   "region": "Africa",
+   "when": "10 Jan",
+   "month": 1,
+   "type": "invented",
+   "what": "Masquerades, drumming and ceremonies on the beach where slave ships once left.",
+   "origin": "Made a national holiday in the 1990s to recognise a religion long suppressed."
+  },
+  {
+   "name": "Nagol land diving",
+   "where": "Pentecost Island, Vanuatu",
+   "region": "Oceania",
+   "when": "Apr to Jun",
+   "month": 5,
+   "type": "story",
+   "what": "Men dive head first from 30 metre wooden towers with vines tied to their ankles.",
+   "origin": "Legend of a woman who escaped her husband by jumping from a tree with vines tied on. Bungee jumping was inspired by it."
+  },
+  {
+   "name": "Henley-on-Todd",
+   "where": "Alice Springs, Australia",
+   "region": "Oceania",
+   "when": "Aug",
+   "month": 8,
+   "type": "invented",
+   "what": "A boat regatta on a dry riverbed: crews run inside bottomless boats.",
+   "origin": "Invented in 1962. It was once cancelled because the river had water in it."
+  },
+  {
+   "name": "Beer Can Regatta",
+   "where": "Darwin, Australia",
+   "region": "Oceania",
+   "when": "Jul",
+   "month": 7,
+   "type": "invented",
+   "what": "Boats built from empty beer cans race in the harbour.",
+   "origin": "Started in 1974 as a clean-up of cans after a cyclone."
+  },
+  {
+   "name": "Parkes Elvis Festival",
+   "where": "Parkes, Australia",
+   "region": "Oceania",
+   "when": "Jan",
+   "month": 1,
+   "type": "invented",
+   "what": "A country town fills with thousands of Elvis impersonators.",
+   "origin": "A local couple started it in 1993 because their restaurant was called Gracelands."
+  },
+  {
+   "name": "Cockroach races",
+   "where": "Brisbane, Australia",
+   "region": "Oceania",
+   "when": "26 Jan",
+   "month": 1,
+   "type": "invented",
+   "what": "Cockroaches race in a ring at a pub.",
+   "origin": "Started in 1982 after a bar argument over whose city had the fastest cockroaches."
+  },
+  {
+   "name": "Goroka Show",
+   "where": "Goroka, Papua New Guinea",
+   "region": "Oceania",
+   "when": "Sep",
+   "month": 9,
+   "type": "invented",
+   "what": "More than 100 tribes gather in full body paint, feathers and mud masks.",
+   "origin": "Started in 1957 by Australian patrol officers. It became a celebration of the tribes' own identities."
+  },
+  {
+   "name": "Tapati Rapa Nui",
+   "where": "Easter Island, Chile",
+   "region": "Oceania",
+   "when": "Feb",
+   "month": 2,
+   "type": "story",
+   "what": "Young men slide down a volcano on banana tree trunks at up to 80 km/h, and two clans compete to crown their queen.",
+   "origin": "Started in 1975 to revive the island's culture and games."
+  },
+  {
+   "name": "Antarctic Midwinter",
+   "where": "Every Antarctic base",
+   "region": "Oceania",
+   "when": "21 Jun",
+   "month": 6,
+   "type": "season",
+   "what": "On the darkest day, crews at every station hold a formal dinner and swap handmade gifts.",
+   "origin": "The polar explorers marked midwinter; the bases kept it."
+  }
+ ],
+ "intro": "The odd, local, sometimes dangerous festivals that only one place has: what happens, and how each one started.",
+ "patterns": {
+  "intro": "Almost none of these were designed as festivals. They began as a reaction, got repeated, picked up a story, and found a group that owned them. The ones that last share a handful of traits.",
+  "sections": [
+   {
+    "h": "The life cycle",
+    "items": [
+     {
+      "b": "1. A trigger",
+      "t": "A plague, a flood, a war, a scuffle, a wedding, a rained-out ceremony. The first time is rarely meant as the first of many."
+     },
+     {
+      "b": "2. Repeated next year",
+      "t": "Someone does it again on the same date and says 'we always do this'. La Tomatina was a street fight in 1945; Oktoberfest a royal wedding in 1810; Lyon's lights a rained-out ceremony in 1852."
+     },
+     {
+      "b": "3. A story gets attached",
+      "t": "A vow, a saint, a lover, a defeated tyrant. Often added later, and often untrue."
+     },
+     {
+      "b": "4. A group takes ownership",
+      "t": "Guilds, wards, clubs, families, a temple. They run it, fund it, and fight over it."
+     },
+     {
+      "b": "5. Banned or nearly killed",
+      "t": "Deaths, disorder, disapproving authorities. Cheung Chau 1978, Toucheng 1894, Tomatina in the 1950s."
+     },
+     {
+      "b": "6. Adapted and revived",
+      "t": "Safer materials, steel towers, plush cats. The shape survives the change."
+     },
+     {
+      "b": "7. Outsiders arrive and amplify it",
+      "t": "Writers, films, tourists, governments. Growth, and often a change of meaning."
+     }
+    ]
+   },
+   {
+    "h": "What the survivors share",
+    "items": [
+     {
+      "b": "One act you can say in a sentence",
+      "t": "Fire rockets at the crowd. Chase a cheese down a hill. Carry your wife. A single physical, slightly absurd action that fits on a postcard."
+     },
+     {
+      "b": "You take part, you don't just watch",
+      "t": "Danger, mess or pain turn visitors into participants, and the cost proves you belong (Ivrea's oranges, Yanshui's rockets)."
+     },
+     {
+      "b": "A date nobody can move",
+      "t": "A saint's day, a full moon, the 15th of the first lunar month, the solstice, the flood. It makes the festival feel older than the people running it."
+     },
+     {
+      "b": "A reason, true or not",
+      "t": "Nathan's 1916 hot dog story was invented by a publicist; Up Helly Aa's Vikings were a Victorian idea. The story gives the act meaning anyway."
+     },
+     {
+      "b": "Owners and rivals",
+      "t": "Siena's contrade, Florence's four quarters, Parintins' red and blue, Vrontados' two churches. A rival to beat keeps people working all year."
+     },
+     {
+      "b": "Scarcity",
+      "t": "Every 3 years (Kattenstoet), 6 (Onbashira), 10 (Oberammergau), 12 (Kumbh), or only when the ice holds (Elfstedentocht)."
+     },
+     {
+      "b": "Bans that make it stronger",
+      "t": "Surviving a ban turns a custom into identity."
+     },
+     {
+      "b": "Safe substitutes that keep the shape",
+      "t": "Real cats to plush ones (Ypres), beans to oranges (Ivrea), leeks to plastic hammers (Porto)."
+     },
+     {
+      "b": "A local product or place",
+      "t": "Tomatoes, lemons, mud, wine, radishes, a steep hill, a dry riverbed. When the festival uses what the place has, the place has a reason to keep it."
+     },
+     {
+      "b": "One day when the rules flip",
+      "t": "Hit your neighbour (Takanakuy), mock the powerful (Fallas, Gai Jatra), women beat men (Lathmar Holi), soak strangers (Songkran)."
+     },
+     {
+      "b": "Outsiders as amplifiers",
+      "t": "Hemingway made Pamplona global; the film Groundhog Day remade Punxsutawney; a James Bond film invented Mexico City's Day of the Dead parade, which now really happens."
+     },
+     {
+      "b": "Contact with the sacred or the dead",
+      "t": "Catching a holy stick, an ember, a dragon's hair. A small chance of luck gives people a private reason to come back."
+     }
+    ]
+   },
+   {
+    "h": "Why invented festivals feel real",
+    "items": [
+     {
+      "b": "The invention of tradition",
+      "t": "Historians Eric Hobsbawm and Terence Ranger (1983) showed that many customs that feel ancient are under 150 years old: Up Helly Aa (1880s), Bali's ogoh-ogoh (1980s), wife carrying (1992)."
+     },
+     {
+      "b": "They copy the shape",
+      "t": "A date, a story, an act, an owner. Give a new festival those four and people treat it as old within a generation."
+     }
+    ]
+   },
+   {
+    "h": "A recipe for a festival in the universe",
+    "items": [
+     {
+      "b": "Start from a wound or a need",
+      "t": "A plague, a flood, a massacre, a famine, a long winter. What did this place survive?"
+     },
+     {
+      "b": "Find the one act",
+      "t": "One physical, slightly absurd thing, using something local: a fish, a fruit, a mud, a tool, a hill."
+     },
+     {
+      "b": "Pin it to the calendar",
+      "t": "A moon, a saint, a tide, the day the river turns. Something nobody chose."
+     },
+     {
+      "b": "Two origin stories",
+      "t": "One official, one whispered. Characters who disagree about the origin make it feel old."
+     },
+     {
+      "b": "Owners and a rivalry",
+      "t": "Two streets, two families, two villages. Who wins this year matters."
+     },
+     {
+      "b": "A cost and a reward",
+      "t": "A burn, a soaking, a night without sleep; then a lucky object, a wish, the right to brag for a year."
+     },
+     {
+      "b": "Scars",
+      "t": "A history of bans, deaths and substitutes: 'they used to use real ones.'"
+     },
+     {
+      "b": "Outsiders",
+      "t": "Tourists, a famous visitor, a government that wants it smaller or bigger."
+     },
+     {
+      "b": "The flipped rule",
+      "t": "What is allowed that day that is forbidden the rest of the year?"
+     }
+    ]
+   },
+   {
+    "h": "How far past reality you can go",
+    "items": [
+     {
+      "b": "Push one dial, keep the rest real",
+      "t": "Reality already has rockets fired into crowds and babies jumped by devils. Push the danger, the scale or the strangeness one step further, but keep the date, the story, the owners and the cost recognisable."
+     },
+     {
+      "b": "Let the magic be the trigger, not the act",
+      "t": "In magical realism the festival can answer something uncanny (a sky that bled, a river that ran backwards) while the act itself stays human and practical."
+     },
+     {
+      "b": "Keep the boring parts",
+      "t": "Committees, ticket prices, injured tourists, complaints from the church. The mundane details are what make the strange part believable."
+     }
+    ]
+   }
+  ]
+ }
+}
