@@ -1,4 +1,4 @@
-# Huyanam Universe
+# Huyen Nam's Universe
 
 A personal encyclopedia of the extremes of all things, collected as the outer edge for a fictional universe. Organised by scope, in three rings:
 
