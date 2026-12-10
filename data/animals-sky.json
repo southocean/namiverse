@@ -199,7 +199,7 @@
       "behavior": "Gets drunk on fermented berries and crashes.",
       "detail": "In late winter, waxwings gorge on overripe rowan and other berries that have fermented. Birds have been found unable to fly, and some die after hitting windows; autopsies have confirmed ethanol. Waxwings have relatively large livers that may help process alcohol.",
       "why": "Fruit is the main winter food, and frost ferments it. Their tolerance helps but has limits.",
-      "tags": ["intoxication"]
+      "tags": ["intoxication", "extreme-body"]
     },
     {
       "name": "Fringe-lipped bat",

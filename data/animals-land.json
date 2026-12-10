@@ -109,7 +109,7 @@
       "behavior": "Accidentally makes stone age tools.",
       "detail": "Capuchins smash stones together and lick the powder, perhaps for minerals. The breakage produces sharp flakes that look like early human tools. The monkeys ignore the flakes.",
       "why": "This shows tool-like objects can emerge without intent. It complicates archaeology.",
-      "tags": ["tools"]
+      "tags": ["tools", "play"]
     },
     {
       "name": "African crested rat",
@@ -222,146 +222,149 @@
     {
       "name": "Common wombat",
       "latin": "Vombatus ursinus",
-      "where": "Southeastern Australia",
-      "behavior": "Poops cubes and stacks them on rocks.",
-      "detail": "Its intestines shape dung into cubes. Wombats leave them on logs and rocks to mark territory. Cubes roll less than round droppings.",
-      "why": "Varying elasticity in the gut wall sculpts corners. It is a signaling system.",
+      "where": "Southeastern Australia, forest and heath",
+      "behavior": "Produces cube-shaped droppings and stacks them on rocks.",
+      "detail": "A wombat leaves dozens of neat cubes a night, placed on logs, rocks and other raised spots. The shape forms in the last part of the intestine, where stiff and stretchy bands of gut wall sculpt flat sides and corners. Cubes roll away less easily than round droppings.",
+      "why": "Wombats have poor eyesight and talk by smell, so dung on a high point is a signpost. The cube keeps the message in place.",
       "tags": ["communication", "extreme-body"]
     },
     {
       "name": "Armadillo girdled lizard",
       "latin": "Ouroborus cataphractus",
-      "where": "South Africa, desert",
+      "where": "Western South Africa, rocky desert scrub",
       "behavior": "Bites its own tail to become an armored ring.",
-      "detail": "When threatened, it bites its tail and rolls into a spiny ring. It lives in family groups. It eats termites.",
-      "why": "The ring protects its soft belly. Group living is rare in lizards.",
-      "tags": ["defense", "extreme-body"]
+      "detail": "When caught in the open, the lizard grabs its tail in its jaws and curls into a spiny hoop, hiding its soft belly. Unusually for a lizard, it lives in family groups that share rock crevices. Groups walk out together to raid termite mounds.",
+      "why": "The ring protects the only weak spot from predators like mongooses. Living in groups gives more eyes, but forces risky foraging trips away from shelter.",
+      "tags": ["defense", "extreme-body", "cooperation"]
     },
     {
       "name": "Thorny devil",
       "latin": "Moloch horridus",
-      "where": "Australia, desert",
-      "behavior": "Drinks through its skin by standing on wet sand.",
-      "detail": "Channels between its scales draw water toward its mouth. It also has a fake head on its neck. When threatened, it tucks its real head down.",
-      "why": "Capillary action collects water. The false head misleads predators.",
+      "where": "Central and western Australia, sandy desert",
+      "behavior": "Drinks through its skin by shuffling sand onto its body.",
+      "detail": "Tiny grooves between its spiky scales draw water by capillary action toward the corners of its mouth. It can collect moisture from damp sand by shovelling it onto its back and belly. A knob of tissue on its neck works as a false head when it ducks the real one between its front legs.",
+      "why": "Rain is rare, so every film of moisture counts. A predator that bites the false head gets a mouthful of spines.",
       "tags": ["extreme-body", "deception", "defense"]
     },
     {
       "name": "Marine iguana",
       "latin": "Amblyrhynchus cristatus",
-      "where": "Galapagos",
-      "behavior": "Shrinks its skeleton during famine.",
-      "detail": "During El Nino, they shrink by up to about 20 percent in length. They regrow when food returns. They also sneeze salt.",
-      "why": "Smaller bodies need less food. Bone absorption makes the shrinking possible.",
-      "tags": ["extreme-body"]
+      "where": "Galapagos Islands, rocky shores",
+      "behavior": "Shrinks its skeleton during famine, then grows back.",
+      "detail": "The only lizard that feeds at sea, it dives for algae. During El Nino years, when algae die off, adults shrink by up to about 20 percent in length, partly by absorbing bone. They regrow when food returns, and they sneeze out excess salt from glands near the nose.",
+      "why": "A smaller body needs less food, so shrinking beats starving. The salt glands let it live on seawater-soaked food.",
+      "tags": ["extreme-body", "regeneration"]
     },
     {
       "name": "California ground squirrel",
       "latin": "Otospermophilus beecheyi",
-      "where": "California",
-      "behavior": "Wears rattlesnake perfume and heats its tail at snakes.",
-      "detail": "Squirrels chew shed rattlesnake skins and lick them onto their fur. Facing a rattlesnake, they wave their tail and pump heat into it. Rattlesnakes see infrared.",
-      "why": "The smell disguises them. The hot tail tells the snake they are alert.",
+      "where": "California and Oregon, grassland",
+      "behavior": "Wears rattlesnake perfume and heats its tail to warn snakes.",
+      "detail": "Squirrels chew shed rattlesnake skins and lick the paste onto their fur, especially mothers and pups. When confronting a rattlesnake, adults wave the tail and pump blood into it so it grows hot. They do not heat the tail for gopher snakes, which cannot sense infrared.",
+      "why": "The scent may mask the squirrel's smell from snakes hunting by odour. The hot tail is a message tuned to the rattlesnake's heat-sensing pits.",
       "tags": ["deception", "communication", "defense"]
     },
     {
       "name": "Kakapo",
       "latin": "Strigops habroptila",
-      "where": "New Zealand",
-      "behavior": "A flightless parrot that booms for months.",
-      "detail": "Males dig bowls and boom deep calls. A male named Sirocco famously tried to mate with a zoologist's head on camera. They breed only in years when rimu trees fruit heavily.",
-      "why": "Booms carry far at night. Mast years provide enough food for chicks.",
-      "tags": ["courtship", "communication"]
+      "where": "New Zealand, predator-free islands",
+      "behavior": "A flightless parrot that booms like a heartbeat for months.",
+      "detail": "Males dig bowl-shaped hollows on hilltops and inflate their chests to boom low calls all night, for weeks or months. A hand-raised male called Sirocco famously tried to mate with a zoologist's head on camera in 2009. Kakapo breed only in years when rimu trees fruit heavily, which can be several years apart.",
+      "why": "Low booms carry far across dark forest, and the bowls may amplify them. Waiting for a rich fruit year ensures chicks can be fed.",
+      "tags": ["courtship", "communication", "extreme-body"]
     },
     {
       "name": "Reindeer",
       "latin": "Rangifer tarandus",
-      "where": "Arctic",
-      "behavior": "Eat fly agaric mushrooms, reportedly to get high.",
-      "detail": "Reindeer eat toxic fly agaric mushrooms. Siberian accounts say people drank reindeer urine to get intoxicated. Whether reindeer seek a high is folklore.",
-      "why": "They may like the taste or need nutrients. Intoxication is unproven.",
-      "tags": ["intoxication"]
+      "where": "Arctic Eurasia and North America",
+      "behavior": "Eat hallucinogenic fly agaric mushrooms, reportedly on purpose.",
+      "detail": "Reindeer do eat fly agaric, the red and white mushroom, which contains mind-altering compounds. Old Siberian accounts describe reindeer seeking it out, and people drinking the urine of intoxicated reindeer or people to get high. Whether reindeer enjoy a high, or just like the mushroom, is unproven and partly folklore.",
+      "why": "Mushrooms are a nutritious snack in late summer. The intoxication story fits the evidence but has not been studied carefully.",
+      "tags": ["intoxication", "senses"]
     },
     {
-      "name": "Tasmanian wallabies",
+      "name": "Red-necked wallaby",
       "latin": "Notamacropus rufogriseus",
-      "where": "Tasmania",
-      "behavior": "Reportedly eat opium poppies and hop in circles.",
-      "detail": "In 2009, a Tasmanian official told parliament that wallabies were eating poppies grown for medicine. They then hopped in circles, flattening crops. The report is anecdotal.",
-      "why": "Poppies contain opioids. Animals may return for the effect.",
-      "tags": ["intoxication"]
+      "where": "Tasmania, farmland",
+      "behavior": "Reportedly raid opium poppy fields and hop in circles.",
+      "detail": "Tasmania grows much of the world's legal opium poppy crop for medicine. In 2009 a state official told parliament that wallabies were getting into fields, eating poppies and hopping around in circles, leaving crop circles. The account is anecdotal, from farm staff, and the species was not specified.",
+      "why": "Poppy heads contain opiates, and animals can learn to return to a rewarding food. Sheep have reportedly done the same.",
+      "tags": ["intoxication", "theft"]
     },
     {
       "name": "Brown rat",
       "latin": "Rattus norvegicus",
-      "where": "Worldwide",
-      "behavior": "Laughs when tickled and plays hide and seek.",
-      "detail": "Tickled rats emit chirps. In a Berlin lab, rats learned hide and seek. They squeaked with joy.",
-      "why": "Play is rewarding. It builds social skills.",
+      "where": "Worldwide, around people",
+      "behavior": "Laughs ultrasonically when tickled and plays hide and seek.",
+      "detail": "Tickled rats make high-pitched chirps above human hearing, and they chase the tickling hand for more. In a 2019 Berlin study, rats learned to play hide and seek with a researcher, taking turns hiding and seeking, for no food reward. They chirped and leapt with apparent joy and chose better hiding spots when hiding.",
+      "why": "Play rehearses social and escape skills in safety. The chirp seems to signal a positive mood, like laughter.",
       "tags": ["play", "communication"]
     },
     {
       "name": "Banded mongoose",
       "latin": "Mungos mungo",
-      "where": "Uganda",
-      "behavior": "Females start wars to mate with the enemy.",
-      "detail": "Females give birth on the same night. During fights between groups, females mate with rival males. Pups each attach to one adult escort.",
-      "why": "Mating with outsiders avoids inbreeding. Shared births hide whose pups are whose.",
-      "tags": ["sex", "cooperation", "cruelty"]
+      "where": "East and Central Africa, savanna",
+      "behavior": "Females lead their group into battle to mate with the enemy.",
+      "detail": "All females in a group often give birth on the same night, and each pup attaches itself to one adult 'escort' who feeds and guards it. Groups fight violent battles with neighbours. Females mate with rival males during the chaos, and studies suggest females incite these wars while males pay the injuries.",
+      "why": "Groups are highly inbred, so outside mates give healthier pups. Synchronized births stop dominant females from killing other mothers' young, since nobody knows whose is whose.",
+      "tags": ["sex", "cooperation", "cruelty", "parenting"]
     },
     {
       "name": "Greater white-toothed shrew",
       "latin": "Crocidura russula",
-      "where": "Europe and North Africa",
+      "where": "Europe and North Africa, gardens and fields",
       "behavior": "Babies form a caravan, each biting the tail ahead.",
-      "detail": "When disturbed, young grab the tail of the sibling ahead. The mother leads the line. The chain moves as one.",
-      "why": "It keeps young together. Predators see one large animal.",
+      "detail": "When the nest is disturbed, the mother leads her young away in a line. Each young shrew grips the base of the tail of the one in front with its teeth. The chain holds so firmly that lifting the mother can lift the whole line.",
+      "why": "The caravan keeps tiny, poorly sighted young together on the move. It may also look like one larger animal to a predator.",
       "tags": ["parenting", "cooperation", "defense"]
     },
     {
       "name": "Pen-tailed treeshrew",
       "latin": "Ptilocercus lowii",
-      "where": "Malaysia",
-      "behavior": "Drinks palm wine nightly and never gets drunk.",
-      "detail": "Treeshrews drink fermented palm nectar. They drink heavily. They show no signs of intoxication.",
-      "why": "They metabolize alcohol differently. Nectar is a rich food.",
+      "where": "Malaysia and Indonesia, rainforest",
+      "behavior": "Drinks palm wine every night and never seems drunk.",
+      "detail": "The flowers of the bertam palm hold nectar fermented by yeast, at about the strength of light beer. Treeshrews drink it for hours each night, taking in alcohol that would make a human drunk. Researchers saw no signs of intoxication.",
+      "why": "The nectar is the main food, so tolerance was essential. They appear to break down alcohol through an unusual metabolic route.",
       "tags": ["intoxication", "extreme-body"]
     },
     {
       "name": "Common shrew",
       "latin": "Sorex araneus",
-      "where": "Europe",
-      "behavior": "Shrinks its brain every winter.",
-      "detail": "In winter, shrews shrink their skulls and brains. They regrow in spring. Brain mass drops sharply.",
-      "why": "Smaller organs save energy. It is called Dehnel's phenomenon.",
-      "tags": ["extreme-body"]
+      "where": "Europe and northern Asia, grassland and woods",
+      "behavior": "Shrinks its brain and skull every winter.",
+      "detail": "As winter nears, the shrew loses up to about a quarter of its brain mass and its skull shrinks. Other organs and the spine shorten too. In spring part of the size regrows. This is called Dehnel's phenomenon.",
+      "why": "Shrews burn energy so fast they can starve in hours, and brain tissue is costly. A smaller body survives the lean months.",
+      "tags": ["extreme-body", "regeneration"]
     }
   ],
   "patterns": {
-    "intro": "Land animals live closer to their predators and rivals, so extremes there are often about the body as a weapon or a bargain. These patterns help invent creatures that feel grounded.",
+    "intro": "Land animals live within reach of their predators, rivals and kin, so their extremes often turn the body into a weapon, a pantry or a bargaining chip. These patterns can anchor an invented creature in believable logic.",
     "sections": [
       {
-        "h": "The body as weapon",
+        "h": "The body as weapon and gamble",
         "items": [
-          {"b": "Self-harm as defense", "t": "The hairy frog and ribbed newt break their bodies to make weapons. In fiction, defense can carry a real cost."},
-          {"b": "Borrowed poisons", "t": "The crested rat paints itself with tree poison. The ground squirrel wears snake scent."},
-          {"b": "Exploit predator senses", "t": "The horned lizard targets dogs; the ground squirrel uses infrared."}
+          {"b": "Self-injury can be a defense", "t": "The hairy frog breaks its toe bones and the ribbed newt pushes ribs through its skin. A defense that costs the user something feels more real in fiction."},
+          {"b": "Borrow the weapon, not just the look", "t": "The crested rat paints itself with tree poison, and the ground squirrel wears rattlesnake scent. Creatures often steal chemistry from their surroundings rather than make it."},
+          {"b": "Aim the defense at one enemy's senses", "t": "The horned lizard's blood repels dogs but not birds, and the ground squirrel's hot tail speaks only to rattlesnakes. Tailored signals make a world feel ecologically connected."},
+          {"b": "Fake death, fake heads, fake danger", "t": "The hognose snake overacts dying, the thorny devil offers a false head, and the slow loris may mimic a cobra. Deception works best when it copies something the predator already fears or ignores."}
         ]
       },
       {
         "h": "Family, sex and power",
         "items": [
-          {"b": "Dominance can be cruel", "t": "Meerkat queens kill rivals' pups. Hyena cubs fight to the death."},
-          {"b": "Sex can be rewritten", "t": "Bearded dragons change sex with heat. Komodo dragons breed without males."},
-          {"b": "Parents give their bodies", "t": "Caecilian mothers feed skin; antechinus males die after mating."}
+          {"b": "Cooperation and cruelty come together", "t": "Meerkat helpers babysit the queen's pups while she kills theirs. Banded mongooses synchronize births so nobody can single out a rival's young."},
+          {"b": "Sex is negotiable", "t": "Bearded dragons switch sex with heat, and Komodo females breed alone. A magical rule that bends sex or birth can be grounded in these real cases."},
+          {"b": "Parents spend their bodies", "t": "Caecilian mothers feed their skin, the gastric-brooding frog turned her stomach into a womb, and antechinus males die from one season of mating."},
+          {"b": "Power shapes anatomy", "t": "Hyena females are dominant and built in ways that make birth dangerous. Social rank can reshape the body over generations, at a cost."}
         ]
       },
       {
-        "h": "Minds and rituals",
+        "h": "Minds, rituals and appetites",
         "items": [
-          {"b": "Rituals without clear purpose", "t": "Chimps throw stones at trees; capuchins poke eyes. Mystery is believable."},
-          {"b": "Death draws attention", "t": "Elephants and primates attend dead. Grief is possible."},
-          {"b": "Intoxication and play", "t": "Rats laugh; treeshrews drink. Pleasure is real."}
+          {"b": "Rituals need no clear purpose", "t": "Chimps build stone cairns at trees and capuchins poke fingers in each other's eyes. Unexplained traditions make animal societies feel deep."},
+          {"b": "The dead are not ignored", "t": "Gelada and chimp mothers carry dead infants, and elephants inspect bones and may bury calves. Grief-like behaviour is real but its meaning stays open."},
+          {"b": "Pleasure is a driver", "t": "Rats laugh during play, treeshrews drink palm wine nightly, and wallabies reportedly return to poppy fields. Animals seek reward, not only survival."},
+          {"b": "Extreme bodies answer extreme seasons", "t": "The wood frog freezes, the shrew shrinks its brain and the marine iguana its skeleton. Hard seasons push bodies into reversible transformations."}
         ]
       }
     ]
