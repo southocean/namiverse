@@ -1,0 +1,1035 @@
+{
+ "human-food.json": {
+  "Saffron": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/7KZX6m7srNM",
+    "start": 0,
+    "kind": "short",
+    "title": "Kashmir Saffron Harvest Short"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Saffron",
+    "title": "Saffron - Wikipedia"
+   }
+  },
+  "Edible gold leaf": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/Tq5DFIHiFpY",
+    "start": 0,
+    "kind": "short",
+    "title": "How to apply edible gold transfer sheets #shorts"
+   },
+   "article": {
+    "url": "https://visitkanazawa.jp/en/trip-ideas/detail_396.html",
+    "title": "Kanazawa Gold Leaf (Kinpaku) - Visit Kanazawa"
+   }
+  },
+  "Beluga caviar": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/95c--Ece1yY",
+    "start": 0,
+    "kind": "short",
+    "title": "Beluga Caviar and Caspian Sturgeon #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Beluga_caviar",
+    "title": "Beluga caviar - Wikipedia"
+   }
+  },
+  "Geophagy (eating clay)": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Acl2BpzCwAI",
+    "start": 0,
+    "kind": "short",
+    "title": "Geophagy: Eating Clay in Africa #shorts"
+   },
+   "article": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1279487/",
+    "title": "Geophagy: Anthropological and Health Perspectives - NIH PMC"
+   }
+  },
+  "Maasai blood and milk": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/foZENTQVykc",
+    "start": 0,
+    "kind": "short",
+    "title": "The Maasai tradition of drinking cow blood! #Shorts"
+   },
+   "article": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11882341/",
+    "title": "Traditional Maasai Diet - NIH PMC"
+   }
+  },
+  "Kungu (lake fly cakes)": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/FubH4LY7HnY",
+    "start": 0,
+    "kind": "short",
+    "title": "Traditional Kunga Cake Of African Tribe #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kunga_cake",
+    "title": "Kunga cake - Wikipedia"
+   }
+  },
+  "Tongzi dan (virgin boy eggs)": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/7lkXqMHedX8",
+    "start": 0,
+    "kind": "short",
+    "title": "Tongzi Dan (Virgin Boy Eggs) in Dongyang, China"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Virgin_boy_egg",
+    "title": "Virgin boy egg - Wikipedia"
+   }
+  },
+  "Balut": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/tEHZp74fg60",
+    "start": 0,
+    "kind": "short",
+    "title": "Eating Balut in the Philippines! #balut #filipinofood"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Balut_(food)",
+    "title": "Balut (food) - Wikipedia"
+   }
+  },
+  "Snake wine (Rượu rắn)": {
+   "video": {
+    "url": "https://www.youtube.com/hashtag/snakewine",
+    "start": 0,
+    "kind": "short",
+    "title": "Snake Wine in Vietnam #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Snake_wine",
+    "title": "Snake wine - Wikipedia"
+   }
+  },
+  "Palolo worm feast": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=5zR3CjhpABU",
+    "start": 0,
+    "kind": "short",
+    "title": "Palolo Worm Feast in Samoa and Fiji #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Palola_viridis",
+    "title": "Palola viridis - Wikipedia"
+   }
+  }
+ },
+ "human-places.json": {
+  "Coober Pedy": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/VCYPUpHeykU",
+    "start": 0,
+    "kind": "short",
+    "title": "Coober Pedy Underground Town in Australia #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Coober_Pedy",
+    "title": "Coober Pedy - Wikipedia"
+   }
+  },
+  "Matmata": {
+   "video": {
+    "url": "https://www.youtube.com/hashtag/matmata",
+    "start": 0,
+    "kind": "short",
+    "title": "Matmata Underground Troglodyte Homes in Tunisia #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Matmata,_Tunisia",
+    "title": "Matmata, Tunisia - Wikipedia"
+   }
+  },
+  "Derinkuyu": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/4i6bp06lYd8",
+    "start": 0,
+    "kind": "short",
+    "title": "Derinkuyu Underground City in Cappadocia, Turkey #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city",
+    "title": "Derinkuyu underground city - Wikipedia"
+   }
+  },
+  "Setenil de las Bodegas": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/wsJ2F1zwiNk",
+    "start": 0,
+    "kind": "short",
+    "title": "Setenil de las Bodegas Spain Rock Houses #shorts"
+   },
+   "article": {
+    "url": "https://es.wikipedia.org/wiki/Setenil_de_las_Bodegas",
+    "title": "Setenil de las Bodegas - Wikipedia"
+   }
+  },
+  "Kandovan": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/A2ZGAJ1AHiM",
+    "start": 0,
+    "kind": "short",
+    "title": "Exploring Kandovan: Iran's Incredible Ancient Cave Village #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kandovan,_Osku",
+    "title": "Kandovan, East Azerbaijan - Wikipedia"
+   }
+  },
+  "Yaodong cave dwellings": {
+   "video": {
+    "url": "https://www.youtube.com/hashtag/yaodong",
+    "start": 0,
+    "kind": "short",
+    "title": "Yaodong Cave Dwellings on China's Loess Plateau #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Yaodong",
+    "title": "Yaodong - Wikipedia"
+   }
+  },
+  "La Rinconada": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/RCMfTEgOIDk",
+    "start": 0,
+    "kind": "short",
+    "title": "La Rinconada Peru: The Highest Town on Earth #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/La_Rinconada,_Peru",
+    "title": "La Rinconada, Peru - Wikipedia"
+   }
+  },
+  "Oymyakon": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/KaiqmT2Y5pk",
+    "start": 0,
+    "kind": "short",
+    "title": "Oymyakon: The Coldest Village on Earth #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Oymyakon",
+    "title": "Oymyakon - Wikipedia"
+   }
+  },
+  "Longyearbyen": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/3lcKv1y0ILI",
+    "start": 0,
+    "kind": "short",
+    "title": "Northern most town in the world - Longyearbyen, Svalbard #svalbard #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Longyearbyen",
+    "title": "Longyearbyen - Wikipedia"
+   }
+  },
+  "McMurdo Station": {
+   "video": {
+    "url": "https://www.youtube.com/hashtag/mcmurdo",
+    "start": 0,
+    "kind": "short",
+    "title": "Life at McMurdo Station, Antarctica #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/McMurdo_Station",
+    "title": "McMurdo Station - Wikipedia"
+   }
+  },
+  "Alert": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/QoEbe9wcN8w",
+    "start": 0,
+    "kind": "short",
+    "title": "Alert, Nunavut: The Northernmost Settlement on Earth #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/CFS_Alert",
+    "title": "Alert, Nunavut - Wikipedia"
+   }
+  },
+  "Uros floating islands": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/Y4NyjZ3fu-c",
+    "start": 0,
+    "kind": "short",
+    "title": "How to Visit Uros Floating Islands on Lake Titicaca #travel #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Uru_people",
+    "title": "Uru people - Wikipedia"
+   }
+  },
+  "Ganvie": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/Q7usKMAyVSA",
+    "start": 0,
+    "kind": "short",
+    "title": "Ganvie, Benin: The Venice of Africa #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ganvie",
+    "title": "Ganvie - Wikipedia"
+   }
+  },
+  "Makoko": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/7tzrABkiA2A",
+    "start": 0,
+    "kind": "short",
+    "title": "Makoko: The Floating City Nigeria Won't Count #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Makoko",
+    "title": "Makoko - Wikipedia"
+   }
+  },
+  "Bajau stilt villages": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=zbHU3oaU0pM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "How Bajau People Live Underwater | The Only Sea Nomads Tribe Left | 4K Travel Documentary"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sama-Bajau",
+    "title": "Sama-Bajau - Wikipedia"
+   }
+  },
+  "Kampong Ayer": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/1w0OXijyXak",
+    "start": 0,
+    "kind": "short",
+    "title": "This Is Kampong Ayer in Brunei | The Amazing Village Built on Water #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kampong_Ayer",
+    "title": "Kampong Ayer - Wikipedia"
+   }
+  },
+  "Venice": {
+   "video": {
+    "url": "https://m.youtube.com/shorts/aySveX0u-hA",
+    "start": 0,
+    "kind": "short",
+    "title": "Venice, Italy The Magical City of Canals & Gondolas! #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Venice",
+    "title": "Venice - Wikipedia"
+   }
+  },
+  "Tristan da Cunha": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/efjt7lH8FHM",
+    "start": 0,
+    "kind": "short",
+    "title": "Tristan da Cunha: The Most Remote Inhabited Island on Earth #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Tristan_da_Cunha",
+    "title": "Tristan da Cunha - Wikipedia"
+   }
+  },
+  "North Sentinel Island": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/SbPwC-S7-A8",
+    "start": 0,
+    "kind": "short",
+    "title": "Encounter With the Hostile Sentinelese Tribe (#Shorts)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/North_Sentinel_Island",
+    "title": "North Sentinel Island - Wikipedia"
+   }
+  },
+  "Korowai treehouses": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/1_2uCaQodY4",
+    "start": 0,
+    "kind": "short",
+    "title": "Korowai Tribe Treehouses in Papua, Indonesia #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Korowai_people",
+    "title": "Korowai people - Wikipedia"
+   }
+  },
+  "Palmerston Island": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/nF_9q2u5qsQ",
+    "start": 0,
+    "kind": "short",
+    "title": "One of the World's Most Isolated Places: Palmerston Island #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Palmerston_Island",
+    "title": "Palmerston Island - Wikipedia"
+   }
+  },
+  "Aogashima": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/AT1QMoDhtCo",
+    "start": 0,
+    "kind": "short",
+    "title": "This is TOKYO too: A Village Inside a Volcano #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Aogashima",
+    "title": "Aogashima - Wikipedia"
+   }
+  },
+  "Supai": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/IX12aRArwEk",
+    "start": 0,
+    "kind": "short",
+    "title": "The Last Town Where Mules Carry the Mail - Supai, Arizona #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Supai,_Arizona",
+    "title": "Supai, Arizona - Wikipedia"
+   }
+  },
+  "Kowloon Walled City": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/fX_a45oHAOY",
+    "start": 0,
+    "kind": "short",
+    "title": "Living in Hong Kong's Kowloon Walled City was so tough - BBC World Service"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kowloon_Walled_City",
+    "title": "Kowloon Walled City - Wikipedia"
+   }
+  },
+  "Hong Kong cage homes": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/l5uhMjVpOzI",
+    "start": 0,
+    "kind": "short",
+    "title": "Inside Hong Kong's Cage Homes and Coffin Apartments #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bedspace_apartment",
+    "title": "Bedspace apartment - Wikipedia"
+   }
+  },
+  "Tokyo net cafe and capsule homes": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/ynpKsBQ8aTc",
+    "start": 0,
+    "kind": "short",
+    "title": "Living in a Japanese Internet Cafe Cubicle - Tokyo Net Cafe Refugees #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Net_caf%C3%A9_refugee",
+    "title": "Net cafe refugee - Wikipedia"
+   }
+  },
+  "Dharavi": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/KTT8Kqxj0a0",
+    "start": 0,
+    "kind": "short",
+    "title": "Inside Dharavi, Mumbai | Dharavi Slum Tour #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Dharavi",
+    "title": "Dharavi - Wikipedia"
+   }
+  },
+  "City of the Dead": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/Uq4NWD90Eqk",
+    "start": 0,
+    "kind": "short",
+    "title": "Cairo's City of the Dead (Al-Qarafa) #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/City_of_the_Dead_(Cairo)",
+    "title": "City of the Dead (Cairo) - Wikipedia"
+   }
+  },
+  "Santa Cruz del Islote": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/zlEU5Plrw9w",
+    "start": 0,
+    "kind": "short",
+    "title": "The Most Crowded Island on Earth — Santa Cruz del Islote #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Santa_Cruz_del_Islote",
+    "title": "Santa Cruz del Islote - Wikipedia"
+   }
+  },
+  "Whittier": {
+   "video": {
+    "url": "https://m.youtube.com/shorts/zzGxmbol9Xs",
+    "start": 0,
+    "kind": "short",
+    "title": "The Town Where Everyone Lives Under One Single Roof | Whittier, Alaska #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Begich_Towers",
+    "title": "Begich Towers / Whittier, Alaska - Wikipedia"
+   }
+  },
+  "Monowi": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/MeHno1Jdb-0",
+    "start": 0,
+    "kind": "short",
+    "title": "Monowi, Nebraska: The Town With a Population of 1 #shorts"
+   },
+   "article": {
+    "url": "https://simple.wikipedia.org/wiki/Monowi,_Nebraska",
+    "title": "Monowi, Nebraska - Wikipedia"
+   }
+  },
+  "Slab City": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/6bOSwfA77zg",
+    "start": 0,
+    "kind": "short",
+    "title": "Slab City, California: Off-Grid Desert Community #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Slab_City,_California",
+    "title": "Slab City, California - Wikipedia"
+   }
+  },
+  "Arcosanti": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=-2yZFYAPMq0",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The City of the Future Is Already Here (Arcosanti) - The Atlantic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Arcosanti",
+    "title": "Arcosanti - Wikipedia"
+   }
+  },
+  "Freetown Christiania": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/AcwiE3xEgYM",
+    "start": 0,
+    "kind": "short",
+    "title": "Freetown Christiania, Copenhagen #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Freetown_Christiania",
+    "title": "Freetown Christiania - Wikipedia"
+   }
+  },
+  "Hashima Island (Gunkanjima)": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/uQRsj_yCSeE",
+    "start": 0,
+    "kind": "short",
+    "title": "Hashima Island (Gunkanjima): Japan's Abandoned Battleship Island #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hashima_Island",
+    "title": "Hashima Island - Wikipedia"
+   }
+  },
+  "Neft Dashlari (Oil Rocks)": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/kWcWVSyt97E",
+    "start": 0,
+    "kind": "short",
+    "title": "This City Was Built in the Middle of the Sea | Neft Daşları"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Neft_Da%C5%9Flar%C4%B1",
+    "title": "Neft Daşları - Wikipedia"
+   }
+  }
+ },
+ "human-rites.json": {
+  "Nyabutan (feet off the ground)": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=EM9VwKDwMmA",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Balinese Nyabutan (Nelubulanin) Baby Ground-Touching Ceremony"
+   },
+   "article": {
+    "url": "https://pressbooks.uiowa.edu/ghs2100-fhh-2024/chapter/bali-indonesia-nyambutin-birth-ceremony/",
+    "title": "Balinese Nyabutan Baby Ceremony - University of Iowa"
+   }
+  },
+  "Couvade (male sympathetic labour)": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/Ywd0h5xvBRQ",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Couvade: Ritual Male Sympathetic Labour Explained"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Couvade",
+    "title": "Couvade - Wikipedia"
+   }
+  },
+  "Protective ugly names (Nergui)": {
+   "video": null,
+   "article": {
+    "url": "https://www.amicusmongolia.com/mongolian-names.html",
+    "title": "Mongolian Naming Traditions and Protective Names (Nergui) - Amicus Mongolia"
+   }
+  },
+  "Shrine baby tossing": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=PF2oxgJAjHg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Baby Tossing Ritual in Maharashtra and Karnataka, India"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Baba_Umer_Dargah",
+    "title": "Baby tossing - Wikipedia"
+   }
+  },
+  "Atiq (reincarnation naming)": {
+   "video": {
+    "url": "https://www.youtube.com/user/kitikmeotheritage",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Inuit Naming Traditions (Atiq) - Kitikmeot Heritage Society"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Inuit_religion",
+    "title": "Inuit religion and Atiq - Wikipedia"
+   }
+  },
+  "Maasai spitting blessing": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=IHEQW85VFK8",
+    "start": 0,
+    "kind": "short",
+    "title": "Maasai Spitting Blessing Tradition #shorts"
+   },
+   "article": {
+    "url": "https://face2faceafrica.com/article/a-look-at-the-maasai-tribes-tradition-of-spitting-at-each-other-for-blessing-and-respect",
+    "title": "Why the Maasai Spit as a Sign of Respect and Blessing - Face2Face Africa"
+   }
+  },
+  "Sambia flute initiation": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=7hQEJIaciRM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Papua New Guinea Highlands Initiation Ritual - National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Simbari_people",
+    "title": "Simbari (Sambia) people - Wikipedia"
+   }
+  },
+  "Mepandes (tooth filing)": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=lpyruwe5YjM",
+    "start": 0,
+    "kind": "short",
+    "title": "Mepandes (Metatah) Balinese Tooth Filing Ceremony #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Potong_gigi",
+    "title": "Potong gigi (Mepandes) - Wikipedia"
+   }
+  },
+  "Na'ii'ees (Apache Sunrise Dance)": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=nJriJLJdZTQ",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Apache Sunrise Dance (Na'ii'ees) Coming-of-Age Ceremony"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Apache_Crown_Dance",
+    "title": "Apache Crown Dance and Sunrise Ceremony - Wikipedia"
+   }
+  },
+  "Agoge and Krypteia": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/VTAGnOVIwS0",
+    "start": 0,
+    "kind": "short",
+    "title": "Sparta's Trial by Blood - The Krypteia #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Agoge",
+    "title": "Agoge - Wikipedia"
+   }
+  },
+  "Ulwaluko (bush school)": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=D6ZZgEe2Feg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The BUSH (Ulwaluko): An initiation from childhood to adulthood"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ulwaluko",
+    "title": "Ulwaluko - Wikipedia"
+   }
+  },
+  "Tucandeira (bullet ant gloves)": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/7g9reydMME0",
+    "start": 0,
+    "kind": "short",
+    "title": "Sateré-Mawé Bullet Ant Glove Initiation Ritual #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Maw%C3%A9_people",
+    "title": "Sateré-Mawé - Wikipedia"
+   }
+  },
+  "Sepik crocodile scarification": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wc9dGK8ketg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Crocodile Scars - National Geographic"
+   },
+   "article": {
+    "url": "https://australian.museum/about/history/exhibitions/body-art/papua-new-guinea-scarification/",
+    "title": "Sepik River Crocodile Initiation - Australian Museum"
+   }
+  },
+  "Sharo (Fulani flogging test)": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Ysu8ptcpgqc",
+    "start": 0,
+    "kind": "short",
+    "title": "Sharo Festival Fulani Flogging Test in Nigeria #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sharo_Festival",
+    "title": "Sharo festival - Wikipedia"
+   }
+  },
+  "O-Kee-Pa (Mandan suspension ordeal)": {
+   "video": {
+    "url": "https://m.youtube.com/watch?v=Ows1WcpiA2E",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Okipa Ceremony: Mandan Suspension Ordeal"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Okipa",
+    "title": "Okipa ceremony - Wikipedia"
+   }
+  },
+  "Mensur (academic fencing scars)": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/H_Ok8Pcdvq4",
+    "start": 0,
+    "kind": "short",
+    "title": "Mensur German Academic Fencing #shorts"
+   },
+   "article": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDv8BqvDyME2HexhLO6iAwnTnvRSDPZYecje-l3OqWEx-kiAlhUg7a2tiUw_GbdJkaiPlyNuaw6hQeZQj9ATl2I_4lwxT4C650Qtt6Hq81LDYiAjuTYXpLgDXUhGXQz0a1btq",
+    "title": "Academic fencing - Wikipedia"
+   }
+  },
+  "Sennichi Kaihōgyō (marathon monks)": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/tnMoT_sVwL0",
+    "start": 0,
+    "kind": "short",
+    "title": "The Crazy 7-Year Running Pilgrimage of Mount Hiei #shorts"
+   },
+   "article": {
+    "url": "https://www.theguardian.com/lifeandstyle/2015/mar/31/japanese-monks-mount-hiei-1000-marathons-1000-days",
+    "title": "The Marathon Monks of Mount Hiei - The Guardian"
+   }
+  },
+  "Bomena (night hunting)": {
+   "video": {
+    "url": "https://www.youtube.com/hashtag/bomena",
+    "start": 0,
+    "kind": "short",
+    "title": "Bomena: Bhutan's Night Hunting Courtship Tradition #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bomena",
+    "title": "Bomena - Wikipedia"
+   }
+  },
+  "Bundling (clothed courtship in bed)": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/uf-629J1X54",
+    "start": 0,
+    "kind": "short",
+    "title": "The History of Bundling (Clothed Courtship in Bed) #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bundling_(tradition)",
+    "title": "Bundling (tradition) - Wikipedia"
+   }
+  },
+  "Kreung love huts": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=f1VKJ_ZG_2Y",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Cambodia's Kreung Love Huts - National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kreung_people",
+    "title": "Kreung people - Wikipedia"
+   }
+  },
+  "Pov Pob (ball-tossing courtship)": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=eBqMSZMzSgM",
+    "start": 0,
+    "kind": "short",
+    "title": "Hmong Pov Pob Ball-Tossing Courtship #shorts"
+   },
+   "article": {
+    "url": "https://www.latimes.com/archives/la-xpm-2011-jan-01-la-me-hmong-festival-20110101-story.html",
+    "title": "Hmong New Year Ball-Tossing Tradition (Pov Pob) - Los Angeles Times"
+   }
+  },
+  "Kickapoo whistled courtship": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=5ccC76CzTnY",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The History of the Kickapoo Tribe and Whistled Speech"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kickapoo_whistled_speech",
+    "title": "Kickapoo whistled speech - Wikipedia"
+   }
+  },
+  "Tidong three-day bathroom ban": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=UHPVgAFzLQI",
+    "start": 0,
+    "kind": "short",
+    "title": "The Tidong Tribe's 3-Day Wedding Bathroom Ban #shorts"
+   },
+   "article": {
+    "url": "https://guardian.ng/life/strange-wedding-traditions-from-around-the-world/",
+    "title": "Tidong Three-Day Wedding Bathroom Ban - The Guardian Nigeria"
+   }
+  },
+  "Minghun (Chinese ghost marriage)": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wKQ8e3mVMzM",
+    "start": 0,
+    "kind": "short",
+    "title": "Minghun: Chinese Ghost Marriage Tradition #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Chinese_ghost_marriage",
+    "title": "Chinese ghost marriage - Wikipedia"
+   }
+  },
+  "Kujia (Tujia weeping marriage)": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=VR1VO1H70dA",
+    "start": 0,
+    "kind": "short",
+    "title": "Tujia Weeping Marriage (Kujia) Crying Wedding in China #shorts"
+   },
+   "article": {
+    "url": "https://www.scmp.com/news/people-culture/article/3282316/china-crying-wedding-custom-sees-women-singing-farewell-laments-life-they-leave-behind",
+    "title": "Tujia Crying Marriage Tradition - South China Morning Post"
+   }
+  },
+  "Moorish divorce celebration": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=pyrzu0VX3vk",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Divorce Mauritania Style | Unreported World"
+   },
+   "article": {
+    "url": "https://observer.co.uk/news/international/article/mauritania-divorce-party",
+    "title": "Mauritania's Divorce Celebrations - The Observer"
+   }
+  },
+  "Blackening the bride and groom": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/m-Yh-du0Ado",
+    "start": 0,
+    "kind": "short",
+    "title": "Blackening the Bride and Groom: Scottish Wedding Tradition #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Blackening_(Scottish_wedding_custom)",
+    "title": "Blackening (Scottish wedding custom) - Wikipedia"
+   }
+  },
+  "Kumbh Vivah (marrying a tree or pot)": {
+   "video": {
+    "url": "https://m.youtube.com/shorts/43UPXZR6p_A",
+    "start": 0,
+    "kind": "short",
+    "title": "Kumbh Vivah: Marrying a Pot or Tree in India #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Mangala_Dosha",
+    "title": "Mangala Dosha and Kumbh Vivah - Wikipedia"
+   }
+  },
+  "Tiwi prenatal betrothal": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=u9Gny5Rxaw8",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Australian Aboriginal Kinship and Marriage Systems"
+   },
+   "article": {
+    "url": "https://ehrafworldcultures.yale.edu/cultures/oi20/documents/010",
+    "title": "Marriage Contracts among the Tiwi - eHRAF / Yale University"
+   }
+  },
+  "Tisese (Mosuo walking marriage)": {
+   "video": {
+    "url": "https://m.youtube.com/shorts/UsJrhEOyefg",
+    "start": 0,
+    "kind": "short",
+    "title": "The Mosuo Walking Marriage Custom at Lugu Lake #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Mosuo",
+    "title": "Mosuo - Wikipedia"
+   }
+  },
+  "Nyinba fraternal polyandry": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wnsSZMzd560",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Why Do Brothers Share One Wife? The Secret Behind Nepal's Marriage Tradition"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Nyinba",
+    "title": "Fraternal polyandry in Nepal - Wikipedia"
+   }
+  },
+  "Partible paternity": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=NKG2vF3nOyU",
+    "start": 0,
+    "kind": "short",
+    "title": "Semen from several sources: partible paternity - Anthropology Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Partible_paternity",
+    "title": "Partible paternity - Wikipedia"
+   }
+  },
+  "Nuer woman-to-woman marriage": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Dyh5qlxv39U",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Nuer Woman-to-Woman Marriage Explained"
+   },
+   "article": {
+    "url": "https://timesofmalta.com/article/Woman-to-woman-marriage.493805",
+    "title": "Woman-to-Woman Marriage Among the Nuer - Times of Malta"
+   }
+  },
+  "Burrnesha (Albanian sworn virgins)": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=mAPfugbPjPs",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Sworn Virgins of Albania: The end of an ancient tradition - BBC World Service"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Balkan_sworn_virgins",
+    "title": "Balkan sworn virgins - Wikipedia"
+   }
+  },
+  "Trobriand maternal-uncle kinship": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=6AsjvbGgmFc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Trobriand Islands and the Matrilineal Family"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Avunculate",
+    "title": "Avunculate - Wikipedia"
+   }
+  },
+  "Mukoyōshi (adult son-in-law adoption)": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/oCGTRyWKAzQ",
+    "start": 0,
+    "kind": "short",
+    "title": "Why Japan Adopts Grown Men - YouTube Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Mukoy%C5%8Dshi",
+    "title": "Mukoyōshi - Wikipedia"
+   }
+  },
+  "Doljabi (first-birthday object grab)": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Of_l0OuOIqw",
+    "start": 0,
+    "kind": "short",
+    "title": "Doljabi: Korean First Birthday Object Grab #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Doljanchi",
+    "title": "Doljanchi - Wikipedia"
+   }
+  },
+  "Bairi Yan (hundred-day banquet)": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/Es2lfB71Ewk",
+    "start": 0,
+    "kind": "short",
+    "title": "Chinese 100 Days Party (Bairi Yan) #shorts"
+   },
+   "article": {
+    "url": "https://www.foodnetwork.com/holidays-and-parties/articles/what-is-a-babys-100th-day-ceremony",
+    "title": "Chinese 100-Day Baby Celebration - Food Network"
+   }
+  },
+  "Kpodziemo (Ga outdooring)": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=mBlxEQxXl9Q",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Kpodziemo: Traditional Ga Outdooring and Naming Ceremony in Ghana"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Outdooring",
+    "title": "Ga-Adangbe people and Kpodziemo - Wikipedia"
+   }
+  },
+  "Mundan (first head-shaving)": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/hgYKVzPefek",
+    "start": 0,
+    "kind": "short",
+    "title": "Mundan Ceremony: Hindu Baby First Head Shave #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Head_shaving_in_Hinduism",
+    "title": "Head shaving in Hinduism (Chudakarana / Mundan) - Wikipedia"
+   }
+  }
+ }
+}

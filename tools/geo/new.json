@@ -1,0 +1,71 @@
+{
+  "animals-land.json": {
+    "Blue wildebeest": [-3.010, 35.010],
+    "Brown-throated three-toed sloth": [9.152, -79.846],
+    "Adélie penguin": [-66.663, 140.001],
+    "Darwin's frog": [-42.600, -73.950],
+    "American alligator": [25.746, -80.766],
+    "African lion": [-1.406, 35.017],
+    "Bakoun chimpanzees": [11.650, -10.650],
+    "Aldabra giant tortoise": [-4.586, 55.939],
+    "Fennec fox": [22.785, 5.523],
+    "Indian leopard": [19.215, 72.911],
+    "Highway elephants": [6.420, 81.330],
+    "Strawberry poison frog": [9.310, -82.140]
+  },
+  "animals-water.json": {
+    "Three-spined stickleback": [52.160, 4.497],
+    "Antarctic Type B1 killer whales": [-64.500, -62.500],
+    "Killer whale (prey play and teaching)": [-46.417, 51.750],
+    "Leafy seadragon": [-35.523, 138.186],
+    "Burton's mouthbrooder": [-4.880, 29.600],
+    "Boxer crab": [29.500, 34.917],
+    "Narwhal": [74.000, -82.000],
+    "Migaloo (white humpback whale)": [-28.638, 153.638],
+    "Wels catfish": [43.930, 2.145],
+    "Cape fur seal": [-21.776, 13.953],
+    "Horse leech": [59.858, 17.639],
+    "Ocean sunfish": [-8.714, 115.458],
+    "Frogfish and handfish": [-42.900, 147.350],
+    "Porcelain crab": [36.622, -121.904],
+    "Marine flatworm": [-23.442, 151.915],
+    "Green sea turtle": [-11.591, 144.035],
+    "Red Sea coral-rubbing dolphins": [27.400, 33.867]
+  },
+  "animals-sky.json": {
+    "Arctic skua": [78.223, 15.627],
+    "Village weaver": [13.067, -12.717],
+    "Great crested grebe": [51.815, -0.665],
+    "Greater flamingo": [43.417, 4.633],
+    "Northern carmine bee-eater": [2.277, 31.685]
+  },
+  "animals-insects.json": {
+    "Nursery web spider": [56.228, 10.576],
+    "Giant Malaysian leaf insect": [4.472, 101.377],
+    "Social cobweb spider": [-1.066, -77.617],
+    "Snake-mimic hawkmoth caterpillar": [10.838, -85.616],
+    "Giant swallowtail caterpillar": [29.652, -82.325],
+    "Saharan silver ant": [33.466, 9.020],
+    "Monkey beetles": [-30.150, 17.783],
+    "Caribbean land hermit crab": [16.803, -88.082],
+    "Red harvester ant": [31.835, -109.031]
+  },
+  "animals-swarms.json": {
+    "Soldier crab armies": [-27.400, 153.400]
+  },
+  "plants.json": {
+    "Black walnut and allelopathy": [37.230, -80.414],
+    "Crown shyness": [3.236, 101.635],
+    "Cecropia": [10.431, -84.007],
+    "Lodgepole pine": [44.428, -110.588],
+    "Ceratocaryum": [-34.455, 20.412],
+    "Low's pitcher plant": [6.075, 116.558],
+    "Cactus mistletoe": [-31.508, -71.106],
+    "Giant Amazon water lily": [-3.200, -60.017],
+    "Saguaro cactus": [32.250, -111.167],
+    "Marimo moss balls": [43.455, 144.100],
+    "Bird-catcher tree": [5.888, -162.079],
+    "Darwin's comet orchid": [-17.283, 49.417],
+    "Doll's eyes": [35.612, -83.489]
+  }
+}

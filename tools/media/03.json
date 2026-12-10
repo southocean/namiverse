@@ -1,0 +1,1038 @@
+{
+ "cosmos.json": {
+  "Earendel (WHL0137-LS): the farthest known star": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/Apf6-E3ntYI",
+    "start": 0,
+    "kind": "short",
+    "title": "Earendel: The Farthest Known Star #shorts"
+   },
+   "article": {
+    "url": "https://science.nasa.gov/missions/webb/webb-reveals-colors-of-earendel-most-distant-star-ever-detected/",
+    "title": "Webb Reveals Colors of Earendel, Most Distant Star Ever Detected - NASA"
+   }
+  },
+  "PSR J1748-2446ad: the fastest-spinning star": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/nub48D9thfY",
+    "start": 0,
+    "kind": "short",
+    "title": "The Fastest Pulsar in the Universe – PSR J1748−2446ad #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/PSR_J1748%E2%88%922446ad",
+    "title": "PSR J1748−2446ad - Wikipedia"
+   }
+  },
+  "Przybylski's Star": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/mMJ9GTIbPZg",
+    "start": 0,
+    "kind": "short",
+    "title": "Przybylski's Star: The Mysterious Star With Radioactive Elements! #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Przybylski%27s_Star",
+    "title": "Przybylski's Star - Wikipedia"
+   }
+  },
+  "Neutron star density": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/mbD2OQIo6C0",
+    "start": 0,
+    "kind": "short",
+    "title": "A Teaspoon of a Neutron Star Weighs a Billion Tons — Explained in 30 Seconds"
+   },
+   "article": {
+    "url": "https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html",
+    "title": "Neutron Stars - NASA"
+   }
+  },
+  "Magnetars: the strongest magnets in space": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/ucKzpDG48rg",
+    "start": 0,
+    "kind": "short",
+    "title": "Magnetars: The Most Powerful Magnets in the Universe #shorts"
+   },
+   "article": {
+    "url": "https://imagine.gsfc.nasa.gov/science/featured_science/tenyear/magnetars.html",
+    "title": "Magnetars - NASA"
+   }
+  },
+  "The sound of a black hole (Perseus cluster)": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/f-ieTTKAUxc",
+    "start": 0,
+    "kind": "short",
+    "title": "The Sound of a Black Hole (Perseus Galaxy Cluster) - NASA"
+   },
+   "article": {
+    "url": "https://science.nasa.gov/science-research/astrophysics/data-sonifications/",
+    "title": "New NASA Black Hole Sonifications with a Remix - NASA"
+   }
+  },
+  "TON 618 and Phoenix A: ultramassive black holes": {
+   "video": {
+    "url": "https://m.youtube.com/shorts/gEXATkvhEYQ",
+    "start": 0,
+    "kind": "short",
+    "title": "TON 618 vs Phoenix A Black Hole Size Comparison #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/TON_618",
+    "title": "TON 618 - Wikipedia"
+   }
+  },
+  "M87*: the first photographed black hole": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/J4FtRWVoHNg",
+    "start": 0,
+    "kind": "short",
+    "title": "M87*: First Photo of a Black Hole by Event Horizon Telescope #shorts"
+   },
+   "article": {
+    "url": "https://science.nasa.gov/resource/first-image-of-a-black-hole/",
+    "title": "Black Hole Image Makes History - NASA"
+   }
+  },
+  "Lucy (BPM 37093): the crystallising white dwarf": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/PsLcCuJz3do",
+    "start": 0,
+    "kind": "short",
+    "title": "BPM 37093 'Lucy': The Giant Diamond White Dwarf Star #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/BPM_37093",
+    "title": "BPM 37093 - Wikipedia"
+   }
+  },
+  "The Boomerang Nebula: the coldest known place": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/pydHaOc-gkc",
+    "start": 0,
+    "kind": "short",
+    "title": "The Boomerang Nebula: Coldest Place in the Universe #shorts"
+   },
+   "article": {
+    "url": "https://www.jpl.nasa.gov/news/boomerang-nebula-boasts-the-coolest-spot-in-the-universe/",
+    "title": "Boomerang Nebula - NASA"
+   }
+  },
+  "Sagittarius B2: the raspberry-flavoured cloud": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/2yW2VjvBZwc",
+    "start": 0,
+    "kind": "short",
+    "title": "Sagittarius B2: The Space Cloud That Tastes Like Raspberries and Smells Like Rum #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sagittarius_B2",
+    "title": "Sagittarius B2 - Wikipedia"
+   }
+  },
+  "APM 08279+5255: the largest water reservoir": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/m1lYvywEzkw",
+    "start": 0,
+    "kind": "short",
+    "title": "APM 08279+5255: The Largest Water Reservoir in the Universe #shorts"
+   },
+   "article": {
+    "url": "https://www.jpl.nasa.gov/news/astronomers-find-largest-most-distant-reservoir-of-water/",
+    "title": "Astronomers Find Largest, Most Distant Reservoir of Water - NASA"
+   }
+  },
+  "The Boötes Void": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/-M1XzCNisJo",
+    "start": 0,
+    "kind": "short",
+    "title": "The Boötes Void: The Emptiest Place in the Universe #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bo%C3%B6tes_Void",
+    "title": "Boötes Void - Wikipedia"
+   }
+  },
+  "The Hercules-Corona Borealis Great Wall": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/XYeLLVFi7uQ",
+    "start": 0,
+    "kind": "short",
+    "title": "Hercules-Corona Borealis Great Wall: Largest Structure in the Universe #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hercules%E2%80%93Corona_Borealis_Great_Wall",
+    "title": "Hercules–Corona Borealis Great Wall - Wikipedia"
+   }
+  },
+  "The Great Attractor": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/Ftn9K-px6o4",
+    "start": 0,
+    "kind": "short",
+    "title": "The Great Attractor and the Laniakea Supercluster #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Great_Attractor",
+    "title": "Great Attractor - Wikipedia"
+   }
+  },
+  "Hoag's Object: the ring galaxy": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/VJ_auwHwMkg",
+    "start": 0,
+    "kind": "short",
+    "title": "Hoag's Object: The Mysterious Ring Galaxy #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hoag%27s_Object",
+    "title": "Hoag's Object - Wikipedia"
+   }
+  },
+  "Tabby's Star (KIC 8462852)": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/bIwSIujf-Zs",
+    "start": 0,
+    "kind": "short",
+    "title": "Tabby's Star (KIC 8462852): Alien Megastructure Mystery #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Tabby%27s_Star",
+    "title": "Tabby's Star - Wikipedia"
+   }
+  },
+  "'Oumuamua: the first interstellar visitor": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/H07iM0eScCU",
+    "start": 0,
+    "kind": "short",
+    "title": "'Oumuamua: The First Interstellar Object #shorts"
+   },
+   "article": {
+    "url": "https://science.nasa.gov/solar-system/comets/oumuamua/",
+    "title": "'Oumuamua - NASA Science"
+   }
+  },
+  "The Wow! signal": {
+   "video": {
+    "url": "https://music.youtube.com/podcast/RjmyBAErWlA",
+    "start": 0,
+    "kind": "short",
+    "title": "The Wow! Signal: 1977 Alien Radio Mystery #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Wow!_signal",
+    "title": "Wow! signal - Wikipedia"
+   }
+  },
+  "Fast radio bursts (FRBs)": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=rkJH96Na6pI",
+    "start": 0,
+    "kind": "short",
+    "title": "Fast Radio Bursts (FRBs): Deep Space Mystery #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Fast_radio_burst",
+    "title": "Fast radio burst - Wikipedia"
+   }
+  },
+  "The Cosmic Cold Spot": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/gnX8cgLkIsg",
+    "start": 0,
+    "kind": "short",
+    "title": "The CMB Cold Spot: Eridanus Supervoid Anomaly #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/CMB_cold_spot",
+    "title": "CMB cold spot - Wikipedia"
+   }
+  },
+  "Planet Nine: the suspected hidden world": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/yC0gK5KpoAg",
+    "start": 0,
+    "kind": "short",
+    "title": "Planet Nine: The Suspected Hidden Planet in Our Solar System #shorts"
+   },
+   "article": {
+    "url": "https://science.nasa.gov/solar-system/planet-x/",
+    "title": "Hypothetical Planet X / Planet Nine - NASA Science"
+   }
+  }
+ },
+ "festivals.json": {
+  "La Tomatina": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/BBhBxj27a2M",
+    "start": 0,
+    "kind": "short",
+    "title": "La Tomatina Buñol Spain Tomato Fight #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/La_Tomatina",
+    "title": "La Tomatina - Wikipedia"
+   }
+  },
+  "El Colacho (baby jumping)": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/rBT4P22K2Jw",
+    "start": 0,
+    "kind": "short",
+    "title": "Spain's Crazy Baby Jumping Festival - El Colacho #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Baby_jumping",
+    "title": "Baby jumping (El Colacho) - Wikipedia"
+   }
+  },
+  "Las Fallas": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=9J4AvFQwf3w",
+    "start": 0,
+    "kind": "short",
+    "title": "Las Fallas Valencia Burning Sculptures #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Fallas",
+    "title": "Falles (Las Fallas) - Wikipedia"
+   }
+  },
+  "Els Enfarinats": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=BVWVEQZjxqg",
+    "start": 0,
+    "kind": "short",
+    "title": "Spanish town celebrates traditional 'Els Enfarinats' festival throwing flour and eggs #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Els_Enfarinats",
+    "title": "Els Enfarinats - Wikipedia"
+   }
+  },
+  "Batalla del Vino": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/aiSuv27-OQM",
+    "start": 0,
+    "kind": "short",
+    "title": "Batalla del Vino: Haro Wine Battle Spain #shorts"
+   },
+   "article": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPd2pow1OED4-DGEzdaPIyDthB0js4DtqNcRGHVfWDR_Eer6SWicIjXAJ3I-h5r56JmjWgPfLMvNkroeb9u9w1gYGrd0eW9-eIwrQ0MJ_lcvxXGdMViA3vM5hFEoFtH8yGVr4xl8Q==",
+    "title": "Haro Wine Festival (Batalla del Vino) - Wikipedia"
+   }
+  },
+  "Near-death festival": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/2Ru6Mr7u5rk",
+    "start": 0,
+    "kind": "short",
+    "title": "Santa Marta de Ribarteme: Spain's Near-Death Coffin Festival #shorts"
+   },
+   "article": {
+    "url": "https://www.spanish-fiestas.com/festivals/near-death-experiences/",
+    "title": "Fiesta de Santa Marta de Ribarteme - Festival of Near-Death Experiences"
+   }
+  },
+  "Cascamorras": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=9j8MviLu40I",
+    "start": 0,
+    "kind": "short",
+    "title": "Cascamorras Festival in Guadix and Baza, Spain #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Cascamorras",
+    "title": "Cascamorras - Wikipedia"
+   }
+  },
+  "Running of the bulls": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/3FRMehoT6Yg",
+    "start": 0,
+    "kind": "short",
+    "title": "Running of the Bulls in Pamplona (San Fermín) #shorts"
+   },
+   "article": {
+    "url": "https://www.britannica.com/story/run-for-your-life-at-the-fiesta-de-san-fermin",
+    "title": "Running of the Bulls - Britannica"
+   }
+  },
+  "Cooper's Hill cheese rolling": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/gTHuPY1UnVw",
+    "start": 0,
+    "kind": "short",
+    "title": "Cooper's Hill Cheese Rolling Gloucestershire #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Cooper%27s_Hill_Cheese-Rolling_and_Wake",
+    "title": "Cooper's Hill Cheese-Rolling and Wake - Wikipedia"
+   }
+  },
+  "Up Helly Aa": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/KS0x_7IC0LE",
+    "start": 0,
+    "kind": "short",
+    "title": "Up Helly Aa Viking Fire Festival in Lerwick, Shetland #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/List_of_Lerwick_Up_Helly_Aa_Guizer_Jarls",
+    "title": "Up Helly Aa - Wikipedia"
+   }
+  },
+  "Ottery tar barrels": {
+   "video": {
+    "url": "https://www.youtube.com/hashtag/tarbarrels",
+    "start": 0,
+    "kind": "short",
+    "title": "Ottery St Mary Flaming Tar Barrels #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ottery_St_Mary",
+    "title": "Ottery St Mary Tar Barrels - Wikipedia"
+   }
+  },
+  "The Burryman": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/cSmcVX9pkOo",
+    "start": 0,
+    "kind": "short",
+    "title": "The Burryman of South Queensferry, Scotland #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/The_Burryman",
+    "title": "Burryman - Wikipedia"
+   }
+  },
+  "Haxey Hood": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=P3kDirthDRg",
+    "start": 0,
+    "kind": "short",
+    "title": "The Haxey Hood Traditional Game in Lincolnshire #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Haxey_Hood",
+    "title": "Haxey Hood - Wikipedia"
+   }
+  },
+  "Ashbourne Shrovetide football": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=H94qmJchA_4",
+    "start": 0,
+    "kind": "short",
+    "title": "Ashbourne Royal Shrovetide Football #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Royal_Shrovetide_Football",
+    "title": "Royal Shrovetide Football - Wikipedia"
+   }
+  },
+  "Gurning championship": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=paYZJIRcc2g",
+    "start": 0,
+    "kind": "short",
+    "title": "World Gurning Championship at Egremont Crab Fair #shorts"
+   },
+   "article": {
+    "url": "https://www.guinnessworldrecords.com/world-records/758640-longest-running-gurning-world-championships",
+    "title": "World Gurning Championship - Guinness World Records"
+   }
+  },
+  "Bog snorkelling": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/J4Gas9NKKQA",
+    "start": 0,
+    "kind": "short",
+    "title": "World Bog Snorkelling Championship in Llanwrtyd Wells, Wales #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bog_snorkelling",
+    "title": "Bog snorkelling - Wikipedia"
+   }
+  },
+  "Lewes Bonfire Night": {
+   "video": {
+    "url": "https://www.youtube.com/hashtag/lewesbonfire",
+    "start": 0,
+    "kind": "short",
+    "title": "Lewes Bonfire Night Procession and Effigies #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Lewes_Bonfire",
+    "title": "Lewes Bonfire - Wikipedia"
+   }
+  },
+  "Wife carrying": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/NNf2D1XsOKU",
+    "start": 0,
+    "kind": "short",
+    "title": "Wife Carrying World Championships in Sonkajärvi, Finland #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Wife-carrying",
+    "title": "Wife-carrying - Wikipedia"
+   }
+  },
+  "Air guitar world championship": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/06Iz2oDcL2g",
+    "start": 0,
+    "kind": "short",
+    "title": "Air Guitar World Championships in Oulu, Finland #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Air_Guitar_World_Championships",
+    "title": "Air Guitar World Championships - Wikipedia"
+   }
+  },
+  "Battle of the Oranges": {
+   "video": {
+    "url": "https://m.youtube.com/shorts/j-XxnQ84tjM",
+    "start": 0,
+    "kind": "short",
+    "title": "Ivrea Orange Battle Italy #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Carnival_of_Ivrea",
+    "title": "Battle of the Oranges - Wikipedia"
+   }
+  },
+  "Palio di Siena": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/lpu9Jrke2eY",
+    "start": 0,
+    "kind": "short",
+    "title": "Palio di Siena Bareback Horse Race in Piazza del Campo #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Palio_di_Siena",
+    "title": "Palio di Siena - Wikipedia"
+   }
+  },
+  "Calcio Storico": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/FnOrCZ6n0JU",
+    "start": 0,
+    "kind": "short",
+    "title": "Calcio Storico Fiorentino: Florence's Brutal Historic Football #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Calcio_storico_fiorentino",
+    "title": "Calcio storico fiorentino - Wikipedia"
+   }
+  },
+  "Corsa dei Ceri": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/aqt0Ioopy7k",
+    "start": 0,
+    "kind": "short",
+    "title": "Gubbio: Italy's Candle-Race Hill Town (Corsa dei Ceri) #shorts"
+   },
+   "article": {
+    "url": "https://it.wikipedia.org/wiki/Festa_dei_Ceri",
+    "title": "Festa dei Ceri - Wikipedia"
+   }
+  },
+  "Busójárás": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wuFsIqixeqQ",
+    "start": 0,
+    "kind": "short",
+    "title": "Busójárás Masked Winter Festival in Mohács, Hungary #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bus%C3%B3j%C3%A1r%C3%A1s",
+    "title": "Busójárás - Wikipedia"
+   }
+  },
+  "Kukeri (Surva)": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=WAklgd4aoEE",
+    "start": 0,
+    "kind": "short",
+    "title": "Kukeri at the Surva Festival in Pernik, Bulgaria #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Surva_Festival",
+    "title": "Surva International Festival of the Masquerade Games - Wikipedia"
+   }
+  },
+  "Krampus runs": {
+   "video": {
+    "url": "https://www.youtube.com/hashtag/krampusrun",
+    "start": 0,
+    "kind": "short",
+    "title": "Krampuslauf: Traditional Krampus Run in Austria & Bavaria #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Krampus",
+    "title": "Krampus - Wikipedia"
+   }
+  },
+  "Carnival of Binche": {
+   "video": {
+    "url": "https://m.youtube.com/shorts/c2rEdTmkzWk",
+    "start": 0,
+    "kind": "short",
+    "title": "Carnival of Binche: The Gilles Throwing Oranges in Belgium #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Carnival_of_Binche",
+    "title": "Carnival of Binche - Wikipedia"
+   }
+  },
+  "Kattenstoet (cat parade)": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/1TZ6DmqElBg",
+    "start": 0,
+    "kind": "short",
+    "title": "Kattenstoet Cat Parade in Ypres, Belgium #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kattenstoet",
+    "title": "Kattenstoet - Wikipedia"
+   }
+  },
+  "Morgestraich": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/h5l5TGB2iTI",
+    "start": 0,
+    "kind": "short",
+    "title": "Morgestraich: 4 AM Lights Out & Lanterns at Basel Fasnacht #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Basel_Carnival",
+    "title": "Carnival of Basel (Morgestraich) - Wikipedia"
+   }
+  },
+  "Sechseläuten": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/hyhMaznPElo",
+    "start": 0,
+    "kind": "short",
+    "title": "Sechseläuten Zurich: Burning the Böögg Snowman #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sechsel%C3%A4uten",
+    "title": "Sechseläuten - Wikipedia"
+   }
+  },
+  "Rouketopolemos (rocket war)": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/ervWkshzVv4",
+    "start": 0,
+    "kind": "short",
+    "title": "Rouketopolemos: The Easter Rocket War in Chios, Greece #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Rouketopolemos",
+    "title": "Rouketopolemos - Wikipedia"
+   }
+  },
+  "Flour war": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=WfDcLzwSPts",
+    "start": 0,
+    "kind": "short",
+    "title": "Alevromoutzouroma: The Flour War of Galaxidi, Greece #shorts"
+   },
+   "article": {
+    "url": "https://www.visitgreece.gr/en/experiences/happenings/celebrations-and-customs/flour-war-in-galaxidi",
+    "title": "The Flour War in Galaxidi (Alevromoutzouroma) - Visit Greece"
+   }
+  },
+  "São João": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/Fo9qCwhg4Gg",
+    "start": 0,
+    "kind": "short",
+    "title": "Festa de São João in Porto: Plastic Hammers & Fireworks #shorts"
+   },
+   "article": {
+    "url": "https://pt.wikipedia.org/wiki/Festa_de_S%C3%A3o_Jo%C3%A3o_do_Porto",
+    "title": "Festa de São João do Porto - Wikipedia"
+   }
+  },
+  "Festa dos Tabuleiros": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=1WnvKGb5eFs",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Festival of the 'Tabuleiros' 2023 in Tomar, Portugal"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Festa_dos_Tabuleiros",
+    "title": "Festa dos Tabuleiros - Wikipedia"
+   }
+  },
+  "Śmigus-dyngus": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/e8Bpou6tWBY",
+    "start": 0,
+    "kind": "short",
+    "title": "Śmigus-dyngus (Wet Monday) Water Fight Tradition in Poland #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/%C5%9Amigus-dyngus",
+    "title": "Śmigus-dyngus - Wikipedia"
+   }
+  },
+  "Maslenitsa": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/yyfpE1rl60c",
+    "start": 0,
+    "kind": "short",
+    "title": "Russia Celebrates Maslenitsa Festival | Giant Effigy Burned in Moscow to Mark End of Winter #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Maslenitsa",
+    "title": "Maslenitsa - Wikipedia"
+   }
+  },
+  "Elfstedentocht": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/NxLpjOEEKtM",
+    "start": 0,
+    "kind": "short",
+    "title": "29 Years, No Race (The Elfstedentocht Ice Race) #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Elfstedentocht",
+    "title": "Elfstedentocht - Wikipedia"
+   }
+  },
+  "Þorrablót": {
+   "video": {
+    "url": "https://music.youtube.com/podcast/HmVaEievw4U",
+    "start": 0,
+    "kind": "short",
+    "title": "Þorrablót Iceland: Fermented Shark (Hákarl) & Traditional Feast #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/%C3%9Eorrabl%C3%B3t",
+    "title": "Þorrablót - Wikipedia"
+   }
+  },
+  "Surströmming premiere": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/CSpZpy7uGcw",
+    "start": 0,
+    "kind": "short",
+    "title": "Surströmming Premiere in Sweden: Fermented Herring Tradition #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Surstr%C3%B6mming",
+    "title": "Surströmming - Wikipedia"
+   }
+  },
+  "Puck Fair": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/nE2vZbbDATE",
+    "start": 0,
+    "kind": "short",
+    "title": "Puck Fair in Killorglin, Ireland: Crowning King Puck the Goat #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Puck_Fair",
+    "title": "Puck Fair - Wikipedia"
+   }
+  },
+  "Fête des Lumières": {
+   "video": {
+    "url": "https://www.youtube.com/playlist?list=PLK28RvKNAHCI",
+    "start": 0,
+    "kind": "short",
+    "title": "Fête des Lumières: Lyon Festival of Lights #shorts"
+   },
+   "article": {
+    "url": "https://fr.wikipedia.org/wiki/F%C3%AAte_des_Lumi%C3%A8res_(Lyon)",
+    "title": "Festival of Lights (Lyon) - Wikipedia"
+   }
+  },
+  "Fête du Citron": {
+   "video": {
+    "url": "https://www.youtube.com/hashtag/mentonlemonfestival",
+    "start": 0,
+    "kind": "short",
+    "title": "Menton Lemon Festival (Fête du Citron) France #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/F%C3%AAte_du_Citron",
+    "title": "Fête du Citron - Wikipedia"
+   }
+  },
+  "Oktoberfest": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Vi6um5KP0uE",
+    "start": 0,
+    "kind": "short",
+    "title": "Oktoberfest Munich Opening Parade and Beer Tents #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Oktoberfest",
+    "title": "Oktoberfest - Wikipedia"
+   }
+  },
+  "Kırkpınar oil wrestling": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/UPbHznNzapY",
+    "start": 0,
+    "kind": "short",
+    "title": "Kirkpinar: Turkey's historic oil wrestling championship #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/K%C4%B1rkp%C4%B1nar",
+    "title": "Kırkpınar - Wikipedia"
+   }
+  },
+  "Oberammergau Passion Play": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/cLdaofA31Qg",
+    "start": 0,
+    "kind": "short",
+    "title": "Oberammergau's Passion Play #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Oberammergau_Passion_Play",
+    "title": "Oberammergau Passion Play - Wikipedia"
+   }
+  },
+  "Noche de Rábanos": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/HYi7gV41JiU",
+    "start": 0,
+    "kind": "short",
+    "title": "Noche de Rábanos (Night of the Radishes) in Oaxaca, Mexico #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Night_of_the_Radishes",
+    "title": "Night of the Radishes (Noche de Rábanos) - Wikipedia"
+   }
+  },
+  "Tultepec pyrotechnic festival": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=mLT16srePp4",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Tultepec National Pyrotechnic Festival: Running of the Toritos"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Tultepec",
+    "title": "National Pyrotechnic Festival (Tultepec) - Wikipedia"
+   }
+  },
+  "Day of the Dead parade": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/Nt2ZggScg00",
+    "start": 0,
+    "kind": "short",
+    "title": "Día de los Muertos (Day of the Dead) Parade in Mexico City #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Day_of_the_Dead_Parade",
+    "title": "Day of the Dead Parade (Mexico City) - Wikipedia"
+   }
+  },
+  "Danza de los Voladores": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/HMz-hSMa9vE",
+    "start": 0,
+    "kind": "short",
+    "title": "Danza de los Voladores de Papantla (Flying Men of Mexico) #shorts"
+   },
+   "article": {
+    "url": "https://es.wikipedia.org/wiki/Rito_de_los_voladores",
+    "title": "Danza de los Voladores - Wikipedia"
+   }
+  },
+  "Giant kites of Sumpango": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/RfYhb9axncI",
+    "start": 0,
+    "kind": "short",
+    "title": "Sumpango Giant Kite Festival (Barriletes Gigantes) Guatemala #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sumpango,_Sacatep%C3%A9quez",
+    "title": "Sumpango Giant Kite Festival - Wikipedia"
+   }
+  },
+  "Tinku": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/OMRr2Ixcj_w",
+    "start": 0,
+    "kind": "short",
+    "title": "Tinku: Ritual Fighting Festival in Macha, Bolivia #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Tinku",
+    "title": "Tinku - Wikipedia"
+   }
+  },
+  "Fiesta de las Ñatitas": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/KjQk9V65rjg",
+    "start": 0,
+    "kind": "short",
+    "title": "Fiesta de las Ñatitas: Bolivia's Day of the Skulls #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/%C3%91atita",
+    "title": "Fiesta de las Ñatitas - Wikipedia"
+   }
+  },
+  "Takanakuy": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=o2KE596y8vc",
+    "start": 0,
+    "kind": "short",
+    "title": "Takanakuy: Peru's Christmas Fighting Festival in Chumbivilcas #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Takanakuy",
+    "title": "Takanakuy - Wikipedia"
+   }
+  },
+  "Inti Raymi": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/gulPzPlFZEo",
+    "start": 0,
+    "kind": "short",
+    "title": "Inti Raymi Cusco Peru | Festival of the Sun #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Inti_Raymi",
+    "title": "Inti Raymi - Wikipedia"
+   }
+  },
+  "Boi-Bumbá": {
+   "video": {
+    "url": "https://www.youtube.com/hashtag/parintinsfestival",
+    "start": 0,
+    "kind": "short",
+    "title": "Boi-Bumbá Parintins Folklore Festival Brazil #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Parintins_Folklore_Festival",
+    "title": "Parintins Folklore Festival - Wikipedia"
+   }
+  },
+  "Parrandas": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/gWZTkWwzpVA",
+    "start": 0,
+    "kind": "short",
+    "title": "Parrandas de Remedios Fireworks Festival in Cuba #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Remedios,_Cuba",
+    "title": "Parrandas de Remedios - Wikipedia"
+   }
+  },
+  "Año Viejo": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=AzD0cMaU0Jw",
+    "start": 0,
+    "kind": "short",
+    "title": "Año Viejo: Burning Monigotes Effigies for New Year in Ecuador #shorts"
+   },
+   "article": {
+    "url": "https://www.atlasobscura.com/articles/new-years-effigies-ecuador",
+    "title": "Ecuador's Burning Effigies of Año Viejo - Atlas Obscura"
+   }
+  },
+  "Groundhog Day": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/1K3XpTwVdUc",
+    "start": 0,
+    "kind": "short",
+    "title": "Gobbler's Knob: The REAL Story Behind Groundhog Day! #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Groundhog_Day",
+    "title": "Groundhog Day - Wikipedia"
+   }
+  },
+  "Burning Man": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/kFnNZd8oHdo",
+    "start": 0,
+    "kind": "short",
+    "title": "Burning Man in Black Rock Desert, Nevada #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Burning_Man",
+    "title": "Burning Man - Wikipedia"
+   }
+  },
+  "Nathan's hot dog contest": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/BtN6tqwhbHU",
+    "start": 0,
+    "kind": "short",
+    "title": "Nathan's Famous Hot Dog Eating Contest at Coney Island #shorts"
+   },
+   "article": {
+    "url": "https://www.britannica.com/topic/Nathans",
+    "title": "Nathan's Famous Hot Dog Eating Contest - Britannica"
+   }
+  },
+  "Frozen Dead Guy Days": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=xwt5gXFvEMU",
+    "start": 0,
+    "kind": "short",
+    "title": "Frozen Dead Guy Days Coffin Races in Colorado #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Frozen_Dead_Guy_Days",
+    "title": "Frozen Dead Guy Days - Wikipedia"
+   }
+  },
+  "Mike the Headless Chicken": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/uMlnvBd3EQY",
+    "start": 0,
+    "kind": "short",
+    "title": "This Chicken Lived 18 Months Without a Head: Mike the Headless Chicken #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Mike_the_Headless_Chicken",
+    "title": "Mike the Headless Chicken - Wikipedia"
+   }
+  },
+  "Bathtub race": {
+   "video": {
+    "url": "https://m.youtube.com/shorts/-xCWppJRU3s",
+    "start": 0,
+    "kind": "short",
+    "title": "Racing Bathtubs Across the Sea Started in 1967 (Nanaimo Bathtub Race) #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bathtub_racing",
+    "title": "Great International World Championship Bathtub Race - Wikipedia"
+   }
+  },
+  "Fèt Gede": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/zdtWZjTUyug",
+    "start": 0,
+    "kind": "short",
+    "title": "Fèt Gede: Haiti's Day of the Dead (It's NOT Halloween) #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Gede_lwa",
+    "title": "Gede (Haitian Vodou / Fèt Gede) - Wikipedia"
+   }
+  }
+ }
+}

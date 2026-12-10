@@ -16,7 +16,15 @@
     "theft"
    ],
    "wiki": "Polyergus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Polyergus_breviceps_casent0005397_head_1.jpg/960px-Polyergus_breviceps_casent0005397_head_1.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Polyergus_breviceps_casent0005397_head_1.jpg/960px-Polyergus_breviceps_casent0005397_head_1.jpg",
+   "geo": [
+    46.519,
+    6.632
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Polyergus",
+    "title": "Polyergus - Wikipedia"
+   }
   },
   {
    "name": "Rebel slave ants",
@@ -31,7 +39,21 @@
     "cruelty"
    ],
    "wiki": "Temnothorax longispinosus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Casent0914508_p_1_high.jpg/960px-Casent0914508_p_1_high.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Casent0914508_p_1_high.jpg/960px-Casent0914508_p_1_high.jpg",
+   "geo": [
+    42.526,
+    -74.144
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=zTzX-P14zxI",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Raiders from the sky: slavemaker founding queens select for aggressive host colonies"
+   },
+   "article": {
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/jeb.12846",
+    "title": "The influence of space and time on the evolution of altruistic defence: the case of ant slave rebellion"
+   }
   },
   {
    "name": "Leafcutter ant",
@@ -46,7 +68,21 @@
     "architecture"
    ],
    "wiki": "Leafcutter ant",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Atta_cephalotes-pjt.jpg/960px-Atta_cephalotes-pjt.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Atta_cephalotes-pjt.jpg/960px-Atta_cephalotes-pjt.jpg",
+   "geo": [
+    9.152,
+    -79.847
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=-6oKJ5FGk24",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Where Are the Ants Carrying All Those Leaves? | Deep Look"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Leafcutter_ant",
+    "title": "Leafcutter ant - Wikipedia"
+   }
   },
   {
    "name": "Exploding ant",
@@ -60,7 +96,21 @@
     "defense"
    ],
    "wiki": "Colobopsis explodens",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Colobopsis_explodens_%2810.3897-zookeys.751.22661%29_Figure_2.jpg/960px-Colobopsis_explodens_%2810.3897-zookeys.751.22661%29_Figure_2.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Colobopsis_explodens_%2810.3897-zookeys.751.22661%29_Figure_2.jpg/960px-Colobopsis_explodens_%2810.3897-zookeys.751.22661%29_Figure_2.jpg",
+   "geo": [
+    4.546,
+    115.157
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=m9BlT_y_eJs",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Exploding Ants Sacrifice Themselves To Save Their Colony"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Colobopsis_explodens",
+    "title": "Colobopsis explodens - Wikipedia"
+   }
   },
   {
    "name": "Army ant",
@@ -75,7 +125,21 @@
     "death"
    ],
    "wiki": "Eciton burchellii",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Eciton_burchellii_-_amantedarmanin_-_32736461.jpeg/960px-Eciton_burchellii_-_amantedarmanin_-_32736461.jpeg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Eciton_burchellii_-_amantedarmanin_-_32736461.jpeg/960px-Eciton_burchellii_-_amantedarmanin_-_32736461.jpeg",
+   "geo": [
+    9.152,
+    -79.847
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=4BdjxYUdJS8",
+    "start": 0,
+    "kind": "youtube",
+    "title": "See How Ants Build Bridges in Mid-Air With Just Their Bodies | National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Eciton_burchellii",
+    "title": "Eciton burchellii - Wikipedia"
+   }
   },
   {
    "name": "Honeypot ant",
@@ -90,7 +154,15 @@
     "theft"
    ],
    "wiki": "Honeypot ant",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/HoneyAnt.jpg/960px-HoneyAnt.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/HoneyAnt.jpg/960px-HoneyAnt.jpg",
+   "geo": [
+    31.914,
+    -109.141
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Myrmecocystus",
+    "title": "Myrmecocystus - Wikipedia"
+   }
   },
   {
    "name": "Funeral ants",
@@ -104,7 +176,11 @@
     "communication"
    ],
    "wiki": "Pogonomyrmex badius",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Pogonomyrmex_badius_casent0103057_profile_1.jpg/960px-Pogonomyrmex_badius_casent0103057_profile_1.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Pogonomyrmex_badius_casent0103057_profile_1.jpg/960px-Pogonomyrmex_badius_casent0103057_profile_1.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Necrophoresis",
+    "title": "Necrophoresis - Wikipedia"
+   }
   },
   {
    "name": "Matabele ant",
@@ -118,7 +194,21 @@
     "sacrifice"
    ],
    "wiki": "Megaponera",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Megaponera_Major_with_termites%2C_crop.jpg/960px-Megaponera_Major_with_termites%2C_crop.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Megaponera_Major_with_termites%2C_crop.jpg/960px-Megaponera_Major_with_termites%2C_crop.jpg",
+   "geo": [
+    8.75,
+    -3.783
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=e-sqzXkgmro",
+    "start": 0,
+    "kind": "youtube",
+    "title": "\"Paramedic\" Ants Save the Wounded in Termite Wars | National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Megaponera",
+    "title": "Megaponera - Wikipedia"
+   }
   },
   {
    "name": "Self-sealing ant",
@@ -132,7 +222,15 @@
     "architecture"
    ],
    "wiki": "Forelius pusillus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Forelius_pusillus_casent0173739_profile_1.jpg/960px-Forelius_pusillus_casent0173739_profile_1.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Forelius_pusillus_casent0173739_profile_1.jpg/960px-Forelius_pusillus_casent0173739_profile_1.jpg",
+   "geo": [
+    -22.886,
+    -48.445
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Forelius_pusillus",
+    "title": "Forelius pusillus - Wikipedia"
+   }
   },
   {
    "name": "Aphid-farming ants",
@@ -147,7 +245,11 @@
     "cooperation"
    ],
    "wiki": "Black garden ant",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Black_Garden_Ant_tending_Citrus_Mealybug_%2816063538972%29.jpg/960px-Black_Garden_Ant_tending_Citrus_Mealybug_%2816063538972%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Black_Garden_Ant_tending_Citrus_Mealybug_%2816063538972%29.jpg/960px-Black_Garden_Ant_tending_Citrus_Mealybug_%2816063538972%29.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Black_garden_ant",
+    "title": "Black garden ant - Wikipedia"
+   }
   },
   {
    "name": "Fungus-growing termite",
@@ -162,7 +264,15 @@
     "cooperation"
    ],
    "wiki": "Macrotermes",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Isoptera_sandias_02.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Isoptera_sandias_02.jpg",
+   "geo": [
+    -20.464,
+    16.648
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Macrotermes_michaelseni",
+    "title": "Macrotermes michaelseni - Wikipedia"
+   }
   },
   {
    "name": "Blue backpack termite",
@@ -176,7 +286,17 @@
     "defense",
     "war"
    ],
-   "wiki": "Neocapritermes taracua"
+   "wiki": "Neocapritermes taracua",
+   "geo": [
+    5.067,
+    -53.05
+   ],
+   "img": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/ab497bcc-624d-4a89-a6da-0ca96b86da0c/Rendition/low-res/Content/Public",
+   "src": "https://www.eurekalert.org/",
+   "article": {
+    "url": "https://www.science.org/doi/10.1126/science.1219129",
+    "title": "Explosive Backpacks in Old Termite Workers"
+   }
   },
   {
    "name": "Magnetic termite",
@@ -191,7 +311,15 @@
     "senses"
    ],
    "wiki": "Amitermes meridionalis",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Flickr_-_brewbooks_-_Magnetic_Termite_mound_-_Litchfield_National_Park.jpg/960px-Flickr_-_brewbooks_-_Magnetic_Termite_mound_-_Litchfield_National_Park.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Flickr_-_brewbooks_-_Magnetic_Termite_mound_-_Litchfield_National_Park.jpg/960px-Flickr_-_brewbooks_-_Magnetic_Termite_mound_-_Litchfield_National_Park.jpg",
+   "geo": [
+    -13.141,
+    130.84
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Amitermes_meridionalis",
+    "title": "Amitermes meridionalis - Wikipedia"
+   }
   },
   {
    "name": "Japanese subterranean termite",
@@ -205,7 +333,15 @@
     "immortality"
    ],
    "wiki": "Reticulitermes speratus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Reticulitermes_speratus_Colony01.jpg/960px-Reticulitermes_speratus_Colony01.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Reticulitermes_speratus_Colony01.jpg/960px-Reticulitermes_speratus_Colony01.jpg",
+   "geo": [
+    35.012,
+    135.768
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Reticulitermes_speratus",
+    "title": "Reticulitermes speratus - Wikipedia"
+   }
   },
   {
    "name": "Honeybee swarm",
@@ -219,7 +355,17 @@
     "cooperation"
    ],
    "wiki": "Swarming (honey bee)",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/MelbourneSwarm.JPG/960px-MelbourneSwarm.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/MelbourneSwarm.JPG/960px-MelbourneSwarm.JPG",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=3tG2FpAQLGc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Thousands of Bees Hidden Inside This Tree! (Full Removal)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Western_honey_bee",
+    "title": "Western honey bee - Wikipedia"
+   }
   },
   {
    "name": "Japanese honeybee",
@@ -234,7 +380,21 @@
     "war"
    ],
    "wiki": "Apis cerana japonica",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/3/31/Vespa_simillima_xanthoptera01.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/31/Vespa_simillima_xanthoptera01.jpg",
+   "geo": [
+    35.567,
+    139.468
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=K6m40W1s0Wc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Hornet cooked by bees"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Apis_cerana_japonica",
+    "title": "Apis cerana japonica - Wikipedia"
+   }
   },
   {
    "name": "Honeybee drone",
@@ -249,7 +409,17 @@
     "death"
    ],
    "wiki": "Drone (bee)",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Drone_bee_%2832-image_macro_stack%29.jpg/960px-Drone_bee_%2832-image_macro_stack%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Drone_bee_%2832-image_macro_stack%29.jpg/960px-Drone_bee_%2832-image_macro_stack%29.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=zbzhzVb73kU",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Virgin queen bee fly to mate with drone| bees mating|young virgin queen bee mating"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Drone_(bee)",
+    "title": "Drone (bee) - Wikipedia"
+   }
   },
   {
    "name": "Vulture bee",
@@ -263,7 +433,15 @@
     "death"
    ],
    "wiki": "Vulture bee",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Trigona_crassipes.jpg/960px-Trigona_crassipes.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Trigona_crassipes.jpg/960px-Trigona_crassipes.jpg",
+   "geo": [
+    10.431,
+    -84.007
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Vulture_bee",
+    "title": "Vulture bee - Wikipedia"
+   }
   },
   {
    "name": "Bombardier beetle",
@@ -278,7 +456,17 @@
    ],
    "wiki": "Bombardier beetle",
    "img": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Brachinus_spPCCA20060328-2821B.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Brachinus_spPCCA20060328-2821B.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Brachinus_spPCCA20060328-2821B.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=BWwgLS5tK80",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Bombardier Beetle And Its Crazy Chemical Cannon | Deep Look"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bombardier_beetle",
+    "title": "Bombardier beetle - Wikipedia"
+   }
   },
   {
    "name": "Dung beetle",
@@ -294,7 +482,15 @@
    ],
    "wiki": "Scarabaeus satyrus",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Dung_Beetle_Tanzania_2025.jpg/960px-Dung_Beetle_Tanzania_2025.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Dung_Beetle_Tanzania_2025.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Dung_Beetle_Tanzania_2025.jpg",
+   "geo": [
+    -26.383,
+    24.317
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Scarabaeus_satyrus",
+    "title": "Scarabaeus satyrus - Wikipedia"
+   }
   },
   {
    "name": "Australian jewel beetle",
@@ -309,7 +505,15 @@
     "death"
    ],
    "wiki": "Julodimorpha bakewelli",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Julodimorpha_bakewelli_452600262.jpg/960px-Julodimorpha_bakewelli_452600262.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Julodimorpha_bakewelli_452600262.jpg/960px-Julodimorpha_bakewelli_452600262.jpg",
+   "geo": [
+    -29.25,
+    114.933
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Julodimorpha_bakewelli",
+    "title": "Julodimorpha bakewelli - Wikipedia"
+   }
   },
   {
    "name": "Femme fatale firefly",
@@ -325,7 +529,15 @@
    ],
    "wiki": "Photuris",
    "img": "https://upload.wikimedia.org/wikipedia/commons/f/f1/The_Photuris_firefly.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:The_Photuris_firefly.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:The_Photuris_firefly.jpg",
+   "geo": [
+    29.652,
+    -82.325
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Photuris",
+    "title": "Photuris - Wikipedia"
+   }
   },
   {
    "name": "Redback spider",
@@ -341,7 +553,15 @@
    ],
    "wiki": "Redback spider",
    "img": "https://upload.wikimedia.org/wikipedia/commons/6/68/Latrodectus_hasselti_male.png",
-   "src": "https://commons.wikimedia.org/wiki/File:Latrodectus_hasselti_male.png"
+   "src": "https://commons.wikimedia.org/wiki/File:Latrodectus_hasselti_male.png",
+   "geo": [
+    -31.951,
+    115.861
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Redback_spider",
+    "title": "Redback spider - Wikipedia"
+   }
   },
   {
    "name": "Peacock spider",
@@ -356,7 +576,22 @@
     "communication"
    ],
    "wiki": "Maratus volans",
-   "noimg": true
+   "geo": [
+    -33.868,
+    151.209
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/53/MalePeacockSpider.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:MalePeacockSpider.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=d_yYC5r8xMI",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Peacock Spider 7 (Maratus speciosus)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Maratus",
+    "title": "Maratus - Wikipedia"
+   }
   },
   {
    "name": "Bolas spider",
@@ -372,7 +607,15 @@
    ],
    "wiki": "Bolas spider",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Mastophora_hutchinsoni_%E2%99%80_%2848448404301%29.jpg/960px-Mastophora_hutchinsoni_%E2%99%80_%2848448404301%29.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Mastophora_hutchinsoni_%E2%99%80_(48448404301).jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Mastophora_hutchinsoni_%E2%99%80_(48448404301).jpg",
+   "geo": [
+    38.041,
+    -84.504
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Mastophora_(spider)",
+    "title": "Mastophora (spider) - Wikipedia"
+   }
   },
   {
    "name": "Diving bell spider",
@@ -386,7 +629,15 @@
     "extreme-body"
    ],
    "wiki": "Diving bell spider",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Argyroneta_aquatica_Paar.jpg/960px-Argyroneta_aquatica_Paar.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Argyroneta_aquatica_Paar.jpg/960px-Argyroneta_aquatica_Paar.jpg",
+   "geo": [
+    52.52,
+    13.405
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Argyroneta_aquatica",
+    "title": "Argyroneta aquatica - Wikipedia"
+   }
   },
   {
    "name": "Portia jumping spider",
@@ -402,7 +653,15 @@
    ],
    "wiki": "Portia fimbriata",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Portia_fimbriata_1.jpg/960px-Portia_fimbriata_1.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Portia_fimbriata_1.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Portia_fimbriata_1.jpg",
+   "geo": [
+    -16.92,
+    145.771
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Portia_fimbriata",
+    "title": "Portia fimbriata - Wikipedia"
+   }
   },
   {
    "name": "Desert spider",
@@ -417,7 +676,15 @@
     "parenting"
    ],
    "wiki": "Stegodyphus lineatus",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/8/84/S.lineatus.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/8/84/S.lineatus.jpg",
+   "geo": [
+    30.85,
+    34.783
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Stegodyphus_lineatus",
+    "title": "Stegodyphus lineatus - Wikipedia"
+   }
   },
   {
    "name": "Trashline orb weaver",
@@ -432,7 +699,21 @@
     "defense"
    ],
    "wiki": "Cyclosa",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Cyclosa_octotuberculata.jpg/960px-Cyclosa_octotuberculata.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Cyclosa_octotuberculata.jpg/960px-Cyclosa_octotuberculata.jpg",
+   "geo": [
+    -13.133,
+    -69.609
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Ce7hWBivPFM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "These Spiders Build Decoy Dummies of Themselves | National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Cyclosa",
+    "title": "Cyclosa - Wikipedia"
+   }
   },
   {
    "name": "Ant-corpse assassin bug",
@@ -447,7 +728,15 @@
     "defense"
    ],
    "wiki": "Acanthaspis petax",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Acanthaspis_petax_nymph.jpg/960px-Acanthaspis_petax_nymph.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Acanthaspis_petax_nymph.jpg/960px-Acanthaspis_petax_nymph.jpg",
+   "geo": [
+    -0.433,
+    34.205
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Acanthaspis_petax",
+    "title": "Acanthaspis petax - Wikipedia"
+   }
   },
   {
    "name": "European beewolf",
@@ -461,7 +750,15 @@
     "parenting"
    ],
    "wiki": "European beewolf",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Wasp_August_2007-12.jpg/960px-Wasp_August_2007-12.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Wasp_August_2007-12.jpg/960px-Wasp_August_2007-12.jpg",
+   "geo": [
+    49.791,
+    9.953
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/European_beewolf",
+    "title": "European beewolf - Wikipedia"
+   }
   },
   {
    "name": "Fig wasp",
@@ -476,7 +773,11 @@
     "sacrifice"
    ],
    "wiki": "Fig wasp",
-   "noimg": true
+   "noimg": true,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Agaonidae",
+    "title": "Agaonidae - Wikipedia"
+   }
   },
   {
    "name": "Alcon blue butterfly",
@@ -491,7 +792,15 @@
     "theft"
    ],
    "wiki": "Phengaris alcon",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Glaucopsyche_alcon-01_%28xndr%29.jpg/960px-Glaucopsyche_alcon-01_%28xndr%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Glaucopsyche_alcon-01_%28xndr%29.jpg/960px-Glaucopsyche_alcon-01_%28xndr%29.jpg",
+   "geo": [
+    56.15,
+    9.5
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Phengaris_alcon",
+    "title": "Phengaris alcon - Wikipedia"
+   }
   },
   {
    "name": "Korean water strider",
@@ -506,7 +815,15 @@
    ],
    "wiki": "Gerris gracilicornis",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Water_strider_Gerris_lacustris.jpg/960px-Water_strider_Gerris_lacustris.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Water_strider_Gerris_lacustris.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Water_strider_Gerris_lacustris.jpg",
+   "geo": [
+    37.46,
+    126.952
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Gerris",
+    "title": "Gerris - Wikipedia"
+   }
   },
   {
    "name": "Moorland hawker",
@@ -520,7 +837,21 @@
     "sex"
    ],
    "wiki": "Common hawker",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Aeshna_juncea_LC0175.jpg/960px-Aeshna_juncea_LC0175.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Aeshna_juncea_LC0175.jpg/960px-Aeshna_juncea_LC0175.jpg",
+   "geo": [
+    46.783,
+    9.68
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=TY4uR3JBGzc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Level 1 to 10: Dragonfly Abilities That Seem Impossible 🪽"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Common_hawker",
+    "title": "Common hawker - Wikipedia"
+   }
   },
   {
    "name": "Orchid mantis",
@@ -535,7 +866,15 @@
     "hunting"
    ],
    "wiki": "Hymenopus coronatus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Mantis_Hymenopus_coronatus_6_Luc_Viatour.jpg/960px-Mantis_Hymenopus_coronatus_6_Luc_Viatour.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Mantis_Hymenopus_coronatus_6_Luc_Viatour.jpg/960px-Mantis_Hymenopus_coronatus_6_Luc_Viatour.jpg",
+   "geo": [
+    3.2,
+    101.75
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hymenopus_coronatus",
+    "title": "Hymenopus coronatus - Wikipedia"
+   }
   },
   {
    "name": "Desert locust",
@@ -550,7 +889,282 @@
     "extreme-body"
    ],
    "wiki": "Desert locust",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f2/SGR_laying.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f2/SGR_laying.jpg",
+   "geo": [
+    19.616,
+    37.216
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=6bx5JUGVahk",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Swarm Of Locusts DEVOUR Everything in Their Path | Planet Earth | BBC Earth"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Desert_locust",
+    "title": "Desert locust - Wikipedia"
+   }
+  },
+  {
+   "name": "Nursery web spider",
+   "latin": "Pisaura mirabilis",
+   "where": "Europe, meadows and woodland edges",
+   "behavior": "Males wrap worthless scraps in silk to cheat females out of mating.",
+   "detail": "To court a female, a male catches an insect, wraps it in white silk and presents it so he can mate while she eats. Roughly a third of wild males cheat by wrapping an empty insect husk, a seed or a bit of dry plant instead. Females accept fake gifts just as readily at first, but cut mating short as soon as they chew through the silk and discover the trick.",
+   "why": "Catching real prey takes time and risk, so a silk wrapper buys a cheap chance to mate. The female still limits the cheat's success by ending copulation early.",
+   "tags": [
+    "deception",
+    "courtship",
+    "sex"
+   ],
+   "wiki": "Pisaura mirabilis",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Nursery_web_spider_%28Pisaura_mirabilis%29_2.jpg/960px-Nursery_web_spider_%28Pisaura_mirabilis%29_2.jpg",
+   "geo": [
+    56.228,
+    10.576
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ZBUB5gEaMnM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "\"Guardian Spider\" - Nursery Web Spider (Pisaura mirabilis) - Animalia Kingdom Show"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pisaura_mirabilis",
+    "title": "Pisaura mirabilis - Wikipedia"
+   }
+  },
+  {
+   "name": "Giant Malaysian leaf insect",
+   "latin": "Pulchriphyllium giganteum",
+   "where": "Peninsular Malaysia, rainforest",
+   "behavior": "A flattened insect that copies a leaf down to brown bite marks and veins.",
+   "detail": "Females grow around 10 cm long, with broad green abdomens, veined wing covers and leaf-like flaps on their legs, complete with brown edges that resemble decay or nibbled spots. When walking, they rock gently side to side to imitate a leaf swaying in a breeze. Males are rare in this species, and females often reproduce without them by parthenogenesis.",
+   "why": "Birds hunt by outline and motion, so matching both the look and the movement of foliage hides the insect in plain sight.",
+   "tags": [
+    "mimicry",
+    "defense",
+    "extreme-body"
+   ],
+   "wiki": "Pulchriphyllium giganteum",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Pulchriphyllium_giganteum%2C_adult_femal_from_dorsal.jpg/960px-Pulchriphyllium_giganteum%2C_adult_femal_from_dorsal.jpg",
+   "geo": [
+    4.472,
+    101.377
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=-F-PsptN7WU",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Giant Malaysian leaf insect strolling"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pulchriphyllium_giganteum",
+    "title": "Pulchriphyllium giganteum - Wikipedia"
+   }
+  },
+  {
+   "name": "Social cobweb spider",
+   "latin": "Anelosimus eximius",
+   "where": "Central and South America, lowland rainforest",
+   "behavior": "Thousands of spiders share one giant web and hunt big prey in packs.",
+   "detail": "While almost all spiders are solitary, colonies of up to 50,000 Anelosimus eximius build sheet webs several metres wide across rainforest trees. When a large beetle, wasp or grasshopper hits the silk, dozens of spiders rush out in synchronised waves, moving in lockstep to wrap and bite it, then drag it back to share. They also tend each other's egg sacs and feed the young together.",
+   "why": "Cooperative hunting lets tiny 5 mm spiders bring down insects ten times their size that a lone spider could never subdue. Shared webs also survive heavy tropical rain better.",
+   "tags": [
+    "cooperation",
+    "hunting",
+    "architecture"
+   ],
+   "wiki": "Anelosimus eximius",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Social_Spider_%28Anelosimus_eximius%29_%2825302060747%29.jpg/960px-Social_Spider_%28Anelosimus_eximius%29_%2825302060747%29.jpg",
+   "geo": [
+    -1.066,
+    -77.617
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=RZPfSB7u7ho",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Synchronized hunt of the social spider Anelosimus eximius."
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Anelosimus_eximius",
+    "title": "Anelosimus eximius - Wikipedia"
+   }
+  },
+  {
+   "name": "Snake-mimic hawkmoth caterpillar",
+   "latin": "Hemeroplanes triptolemus",
+   "where": "Central and South America, rainforest",
+   "behavior": "A harmless caterpillar puffs up into a striking pit viper.",
+   "detail": "Normally a drab brown caterpillar hanging under a vine, when disturbed it lets go with its front legs, flips over and inflates its front segments into a triangular snake head. Realistic false eyespots, shiny scale patterns and a dark stripe appear, and it lunges at threats like a striking viper, though it has no fangs or venom.",
+   "why": "Birds and lizards instinctively avoid venomous snakes. Turning a soft meal into a frightening predator buys the caterpillar its life.",
+   "tags": [
+    "mimicry",
+    "deception",
+    "defense"
+   ],
+   "wiki": "Hemeroplanes triptolemus",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Hemeroplanes_triptolemus_MHNT_CUT_2010_0_162_Nuevo_Xc%C3%A1n_Quintana_Roo_Mexico_male_dorsal.jpg/960px-Hemeroplanes_triptolemus_MHNT_CUT_2010_0_162_Nuevo_Xc%C3%A1n_Quintana_Roo_Mexico_male_dorsal.jpg",
+   "geo": [
+    10.838,
+    -85.616
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/TRY4w5utsW4",
+    "start": 0,
+    "kind": "short",
+    "title": "Snake Caterpillar / Hemeroplanes triptolemus #moths #animals #nature #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hemeroplanes_triptolemus",
+    "title": "Hemeroplanes triptolemus - Wikipedia"
+   }
+  },
+  {
+   "name": "Giant swallowtail caterpillar",
+   "latin": "Papilio cresphontes",
+   "where": "North and Central America, citrus groves and woodland",
+   "behavior": "Disguises itself as a fresh bird dropping and flashes foul-smelling horns.",
+   "detail": "Known as the orange dog, this caterpillar sits openly on top of leaves with glossy brown and white blotches that closely resemble wet bird excrement. If a bird still pokes it, the caterpillar shoots out a bright orange forked organ called an osmeterium from behind its head, releasing a pungent smell of rotten butter. Many other swallowtail caterpillars use the same two-stage trick.",
+   "why": "Masquerading as something inedible lets the caterpillar feed in daylight without hiding. The hidden stink organ is a backup if the disguise fails.",
+   "tags": [
+    "mimicry",
+    "deception",
+    "defense"
+   ],
+   "wiki": "Papilio cresphontes",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Giant_Swallowtail%2C_Shirleys_Bay.jpg/960px-Giant_Swallowtail%2C_Shirleys_Bay.jpg",
+   "geo": [
+    29.652,
+    -82.325
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=AMn4olUtoEc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Giant Swallowtail caterpillars AKA Orange Dog (Papilio cresphontes)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Papilio_cresphontes",
+    "title": "Papilio cresphontes - Wikipedia"
+   }
+  },
+  {
+   "name": "Saharan silver ant",
+   "latin": "Cataglyphis bombycina",
+   "where": "Sahara Desert, North Africa",
+   "behavior": "Sprints across scorching midday sand in a heat-reflecting silver coat.",
+   "detail": "These ants burst out of their burrows for only about ten minutes at midday, when sand temperatures exceed 60 C and heat-sensitive lizards retreat underground. Microscopic triangular hairs on their bodies reflect visible and near-infrared sunlight while radiating away internal heat. A 2019 study filmed them running at up to 855 mm per second, about 108 body lengths per second, galloping with all six legs off the sand at once.",
+   "why": "Foraging at lethal temperatures lets them scavenge heat-struck insects with almost no predators around. Speed keeps each trip short enough to survive.",
+   "tags": [
+    "extreme-body",
+    "defense",
+    "navigation"
+   ],
+   "wiki": "Saharan silver ant",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Saharan_Silver_Ants_Erg_Chebbi_2011.jpg/960px-Saharan_Silver_Ants_Erg_Chebbi_2011.jpg",
+   "geo": [
+    33.466,
+    9.02
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/9gShC6XEMgs",
+    "start": 0,
+    "kind": "short",
+    "title": "The Saharan Silver Ant - World’s Fastest Ant"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Saharan_silver_ant",
+    "title": "Saharan silver ant - Wikipedia"
+   }
+  },
+  {
+   "name": "Monkey beetles",
+   "latin": "Hopliini (tribe)",
+   "where": "Namaqualand, South Africa",
+   "behavior": "Hairy beetles feed, mate and sleep inside spring daisies that close around them.",
+   "detail": "More than a thousand species of monkey beetle live in southern Africa, peaking during Namaqualand's spring wildflower bloom. Beetles pile into bright orange and yellow daisies to eat pollen, wrestle rivals with enlarged hind legs and find mates; some daisies, such as Gorteria diffusa, even grow raised dark spots on their petals that mimic resting beetles to lure pollinators in. When petals fold shut in the evening cold, the beetles stay tucked inside to sleep until morning warmth.",
+   "why": "Closed flowers act as insulated night shelters in a cold desert climate. In return, the fuzzy beetles carry pollen from daisy to daisy.",
+   "tags": [
+    "cooperation",
+    "courtship",
+    "mimicry"
+   ],
+   "wiki": "Monkey beetle",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Hoplia_philanthus_Fuessly%2C_1775_%283582071628%29.jpg/960px-Hoplia_philanthus_Fuessly%2C_1775_%283582071628%29.jpg",
+   "geo": [
+    -30.15,
+    17.783
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=JFsw-vyWS5E",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Beetles Brawl for Female Attention | Africa | BBC Earth"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Monkey_beetle",
+    "title": "Monkey beetle - Wikipedia"
+   }
+  },
+  {
+   "name": "Caribbean land hermit crab",
+   "latin": "Coenobita clypeatus",
+   "where": "Caribbean coasts and islands, notably Belize",
+   "behavior": "Crabs line up by size to swap shells in a single synchronised chain.",
+   "detail": "Because hermit crabs cannot grow their own shells, finding a larger empty snail shell is vital. A 2010 study in Belize showed that when one crab finds a shell too big for it, dozens of others gather and form a tidy queue from largest to smallest, each holding the shell ahead. As soon as the biggest crab moves into the new shell, every crab behind it hops up one size in seconds, a process called a synchronous vacancy chain.",
+   "why": "Leaving a shell leaves a crab's soft abdomen exposed to predators and heat. Queuing lets an entire crowd upgrade homes at once with minimal time naked.",
+   "tags": [
+    "cooperation",
+    "architecture",
+    "defense"
+   ],
+   "wiki": "Caribbean hermit crab",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Caribbean_hermit_crab.JPG/960px-Caribbean_hermit_crab.JPG",
+   "geo": [
+    16.803,
+    -88.082
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=xO-BKC_0yF4",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Hermit Crabs trade shells"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Caribbean_hermit_crab",
+    "title": "Caribbean hermit crab (Coenobita clypeatus) - Wikipedia"
+   }
+  },
+  {
+   "name": "Red harvester ant",
+   "latin": "Pogonomyrmex barbatus",
+   "where": "Southwestern United States and northern Mexico, desert",
+   "behavior": "A single queen stores sperm for decades and decides the sex of every egg.",
+   "detail": "After one mating flight, a harvester ant queen can live 20 to 30 years underground, storing sperm in an internal sac called a spermatheca. By opening or closing a muscular valve as each egg passes, she chooses whether to fertilise it into a female or leave it unfertilised to hatch as a male; nutrition and colony signals then steer female larvae into workers or new queens. In several Pogonomyrmex populations, queens must mate with males of a different genetic lineage to make workers, while using their own lineage to produce future queens.",
+   "why": "Control over sex and caste lets a colony invest in workers while growing and switch to winged royals only when resources peak.",
+   "tags": [
+    "sex",
+    "cooperation",
+    "extreme-body"
+   ],
+   "wiki": "Red harvester ant",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Pogonomyrmex_barbatus_casent0006306_profile_1.jpg/960px-Pogonomyrmex_barbatus_casent0006306_profile_1.jpg",
+   "geo": [
+    31.835,
+    -109.031
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=JeCu6NmwSA4",
+    "start": 0,
+    "kind": "youtube",
+    "title": "RED HARVESTER ANT Adventure!"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Red_harvester_ant",
+    "title": "Red harvester ant - Wikipedia"
+   }
   }
  ],
  "patterns": {

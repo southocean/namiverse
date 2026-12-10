@@ -48,7 +48,19 @@
     "cold",
     "zero friction"
    ],
-   "wiki": "Superfluid helium-4"
+   "wiki": "Superfluid helium-4",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Liquid_helium_Rollin_film.jpg/960px-Liquid_helium_Rollin_film.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Liquid_helium_Rollin_film.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ixsYmygNfs4",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Superfluid Liquid Helium (Isotope 4) - (39 min., 1963)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Superfluid_helium-4",
+    "title": "Superfluid helium-4 - Wikipedia"
+   }
   },
   {
    "name": "Bose-Einstein condensate",
@@ -64,7 +76,17 @@
     "fifth state"
    ],
    "wiki": "Bose–Einstein condensate",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/QuantumPhaseTransition.svg/960px-QuantumPhaseTransition.svg.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/QuantumPhaseTransition.svg/960px-QuantumPhaseTransition.svg.png",
+   "video": {
+    "url": "https://www.youtube.com/shorts/0Ex9pWRJuK0",
+    "start": 0,
+    "kind": "short",
+    "title": "5TH State Of Matter \" BOSE-EINSTEIN CONDENSATE \""
+   },
+   "article": {
+    "url": "https://www.britannica.com/science/Bose-Einstein-condensate",
+    "title": "Bose-Einstein condensate - Britannica"
+   }
   },
   {
    "name": "Oobleck (shear-thickening fluid)",
@@ -80,7 +102,17 @@
     "impact"
    ],
    "wiki": "Dilatant",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/1/12/Shear_rate_vs._Shear_stress.png"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/12/Shear_rate_vs._Shear_stress.png",
+   "video": {
+    "url": "https://www.youtube.com/shorts/6PSgaUSiPKo",
+    "start": 0,
+    "kind": "short",
+    "title": "Oobleck Explained in 40 Seconds – Try This at Home!"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Non-Newtonian_fluid",
+    "title": "Non-Newtonian fluid (Oobleck) - Wikipedia"
+   }
   },
   {
    "name": "Metallic hydrogen",
@@ -97,7 +129,17 @@
    ],
    "wiki": "Metallic hydrogen",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/U.S._Department_of_Energy_-_Science_-_362_034_001_%289578287808%29.jpg/960px-U.S._Department_of_Energy_-_Science_-_362_034_001_%289578287808%29.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:U.S._Department_of_Energy_-_Science_-_362_034_001_(9578287808).jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:U.S._Department_of_Energy_-_Science_-_362_034_001_(9578287808).jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/fAHre_pFXyg",
+    "start": 0,
+    "kind": "short",
+    "title": "The Metallic Hydrogen Experiment"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Metallic_hydrogen",
+    "title": "Metallic hydrogen - Wikipedia"
+   }
   },
   {
    "name": "Time crystals",
@@ -113,7 +155,17 @@
     "phase"
    ],
    "wiki": "Time crystal",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/QuantumPhaseTransition.svg/960px-QuantumPhaseTransition.svg.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/QuantumPhaseTransition.svg/960px-QuantumPhaseTransition.svg.png",
+   "video": {
+    "url": "https://www.youtube.com/shorts/M_MzGCutu_E",
+    "start": 0,
+    "kind": "short",
+    "title": "Time Crystals: The Matter That Ticks Forever ⚛️🔬"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Time_crystal",
+    "title": "Time crystal - Wikipedia"
+   }
   },
   {
    "name": "Supercritical fluids",
@@ -130,7 +182,17 @@
    ],
    "wiki": "Supercritical fluid",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Critical_carbon_dioxide-3.jpg/960px-Critical_carbon_dioxide-3.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Critical_carbon_dioxide-3.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Critical_carbon_dioxide-3.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/iwAh8-Kpk1M",
+    "start": 0,
+    "kind": "short",
+    "title": "Neither Gas nor Liquid - Supercritical CO2 #science #chemistry"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Supercritical_fluid",
+    "title": "Supercritical fluid - Wikipedia"
+   }
   },
   {
    "name": "Prince Rupert's drop",
@@ -146,7 +208,17 @@
     "shatter"
    ],
    "wiki": "Prince Rupert's drop",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Prince_Ruperts_drops.jpg/960px-Prince_Ruperts_drops.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Prince_Ruperts_drops.jpg/960px-Prince_Ruperts_drops.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/ppmgUwit_8o",
+    "start": 0,
+    "kind": "short",
+    "title": "Prince Rupert’s drop slow motion test at 875,000fps"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Prince_Rupert%27s_drop",
+    "title": "Prince Rupert's drop - Wikipedia"
+   }
   },
   {
    "name": "Silica aerogel",
@@ -162,7 +234,17 @@
     "space"
    ],
    "wiki": "Aerogel",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Aerogel_hand.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Aerogel_hand.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/QbM273rdWmc",
+    "start": 0,
+    "kind": "short",
+    "title": "Aerogel: The Solid That's Mostly Air #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Aerogel",
+    "title": "Aerogel - Wikipedia"
+   }
   },
   {
    "name": "Graphene",
@@ -178,7 +260,17 @@
     "strength"
    ],
    "wiki": "Graphene",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Graphen.jpg/960px-Graphen.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Graphen.jpg/960px-Graphen.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/S8IjtDRPEuY",
+    "start": 0,
+    "kind": "short",
+    "title": "Graphene | The Atom-Thick Super Material Stronger Than Steel | Single Layer Of Carbon Atoms"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Graphene",
+    "title": "Graphene - Wikipedia"
+   }
   },
   {
    "name": "Ferrofluid",
@@ -194,7 +286,17 @@
     "nasa"
    ],
    "wiki": "Ferrofluid",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Ferrofluid_Magnet_under_glass_edit.jpg/960px-Ferrofluid_Magnet_under_glass_edit.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Ferrofluid_Magnet_under_glass_edit.jpg/960px-Ferrofluid_Magnet_under_glass_edit.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/GFSfm7TIFXE",
+    "start": 0,
+    "kind": "short",
+    "title": "This Black Liquid Grows SPIKES! 🧲 | Ferrofluid Experiment #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ferrofluid",
+    "title": "Ferrofluid - Wikipedia"
+   }
   },
   {
    "name": "Nitinol (shape-memory metal)",
@@ -210,7 +312,13 @@
     "medical"
    ],
    "wiki": "Nickel titanium",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Nitinol_draht.jpg/960px-Nitinol_draht.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Nitinol_draht.jpg/960px-Nitinol_draht.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/Vn39hu4APII",
+    "start": 0,
+    "kind": "short",
+    "title": "Nitinol Shape Memory: Why a Bent Wire Straightens When Heated"
+   }
   },
   {
    "name": "Quasicrystals",
@@ -226,7 +334,17 @@
     "symmetry"
    ],
    "wiki": "Quasicrystal",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Quasicrystal1.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Quasicrystal1.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/8MKP2kf-FKU",
+    "start": 0,
+    "kind": "short",
+    "title": "The Shape That Broke Crystallography 🌀 Penrose Tiling & Quasicrystals #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Quasicrystal",
+    "title": "Quasicrystal - Wikipedia"
+   }
   },
   {
    "name": "Gallium",
@@ -242,7 +360,17 @@
     "embrittlement"
    ],
    "wiki": "Gallium",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Gallium_bar_cracked_open_to_show_crystal_structure_with_scale_1.png/960px-Gallium_bar_cracked_open_to_show_crystal_structure_with_scale_1.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Gallium_bar_cracked_open_to_show_crystal_structure_with_scale_1.png/960px-Gallium_bar_cracked_open_to_show_crystal_structure_with_scale_1.png",
+   "video": {
+    "url": "https://www.youtube.com/shorts/JtJgveKrHi8",
+    "start": 0,
+    "kind": "short",
+    "title": "Liquid metal embrittlement demonstration with the Ri #shorts #science #scienceeducation #liquidmetal"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Gallium",
+    "title": "Gallium - Wikipedia"
+   }
   },
   {
    "name": "Osmium",
@@ -258,7 +386,17 @@
     "toxic"
    ],
    "wiki": "Osmium",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Osmium_crystals.jpg/960px-Osmium_crystals.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Osmium_crystals.jpg/960px-Osmium_crystals.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/Mvc_uwKzDVQ",
+    "start": 0,
+    "kind": "short",
+    "title": "Osmium: The World’s Hardest Natural Metal?"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Osmium",
+    "title": "Osmium - Wikipedia"
+   }
   },
   {
    "name": "Francium",
@@ -273,7 +411,17 @@
     "rare",
     "alkali"
    ],
-   "wiki": "Francium"
+   "wiki": "Francium",
+   "video": {
+    "url": "https://www.youtube.com/shorts/2vQ3JBEpLWw",
+    "start": 0,
+    "kind": "short",
+    "title": "Francium: The Rarest and Most Chemically-Reactive Element on Earth!"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Francium",
+    "title": "Francium - Wikipedia"
+   }
   },
   {
    "name": "Astatine",
@@ -289,7 +437,17 @@
     "unstable"
    ],
    "wiki": "Astatine",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Glow_from_a_sample_of_astatine_%28cropped%29.jpg/960px-Glow_from_a_sample_of_astatine_%28cropped%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Glow_from_a_sample_of_astatine_%28cropped%29.jpg/960px-Glow_from_a_sample_of_astatine_%28cropped%29.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=4tg03bSCYgc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Why Earth Only Has 1 Ounce of Astatine🧪"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Astatine",
+    "title": "Astatine - Wikipedia"
+   }
   },
   {
    "name": "Caesium",
@@ -305,7 +463,17 @@
     "alkali"
    ],
    "wiki": "Caesium",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Cesium.jpg/960px-Cesium.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Cesium.jpg/960px-Cesium.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/s2HxPYpyFu4",
+    "start": 0,
+    "kind": "short",
+    "title": "This Metal EXPLODES on Water! Caesium + Water"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Caesium",
+    "title": "Caesium - Wikipedia"
+   }
   },
   {
    "name": "Oganesson",
@@ -320,7 +488,17 @@
     "synthetic",
     "fleeting"
    ],
-   "wiki": "Oganesson"
+   "wiki": "Oganesson",
+   "video": {
+    "url": "https://www.youtube.com/shorts/e71Lctub-Yc",
+    "start": 0,
+    "kind": "short",
+    "title": "Oganesson: The Heaviest Element Ever! | Element 118 Explained! ⚛️ #chemistry #science #periodictable"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Oganesson",
+    "title": "Oganesson - Wikipedia"
+   }
   },
   {
    "name": "Vantablack",
@@ -336,7 +514,17 @@
     "optics"
    ],
    "wiki": "Vantablack",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Vantablack_02.JPG/960px-Vantablack_02.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Vantablack_02.JPG/960px-Vantablack_02.JPG",
+   "video": {
+    "url": "https://www.youtube.com/shorts/NNqXa--VsYo",
+    "start": 0,
+    "kind": "short",
+    "title": "Darker Than Vantablack! The Material That Swallows Lasers #physics #science #viral #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Vantablack",
+    "title": "Vantablack - Wikipedia"
+   }
   },
   {
    "name": "Triboluminescence",
@@ -352,7 +540,17 @@
     "everyday"
    ],
    "wiki": "Triboluminescence",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Triboluminescence_of_L-Nicotin_salicylat.JPG/960px-Triboluminescence_of_L-Nicotin_salicylat.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Triboluminescence_of_L-Nicotin_salicylat.JPG/960px-Triboluminescence_of_L-Nicotin_salicylat.JPG",
+   "video": {
+    "url": "https://www.youtube.com/shorts/NkT4oRbYbCM",
+    "start": 0,
+    "kind": "short",
+    "title": "Magic Life Savers Glow When Crunched"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Triboluminescence",
+    "title": "Triboluminescence - Wikipedia"
+   }
   },
   {
    "name": "Piezoelectric quartz",
@@ -368,7 +566,17 @@
     "timekeeping"
    ],
    "wiki": "Piezoelectricity",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Piezoelectric_balance_presented_by_Pierre_Curie_to_Lord_Kelvin%2C_Hunterian_Museum%2C_Glasgow.jpg/960px-Piezoelectric_balance_presented_by_Pierre_Curie_to_Lord_Kelvin%2C_Hunterian_Museum%2C_Glasgow.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Piezoelectric_balance_presented_by_Pierre_Curie_to_Lord_Kelvin%2C_Hunterian_Museum%2C_Glasgow.jpg/960px-Piezoelectric_balance_presented_by_Pierre_Curie_to_Lord_Kelvin%2C_Hunterian_Museum%2C_Glasgow.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wcJXA8IqYl8",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Piezoelectricity - why hitting crystals makes electricity"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Piezoelectricity",
+    "title": "Piezoelectricity - Wikipedia"
+   }
   },
   {
    "name": "Sonoluminescence",
@@ -384,7 +592,17 @@
     "cavitation"
    ],
    "wiki": "Sonoluminescence",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/9/91/Single_bubble_cropped.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/91/Single_bubble_cropped.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=2yHDeKFW8j8",
+    "start": 0,
+    "kind": "youtube",
+    "title": "How to Turn Sound Into Light: Sonoluminescence"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sonoluminescence",
+    "title": "Sonoluminescence - Wikipedia"
+   }
   },
   {
    "name": "Cherenkov radiation",
@@ -400,7 +618,17 @@
     "relativity"
    ],
    "wiki": "Cherenkov radiation",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Advanced_Test_Reactor.jpg/960px-Advanced_Test_Reactor.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Advanced_Test_Reactor.jpg/960px-Advanced_Test_Reactor.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=mgNwtepP-6M",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Nuclear Reactor Pulse"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Cherenkov_radiation",
+    "title": "Cherenkov radiation - Wikipedia"
+   }
   },
   {
    "name": "Thermite",
@@ -416,7 +644,17 @@
     "redox"
    ],
    "wiki": "Thermite",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Thermite_mix.jpg/960px-Thermite_mix.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Thermite_mix.jpg/960px-Thermite_mix.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=CO5OKAo8aIw",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Slow Mo Molten Thermite in Water - The Slow Mo Guys"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Thermite",
+    "title": "Thermite - Wikipedia"
+   }
   },
   {
    "name": "Cold welding in space",
@@ -431,7 +669,17 @@
     "metals",
     "spacecraft"
    ],
-   "wiki": "Cold welding"
+   "wiki": "Cold welding",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=A8FgA7Narfs",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Cold Welding in Atmosphere (vacuum tests to come)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Cold_welding",
+    "title": "Cold welding - Wikipedia"
+   }
   },
   {
    "name": "Chlorine trifluoride",
@@ -447,7 +695,17 @@
     "fluorine"
    ],
    "wiki": "Chlorine trifluoride",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Chlorine_trifluoride.png/960px-Chlorine_trifluoride.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Chlorine_trifluoride.png/960px-Chlorine_trifluoride.png",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ckSoDW2-wrc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The 5 Most Dangerous Chemicals on Earth"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Chlorine_trifluoride",
+    "title": "Chlorine trifluoride - Wikipedia"
+   }
   },
   {
    "name": "Leidenfrost effect",
@@ -463,7 +721,17 @@
     "everyday"
    ],
    "wiki": "Leidenfrost effect",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Leidenfrost_droplet.svg/960px-Leidenfrost_droplet.svg.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Leidenfrost_droplet.svg/960px-Leidenfrost_droplet.svg.png",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=KRUN2vzVpa8",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Slow Motion Hand in Liquid Nitrogen!"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Leidenfrost_effect",
+    "title": "Leidenfrost effect - Wikipedia"
+   }
   },
   {
    "name": "Belousov-Zhabotinsky reaction",
@@ -479,7 +747,17 @@
     "chemistry"
    ],
    "wiki": "Belousov–Zhabotinsky reaction",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/d/d9/The_Belousov-Zhabotinsky_Reaction.gif"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/d9/The_Belousov-Zhabotinsky_Reaction.gif",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=LL3kVtc-4vY",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Recreating one of the weirdest reactions"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Belousov%E2%80%93Zhabotinsky_reaction",
+    "title": "Belousov–Zhabotinsky reaction - Wikipedia"
+   }
   },
   {
    "name": "The Pitch drop experiment",
@@ -495,7 +773,15 @@
     "long experiment"
    ],
    "wiki": "Pitch drop experiment",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/University_of_Queensland_Pitch_drop_experiment-white_bg.jpg/960px-University_of_Queensland_Pitch_drop_experiment-white_bg.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/University_of_Queensland_Pitch_drop_experiment-white_bg.jpg/960px-University_of_Queensland_Pitch_drop_experiment-white_bg.jpg",
+   "geo": [
+    -27.498,
+    153.013
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pitch_drop_experiment",
+    "title": "Pitch drop experiment - Wikipedia"
+   }
   },
   {
    "name": "Hottest temperature made on Earth",
@@ -511,7 +797,15 @@
     "collider"
    ],
    "wiki": "Quark–gluon plasma",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/PhasDiagQGP.png/960px-PhasDiagQGP.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/PhasDiagQGP.png/960px-PhasDiagQGP.png",
+   "geo": [
+    46.233,
+    6.055
+   ],
+   "article": {
+    "url": "https://www.guinnessworldrecords.com/world-records/highest-artificial-temperature",
+    "title": "Highest artificial temperature - Guinness World Records"
+   }
   },
   {
    "name": "Coldest temperature made on Earth",
@@ -528,7 +822,17 @@
    ],
    "wiki": "Fallturm Bremen",
    "img": "https://upload.wikimedia.org/wikipedia/commons/9/98/Bremen_fallturm2.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Bremen_fallturm2.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Bremen_fallturm2.jpg",
+   "geo": [
+    53.11,
+    8.858
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=v3-W_sdv9Vo",
+    "start": 0,
+    "kind": "youtube",
+    "title": "What We Got Up To At The Bremen Drop Tower"
+   }
   },
   {
    "name": "Neutron star matter (nuclear pasta)",
@@ -544,7 +848,17 @@
     "astrophysics"
    ],
    "wiki": "Nuclear pasta",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Neutron_star_cross_section.svg/960px-Neutron_star_cross_section.svg.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Neutron_star_cross_section.svg/960px-Neutron_star_cross_section.svg.png",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=OPKCNZomLbs",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Nuclear Pasta: The Strongest Material Ever"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Nuclear_pasta",
+    "title": "Nuclear pasta - Wikipedia"
+   }
   },
   {
    "name": "Highest static pressure on Earth",
@@ -560,7 +874,15 @@
     "exotic chemistry"
    ],
    "wiki": "Diamond anvil cell",
-   "noimg": true
+   "noimg": true,
+   "geo": [
+    49.929,
+    11.586
+   ],
+   "article": {
+    "url": "https://www.science.org/doi/10.1126/sciadv.1600341",
+    "title": "Terapascal static pressure generation with ultrahigh yield strength nanodiamond"
+   }
   },
   {
    "name": "Carbyne (linear acetylenic carbon)",
@@ -576,7 +898,11 @@
     "nanotech"
    ],
    "wiki": "Linear acetylenic carbon",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Carbyne_TEM.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Carbyne_TEM.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Linear_acetylenic_carbon",
+    "title": "Linear acetylenic carbon - Wikipedia"
+   }
   }
  ],
  "patterns": {

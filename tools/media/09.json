@@ -1,0 +1,1040 @@
+{
+ "human-sports.json": {
+  "Wingsuit BASE jumping": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/MvFaHc3Nye0",
+    "start": 0,
+    "kind": "short",
+    "title": "Wingsuit BASE jumping Lauterbrunnen #extreme"
+   },
+   "article": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36833909/",
+    "title": "BASE Jumping in Lauterbrunnen Valley - PubMed Central (NIH)"
+   }
+  },
+  "Naadam": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/KsdVunA6lTI",
+    "start": 0,
+    "kind": "short",
+    "title": "Naadam Festival Mongolia - Three Manly Games"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Naadam",
+    "title": "Naadam - Wikipedia"
+   }
+  },
+  "Berkutchi (golden eagle hunting)": {
+   "video": {
+    "url": "https://m.youtube.com/source/M77t-51hPyw/shorts?bp=8gVCCjYSJwoLTTc3dC01MWhQeXcSC003N3QtNTFoUHl3GgtNNzd0LTUxaFB5dxoLTTc3dC01MWhQeXcomtXo3ZKCjMIR",
+    "start": 0,
+    "kind": "short",
+    "title": "Why Mongolia's Hunters Choose Golden Eagles #shorts"
+   },
+   "article": {
+    "url": "https://www.audubon.org/magazine/theres-ancient-bond-between-mongolias-hunters-and-golden-eagles",
+    "title": "Golden Eagle Hunters of Mongolia - Audubon"
+   }
+  },
+  "Pato": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=4risfnHiSTk",
+    "start": 0,
+    "kind": "short",
+    "title": "Pato - Argentina's National Sport"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pato",
+    "title": "Pato - Wikipedia"
+   }
+  },
+  "Ostrich racing": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/RD0BUCvrVVE",
+    "start": 0,
+    "kind": "short",
+    "title": "Ostrich racing in Oudtshoorn, South Africa"
+   },
+   "article": {
+    "url": "https://ostrichpro.com/can-you-ride-an-ostrich/",
+    "title": "Ostrich Racing in Oudtshoorn and Chandler - OstrichPro"
+   }
+  },
+  "Jallikattu": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=QFEKRufM5tU",
+    "start": 0,
+    "kind": "short",
+    "title": "Jallikattu Tamil Nadu Bull Taming Highlights"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Jallikattu",
+    "title": "Jallikattu - Wikipedia"
+   }
+  },
+  "Sabong (cockfighting)": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=CaKsi6z20Q4",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Cockfighting: The Philippines' Most Controversial Sport"
+   },
+   "article": {
+    "url": "https://es.wikipedia.org/wiki/Archivo:Sabong.jpg",
+    "title": "Cockfighting in the Philippines - Wikipedia"
+   }
+  },
+  "Chess boxing": {
+   "video": {
+    "url": "https://www.youtube.com/hashtag/mogulchessboxing",
+    "start": 0,
+    "kind": "short",
+    "title": "Mogul Chess Boxing Championship Highlights"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Chess_boxing",
+    "title": "Chess boxing - Wikipedia"
+   }
+  },
+  "Fierljeppen (canal vaulting)": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=eZuG2MGrt-M",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Watch The Netherlands' Most Insane Sport - Great Big Story"
+   },
+   "article": {
+    "url": "https://nl.wikipedia.org/wiki/Polsstokverspringen",
+    "title": "Fierljeppen - Wikipedia"
+   }
+  },
+  "World Toe Wrestling Championship": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=JMAZ1xmz4mQ",
+    "start": 0,
+    "kind": "short",
+    "title": "World Toe Wrestling Championship Derbyshire"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Toe_wrestling",
+    "title": "Toe wrestling - Wikipedia"
+   }
+  },
+  "Yukigassen (competitive snowball fighting)": {
+   "video": {
+    "url": "https://m.youtube.com/shorts/1gnWn3atnWA",
+    "start": 0,
+    "kind": "short",
+    "title": "Japan turned snowball fights into a real sport #shorts"
+   },
+   "article": {
+    "url": "https://sv.wikipedia.org/wiki/Yukigassen",
+    "title": "Yukigassen - Wikipedia"
+   }
+  },
+  "Extreme ironing": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/9NR6MumYvAI",
+    "start": 0,
+    "kind": "short",
+    "title": "People Actually Compete in EXTREME IRONING?! #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Extreme_ironing",
+    "title": "Extreme ironing - Wikipedia"
+   }
+  },
+  "Tuna tossing": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=L-jyi0hlvTE",
+    "start": 0,
+    "kind": "youtube",
+    "title": "World Tuna Toss Championships Port Lincoln"
+   },
+   "article": {
+    "url": "https://www.atlasobscura.com/articles/how-to-win-a-tuna-throwing-contest",
+    "title": "Tunarama Festival Tuna Toss - Atlas Obscura"
+   }
+  },
+  "Mesoamerican ballgame": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/o8atUVKD-rU",
+    "start": 0,
+    "kind": "short",
+    "title": "Pok ta pok: the ancient Maya ball game #shorts"
+   },
+   "article": {
+    "url": "https://simple.wikipedia.org/wiki/Mesoamerican_ball_game",
+    "title": "Mesoamerican ballgame - Wikipedia"
+   }
+  },
+  "Pankration": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=JWx_HzrbNCA",
+    "start": 0,
+    "kind": "short",
+    "title": "Pankration: The Ancient Olympic Fight With Only 2 Rules"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pankration",
+    "title": "Pankration - Wikipedia"
+   }
+  },
+  "Roman chariot racing": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/9O_w8iY3ru0",
+    "start": 0,
+    "kind": "short",
+    "title": "Roman Chariot Racing Was INSANE"
+   },
+   "article": {
+    "url": "https://www.britannica.com/sports/chariot-racing",
+    "title": "Chariot racing - Britannica"
+   }
+  },
+  "Senet": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/YniFyiySfGY",
+    "start": 0,
+    "kind": "short",
+    "title": "The Board Game Ancient Egyptians Played #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Senet",
+    "title": "Senet - Wikipedia"
+   }
+  },
+  "Royal Game of Ur": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/2ti53r9WzYw",
+    "start": 0,
+    "kind": "short",
+    "title": "Irving Finkel explains the Royal Game of Ur rules"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Royal_Game_of_Ur",
+    "title": "Royal Game of Ur - Wikipedia"
+   }
+  },
+  "He'e holua (lava sledding)": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/lv_yaBX0gMg",
+    "start": 0,
+    "kind": "short",
+    "title": "He'e Holua: The Deadly Hawaiian Sport Warriors Rode Down Volcanoes"
+   },
+   "article": {
+    "url": "https://www.nationalgeographic.com/travel/article/sledding-in-hawaii",
+    "title": "He'e Holua: Ancient Hawaiian Lava Sledding - National Geographic"
+   }
+  },
+  "Go (Weiqi / Baduk)": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=oZTdT8MQexk&vl=en",
+    "start": 0,
+    "kind": "short",
+    "title": "Go (Weiqi / Baduk) Board Game Explained"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Go_(game)",
+    "title": "Go (game) - Wikipedia"
+   }
+  },
+  "Pachisi": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/0Hwi4hcnqeA",
+    "start": 0,
+    "kind": "short",
+    "title": "Pachisi Traditional Indian Board Game"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pachisi",
+    "title": "Pachisi - Wikipedia"
+   }
+  },
+  "Oware": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/p3LlwZwe_fc",
+    "start": 0,
+    "kind": "short",
+    "title": "How to Play Oware (West African Board Game)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Oware",
+    "title": "Oware - Wikipedia"
+   }
+  },
+  "World Memory Championships": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=OApSOU7NIAw",
+    "start": 0,
+    "kind": "short",
+    "title": "World Memory Championships Speed Cards Record"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/International_Association_of_Memory",
+    "title": "World Memory Championships - Wikipedia"
+   }
+  },
+  "Two-up": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/XuQMUYe70MM",
+    "start": 0,
+    "kind": "short",
+    "title": "Australians Play 2 Up On Anzac Day #anzacday #twoup"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Two-up",
+    "title": "Two-up - Wikipedia"
+   }
+  },
+  "World Series of Poker": {
+   "video": {
+    "url": "https://youtu.be/rvyJbaczV-A",
+    "start": 0,
+    "kind": "youtube",
+    "title": "World Series of Poker Main Event Highlights"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/World_Series_of_Poker",
+    "title": "World Series of Poker - Wikipedia"
+   }
+  },
+  "Barkley Marathons": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/uDsVpFC04ew",
+    "start": 0,
+    "kind": "short",
+    "title": "Barkley Marathons - The Toughest Ultramarathon"
+   },
+   "article": {
+    "url": "https://sv.wikipedia.org/wiki/Barkley_Marathons",
+    "title": "Barkley Marathons - Wikipedia"
+   }
+  },
+  "Rarámuri Rarajípari (ball-kicking race)": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/uUa-V2iQYow",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Rarájípari Ball Race - Tarahumara"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Rarajipari",
+    "title": "Rarájipari - Wikipedia"
+   }
+  },
+  "Kabaddi": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/Txpha4_L5JY",
+    "start": 0,
+    "kind": "short",
+    "title": "Kabaddi Super Raid and Tackle Highlights"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kabaddi",
+    "title": "Kabaddi - Wikipedia"
+   }
+  },
+  "Sepak takraw": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/uR6dGVc4PTM",
+    "start": 0,
+    "kind": "short",
+    "title": "Malaysia vs Brunei Sepak Takraw Bicycle Kick Highlights"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sepak_takraw",
+    "title": "Sepak takraw - Wikipedia"
+   }
+  },
+  "Sumo": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/9ezmcfXsOeQ",
+    "start": 0,
+    "kind": "short",
+    "title": "Grand Sumo Wrestling Match Highlights"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sumo",
+    "title": "Sumo - Wikipedia"
+   }
+  }
+ },
+ "human-war.json": {
+  "Anglo-Zanzibar War": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/IqiQEGJqVYo",
+    "start": 0,
+    "kind": "short",
+    "title": "Anglo-Zanzibar War: The Shortest War in History"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Anglo-Zanzibar_War",
+    "title": "Anglo-Zanzibar War - Wikipedia"
+   }
+  },
+  "Dahomey Amazons (Agojie)": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/MU1cmByxwsc",
+    "start": 0,
+    "kind": "short",
+    "title": "The Agojie (Dahomey Amazons) of Benin"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Dahomey_Amazons",
+    "title": "Dahomey Amazons - Wikipedia"
+   }
+  },
+  "Kpinga throwing knife": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/UuP6T6LCyhM?vl=en",
+    "start": 0,
+    "kind": "short",
+    "title": "The Kpinga Throwing Knife of the Azande"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Mambele",
+    "title": "Mambele / Kpinga - Wikipedia"
+   }
+  },
+  "Operation Bertram": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/DfFN6NwFnOI",
+    "start": 0,
+    "kind": "short",
+    "title": "Operation Bertram: The El Alamein Deception"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Operation_Bertram",
+    "title": "Operation Bertram - Wikipedia"
+   }
+  },
+  "The Toyota War": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/RO-ONRV3dV4",
+    "start": 0,
+    "kind": "short",
+    "title": "The Toyota War (1987): Chad vs Libya"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Toyota_War",
+    "title": "Toyota War - Wikipedia"
+   }
+  },
+  "Aztec Flower Wars": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/KKjSbw19uww",
+    "start": 0,
+    "kind": "short",
+    "title": "The Aztec Flower Wars Explained"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Aztec_warfare",
+    "title": "Flower war - Wikipedia"
+   }
+  },
+  "The Pig War": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/m5q8CwitAu4",
+    "start": 0,
+    "kind": "short",
+    "title": "The Pig War of 1859 (San Juan Island)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pig_War_(1859)",
+    "title": "Pig War (1859) - Wikipedia"
+   }
+  },
+  "Bat bombs (Project X-Ray)": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/bJknebZMqV4",
+    "start": 0,
+    "kind": "short",
+    "title": "Bat Bombs (Project X-Ray) WWII"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bat_bomb",
+    "title": "Bat bomb - Wikipedia"
+   }
+  },
+  "Project Pigeon": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/vejBd_JRs4w",
+    "start": 0,
+    "kind": "short",
+    "title": "B.F. Skinner Trained Pigeons to Steer Missiles in WW2"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Project_Pigeon",
+    "title": "Project Pigeon - Wikipedia"
+   }
+  },
+  "Project Habakkuk": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/q6adWJYBHEs",
+    "start": 0,
+    "kind": "short",
+    "title": "Project Habakkuk: The Pykrete Ice Aircraft Carrier"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Project_Habakkuk",
+    "title": "Project Habakkuk - Wikipedia"
+   }
+  },
+  "Ghost Army": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/_IK--f9kqr0",
+    "start": 0,
+    "kind": "short",
+    "title": "The Secret WWII Ghost Army of Inflatable Tanks"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ghost_Army",
+    "title": "Ghost Army - Wikipedia"
+   }
+  },
+  "Hiroo Onoda": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/QjOiQ230gW0",
+    "start": 0,
+    "kind": "short",
+    "title": "Hiroo Onoda: The Japanese Soldier Who Fought WWII for 29 Years"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hiroo_Onoda",
+    "title": "Hiroo Onoda - Wikipedia"
+   }
+  },
+  "Hwacha": {
+   "video": {
+    "url": "https://m.youtube.com/shorts/73yVne0Nj50",
+    "start": 0,
+    "kind": "short",
+    "title": "A Rocket Launcher… in 1593?! (Korea's Hwacha)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hwacha",
+    "title": "Hwacha - Wikipedia"
+   }
+  },
+  "Fire-oxen of Qi": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/8fOISXVuPxM",
+    "start": 0,
+    "kind": "short",
+    "title": "1,000 Oxen on Fire Broke a 5-Year Siege (Tian Dan)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Tian_Dan",
+    "title": "Tian Dan - Wikipedia"
+   }
+  },
+  "Fu-Go balloon bombs": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/obxx6d4nTRg",
+    "start": 0,
+    "kind": "short",
+    "title": "Fu-Go: Japan's WWII Intercontinental Balloon Bombs"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Fu-Go_balloon_bomb",
+    "title": "Fu-Go balloon bomb - Wikipedia"
+   }
+  },
+  "Empty Fort Strategy": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/nkaQnuvHLrk",
+    "start": 0,
+    "kind": "short",
+    "title": "Zhuge Liang's Empty Fort Strategy"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Empty_Fort_Strategy",
+    "title": "Empty Fort Strategy - Wikipedia"
+   }
+  },
+  "Cu Chi tunnels": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/MlU9UVbP3yA",
+    "start": 0,
+    "kind": "short",
+    "title": "Crawling Inside the Cu Chi Tunnels Vietnam #shorts"
+   },
+   "article": {
+    "url": "https://sv.wikipedia.org/wiki/Cu_Chi-tunnlarna",
+    "title": "Củ Chi tunnels - Wikipedia"
+   }
+  },
+  "Sumpit (Borneo blowpipe)": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/fxXOc7UOn6w",
+    "start": 0,
+    "kind": "short",
+    "title": "Dayak Sumpit (Borneo Blowpipe)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sumpit",
+    "title": "Sumpit - Wikipedia"
+   }
+  },
+  "Stakes of the Bach Dang River": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/RG1ge94sNAA",
+    "start": 0,
+    "kind": "short",
+    "title": "How Vietnam Sank the Mongol Navy With Sticks (Battle of Bach Dang)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Battle_of_B%E1%BA%A1ch_%C4%90%E1%BA%B1ng_(1288)",
+    "title": "Battle of Bạch Đằng (1288) - Wikipedia"
+   }
+  },
+  "Urumi whip sword": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/dYWEp54ygfY",
+    "start": 0,
+    "kind": "short",
+    "title": "Urumi Whip Sword Kalaripayattu Demonstration"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Indian_martial_arts",
+    "title": "Urumi - Wikipedia"
+   }
+  },
+  "Gurkhas and the kukri": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/LNGIJXNuoW4",
+    "start": 0,
+    "kind": "short",
+    "title": "The Legendary Gurkha Kukri Knife"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kukri",
+    "title": "Kukri - Wikipedia"
+   }
+  },
+  "Indian war elephants": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/gAFGvOGZgB8",
+    "start": 0,
+    "kind": "short",
+    "title": "Indian War Elephants in Ancient Warfare"
+   },
+   "article": {
+    "url": "https://simple.wikipedia.org/wiki/War_elephant",
+    "title": "War elephant - Wikipedia"
+   }
+  },
+  "The Hashashin": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/I6ugiQMN96A",
+    "start": 0,
+    "kind": "short",
+    "title": "The Hashashin of Alamut: Real History of the Assassins"
+   },
+   "article": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYfcc42n8bBeFH23NUa0E1lkuid3gtK0kc4AXfq2c5xgBtPVj0P9rt6QbAF1lluifZGsFSed-OAUBCeWDem6RZ84-lZGQRbuETlMVS3Aax9-brUGPp1dg5hIbvplkmGWt9TTarG1Q==",
+    "title": "Order of Assassins - Wikipedia"
+   }
+  },
+  "Dardanelles Gun": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/wZ8Awwyewgc",
+    "start": 0,
+    "kind": "short",
+    "title": "The Dardanelles Gun: Ottoman Super-Bombard"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Dardanelles_Gun",
+    "title": "Dardanelles Gun - Wikipedia"
+   }
+  },
+  "The Great Emu War": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/-60gYIhNTGM",
+    "start": 0,
+    "kind": "short",
+    "title": "The Great Emu War of 1932"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Emu_War",
+    "title": "Emu War - Wikipedia"
+   }
+  },
+  "Gilbertese shark-tooth weapons": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/rumt-F8q83M",
+    "start": 0,
+    "kind": "short",
+    "title": "Shark-Tooth Sword | A Sword from an Island with No Metal #Shorts"
+   },
+   "article": {
+    "url": "https://www.nationalgeographic.com/science/article/130403-sharks-animals-weapons-science-extinct-species",
+    "title": "Gilbertese Shark-Tooth Weapons Reveal Lost Sharks - National Geographic"
+   }
+  },
+  "Battle of Gate Pa": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/i4cyQb4BuvQ",
+    "start": 0,
+    "kind": "short",
+    "title": "Battle of Gate Pa (1864) - New Zealand Wars"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Tauranga_campaign",
+    "title": "Battle of Gate Pā - Wikipedia"
+   }
+  },
+  "Three Hundred and Thirty-Five Years' War": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/xKLFgkhLnlk",
+    "start": 0,
+    "kind": "short",
+    "title": "The 335-Year War Where Nobody Fired a Single Shot #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Three_Hundred_and_Thirty_Five_Years%27_War",
+    "title": "Three Hundred and Thirty Five Years' War - Wikipedia"
+   }
+  },
+  "Christmas Truce of 1914": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/3Scrx62UB04",
+    "start": 0,
+    "kind": "short",
+    "title": "The Christmas Truce of 1914"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Christmas_truce",
+    "title": "Christmas truce - Wikipedia"
+   }
+  },
+  "Greek fire": {
+   "video": {
+    "url": "https://m.youtube.com/shorts/RAdJ8HbKL1s",
+    "start": 0,
+    "kind": "short",
+    "title": "How Ancient Greek Fire Burned Right on Top of Water (672 AD)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Greek_fire",
+    "title": "Greek fire - Wikipedia"
+   }
+  },
+  "The Bulgarian umbrella": {
+   "video": {
+    "url": "https://m.youtube.com/shorts/5Y3HOwuhNjo",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Assassination of Georgi Markov (Bulgarian Umbrella) - Simple History"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bulgarian_umbrella",
+    "title": "Bulgarian umbrella - Wikipedia"
+   }
+  },
+  "Schwerer Gustav": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/YNinrL9dzQw",
+    "start": 0,
+    "kind": "short",
+    "title": "WWII: Schwerer Gustav — The Largest Gun Ever Built"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Schwerer_Gustav",
+    "title": "Schwerer Gustav - Wikipedia"
+   }
+  },
+  "Tsar Bomba": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/5IPDZ_ZfAAc",
+    "start": 0,
+    "kind": "short",
+    "title": "Tsar Bomba (1961) - Largest Nuclear Explosion Footage"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Tsar_Bomba",
+    "title": "Tsar Bomba - Wikipedia"
+   }
+  },
+  "Night Witches (588th Night Bomber Regiment)": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/UUqIvEfen18",
+    "start": 0,
+    "kind": "short",
+    "title": "The Night Witches (588th Night Bomber Regiment)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Night_Witches",
+    "title": "Night Witches - Wikipedia"
+   }
+  },
+  "Operation Mincemeat": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/hubPLwmExHE",
+    "start": 0,
+    "kind": "short",
+    "title": "Operation Mincemeat: The WWII Corpse Deception"
+   },
+   "article": {
+    "url": "https://sv.wikipedia.org/wiki/Operation_Mincemeat",
+    "title": "Operation Mincemeat - Wikipedia"
+   }
+  },
+  "Soviet anti-tank dogs": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/VzNCFlmlucg",
+    "start": 0,
+    "kind": "short",
+    "title": "Soviet Anti-Tank Dogs of WWII"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Anti-tank_dog",
+    "title": "Anti-tank dog - Wikipedia"
+   }
+  }
+ },
+ "matter.json": {
+  "Superfluid helium": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ixsYmygNfs4",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Liquid Helium II - The Superfluid (Alfred Leitner)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Superfluid_helium-4",
+    "title": "Superfluid helium-4 - Wikipedia"
+   }
+  },
+  "Bose-Einstein condensate": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/0Ex9pWRJuK0",
+    "start": 0,
+    "kind": "short",
+    "title": "Bose-Einstein Condensate: The 5th State of Matter #shorts"
+   },
+   "article": {
+    "url": "https://www.britannica.com/science/Bose-Einstein-condensate",
+    "title": "Bose-Einstein condensate - Britannica"
+   }
+  },
+  "Oobleck (shear-thickening fluid)": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/6PSgaUSiPKo",
+    "start": 0,
+    "kind": "short",
+    "title": "Oobleck Explained in 40 Seconds - Museum of Science"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Non-Newtonian_fluid",
+    "title": "Non-Newtonian fluid (Oobleck) - Wikipedia"
+   }
+  },
+  "Metallic hydrogen": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/fAHre_pFXyg",
+    "start": 0,
+    "kind": "short",
+    "title": "Metallic Hydrogen: Harvard & Jupiter's Core"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Metallic_hydrogen",
+    "title": "Metallic hydrogen - Wikipedia"
+   }
+  },
+  "Time crystals": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/M_MzGCutu_E",
+    "start": 0,
+    "kind": "short",
+    "title": "Time Crystals Explained #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Time_crystal",
+    "title": "Time crystal - Wikipedia"
+   }
+  },
+  "Supercritical fluids": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/iwAh8-Kpk1M",
+    "start": 0,
+    "kind": "short",
+    "title": "Neither Gas nor Liquid - Supercritical CO2 #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Supercritical_fluid",
+    "title": "Supercritical fluid - Wikipedia"
+   }
+  },
+  "Prince Rupert's drop": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/ppmgUwit_8o",
+    "start": 0,
+    "kind": "short",
+    "title": "Prince Rupert's Drop Slow Motion Shatter"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Prince_Rupert%27s_drop",
+    "title": "Prince Rupert's drop - Wikipedia"
+   }
+  },
+  "Silica aerogel": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/QbM273rdWmc",
+    "start": 0,
+    "kind": "short",
+    "title": "Aerogel: The Solid That's Mostly Air #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Aerogel",
+    "title": "Aerogel - Wikipedia"
+   }
+  },
+  "Graphene": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/S8IjtDRPEuY",
+    "start": 0,
+    "kind": "short",
+    "title": "Graphene: One-Atom-Thick Wonder Material #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Graphene",
+    "title": "Graphene - Wikipedia"
+   }
+  },
+  "Ferrofluid": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/GFSfm7TIFXE",
+    "start": 0,
+    "kind": "short",
+    "title": "This Black Liquid Grows SPIKES! | Ferrofluid Experiment #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ferrofluid",
+    "title": "Ferrofluid - Wikipedia"
+   }
+  },
+  "Nitinol (shape-memory metal)": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/Vn39hu4APII",
+    "start": 0,
+    "kind": "short",
+    "title": "Nitinol Shape Memory: Why a Bent Wire Straightens When Heated (#shorts)"
+   },
+   "article": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUirx4DQiLnyYpkukZzxIz-5vOKdCfooo1wmpgkBB73tjQI5bC0fgdxK9FgK86DrpLv7I6XhDUiSW7ex2a013l43TV0wJewWuP3_J2wyCkFfRdnD6zh1PrJICLD8bKU4x0tbA==",
+    "title": "Nickel titanium (Nitinol) - Wikipedia"
+   }
+  },
+  "Quasicrystals": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/8MKP2kf-FKU",
+    "start": 0,
+    "kind": "short",
+    "title": "The Shape That Broke Crystallography — Penrose Tiling & Quasicrystals #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Quasicrystal",
+    "title": "Quasicrystal - Wikipedia"
+   }
+  },
+  "Gallium": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/JtJgveKrHi8",
+    "start": 0,
+    "kind": "short",
+    "title": "Gallium Melting and Aluminum Embrittlement #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Gallium",
+    "title": "Gallium - Wikipedia"
+   }
+  },
+  "Osmium": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/Mvc_uwKzDVQ",
+    "start": 0,
+    "kind": "short",
+    "title": "Osmium: The Densest Naturally Occurring Element"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Osmium",
+    "title": "Osmium - Wikipedia"
+   }
+  },
+  "Francium": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/2vQ3JBEpLWw",
+    "start": 0,
+    "kind": "short",
+    "title": "Francium: The Radioactive Alkali Metal #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Francium",
+    "title": "Francium - Wikipedia"
+   }
+  },
+  "Astatine": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=4tg03bSCYgc",
+    "start": 0,
+    "kind": "short",
+    "title": "Astatine: The Rarest Naturally Occurring Element"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Astatine",
+    "title": "Astatine - Wikipedia"
+   }
+  },
+  "Caesium": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/s2HxPYpyFu4",
+    "start": 0,
+    "kind": "short",
+    "title": "Caesium in Water Explosion #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Caesium",
+    "title": "Caesium - Wikipedia"
+   }
+  },
+  "Oganesson": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/e71Lctub-Yc",
+    "start": 0,
+    "kind": "short",
+    "title": "Oganesson (Element 118): The Heaviest Element"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Oganesson",
+    "title": "Oganesson - Wikipedia"
+   }
+  },
+  "Vantablack": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/NNqXa--VsYo",
+    "start": 0,
+    "kind": "short",
+    "title": "Darker Than Vantablack! The Material That Swallows Lasers #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Vantablack",
+    "title": "Vantablack - Wikipedia"
+   }
+  },
+  "Triboluminescence": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/NkT4oRbYbCM",
+    "start": 0,
+    "kind": "short",
+    "title": "Triboluminescence: Wintergreen Life Savers Glowing in the Dark"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Triboluminescence",
+    "title": "Triboluminescence - Wikipedia"
+   }
+  }
+ }
+}

@@ -17,7 +17,15 @@
     "extreme-body"
    ],
    "wiki": "Leucochloridium paradoxum",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Leucochloridium_paradoxum.jpg/960px-Leucochloridium_paradoxum.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Leucochloridium_paradoxum.jpg/960px-Leucochloridium_paradoxum.jpg",
+   "geo": [
+    51.05,
+    13.737
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Leucochloridium_paradoxum",
+    "title": "Leucochloridium paradoxum - Wikipedia"
+   }
   },
   {
    "name": "Toxoplasma",
@@ -32,7 +40,17 @@
     "death"
    ],
    "wiki": "Toxoplasma gondii",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/3/39/Toxoplasma_gondii_tachy.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/39/Toxoplasma_gondii_tachy.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=BjSqhjOU2S0",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Case of the Fearless Rat | Mindsuckers"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Toxoplasma_gondii",
+    "title": "Toxoplasma gondii - Wikipedia"
+   }
   },
   {
    "name": "Lancet liver fluke",
@@ -47,7 +65,17 @@
     "sacrifice"
    ],
    "wiki": "Dicrocoelium dendriticum",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Dicrocoelium-adult-fresh.jpg/960px-Dicrocoelium-adult-fresh.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Dicrocoelium-adult-fresh.jpg/960px-Dicrocoelium-adult-fresh.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=lGSUU3E9ZoM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Parasitic Mind Control | National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Dicrocoelium_dendriticum",
+    "title": "Dicrocoelium dendriticum - Wikipedia"
+   }
   },
   {
    "name": "Killifish brain fluke",
@@ -61,7 +89,21 @@
     "zombie",
     "death"
    ],
-   "wiki": "Euhaplorchis"
+   "wiki": "Euhaplorchis",
+   "geo": [
+    34.4,
+    -119.538
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wT2MG67BoBo",
+    "start": 0,
+    "kind": "youtube",
+    "title": "A Parasite's Perspective | Kevin Lafferty | TEDxSonomaCounty"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Euhaplorchis",
+    "title": "Euhaplorchis - Wikipedia"
+   }
   },
   {
    "name": "Hairworm",
@@ -78,7 +120,11 @@
    ],
    "wiki": "Spinochordodes tellinii",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Horsehair_Worm_%2814629048952%29.jpg/960px-Horsehair_Worm_%2814629048952%29.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Horsehair_Worm_(14629048952).jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Horsehair_Worm_(14629048952).jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Spinochordodes_tellinii",
+    "title": "Spinochordodes tellinii - Wikipedia"
+   }
   },
   {
    "name": "Emerald jewel wasp",
@@ -95,7 +141,21 @@
    ],
    "wiki": "Emerald cockroach wasp",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Ampulex_compressa.jpg/960px-Ampulex_compressa.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Ampulex_compressa.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Ampulex_compressa.jpg",
+   "geo": [
+    12.972,
+    77.595
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ovo_T0KqdYg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Neuro-parasitogy of the Jewel Wasp and its Zombie Cockroach Host"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Emerald_cockroach_wasp",
+    "title": "Emerald cockroach wasp - Wikipedia"
+   }
   },
   {
    "name": "Bodyguard caterpillar wasp",
@@ -110,7 +170,15 @@
     "sacrifice"
    ],
    "wiki": "Glyptapanteles",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Glyptapanteles.png/960px-Glyptapanteles.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Glyptapanteles.png/960px-Glyptapanteles.png",
+   "geo": [
+    -20.755,
+    -42.882
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Glyptapanteles",
+    "title": "Glyptapanteles - Wikipedia"
+   }
   },
   {
    "name": "Ladybird zombie wasp",
@@ -125,7 +193,11 @@
     "body-snatching"
    ],
    "wiki": "Dinocampus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Dinocampus_coccinellae.jpg/960px-Dinocampus_coccinellae.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Dinocampus_coccinellae.jpg/960px-Dinocampus_coccinellae.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Dinocampus_coccinellae",
+    "title": "Dinocampus coccinellae - Wikipedia"
+   }
   },
   {
    "name": "Spider-web hijacking wasp",
@@ -140,7 +212,15 @@
     "cruelty"
    ],
    "wiki": "Hymenoepimecis argyraphaga",
-   "noimg": true
+   "noimg": true,
+   "geo": [
+    9.9,
+    -84.133
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hymenoepimecis_argyraphaga",
+    "title": "Hymenoepimecis argyraphaga - Wikipedia"
+   }
   },
   {
    "name": "Tongue-eating louse",
@@ -155,7 +235,15 @@
     "theft"
    ],
    "wiki": "Cymothoa exigua",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Cymothoa_exigua_parassita_Lithognathus_mormyrus.JPG/960px-Cymothoa_exigua_parassita_Lithognathus_mormyrus.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Cymothoa_exigua_parassita_Lithognathus_mormyrus.JPG/960px-Cymothoa_exigua_parassita_Lithognathus_mormyrus.JPG",
+   "geo": [
+    26.0,
+    -110.5
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Cymothoa_exigua",
+    "title": "Cymothoa exigua - Wikipedia"
+   }
   },
   {
    "name": "Crab castrator barnacle",
@@ -171,7 +259,15 @@
     "extreme-body"
    ],
    "wiki": "Sacculina carcini",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Sacculina_carcini.jpg/960px-Sacculina_carcini.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Sacculina_carcini.jpg/960px-Sacculina_carcini.jpg",
+   "geo": [
+    48.726,
+    -3.985
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sacculina_carcini",
+    "title": "Sacculina carcini - Wikipedia"
+   }
   },
   {
    "name": "Common cuckoo",
@@ -187,7 +283,15 @@
     "death"
    ],
    "wiki": "Common cuckoo",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Cuckoo_%2851169010335%29.jpg/960px-Cuckoo_%2851169010335%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Cuckoo_%2851169010335%29.jpg/960px-Cuckoo_%2851169010335%29.jpg",
+   "geo": [
+    52.306,
+    0.281
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Common_cuckoo",
+    "title": "Common cuckoo - Wikipedia"
+   }
   },
   {
    "name": "Brown-headed cowbird",
@@ -202,7 +306,21 @@
     "deception"
    ],
    "wiki": "Brown-headed cowbird",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Brown-headed_cowbird_male_%2871126%29.jpg/960px-Brown-headed_cowbird_male_%2871126%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Brown-headed_cowbird_male_%2871126%29.jpg/960px-Brown-headed_cowbird_male_%2871126%29.jpg",
+   "geo": [
+    37.317,
+    -88.967
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=49KAMk9m-PE",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Brown Headed Cowbirds - A Brood Parasite"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Brown-headed_cowbird",
+    "title": "Brown-headed cowbird - Wikipedia"
+   }
   },
   {
    "name": "Greater honeyguide",
@@ -219,7 +337,21 @@
    ],
    "wiki": "Greater honeyguide",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Greater_Honeyguide_%28Indicator_indicator%29_%2845663851145%29%2C_crop.jpg/960px-Greater_Honeyguide_%28Indicator_indicator%29_%2845663851145%29%2C_crop.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Greater_Honeyguide_(Indicator_indicator)_(45663851145),_crop.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Greater_Honeyguide_(Indicator_indicator)_(45663851145),_crop.jpg",
+   "geo": [
+    -16.809,
+    26.988
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=GJuyogZGYN8",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Dawn Chorus 44: The Greater Honeyguide (Bird Call Audio)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Greater_honeyguide",
+    "title": "Greater honeyguide - Wikipedia"
+   }
   },
   {
    "name": "Slave-making ant",
@@ -234,7 +366,21 @@
     "deception"
    ],
    "wiki": "Temnothorax americanus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Protomognathus_americanus_casent0003235_profile_1.jpg/960px-Protomognathus_americanus_casent0003235_profile_1.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Protomognathus_americanus_casent0003235_profile_1.jpg/960px-Protomognathus_americanus_casent0003235_profile_1.jpg",
+   "geo": [
+    42.526,
+    -74.144
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Qsbe1pD8ocE",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Horror of the Slaver Ant"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Slave-making_ant",
+    "title": "Slave-making ant - Wikipedia"
+   }
   },
   {
    "name": "Alcon and mountain Alcon blue",
@@ -249,7 +395,21 @@
     "theft"
    ],
    "wiki": "Phengaris alcon",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Glaucopsyche_alcon-01_%28xndr%29.jpg/960px-Glaucopsyche_alcon-01_%28xndr%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Glaucopsyche_alcon-01_%28xndr%29.jpg/960px-Glaucopsyche_alcon-01_%28xndr%29.jpg",
+   "geo": [
+    56.15,
+    9.5
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=GCo2uCLXvhk",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Butterfly Eggs and Caterpillar Survival | Life In The Undergrowth | BBC"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Phengaris_alcon",
+    "title": "Phengaris alcon - Wikipedia"
+   }
   },
   {
    "name": "Magnificent frigatebird",
@@ -263,7 +423,21 @@
     "cruelty"
    ],
    "wiki": "Magnificent frigatebird",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Fregata_magnificens_-Galapagos%2C_Ecuador_-male-8_%281%29.jpg/960px-Fregata_magnificens_-Galapagos%2C_Ecuador_-male-8_%281%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Fregata_magnificens_-Galapagos%2C_Ecuador_-male-8_%281%29.jpg/960px-Fregata_magnificens_-Galapagos%2C_Ecuador_-male-8_%281%29.jpg",
+   "geo": [
+    -0.383,
+    -90.367
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=oWYXBqPVMMs",
+    "start": 0,
+    "kind": "youtube",
+    "title": "'Pirate Birds’ of the Tropics 180 | National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Magnificent_frigatebird",
+    "title": "Magnificent frigatebird - Wikipedia"
+   }
   },
   {
    "name": "Pearlfish",
@@ -279,7 +453,17 @@
    ],
    "wiki": "Pearlfish",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Pearlfish_preserved_emerging_from_anus_of_sea_cucumber.jpg/960px-Pearlfish_preserved_emerging_from_anus_of_sea_cucumber.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Pearlfish_preserved_emerging_from_anus_of_sea_cucumber.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Pearlfish_preserved_emerging_from_anus_of_sea_cucumber.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=o6NIG3KkwLE",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Pearlfish's Gross Hiding Spot | BBC Earth"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pearlfish",
+    "title": "Pearlfish - Wikipedia"
+   }
   },
   {
    "name": "Candiru",
@@ -293,7 +477,21 @@
     "theft"
    ],
    "wiki": "Candiru (fish)",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Candiru_catfishes_in_Brazil.jpg/960px-Candiru_catfishes_in_Brazil.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Candiru_catfishes_in_Brazil.jpg/960px-Candiru_catfishes_in_Brazil.jpg",
+   "geo": [
+    -3.119,
+    -60.022
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=uJ56tz7CK_M",
+    "start": 0,
+    "kind": "youtube",
+    "title": "How to Survive a Sucking Candiru Swarm"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Vandellia_cirrhosa",
+    "title": "Vandellia cirrhosa - Wikipedia"
+   }
   },
   {
    "name": "Guinea worm",
@@ -308,7 +506,21 @@
     "cruelty"
    ],
    "wiki": "Dracunculus medinensis",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/0/02/Dracunculus_medinensis_larvae.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/02/Dracunculus_medinensis_larvae.jpg",
+   "geo": [
+    10.5,
+    16.5
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=c57OTqcx1oA",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Longest Parasitic Nematode #parasitology"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Dracunculiasis",
+    "title": "Dracunculiasis - Wikipedia"
+   }
   },
   {
    "name": "African eye worm",
@@ -321,7 +533,15 @@
     "extreme-body"
    ],
    "wiki": "Loa loa",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Loa_loa_in_blood_Giemsa_stain.jpg/960px-Loa_loa_in_blood_Giemsa_stain.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Loa_loa_in_blood_Giemsa_stain.jpg/960px-Loa_loa_in_blood_Giemsa_stain.jpg",
+   "geo": [
+    2.5,
+    11.5
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Loa_loa",
+    "title": "Loa loa - Wikipedia"
+   }
   },
   {
    "name": "Human botfly",
@@ -336,7 +556,21 @@
     "deception"
    ],
    "wiki": "Dermatobia hominis",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b6/D._hominis_adult_female.png"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b6/D._hominis_adult_female.png",
+   "geo": [
+    17.189,
+    -88.498
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=dEWD-mZSuKk",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Larva Removed from a Girl's Scalp | World's Weirdest"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Dermatobia_hominis",
+    "title": "Dermatobia hominis - Wikipedia"
+   }
   },
   {
    "name": "Blood fluke",
@@ -351,7 +585,15 @@
     "extreme-body"
    ],
    "wiki": "Schistosoma",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/7/75/Schistosoma_mansoni.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/75/Schistosoma_mansoni.jpg",
+   "geo": [
+    -1.0,
+    33.0
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Schistosoma",
+    "title": "Schistosoma - Wikipedia"
+   }
   },
   {
    "name": "Wandering brain tapeworm",
@@ -365,7 +607,15 @@
     "body-snatching"
    ],
    "wiki": "Spirometra erinaceieuropaei",
-   "noimg": true
+   "noimg": true,
+   "geo": [
+    52.175,
+    0.141
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sparganosis",
+    "title": "Sparganosis - Wikipedia"
+   }
   },
   {
    "name": "Salmon jellyfish parasite",
@@ -378,7 +628,15 @@
     "extreme-body"
    ],
    "wiki": "Henneguya zschokkei",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Henneguya_zschokkei.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Henneguya_zschokkei.jpg",
+   "geo": [
+    49.283,
+    -123.121
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Henneguya_zschokkei",
+    "title": "Henneguya zschokkei - Wikipedia"
+   }
   },
   {
    "name": "Extra-leg frog fluke",
@@ -393,7 +651,21 @@
    ],
    "wiki": "Ribeiroia ondatrae",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/P._regilla_with_parasite-induced_limb_malformation.png/960px-P._regilla_with_parasite-induced_limb_malformation.png",
-   "src": "https://commons.wikimedia.org/wiki/File:P._regilla_with_parasite-induced_limb_malformation.png"
+   "src": "https://commons.wikimedia.org/wiki/File:P._regilla_with_parasite-induced_limb_malformation.png",
+   "geo": [
+    37.354,
+    -121.955
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=J-bAKh_dYls",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Why Does This Frog Have So Many Legs?!"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ribeiroia_ondatrae",
+    "title": "Ribeiroia ondatrae - Wikipedia"
+   }
   },
   {
    "name": "Ant-decapitating fly",
@@ -408,7 +680,15 @@
     "cruelty"
    ],
    "wiki": "Pseudacteon",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Phorid_fly2.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Phorid_fly2.jpg",
+   "geo": [
+    -27.469,
+    -58.83
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pseudacteon",
+    "title": "Pseudacteon - Wikipedia"
+   }
   },
   {
    "name": "Twisted-wing parasite",
@@ -424,7 +704,21 @@
     "body-snatching"
    ],
    "wiki": "Xenos vesparum",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Xenos_vesparum.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Xenos_vesparum.jpg",
+   "geo": [
+    43.77,
+    11.256
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=lyaPfR-Mj98",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Strepsipteran emergence"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Xenos_vesparum",
+    "title": "Xenos vesparum - Wikipedia"
+   }
   },
   {
    "name": "Tree-top disease virus",
@@ -439,7 +733,11 @@
     "death"
    ],
    "wiki": "Lymantria dispar multicapsid nuclear polyhedrosis virus",
-   "noimg": true
+   "noimg": true,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Lymantria_dispar_multicapsid_nuclear_polyhedrosis_virus",
+    "title": "Lymantria dispar multicapsid nuclear polyhedrosis virus - Wikipedia"
+   }
   },
   {
    "name": "Duck spiny-headed worm",
@@ -453,7 +751,15 @@
     "zombie",
     "death"
    ],
-   "wiki": "Polymorphus paradoxus"
+   "wiki": "Polymorphus paradoxus",
+   "geo": [
+    53.433,
+    -113.05
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Polymorphus",
+    "title": "Polymorphus - Wikipedia"
+   }
   },
   {
    "name": "Wolbachia",
@@ -469,7 +775,11 @@
     "body-snatching"
    ],
    "wiki": "Wolbachia",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Wolbachia.png/960px-Wolbachia.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Wolbachia.png/960px-Wolbachia.png",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Wolbachia",
+    "title": "Wolbachia - Wikipedia"
+   }
   },
   {
    "name": "Russian-doll fish fluke",
@@ -483,7 +793,11 @@
     "sex"
    ],
    "wiki": "Gyrodactylus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Parasite180107-fig10_-_Monogenea_of_Tilapia_in_China_-_Gyrodactylus_sp.png/960px-Parasite180107-fig10_-_Monogenea_of_Tilapia_in_China_-_Gyrodactylus_sp.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Parasite180107-fig10_-_Monogenea_of_Tilapia_in_China_-_Gyrodactylus_sp.png/960px-Parasite180107-fig10_-_Monogenea_of_Tilapia_in_China_-_Gyrodactylus_sp.png",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Gyrodactylus",
+    "title": "Gyrodactylus - Wikipedia"
+   }
   },
   {
    "name": "Deep-sea anglerfish",
@@ -498,7 +812,17 @@
     "body-snatching"
    ],
    "wiki": "Ceratioidei",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Ceratioidea_from_Northeastern_Brazil.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Ceratioidea_from_Northeastern_Brazil.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=XhsyZnVx2rQ",
+    "start": 0,
+    "kind": "youtube",
+    "title": "First-Ever Footage of Deep-Sea Anglerfish Mating Pair | Nat Geo Wild"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ceratioidei",
+    "title": "Ceratioidei - Wikipedia"
+   }
   },
   {
    "name": "Cuckoo catfish",
@@ -513,7 +837,15 @@
     "theft"
    ],
    "wiki": "Synodontis multipunctatus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Synodontis-multipunctatus.jpg/960px-Synodontis-multipunctatus.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Synodontis-multipunctatus.jpg/960px-Synodontis-multipunctatus.jpg",
+   "geo": [
+    -6.5,
+    29.5
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Synodontis_multipunctatus",
+    "title": "Synodontis multipunctatus - Wikipedia"
+   }
   },
   {
    "name": "Malaria parasite",
@@ -527,7 +859,21 @@
     "deception"
    ],
    "wiki": "Plasmodium falciparum",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Plasmodium_falciparum_01.png"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Plasmodium_falciparum_01.png",
+   "geo": [
+    -0.433,
+    34.205
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=MxiWp8vkRFI",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Malaria Lifecycle Part 2: Mosquito Host (2016)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Plasmodium_falciparum",
+    "title": "Plasmodium falciparum - Wikipedia"
+   }
   },
   {
    "name": "Meningeal brain worm",
@@ -542,7 +888,15 @@
    ],
    "wiki": "Parelaphostrongylus tenuis",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Moose%2C_Madison_River%2C_Yellowstone_National_Park%2C_Wyoming_%2850429758591%29.jpg/960px-Moose%2C_Madison_River%2C_Yellowstone_National_Park%2C_Wyoming_%2850429758591%29.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Moose,_Madison_River,_Yellowstone_National_Park,_Wyoming_(50429758591).jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Moose,_Madison_River,_Yellowstone_National_Park,_Wyoming_(50429758591).jpg",
+   "geo": [
+    45.583,
+    -78.367
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Parelaphostrongylus_tenuis",
+    "title": "Parelaphostrongylus tenuis - Wikipedia"
+   }
   },
   {
    "name": "Wingless bat flies",
@@ -555,7 +909,11 @@
     "extreme-body"
    ],
    "wiki": "Nycteribiidae",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Nycteribiidae_%28parasite_fly_living_on_bats%29_%285021769088%29.jpg/960px-Nycteribiidae_%28parasite_fly_living_on_bats%29_%285021769088%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Nycteribiidae_%28parasite_fly_living_on_bats%29_%285021769088%29.jpg/960px-Nycteribiidae_%28parasite_fly_living_on_bats%29_%285021769088%29.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Nycteribiidae",
+    "title": "Nycteribiidae - Wikipedia"
+   }
   },
   {
    "name": "Varroa mite",
@@ -569,7 +927,17 @@
     "theft"
    ],
    "wiki": "Varroa destructor",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Varroa_recto_verso_vertical.jpg/960px-Varroa_recto_verso_vertical.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Varroa_recto_verso_vertical.jpg/960px-Varroa_recto_verso_vertical.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=_59JZgzXoeg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Parasite Behind the Collapse of Honey Bees"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Varroa_destructor",
+    "title": "Varroa destructor - Wikipedia"
+   }
   },
   {
    "name": "Whale lice",
@@ -582,7 +950,11 @@
     "extreme-body"
    ],
    "wiki": "Whale louse",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Cyamus_boopis_%28dorsal%29.jpg/960px-Cyamus_boopis_%28dorsal%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Cyamus_boopis_%28dorsal%29.jpg/960px-Cyamus_boopis_%28dorsal%29.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Whale_louse",
+    "title": "Whale louse - Wikipedia"
+   }
   },
   {
    "name": "Python roundworm in a human brain",
@@ -597,7 +969,17 @@
    ],
    "wiki": "Ophidascaris robertsi",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Australian-Carpet-Python.jpg/960px-Australian-Carpet-Python.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Australian-Carpet-Python.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Australian-Carpet-Python.jpg",
+   "geo": [
+    -35.281,
+    149.13
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=dB0aoCFGcl0",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Living worm removed from Australian woman's brain"
+   }
   }
  ],
  "patterns": {

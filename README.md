@@ -16,6 +16,9 @@ Live site: https://southocean.github.io/huyanam-universe/
 - Plants & fungi: `plants.json`, `fungi.json`, `microbes.json` (living shape).
 - Inanimate: `phenomena.json` (`what, cause, folklore`; type `disaster` feeds the Disasters section), `climate.json`, `matter.json`, `cosmos.json` (typed shape).
 - Photos: entries carry `wiki` (English Wikipedia title), `img` (thumbnail URL) and, for Wikimedia Commons finds, `src` (file page for the credit). `noimg: true` marks a rejected photo. Built by `tools/photos.py` (see its docstring); reviewed titles live in `tools/wiki-titles/`.
+- Photos found on the open web (not only Wikimedia) are hotlinked from their source site; `src` links to the page they came from. They may be copyrighted and may break.
+- Globe: entries with `geo: [lat, lng]` show as pins on the Globe tab (MapLibre GL, satellite or map). Built by `tools/geo.py` from `tools/geo/*.json`.
+- Media: `video {url, start, kind, title}` (YouTube Shorts first, then a short video, then a timestamped segment, then other sites) and `article {url, title}` fill the enlarged view when a card is clicked. Built by `tools/media.py` from `tools/media/*.json`; it checks every YouTube id via oEmbed and drops dead links. Run `tools/resolve_redirects.py` first if search results contain Google redirect links.
 - Every file except `next.json` carries `patterns`: the forces behind the extremes, and how to invent believable ones.
 
 Each card has a ✓ checker ("I know this"), saved in the browser's localStorage. Unknown items are highlighted; known ones dim and sink to the bottom. Each section shows your progress and filters All / To learn / Known.

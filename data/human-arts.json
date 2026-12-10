@@ -50,7 +50,21 @@
     "patience"
    ],
    "wiki": "As Slow as Possible",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Halberstadt_St-Burchardi-Kirche.jpg/960px-Halberstadt_St-Burchardi-Kirche.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Halberstadt_St-Burchardi-Kirche.jpg/960px-Halberstadt_St-Burchardi-Kirche.jpg",
+   "geo": [
+    51.902,
+    11.045
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/Xn4HXnpfwnw",
+    "start": 0,
+    "kind": "short",
+    "title": "🎶❤️ The stunning moment of 17th chord change / JohnCage Organproject Halberstadt Organ2/ASLSP"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/As_Slow_as_Possible",
+    "title": "As Slow as Possible - Wikipedia"
+   }
   },
   {
    "name": "Vexations",
@@ -67,7 +81,21 @@
     "avant-garde"
    ],
    "wiki": "Vexations",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Santiago_Rusinol_Portrait_of_Eric_Satie_at_the_harmonium.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Santiago_Rusinol_Portrait_of_Eric_Satie_at_the_harmonium.jpg",
+   "geo": [
+    48.857,
+    2.352
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=NXu_UKoERTM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The LONGEST Piano Piece: Vexations"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Vexations",
+    "title": "Vexations - Wikipedia"
+   }
   },
   {
    "name": "Bulgarian women's choirs",
@@ -84,7 +112,21 @@
     "folk"
    ],
    "wiki": "Bulgarian State Television Female Vocal Choir",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Misteriata-na-balgarskite-glasove.jpg/960px-Misteriata-na-balgarskite-glasove.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Misteriata-na-balgarskite-glasove.jpg/960px-Misteriata-na-balgarskite-glasove.jpg",
+   "geo": [
+    42.698,
+    23.322
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=LUU2Jk7Mr_E",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Le Mystère des Voix Bulgares - Zableyalo Agne, live at Le Guess Who? 2017"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bulgarian_State_Television_Female_Vocal_Choir",
+    "title": "Bulgarian State Television Female Vocal Choir - Wikipedia"
+   }
   },
   {
    "name": "Le Palais Idéal",
@@ -101,7 +143,21 @@
     "obsession"
    ],
    "wiki": "Ferdinand Cheval",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ferdinand_Cheval.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ferdinand_Cheval.jpg",
+   "geo": [
+    45.256,
+    5.028
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/Nx9qc4fcs58",
+    "start": 0,
+    "kind": "short",
+    "title": "Incredible Palace | Palais Ideal Facteur Cheval | Most Amazing Castle France #SHORTS"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ferdinand_Cheval",
+    "title": "Ferdinand Cheval - Wikipedia"
+   }
   },
   {
    "name": "Degenerate Art (Entartete Kunst)",
@@ -118,7 +174,21 @@
     "exhibition"
    ],
    "wiki": "Degenerate Art exhibition",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Entartete_Kunst._Ausstellungsf%C3%BChrer._Reichspropagandaleitung%2C_Amtsleitung_Kultur_1937._Heft._Degenerate_art._Exhibition_guide_cover._%22Der_neue_Mensch%22_by_Otto_Freundlich._df_dat_0005888.jpg/960px-thumbnail.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Entartete_Kunst._Ausstellungsf%C3%BChrer._Reichspropagandaleitung%2C_Amtsleitung_Kultur_1937._Heft._Degenerate_art._Exhibition_guide_cover._%22Der_neue_Mensch%22_by_Otto_Freundlich._df_dat_0005888.jpg/960px-thumbnail.jpg",
+   "geo": [
+    48.143,
+    11.58
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=tUz8mKif57w",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Nazi exhibition of \"degenerate art\", Munich 1937"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Degenerate_art",
+    "title": "Degenerate art - Wikipedia"
+   }
   },
   {
    "name": "Roentgenizdat (bone music)",
@@ -135,7 +205,21 @@
     "underground"
    ],
    "wiki": "Ribs (recordings)",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/6/69/Rock_on_Bones2.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/69/Rock_on_Bones2.jpg",
+   "geo": [
+    59.934,
+    30.335
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/-VKP4PWSz5M",
+    "start": 0,
+    "kind": "short",
+    "title": "Soviet Bone Record Name That Tune #shorts #musichistory #vinyl #vinylrecords  #music"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ribs_(recordings)",
+    "title": "Ribs (recordings) - Wikipedia"
+   }
   },
   {
    "name": "Tuvan throat singing (Khoomei)",
@@ -152,7 +236,21 @@
     "acoustic"
    ],
    "wiki": "Tuvan throat singing",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Alash-5x5-300dpi.jpg/960px-Alash-5x5-300dpi.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Alash-5x5-300dpi.jpg/960px-Alash-5x5-300dpi.jpg",
+   "geo": [
+    51.719,
+    94.438
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=xvOCMpjHtvY",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Khoomei Beat - Demonstration of Khöömei styles [Tuvan throat singing]"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Tuvan_throat_singing",
+    "title": "Tuvan throat singing - Wikipedia"
+   }
   },
   {
    "name": "Ise Grand Shrine (Shikinen Sengu)",
@@ -169,7 +267,21 @@
     "renewal"
    ],
    "wiki": "Ise Shrine",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Naiku_04.jpg/960px-Naiku_04.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Naiku_04.jpg/960px-Naiku_04.jpg",
+   "geo": [
+    34.455,
+    136.726
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/jfTyBZ78ssc",
+    "start": 0,
+    "kind": "short",
+    "title": "Japan Tears Down Its Holiest Shrine Every 20 Years #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ise_Shrine",
+    "title": "Ise Shrine - Wikipedia"
+   }
   },
   {
    "name": "Noh theatre",
@@ -186,7 +298,21 @@
     "tradition"
    ],
    "wiki": "Noh",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Noh_Performance_%28235951661%29.jpeg/960px-Noh_Performance_%28235951661%29.jpeg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Noh_Performance_%28235951661%29.jpeg/960px-Noh_Performance_%28235951661%29.jpeg",
+   "geo": [
+    35.012,
+    135.768
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/g-9Vbx994oY",
+    "start": 0,
+    "kind": "short",
+    "title": "How a Still Noh Mask Can Seem to Change | Grandpa Archie #49"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Noh",
+    "title": "Noh - Wikipedia"
+   }
   },
   {
    "name": "Butoh",
@@ -203,7 +329,21 @@
     "post-war"
    ],
    "wiki": "Butoh",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/a/af/Kazuo_Ohno.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/af/Kazuo_Ohno.jpg",
+   "geo": [
+    35.676,
+    139.65
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/SdSRU6XRBAA",
+    "start": 0,
+    "kind": "short",
+    "title": "Japanese art form Butoh is unlike any dance you’ve ever seen - BBC World Service #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Butoh",
+    "title": "Butoh - Wikipedia"
+   }
   },
   {
    "name": "Naxi ancient music (Dongjing)",
@@ -220,7 +360,22 @@
     "elders"
    ],
    "wiki": "Dongjing",
-   "noimg": true
+   "geo": [
+    26.872,
+    100.23
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Naxi_Musicians_I.jpg/960px-Naxi_Musicians_I.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Naxi_Musicians_I.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=kjtk8QBfmk8",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Lijiang: traditional Naxi ancient music Orchestra Dayan Naxi Concert Hall 丽江市: 纳西古乐演奏 (大研纳西古乐会)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Dongjing_(music)",
+    "title": "Dongjing (music) - Wikipedia"
+   }
   },
   {
    "name": "Inuit katajjaq (throat singing)",
@@ -237,7 +392,21 @@
     "revival"
    ],
    "wiki": "Inuit throat singing",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Throat_singing_1995-06-18.jpg/960px-Throat_singing_1995-06-18.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Throat_singing_1995-06-18.jpg/960px-Throat_singing_1995-06-18.jpg",
+   "geo": [
+    63.747,
+    -68.517
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/Lf7K4qNKOIw",
+    "start": 0,
+    "kind": "short",
+    "title": "Katajjaq, throat singing #katajjaq #inuit #throatsinger"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Inuit_throat_singing",
+    "title": "Inuit throat singing - Wikipedia"
+   }
   },
   {
    "name": "Henry Darger's Realms of the Unreal",
@@ -253,7 +422,23 @@
     "secret",
     "epic"
    ],
-   "wiki": "Henry Darger"
+   "wiki": "Henry Darger",
+   "geo": [
+    41.922,
+    -87.651
+   ],
+   "img": "https://uploads3.wikiart.org/00510/images/henry-darger/draped-in-flag.jpg",
+   "src": "https://www.wikiart.org/en/henry-darger/draped-in-flag",
+   "video": {
+    "url": "https://www.youtube.com/shorts/iMqMZh1KEyw",
+    "start": 0,
+    "kind": "short",
+    "title": "He Created a Secret Universe. The Reclusive Genius: Henry Darger #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Henry_Darger",
+    "title": "Henry Darger - Wikipedia"
+   }
   },
   {
    "name": "Watts Towers",
@@ -270,7 +455,21 @@
     "towers"
    ],
    "wiki": "Watts Towers",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Watts-towers.jpg/960px-Watts-towers.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Watts-towers.jpg/960px-Watts-towers.jpg",
+   "geo": [
+    33.939,
+    -118.241
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/JP-8MGk-QH0",
+    "start": 0,
+    "kind": "short",
+    "title": "Simon Rodia Built the Watts Towers by Hand"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Watts_Towers",
+    "title": "Watts Towers - Wikipedia"
+   }
   },
   {
    "name": "One Year Performances (Tehching Hsieh)",
@@ -287,7 +486,21 @@
     "confinement"
    ],
    "wiki": "Tehching Hsieh",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/9/96/TehchingHsiehExhibitMOMA.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/96/TehchingHsiehExhibitMOMA.jpg",
+   "geo": [
+    40.713,
+    -74.006
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/CC3VV84o_Ss",
+    "start": 0,
+    "kind": "short",
+    "title": "He Punched a Time Clock Every Hour for an Entire Year | Tehching Hsieh"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Tehching_Hsieh",
+    "title": "Tehching Hsieh - Wikipedia"
+   }
   },
   {
    "name": "The Artist Is Present",
@@ -304,7 +517,21 @@
     "gaze"
    ],
    "wiki": "Marina Abramović",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Marina_Abramovi%C4%87_-_The_Artist_Is_Present_-_Viennale_2012_%28cropped%29.jpg/960px-Marina_Abramovi%C4%87_-_The_Artist_Is_Present_-_Viennale_2012_%28cropped%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Marina_Abramovi%C4%87_-_The_Artist_Is_Present_-_Viennale_2012_%28cropped%29.jpg/960px-Marina_Abramovi%C4%87_-_The_Artist_Is_Present_-_Viennale_2012_%28cropped%29.jpg",
+   "geo": [
+    40.761,
+    -73.978
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=tyBTrVNxvfk",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Marina Abramović: The Artist is Present"
+   },
+   "article": {
+    "url": "https://www.moma.org/calendar/exhibitions/964",
+    "title": "Marina Abramović: The Artist Is Present | MoMA"
+   }
   },
   {
    "name": "Chilean arpilleras",
@@ -321,7 +548,21 @@
     "craft"
    ],
    "wiki": "Arpilleras",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Arpillera.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Arpillera.jpg",
+   "geo": [
+    -33.449,
+    -70.669
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=7fonX2OIzNQ",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Arpilleras de la Memoria (Cortometraje Documental)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Arpilleras",
+    "title": "Arpilleras - Wikipedia"
+   }
   },
   {
    "name": "Nazca Lines",
@@ -338,7 +579,21 @@
     "scale"
    ],
    "wiki": "Nazca lines",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/L%C3%ADneas_de_Nazca%2C_Nazca%2C_Per%C3%BA%2C_2015-07-29%2C_DD_49.JPG/960px-L%C3%ADneas_de_Nazca%2C_Nazca%2C_Per%C3%BA%2C_2015-07-29%2C_DD_49.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/L%C3%ADneas_de_Nazca%2C_Nazca%2C_Per%C3%BA%2C_2015-07-29%2C_DD_49.JPG/960px-L%C3%ADneas_de_Nazca%2C_Nazca%2C_Per%C3%BA%2C_2015-07-29%2C_DD_49.JPG",
+   "geo": [
+    -14.739,
+    -75.13
+   ],
+   "video": {
+    "url": "https://m.youtube.com/shorts/PaGpkyqcZnw",
+    "start": 0,
+    "kind": "short",
+    "title": "Flying over Peru’s NAZCA LINES #travelshorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Nazca_lines",
+    "title": "Nazca lines - Wikipedia"
+   }
   },
   {
    "name": "Ramnagar Ramlila",
@@ -355,7 +610,21 @@
     "ritual"
    ],
    "wiki": "Ramlila",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Ramlila_Dasratha.jpg/960px-Ramlila_Dasratha.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Ramlila_Dasratha.jpg/960px-Ramlila_Dasratha.jpg",
+   "geo": [
+    25.27,
+    83.025
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/WikkkCCKoU0",
+    "start": 0,
+    "kind": "short",
+    "title": "World Famous Ramnagar Ramlila | रामनगर की रामलीला | Varanasi Ramnagar Ramlila | Ramlila Banaras"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ramlila",
+    "title": "Ramlila - Wikipedia"
+   }
   },
   {
    "name": "Tibetan sand mandalas",
@@ -372,7 +641,21 @@
     "craft"
    ],
    "wiki": "Sand mandala",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Chenrezig_Sand_Mandala.jpg/960px-Chenrezig_Sand_Mandala.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Chenrezig_Sand_Mandala.jpg/960px-Chenrezig_Sand_Mandala.jpg",
+   "geo": [
+    29.65,
+    91.117
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/e0BvMFX1IEE",
+    "start": 0,
+    "kind": "short",
+    "title": "Monks spent 3 weeks on this and destroyed it in seconds 😳🎨"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sand_mandala",
+    "title": "Sand mandala - Wikipedia"
+   }
   },
   {
    "name": "Kathakali",
@@ -389,7 +672,21 @@
     "gesture"
    ],
    "wiki": "Kathakali",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Kathakali_-Play_with_Kaurava.jpg/960px-Kathakali_-Play_with_Kaurava.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Kathakali_-Play_with_Kaurava.jpg/960px-Kathakali_-Play_with_Kaurava.jpg",
+   "geo": [
+    10.747,
+    76.279
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=_4WmgIyg6rY",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Eye Dancing and India’s Ancient Art of Kathakali"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kathakali",
+    "title": "Kathakali - Wikipedia"
+   }
   },
   {
    "name": "Kailasa Temple at Ellora",
@@ -406,7 +703,21 @@
     "carving"
    ],
    "wiki": "Kailasa Temple, Ellora",
-   "img": "https://upload.wikimedia.org/wikipedia/en/f/fc/Kailash_temple_%28Ellora_cave_no_15%29_at_Verul.png"
+   "img": "https://upload.wikimedia.org/wikipedia/en/f/fc/Kailash_temple_%28Ellora_cave_no_15%29_at_Verul.png",
+   "geo": [
+    20.024,
+    75.179
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/ggxP1oPZglo",
+    "start": 0,
+    "kind": "short",
+    "title": "This Temple Wasn't Built Up — It Was Cut Down | Kailasa, Ellora #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora",
+    "title": "Kailasa Temple, Ellora - Wikipedia"
+   }
   },
   {
    "name": "Whirling Dervishes (Sema)",
@@ -423,7 +734,21 @@
     "meditation"
    ],
    "wiki": "Mevlevi Order",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Mainard-1890-Livre_d%27Or_des_voyages-Asie-23.jpg/960px-Mainard-1890-Livre_d%27Or_des_voyages-Asie-23.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Mainard-1890-Livre_d%27Or_des_voyages-Asie-23.jpg/960px-Mainard-1890-Livre_d%27Or_des_voyages-Asie-23.jpg",
+   "geo": [
+    37.871,
+    32.505
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/b6dwdscwWZk",
+    "start": 0,
+    "kind": "short",
+    "title": "Whirling Dervishes Perform Sacred Sema as Rumi’s “Shab-e-Arus” Marked in Konya"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sufi_whirling",
+    "title": "Sufi whirling - Wikipedia"
+   }
   },
   {
    "name": "Javanese and Balinese Gamelan",
@@ -440,7 +765,21 @@
     "acoustic"
    ],
    "wiki": "Gamelan",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Gamelan_Player_1.JPG/960px-Gamelan_Player_1.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Gamelan_Player_1.JPG/960px-Gamelan_Player_1.JPG",
+   "geo": [
+    -7.796,
+    110.369
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/A_PrhqCmq1Y",
+    "start": 0,
+    "kind": "short",
+    "title": "Gamelan DanAnda on Global Village in Studio 5 Live 25 October 2026 #livemusic #gamelan #gongkebyar"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Gamelan",
+    "title": "Gamelan - Wikipedia"
+   }
   },
   {
    "name": "Kecak (monkey chant)",
@@ -457,7 +796,21 @@
     "rhythm"
    ],
    "wiki": "Kecak",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Kecak_dancers_cliffside_Uluwatu.jpg/960px-Kecak_dancers_cliffside_Uluwatu.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Kecak_dancers_cliffside_Uluwatu.jpg/960px-Kecak_dancers_cliffside_Uluwatu.jpg",
+   "geo": [
+    -8.555,
+    115.302
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/PH0MuYD4aEw",
+    "start": 0,
+    "kind": "short",
+    "title": "🔥 Bali's Mesmerising Kecak Fire Dance! 😱🇮🇩 | Must Watch #shorts #coupletravel"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kecak",
+    "title": "Kecak - Wikipedia"
+   }
   },
   {
    "name": "Wayang Kulit (all-night shadow puppetry)",
@@ -474,7 +827,21 @@
     "storytelling"
    ],
    "wiki": "Wayang kulit",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Dalang_cilik_di_Pasar_Malam_Semawis%2C_Semarang.jpg/960px-Dalang_cilik_di_Pasar_Malam_Semawis%2C_Semarang.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Dalang_cilik_di_Pasar_Malam_Semawis%2C_Semarang.jpg/960px-Dalang_cilik_di_Pasar_Malam_Semawis%2C_Semarang.jpg",
+   "geo": [
+    -7.575,
+    110.824
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/wayangkulitshadowpuppetplay",
+    "start": 0,
+    "kind": "short",
+    "title": "Wayang Kulit Shadow Puppetry"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Wayang_kulit",
+    "title": "Wayang kulit - Wikipedia"
+   }
   },
   {
    "name": "Angkor Wat bas-reliefs",
@@ -491,7 +858,21 @@
     "ancient"
    ],
    "wiki": "Angkor Wat",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Angkor_Wat.jpg/960px-Angkor_Wat.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Angkor_Wat.jpg/960px-Angkor_Wat.jpg",
+   "geo": [
+    13.412,
+    103.867
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/AwhD0AXQYJE",
+    "start": 0,
+    "kind": "short",
+    "title": "Mind-Blowing Bas-Reliefs of Angkor Wat #travel #archeology #cambodia"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Angkor_Wat",
+    "title": "Angkor Wat - Wikipedia"
+   }
   },
   {
    "name": "Lalibela's rock-hewn churches",
@@ -508,7 +889,21 @@
     "pilgrimage"
    ],
    "wiki": "Rock-Hewn Churches, Lalibela",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Lalibela%2C_san_giorgio%2C_esterno_24.jpg/960px-Lalibela%2C_san_giorgio%2C_esterno_24.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Lalibela%2C_san_giorgio%2C_esterno_24.jpg/960px-Lalibela%2C_san_giorgio%2C_esterno_24.jpg",
+   "geo": [
+    12.032,
+    39.041
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/3-jQFydk73Q",
+    "start": 0,
+    "kind": "short",
+    "title": "How did they build this underground church? 🤯 #lalibela #ancientarchitecture #mystery"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Rock-Hewn_Churches,_Lalibela",
+    "title": "Rock-Hewn Churches, Lalibela - Wikipedia"
+   }
   },
   {
    "name": "West African talking drums (Dùndún)",
@@ -525,7 +920,21 @@
     "communication"
    ],
    "wiki": "Talking drum",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/2/26/TalkingDrum.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/26/TalkingDrum.jpg",
+   "geo": [
+    7.378,
+    3.947
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/obIHGlVNso8",
+    "start": 0,
+    "kind": "short",
+    "title": "Talking Drum (Nigeria): The Drum That Mimics Human Speech"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Talking_drum",
+    "title": "Talking drum - Wikipedia"
+   }
   },
   {
    "name": "Aka and BaAka forest polyphony",
@@ -542,7 +951,21 @@
     "egalitarian"
    ],
    "wiki": "Aka people",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Pygmy_languages_%28Bahuchet%29.png/960px-Pygmy_languages_%28Bahuchet%29.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Pygmy_languages_%28Bahuchet%29.png/960px-Pygmy_languages_%28Bahuchet%29.png",
+   "geo": [
+    3.5,
+    16.5
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ApZVPIP1uhg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Les chants polyphoniques des pygmées Aka de Centrafrique"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pygmy_music",
+    "title": "Pygmy music - Wikipedia"
+   }
   },
   {
    "name": "Ndebele house painting",
@@ -559,7 +982,21 @@
     "identity"
    ],
    "wiki": "Ndebele house painting",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ndebele_Architecture.jpg/960px-Ndebele_Architecture.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ndebele_Architecture.jpg/960px-Ndebele_Architecture.jpg",
+   "geo": [
+    -25.113,
+    29.045
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/0b7TEe64DrQ",
+    "start": 0,
+    "kind": "short",
+    "title": "The Ndebele Houses That Kept a People Together 🎨 #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ndebele_house_painting",
+    "title": "Ndebele house painting - Wikipedia"
+   }
   },
   {
    "name": "Dogon Dama masquerade",
@@ -576,7 +1013,21 @@
     "balance"
    ],
    "wiki": "Dogon people",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Dogon12.jpg/960px-Dogon12.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Dogon12.jpg/960px-Dogon12.jpg",
+   "geo": [
+    14.417,
+    -3.333
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/YumV3PBdjHE",
+    "start": 0,
+    "kind": "short",
+    "title": "The Sacred Masquerade of the Dogon People, Mali"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Dogon_people",
+    "title": "Dogon people - Wikipedia"
+   }
   },
   {
    "name": "Māori Whakairo and Wharenui",
@@ -593,7 +1044,21 @@
     "wood"
    ],
    "wiki": "Wharenui",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Tanenuiarangi.jpg/960px-Tanenuiarangi.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Tanenuiarangi.jpg/960px-Tanenuiarangi.jpg",
+   "geo": [
+    -38.137,
+    176.245
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=4RLNG_AKFQg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Whakairo ( Maori wood carving )"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Whakairo",
+    "title": "Whakairo - Wikipedia"
+   }
   },
   {
    "name": "Aboriginal Australian rock art",
@@ -610,7 +1075,21 @@
     "living"
    ],
    "wiki": "Indigenous Australian art",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Bradshaw_rock_paintings.jpg/960px-Bradshaw_rock_paintings.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Bradshaw_rock_paintings.jpg/960px-Bradshaw_rock_paintings.jpg",
+   "geo": [
+    -12.833,
+    132.833
+   ],
+   "video": {
+    "url": "https://music.youtube.com/podcast/la1hrWvL76U",
+    "start": 0,
+    "kind": "short",
+    "title": "Ubirr Aboriginal Rock Art in Kakadu National Park"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Indigenous_Australian_art",
+    "title": "Indigenous Australian art - Wikipedia"
+   }
   },
   {
    "name": "Didgeridoo (Yidaki) circular breathing",
@@ -627,7 +1106,21 @@
     "termites"
    ],
    "wiki": "Didgeridoo",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Australiandidgeridoos.jpg/960px-Australiandidgeridoos.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Australiandidgeridoos.jpg/960px-Australiandidgeridoos.jpg",
+   "geo": [
+    -12.253,
+    136.889
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/RZFfwRID_I8",
+    "start": 0,
+    "kind": "short",
+    "title": "Arnhem Land Didgeridoo: A 1.4 kg Yidaki in D Sharp #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Didgeridoo",
+    "title": "Didgeridoo - Wikipedia"
+   }
   },
   {
    "name": "Nan Madol",
@@ -644,7 +1137,15 @@
     "lagoon"
    ],
    "wiki": "Nan Madol",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Nan_madol.jpg/960px-Nan_madol.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Nan_madol.jpg/960px-Nan_madol.jpg",
+   "geo": [
+    6.845,
+    158.335
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Nan_Madol",
+    "title": "Nan Madol - Wikipedia"
+   }
   }
  ],
  "patterns": {

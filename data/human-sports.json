@@ -50,7 +50,21 @@
     "knockout"
    ],
    "wiki": "Lethwei",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Tway_Ma_Shaung_fighting_Saw_Shark_in_Myanmar.png"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Tway_Ma_Shaung_fighting_Saw_Shark_in_Myanmar.png",
+   "geo": [
+    16.866,
+    96.195
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/RzHeuWCSmLU",
+    "start": 0,
+    "kind": "short",
+    "title": "This is Myanmar Lethwei! 🇲🇲"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Lethwei",
+    "title": "Lethwei - Wikipedia"
+   }
   },
   {
    "name": "Isle of Man TT",
@@ -67,7 +81,22 @@
     "speed"
    ],
    "wiki": "Isle of Man TT",
-   "noimg": true
+   "geo": [
+    54.168,
+    -4.478
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/d7/John_McGuinness_Senior_TT_2007_02.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:John_McGuinness_Senior_TT_2007_02.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/7mI033PmfZ0",
+    "start": 0,
+    "kind": "short",
+    "title": "The Most EXTREME Motorcycle Racing on Earth 🏁 | Isle of Man TT #shorts #racing"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Isle_of_Man_TT",
+    "title": "Isle of Man TT - Wikipedia"
+   }
   },
   {
    "name": "Dambe",
@@ -84,7 +113,21 @@
     "bare-knuckle"
    ],
    "wiki": "Dambe",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Dambe_poses_-_Deidei_2010.jpg/960px-Dambe_poses_-_Deidei_2010.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Dambe_poses_-_Deidei_2010.jpg/960px-Dambe_poses_-_Deidei_2010.jpg",
+   "geo": [
+    12.002,
+    8.592
+   ],
+   "video": {
+    "url": "https://www.youtube.com/c/DambeWarriors/videos",
+    "start": 0,
+    "kind": "short",
+    "title": "Dambe Warriors: Traditional Hausa Boxing Highlights"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Dambe",
+    "title": "Dambe - Wikipedia"
+   }
   },
   {
    "name": "Bo-taoshi",
@@ -101,7 +144,21 @@
     "team"
    ],
    "wiki": "Bo-taoshi",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NDAJ_Bo-taoshi_4.JPG/960px-NDAJ_Bo-taoshi_4.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NDAJ_Bo-taoshi_4.JPG/960px-NDAJ_Bo-taoshi_4.JPG",
+   "geo": [
+    35.258,
+    139.723
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/BhYGkp6Gn8o",
+    "start": 0,
+    "kind": "short",
+    "title": "300 Players, 2 Poles, 2 Minutes: Japan's Bo-taoshi"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bo-taoshi",
+    "title": "Bo-taoshi - Wikipedia"
+   }
   },
   {
    "name": "Competitive woodchopping",
@@ -118,7 +175,21 @@
     "working-craft"
    ],
    "wiki": "Woodchopping",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Corte_hachu.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Corte_hachu.jpg",
+   "geo": [
+    -41.246,
+    146.425
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=xxsHWCmBDJc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The STIHL TIMBERSPORTS® disciplines: Standing Block Chop"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Woodchopping",
+    "title": "Woodchopping - Wikipedia"
+   }
   },
   {
    "name": "Wingsuit BASE jumping",
@@ -135,7 +206,21 @@
     "extreme"
    ],
    "wiki": "Wingsuit flying",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Wingsuit_Flying_over_Langar_Airfield_UK.jpg/960px-Wingsuit_Flying_over_Langar_Airfield_UK.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Wingsuit_Flying_over_Langar_Airfield_UK.jpg/960px-Wingsuit_Flying_over_Langar_Airfield_UK.jpg",
+   "geo": [
+    46.593,
+    7.909
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/MvFaHc3Nye0",
+    "start": 0,
+    "kind": "short",
+    "title": "Wingsuit BASE jumping Lauterbrunnen #extreme"
+   },
+   "article": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36833909/",
+    "title": "BASE Jumping in Lauterbrunnen Valley - PubMed Central (NIH)"
+   }
   },
   {
    "name": "Naadam",
@@ -152,7 +237,21 @@
     "archery"
    ],
    "wiki": "Naadam",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Naadam_Festival_2024_Opening_Ceremony.jpg/960px-Naadam_Festival_2024_Opening_Ceremony.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Naadam_Festival_2024_Opening_Ceremony.jpg/960px-Naadam_Festival_2024_Opening_Ceremony.jpg",
+   "geo": [
+    47.901,
+    106.918
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/KsdVunA6lTI",
+    "start": 0,
+    "kind": "short",
+    "title": "Discover Mongolia's Naadam Festival"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Naadam",
+    "title": "Naadam - Wikipedia"
+   }
   },
   {
    "name": "Berkutchi (golden eagle hunting)",
@@ -169,7 +268,21 @@
     "nomads"
    ],
    "wiki": "Hunting with eagles",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/%D0%95._%D0%A2%D0%98%D0%A5%D0%9C%D0%95%D0%9D%D0%95%D0%92._%D0%9E%D1%85%D0%BE%D1%82%D0%B0_%D1%81_%D0%B1%D0%B5%D1%80%D0%BA%D1%83%D1%82%D0%BE%D0%BC.jpg/960px-%D0%95._%D0%A2%D0%98%D0%A5%D0%9C%D0%95%D0%9D%D0%95%D0%92._%D0%9E%D1%85%D0%BE%D1%82%D0%B0_%D1%81_%D0%B1%D0%B5%D1%80%D0%BA%D1%83%D1%82%D0%BE%D0%BC.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/%D0%95._%D0%A2%D0%98%D0%A5%D0%9C%D0%95%D0%9D%D0%95%D0%92._%D0%9E%D1%85%D0%BE%D1%82%D0%B0_%D1%81_%D0%B1%D0%B5%D1%80%D0%BA%D1%83%D1%82%D0%BE%D0%BC.jpg/960px-%D0%95._%D0%A2%D0%98%D0%A5%D0%9C%D0%95%D0%9D%D0%95%D0%92._%D0%9E%D1%85%D0%BE%D1%82%D0%B0_%D1%81_%D0%B1%D0%B5%D1%80%D0%BA%D1%83%D1%82%D0%BE%D0%BC.jpg",
+   "geo": [
+    48.968,
+    89.963
+   ],
+   "video": {
+    "url": "https://m.youtube.com/source/M77t-51hPyw/shorts?bp=8gVCCjYSJwoLTTc3dC01MWhQeXcSC003N3QtNTFoUHl3GgtNNzd0LTUxaFB5dxoLTTc3dC01MWhQeXcomtXo3ZKCjMIR",
+    "start": 0,
+    "kind": "short",
+    "title": "Why Mongolia's Hunters Choose Golden Eagles #shorts"
+   },
+   "article": {
+    "url": "https://www.audubon.org/magazine/theres-ancient-bond-between-mongolias-hunters-and-golden-eagles",
+    "title": "Golden Eagle Hunters of Mongolia - Audubon"
+   }
   },
   {
    "name": "Pato",
@@ -186,7 +299,21 @@
     "national-sport"
    ],
    "wiki": "Pato",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Patogame.JPG/960px-Patogame.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Patogame.JPG/960px-Patogame.JPG",
+   "geo": [
+    -34.604,
+    -58.382
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=4risfnHiSTk",
+    "start": 0,
+    "kind": "youtube",
+    "title": "El Pato , Deporte Nacional / Un día de entrenamiento #deportes #juegos #argentina #viral #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pato",
+    "title": "Pato - Wikipedia"
+   }
   },
   {
    "name": "Ostrich racing",
@@ -203,7 +330,21 @@
     "chaos"
    ],
    "wiki": "Common ostrich",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Struthio_camelus_-_Etosha_2014_%283%29.jpg/960px-Struthio_camelus_-_Etosha_2014_%283%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Struthio_camelus_-_Etosha_2014_%283%29.jpg/960px-Struthio_camelus_-_Etosha_2014_%283%29.jpg",
+   "geo": [
+    -33.591,
+    22.201
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/RD0BUCvrVVE",
+    "start": 0,
+    "kind": "short",
+    "title": "I'm racing an ostrich! 🏁 #Shorts"
+   },
+   "article": {
+    "url": "https://ostrichpro.com/can-you-ride-an-ostrich/",
+    "title": "Ostrich Racing in Oudtshoorn and Chandler - OstrichPro"
+   }
   },
   {
    "name": "Jallikattu",
@@ -220,7 +361,21 @@
     "disputed"
    ],
    "wiki": "Jallikattu",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Jallikattu.game_madurai.jpg/960px-Jallikattu.game_madurai.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Jallikattu.game_madurai.jpg/960px-Jallikattu.game_madurai.jpg",
+   "geo": [
+    10.064,
+    78.089
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=QFEKRufM5tU",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Pongal Celebrations | Bull-Taming Sport At Full Display During Jallikattu Event In Tamil Nadu"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Jallikattu",
+    "title": "Jallikattu - Wikipedia"
+   }
   },
   {
    "name": "Sabong (cockfighting)",
@@ -237,7 +392,21 @@
     "arena"
    ],
    "wiki": "Cockfighting",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Microcosm_of_London_Plate_018_-_Royal_Cock_Pit_%28colour%29.jpg/960px-Microcosm_of_London_Plate_018_-_Royal_Cock_Pit_%28colour%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Microcosm_of_London_Plate_018_-_Royal_Cock_Pit_%28colour%29.jpg/960px-Microcosm_of_London_Plate_018_-_Royal_Cock_Pit_%28colour%29.jpg",
+   "geo": [
+    14.599,
+    120.984
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=CaKsi6z20Q4",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Cockfighting: The Philippines' Most Controversial Sport 🇵🇭"
+   },
+   "article": {
+    "url": "https://es.wikipedia.org/wiki/Archivo:Sabong.jpg",
+    "title": "Cockfighting in the Philippines - Wikipedia"
+   }
   },
   {
    "name": "Chess boxing",
@@ -254,7 +423,21 @@
     "modern"
    ],
    "wiki": "Chess boxing",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Schachboxen1.jpg/960px-Schachboxen1.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Schachboxen1.jpg/960px-Schachboxen1.jpg",
+   "geo": [
+    52.52,
+    13.405
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/mogulchessboxing",
+    "start": 0,
+    "kind": "short",
+    "title": "Mogul Chess Boxing Championship Highlights"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Chess_boxing",
+    "title": "Chess boxing - Wikipedia"
+   }
   },
   {
    "name": "Fierljeppen (canal vaulting)",
@@ -271,7 +454,21 @@
     "jumping"
    ],
    "wiki": "Fierljeppen",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Fierljeppen_in_Linschoten.jpg/960px-Fierljeppen_in_Linschoten.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Fierljeppen_in_Linschoten.jpg/960px-Fierljeppen_in_Linschoten.jpg",
+   "geo": [
+    53.193,
+    5.987
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=eZuG2MGrt-M",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Watch The Netherlands' Most Insane Sport"
+   },
+   "article": {
+    "url": "https://nl.wikipedia.org/wiki/Polsstokverspringen",
+    "title": "Fierljeppen - Wikipedia"
+   }
   },
   {
    "name": "World Toe Wrestling Championship",
@@ -288,7 +485,21 @@
     "quirky"
    ],
    "wiki": "Toe wrestling",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Toedium.jpg/960px-Toedium.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Toedium.jpg/960px-Toedium.jpg",
+   "geo": [
+    53.099,
+    -1.842
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=JMAZ1xmz4mQ",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Derbyshire Town Hosts The 2026 World Toe Wrestling Championships - Mike’s Missions"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Toe_wrestling",
+    "title": "Toe wrestling - Wikipedia"
+   }
   },
   {
    "name": "Yukigassen (competitive snowball fighting)",
@@ -305,7 +516,21 @@
     "winter"
    ],
    "wiki": "Yukigassen",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/F9EHlNL5roI.jpg/960px-F9EHlNL5roI.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/F9EHlNL5roI.jpg/960px-F9EHlNL5roI.jpg",
+   "geo": [
+    42.553,
+    140.883
+   ],
+   "video": {
+    "url": "https://m.youtube.com/shorts/1gnWn3atnWA",
+    "start": 0,
+    "kind": "short",
+    "title": "Japan turned snowball fights into a real sport #shorts"
+   },
+   "article": {
+    "url": "https://sv.wikipedia.org/wiki/Yukigassen",
+    "title": "Yukigassen - Wikipedia"
+   }
   },
   {
    "name": "Extreme ironing",
@@ -322,7 +547,21 @@
     "modern"
    ],
    "wiki": "Extreme ironing",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Extermeironingrivelin.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Extermeironingrivelin.jpg",
+   "geo": [
+    52.637,
+    -1.139
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/9NR6MumYvAI",
+    "start": 0,
+    "kind": "short",
+    "title": "People Actually Compete in EXTREME IRONING?! 😂🏔️ #Shorts #weirdfacts #facts #sports  #whattheodd"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Extreme_ironing",
+    "title": "Extreme ironing - Wikipedia"
+   }
   },
   {
    "name": "Tuna tossing",
@@ -338,7 +577,21 @@
     "coastal",
     "working-craft"
    ],
-   "wiki": "Tunarama"
+   "wiki": "Tunarama",
+   "geo": [
+    -34.726,
+    135.859
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=L-jyi0hlvTE",
+    "start": 0,
+    "kind": "youtube",
+    "title": "World Tuna Toss Championships 2026"
+   },
+   "article": {
+    "url": "https://www.atlasobscura.com/articles/how-to-win-a-tuna-throwing-contest",
+    "title": "Tunarama Festival Tuna Toss - Atlas Obscura"
+   }
   },
   {
    "name": "Mesoamerican ballgame",
@@ -355,7 +608,21 @@
     "pre-columbian"
    ],
    "wiki": "Mesoamerican ballgame",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Pok_ta_pok_ballgame_maya_indians_mexico_3.JPG/960px-Pok_ta_pok_ballgame_maya_indians_mexico_3.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Pok_ta_pok_ballgame_maya_indians_mexico_3.JPG/960px-Pok_ta_pok_ballgame_maya_indians_mexico_3.JPG",
+   "geo": [
+    20.684,
+    -88.568
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/o8atUVKD-rU",
+    "start": 0,
+    "kind": "short",
+    "title": "Pok ta pok: the ancient Maya ball game #shorts"
+   },
+   "article": {
+    "url": "https://simple.wikipedia.org/wiki/Mesoamerican_ball_game",
+    "title": "Mesoamerican ballgame - Wikipedia"
+   }
   },
   {
    "name": "Pankration",
@@ -372,7 +639,21 @@
     "classical"
    ],
    "wiki": "Pankration",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Pankration_panathenaic_amphora_BM_VaseB610.jpg/960px-Pankration_panathenaic_amphora_BM_VaseB610.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Pankration_panathenaic_amphora_BM_VaseB610.jpg/960px-Pankration_panathenaic_amphora_BM_VaseB610.jpg",
+   "geo": [
+    37.638,
+    21.63
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=JWx_HzrbNCA",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Pankration: The Ancient Olympic Fight With Only 2 Rules"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pankration",
+    "title": "Pankration - Wikipedia"
+   }
   },
   {
    "name": "Roman chariot racing",
@@ -389,7 +670,21 @@
     "empire"
    ],
    "wiki": "Chariot racing",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Jean_L%C3%A9on_G%C3%A9r%C3%B4me_-_Chariot_Race_-_1983.380_-_Art_Institute_of_Chicago.jpg/960px-Jean_L%C3%A9on_G%C3%A9r%C3%B4me_-_Chariot_Race_-_1983.380_-_Art_Institute_of_Chicago.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Jean_L%C3%A9on_G%C3%A9r%C3%B4me_-_Chariot_Race_-_1983.380_-_Art_Institute_of_Chicago.jpg/960px-Jean_L%C3%A9on_G%C3%A9r%C3%B4me_-_Chariot_Race_-_1983.380_-_Art_Institute_of_Chicago.jpg",
+   "geo": [
+    41.886,
+    12.485
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/9O_w8iY3ru0",
+    "start": 0,
+    "kind": "short",
+    "title": "Roman Chariot Racing Was INSANE 😳 #shorts #shortvideo"
+   },
+   "article": {
+    "url": "https://www.britannica.com/sports/chariot-racing",
+    "title": "Chariot racing - Britannica"
+   }
   },
   {
    "name": "Senet",
@@ -406,7 +701,21 @@
     "lost-rules"
    ],
    "wiki": "Senet",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Gaming_Board_Inscribed_for_Amenhotep_III_with_Separate_Sliding_Drawer%2C_ca._1390-1353_B.C.E.%2C49.56a-b.jpg/960px-Gaming_Board_Inscribed_for_Amenhotep_III_with_Separate_Sliding_Drawer%2C_ca._1390-1353_B.C.E.%2C49.56a-b.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Gaming_Board_Inscribed_for_Amenhotep_III_with_Separate_Sliding_Drawer%2C_ca._1390-1353_B.C.E.%2C49.56a-b.jpg/960px-Gaming_Board_Inscribed_for_Amenhotep_III_with_Separate_Sliding_Drawer%2C_ca._1390-1353_B.C.E.%2C49.56a-b.jpg",
+   "geo": [
+    25.74,
+    32.601
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/YniFyiySfGY",
+    "start": 0,
+    "kind": "short",
+    "title": "The Board Game Ancient Egyptians Played #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Senet",
+    "title": "Senet - Wikipedia"
+   }
   },
   {
    "name": "Royal Game of Ur",
@@ -423,7 +732,21 @@
     "dice"
    ],
    "wiki": "Royal Game of Ur",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/British_Museum_Royal_Game_of_Ur.jpg/960px-British_Museum_Royal_Game_of_Ur.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/British_Museum_Royal_Game_of_Ur.jpg/960px-British_Museum_Royal_Game_of_Ur.jpg",
+   "geo": [
+    30.963,
+    46.103
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/2ti53r9WzYw",
+    "start": 0,
+    "kind": "short",
+    "title": "Irving Finkel explains the Royal Game of Ur rules"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Royal_Game_of_Ur",
+    "title": "Royal Game of Ur - Wikipedia"
+   }
   },
   {
    "name": "He'e holua (lava sledding)",
@@ -440,7 +763,21 @@
     "polynesia"
    ],
    "wiki": "Hawaiian lava sledding",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Holua_reproduction.jpg/960px-Holua_reproduction.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Holua_reproduction.jpg/960px-Holua_reproduction.jpg",
+   "geo": [
+    19.566,
+    -155.962
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/lv_yaBX0gMg",
+    "start": 0,
+    "kind": "short",
+    "title": "He'e Holua: The Deadly Hawaiian Sport Warriors Rode Down Volcanoes"
+   },
+   "article": {
+    "url": "https://www.nationalgeographic.com/travel/article/sledding-in-hawaii",
+    "title": "He'e Holua: Ancient Hawaiian Lava Sledding - National Geographic"
+   }
   },
   {
    "name": "Go (Weiqi / Baduk)",
@@ -458,7 +795,21 @@
    ],
    "wiki": "Go (game)",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Go_%2813%C3%9713%29_--_2021_--_6741.jpg/960px-Go_%2813%C3%9713%29_--_2021_--_6741.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Go_(13%C3%9713)_--_2021_--_6741.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Go_(13%C3%9713)_--_2021_--_6741.jpg",
+   "geo": [
+    34.619,
+    112.454
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=oZTdT8MQexk&vl=en",
+    "start": 0,
+    "kind": "youtube",
+    "title": "How to Play Go: Rules Explained | Beginner Tutorial on Go Game, Baduk, Weiqi"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Go_(game)",
+    "title": "Go (game) - Wikipedia"
+   }
   },
   {
    "name": "Pachisi",
@@ -476,7 +827,21 @@
    ],
    "wiki": "Pachisi",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Pachisi-real.jpg/960px-Pachisi-real.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Pachisi-real.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Pachisi-real.jpg",
+   "geo": [
+    27.094,
+    77.668
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/0Hwi4hcnqeA",
+    "start": 0,
+    "kind": "short",
+    "title": "Pachisi: Desi Board Game #fungame  #facts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pachisi",
+    "title": "Pachisi - Wikipedia"
+   }
   },
   {
    "name": "Oware",
@@ -493,7 +858,21 @@
     "mancala"
    ],
    "wiki": "Oware",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/1/14/Awale.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/14/Awale.jpg",
+   "geo": [
+    6.688,
+    -1.624
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/p3LlwZwe_fc",
+    "start": 0,
+    "kind": "short",
+    "title": "Learn Awale #5: Don’t Feed Your Opponent | Awale Kingdom #mancala #LearnAwale #awale #oware"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Oware",
+    "title": "Oware - Wikipedia"
+   }
   },
   {
    "name": "World Memory Championships",
@@ -511,7 +890,21 @@
    ],
    "wiki": "World Memory Championships",
    "img": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Ukrainian_competitor_on_World_Memory_Championships_2014.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Ukrainian_competitor_on_World_Memory_Championships_2014.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Ukrainian_competitor_on_World_Memory_Championships_2014.jpg",
+   "geo": [
+    51.507,
+    -0.128
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=OApSOU7NIAw",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Speed Cards World Record 12.74 seconds, Shijir-Erdene Bat-Enkh"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/International_Association_of_Memory",
+    "title": "World Memory Championships - Wikipedia"
+   }
   },
   {
    "name": "Two-up",
@@ -528,7 +921,22 @@
     "wartime"
    ],
    "wiki": "Two-up",
-   "noimg": true
+   "geo": [
+    -33.869,
+    151.209
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Australians_behind_the_ruins_of_Ypres_..._playing_their_popular_game_of_Two-up.jpg/960px-Australians_behind_the_ruins_of_Ypres_..._playing_their_popular_game_of_Two-up.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Australians_behind_the_ruins_of_Ypres_..._playing_their_popular_game_of_Two-up.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/XuQMUYe70MM",
+    "start": 0,
+    "kind": "short",
+    "title": "Australians Play 2 Up On Anzac Day #anzacday #twoup #lestweforget"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Two-up",
+    "title": "Two-up - Wikipedia"
+   }
   },
   {
    "name": "World Series of Poker",
@@ -546,7 +954,21 @@
    ],
    "wiki": "World Series of Poker",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Rio_2008_World_Series_of_Poker.jpg/960px-Rio_2008_World_Series_of_Poker.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Rio_2008_World_Series_of_Poker.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Rio_2008_World_Series_of_Poker.jpg",
+   "geo": [
+    36.115,
+    -115.173
+   ],
+   "video": {
+    "url": "https://youtu.be/rvyJbaczV-A",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Massive Crowds at WSOP Main Event Day 1D #shorts #poker #wsop"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/World_Series_of_Poker",
+    "title": "World Series of Poker - Wikipedia"
+   }
   },
   {
    "name": "Barkley Marathons",
@@ -564,7 +986,21 @@
    ],
    "wiki": "Barkley Marathons",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Start_of_Barkley_2009.jpg/960px-Start_of_Barkley_2009.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Start_of_Barkley_2009.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Start_of_Barkley_2009.jpg",
+   "geo": [
+    36.133,
+    -84.499
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/uDsVpFC04ew",
+    "start": 0,
+    "kind": "short",
+    "title": "Barkley Marathons: The Toughest Race on Earth #shorts"
+   },
+   "article": {
+    "url": "https://sv.wikipedia.org/wiki/Barkley_Marathons",
+    "title": "Barkley Marathons - Wikipedia"
+   }
   },
   {
    "name": "Rarámuri Rarajípari (ball-kicking race)",
@@ -581,7 +1017,21 @@
     "altitude"
    ],
    "wiki": "Rarámuri",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Bandera_raramuri.svg/960px-Bandera_raramuri.svg.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Bandera_raramuri.svg/960px-Bandera_raramuri.svg.png",
+   "geo": [
+    27.752,
+    -107.635
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/uUa-V2iQYow",
+    "start": 0,
+    "kind": "short",
+    "title": "✨🏃‍♂️ RARÁJIPARI: La increíble carrera de bola rarámuri en Batopilas #Rarájípari #CarreraDeBola"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Rarajipari",
+    "title": "Rarájipari - Wikipedia"
+   }
   },
   {
    "name": "Kabaddi",
@@ -598,7 +1048,22 @@
     "team"
    ],
    "wiki": "Kabaddi",
-   "noimg": true
+   "geo": [
+    26.847,
+    80.946
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Kabaddi_match.jpg/960px-Kabaddi_match.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Kabaddi_match.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/Txpha4_L5JY",
+    "start": 0,
+    "kind": "short",
+    "title": "Kabaddi 🔥 | Raid Highlights #Shorts 🔥 Experience this electrifying Raid 🔥 | Super Raid #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kabaddi",
+    "title": "Kabaddi - Wikipedia"
+   }
   },
   {
    "name": "Sepak takraw",
@@ -615,7 +1080,21 @@
     "agility"
    ],
    "wiki": "Sepak takraw",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Incheon_AsianGames_Sepaktakraw_09_%2815291705581%29.jpg/960px-Incheon_AsianGames_Sepaktakraw_09_%2815291705581%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Incheon_AsianGames_Sepaktakraw_09_%2815291705581%29.jpg/960px-Incheon_AsianGames_Sepaktakraw_09_%2815291705581%29.jpg",
+   "geo": [
+    2.189,
+    102.25
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/uR6dGVc4PTM",
+    "start": 0,
+    "kind": "short",
+    "title": "Sepak Takraw Insane Crazy Overhead Bicycle Kick Malaysia vs Brunei Trickshot Libas Juara"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sepak_takraw",
+    "title": "Sepak takraw - Wikipedia"
+   }
   },
   {
    "name": "Sumo",
@@ -632,7 +1111,21 @@
     "ritual"
    ],
    "wiki": "Sumo",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Asashoryu_fight_Jan08.JPG/960px-Asashoryu_fight_Jan08.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Asashoryu_fight_Jan08.JPG/960px-Asashoryu_fight_Jan08.JPG",
+   "geo": [
+    35.697,
+    139.793
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/9ezmcfXsOeQ",
+    "start": 0,
+    "kind": "short",
+    "title": "Intense battle and a spectacular victory for Oshoma! #japan #sports #highlights"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sumo",
+    "title": "Sumo - Wikipedia"
+   }
   }
  ],
  "patterns": {

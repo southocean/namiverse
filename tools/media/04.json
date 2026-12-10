@@ -1,0 +1,768 @@
+{
+  "festivals.json": {
+    "Hadaka Matsuri": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=HNQBtxZlSqw",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Japanese Naked Fighting Man Festival - Saidaiji Eyo Hadaka Matsuri"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Hadaka_Matsuri",
+        "title": "Hadaka Matsuri - Wikipedia"
+      }
+    },
+    "Hōnen Matsuri": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/H%C5%8Dnensai",
+        "title": "Hōnensai - Wikipedia"
+      }
+    },
+    "Nakizumo (crying sumo)": {
+      "video": {
+        "url": "https://www.youtube.com/shorts/6bGlC3ljujc",
+        "start": 0,
+        "kind": "short",
+        "title": "Inside Nakizumo, Japan's 'crying baby sumo' festival. #Shorts #Japan #BBCNews"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Naki_Sumo_Crying_Baby_Festival",
+        "title": "Naki Sumo Crying Baby Festival - Wikipedia"
+      }
+    },
+    "Onbashira": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=siEgvT-jyYY",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Riding Giant Logs in Japan's Dangerous 1200-Year-Old Festival | Short Film Showcase"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Onbashira",
+        "title": "Onbashira - Wikipedia"
+      }
+    },
+    "Namahage": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Namahage",
+        "title": "Namahage - Wikipedia"
+      }
+    },
+    "Danjiri Matsuri": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Kishiwada_Danjiri_Matsuri",
+        "title": "Kishiwada Danjiri Matsuri - Wikipedia"
+      }
+    },
+    "Nozawa fire festival": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Nozawaonsen",
+        "title": "Nozawaonsen - Wikipedia"
+      }
+    },
+    "Kanto Matsuri": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=jtBeUubUa0o",
+        "start": 0,
+        "kind": "youtube",
+        "title": "[ 8K 3D VR180 ] 2026 Akita Kanto Festival"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Akita_Kant%C5%8D",
+        "title": "Akita Kantō - Wikipedia"
+      }
+    },
+    "Omizutori": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Omizutori",
+        "title": "Omizutori - Wikipedia"
+      }
+    },
+    "Sapporo Snow Festival": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Sapporo_Snow_Festival",
+        "title": "Sapporo Snow Festival - Wikipedia"
+      }
+    },
+    "Boryeong Mud Festival": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Boryeong_Mud_Festival",
+        "title": "Boryeong Mud Festival - Wikipedia"
+      }
+    },
+    "Hwacheon ice festival": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/List_of_South_Korean_festivals#Hwacheon_Sancheoneo_Ice_Festival",
+        "title": "List of South Korean festivals - Wikipedia"
+      }
+    },
+    "Jindo sea parting": {
+      "video": null,
+      "article": {
+        "url": "https://www.nationalgeographic.com/travel/article/jindo-sea-parting-science-korea-festival",
+        "title": "Jindo Sea Parting: Science Behind the 'Magic'"
+      }
+    },
+    "Pingxi sky lanterns": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Taiwan_Lantern_Festival",
+        "title": "Taiwan Lantern Festival - Wikipedia"
+      }
+    },
+    "Yanshui beehive fireworks": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Yanshuei_District",
+        "title": "Yanshuei District - Wikipedia"
+      }
+    },
+    "Bombing Master Handan": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Bombing_of_Master_Handan_Festival",
+        "title": "Bombing of Master Handan Festival - Wikipedia"
+      }
+    },
+    "Ghost grappling": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=gjYzVPdq1X8",
+        "start": 0,
+        "kind": "youtube",
+        "title": "頭城搶孤: Toucheng ghost grappling competition: 2023 0917 Changu"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Greasy_pole",
+        "title": "Greasy pole - Wikipedia"
+      }
+    },
+    "Burning the King Boat": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Donggang_King_Boat_Festival",
+        "title": "Donggang King Boat Festival - Wikipedia"
+      }
+    },
+    "Cheung Chau bun festival": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Cheung_Chau_Bun_Festival",
+        "title": "Cheung Chau Bun Festival - Wikipedia"
+      }
+    },
+    "Dai water splashing": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=jxqksUqXjy8",
+        "start": 0,
+        "kind": "youtube",
+        "title": "ChinaNow WATCH: Water, wishes and wild fun—let's join the Water Splashing Festival!"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Water-Sprinkling_Festival",
+        "title": "Water-Sprinkling Festival - Wikipedia"
+      }
+    },
+    "Songkran": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=7RbC3BvrH9s",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Songkran in Thailand, traditional Thai New Year festival"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Songkran_(Thailand)",
+        "title": "Songkran (Thailand) - Wikipedia"
+      }
+    },
+    "Phi Ta Khon": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Phi_Ta_Khon",
+        "title": "Phi Ta Khon - Wikipedia"
+      }
+    },
+    "Monkey Buffet": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=Z2K_GPwigkQ",
+        "start": 0,
+        "kind": "youtube",
+        "title": "The Monkey Festival | National Geographic"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Monkey_Buffet_Festival",
+        "title": "Monkey Buffet Festival - Wikipedia"
+      }
+    },
+    "Bun Bang Fai rocket festival": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Rocket_Festival",
+        "title": "Rocket Festival - Wikipedia"
+      }
+    },
+    "Phuket Vegetarian Festival": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Nine_Emperor_Gods_Festival",
+        "title": "Nine Emperor Gods Festival - Wikipedia"
+      }
+    },
+    "Yi Peng": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Yi_Peng_festival",
+        "title": "Yi Peng festival - Wikipedia"
+      }
+    },
+    "Taunggyi balloon festival": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Taunggyi_Hot_Air_Balloon_Festival",
+        "title": "Taunggyi Hot Air Balloon Festival - Wikipedia"
+      }
+    },
+    "Pasola": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Pasola",
+        "title": "Pasola - Wikipedia"
+      }
+    },
+    "Ma'nene": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=MOCbhSsuzXw",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Family Keeps Corpse in House | National Geographic"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Torajan_people",
+        "title": "Torajan people - Wikipedia"
+      }
+    },
+    "Ogoh-ogoh": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Ogoh-ogoh",
+        "title": "Ogoh-ogoh - Wikipedia"
+      }
+    },
+    "Kasada": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=91Eh6XsSlio",
+        "start": 0,
+        "kind": "youtube",
+        "title": "KASADA, YADNYA YANG BERTAHAN RIBUAN TAHUN............. #kasada #tengger #bromo #hindutengger #hindu"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Yadnya_Kasada",
+        "title": "Yadnya Kasada - Wikipedia"
+      }
+    },
+    "Perang Pandan": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Perang_pandan",
+        "title": "Perang pandan - Wikipedia"
+      }
+    },
+    "Thaipusam": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Thaipusam",
+        "title": "Thaipusam - Wikipedia"
+      }
+    },
+    "Pahiyas": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Lucban#Pahiyas_festival",
+        "title": "Lucban - Wikipedia"
+      }
+    },
+    "MassKara": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/MassKara_Festival",
+        "title": "MassKara Festival - Wikipedia"
+      }
+    },
+    "Moriones": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Moriones_Festival",
+        "title": "Moriones Festival - Wikipedia"
+      }
+    },
+    "Chém lợn": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Pig-chopping_Festival",
+        "title": "Pig-chopping Festival - Wikipedia"
+      }
+    },
+    "Lathmar Holi": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=e0MuLPL91mo",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Barsana Lathmar Holi 2026 World's Craziest Holi | Real Crowd & Full Action"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Lathmar_Holi",
+        "title": "Lathmar Holi - Wikipedia"
+      }
+    },
+    "Gotmar Mela": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Pandhurna",
+        "title": "Pandhurna - Wikipedia"
+      }
+    },
+    "Kumbh Mela": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=BXWrL86phYc",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Millions head to India's Kumbh Mela festival, the largest gathering of humanity on Earth | BBC News"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Kumbh_Mela",
+        "title": "Kumbh Mela - Wikipedia"
+      }
+    },
+    "Thrissur Pooram": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=Pje6icTVW9g",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Thrissur Pooram Kerala"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Thrissur_Pooram",
+        "title": "Thrissur Pooram - Wikipedia"
+      }
+    },
+    "Hornbill Festival": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Hornbill_Festival",
+        "title": "Hornbill Festival - Wikipedia"
+      }
+    },
+    "Kambala": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Kambala",
+        "title": "Kambala - Wikipedia"
+      }
+    },
+    "Gai Jatra": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=qkNz7sI8n4M",
+        "start": 0,
+        "kind": "youtube",
+        "title": "GAI JATRA 2081 - Sa Paru, KATHMANDU, Festival of NEPAL - Part 1"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Gai_Jatra",
+        "title": "Gai Jatra - Wikipedia"
+      }
+    },
+    "Kukur Tihar": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Kukur_Tihar",
+        "title": "Kukur Tihar - Wikipedia"
+      }
+    },
+    "Bisket Jatra": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=x0GVSmgmqss",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Biska Jatra Bhaktapur | Bisket Lingo Dhaleko"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Bisket_Jatra",
+        "title": "Bisket Jatra - Wikipedia"
+      }
+    },
+    "Chaharshanbe Suri": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=1qmjhIzK-q4",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Chaharshanbe Suri, the fire jumping festival in Iran"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Chaharshanbe_Suri",
+        "title": "Chaharshanbe Suri - Wikipedia"
+      }
+    },
+    "Buzkashi": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=_UB3eA8B4qI",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Buzkashi: The Most Dangerous Sport"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Buzkashi",
+        "title": "Buzkashi - Wikipedia"
+      }
+    },
+    "Camel wrestling": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Camel_wrestling",
+        "title": "Camel wrestling - Wikipedia"
+      }
+    },
+    "Hamar bull jumping": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Hamar_people",
+        "title": "Hamar people - Wikipedia"
+      }
+    },
+    "Argungu Fishing Festival": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Argungu_Fishing_Festival",
+        "title": "Argungu Fishing Festival - Wikipedia"
+      }
+    },
+    "Crépissage of Djenné": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Djenn%C3%A9",
+        "title": "Great Mosque of Djenné - Wikipedia"
+      }
+    },
+    "Gerewol": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Wodaabe",
+        "title": "Wodaabe - Wikipedia"
+      }
+    },
+    "Imilchil marriage festival": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Imilchil",
+        "title": "Imilchil - Wikipedia"
+      }
+    },
+    "Sun festival": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=bErjsgOzJ_g",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Abu Simbel Solar Alignment"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Abu_Simbel",
+        "title": "Abu Simbel - Wikipedia"
+      }
+    },
+    "Kuomboka": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=QZdNhbdwI9k",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Kuomboka ceremony 2026 The Litunga King of Barotseland sounded the Maoma royal drums."
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Kuomboka",
+        "title": "Kuomboka - Wikipedia"
+      }
+    },
+    "Famadihana": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Famadihana",
+        "title": "Famadihana - Wikipedia"
+      }
+    },
+    "Mwaka Kogwa": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Makunduchi",
+        "title": "Makunduchi - Wikipedia"
+      }
+    },
+    "Aboakyer": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Aboakyer_festival",
+        "title": "Aboakyer festival - Wikipedia"
+      }
+    },
+    "Voodoo Day": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Vodun_Days",
+        "title": "Vodun Days - Wikipedia"
+      }
+    },
+    "Nagol land diving": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=A88fFm9dbVQ",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Dangerous Rites: Vine Bungee Jumping | National Geographic"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Land_diving",
+        "title": "Land diving - Wikipedia"
+      }
+    },
+    "Henley-on-Todd": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=Gyh3-hq-GdA",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Henley on Todd: Australia's craziest regatta"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Henley-on-Todd_Regatta",
+        "title": "Henley-on-Todd Regatta - Wikipedia"
+      }
+    },
+    "Beer Can Regatta": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=i31INgpLeRM",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Darwin's annual Beer Can Regatta | Guardian Australia"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Darwin_Beer_Can_Regatta",
+        "title": "Darwin Beer Can Regatta - Wikipedia"
+      }
+    },
+    "Parkes Elvis Festival": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Parkes_Elvis_Festival",
+        "title": "Parkes Elvis Festival - Wikipedia"
+      }
+    },
+    "Cockroach races": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Cockroach_racing",
+        "title": "Cockroach racing - Wikipedia"
+      }
+    },
+    "Goroka Show": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Goroka_Show",
+        "title": "Goroka Show - Wikipedia"
+      }
+    },
+    "Tapati Rapa Nui": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Easter_Island",
+        "title": "Easter Island - Wikipedia"
+      }
+    },
+    "Antarctic Midwinter": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Midwinter_Day",
+        "title": "Midwinter Day - Wikipedia"
+      }
+    }
+  },
+  "fungi.json": {
+    "Zombie-ant fungus": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=vijGdWn5-h8",
+        "start": 0,
+        "kind": "youtube",
+        "title": "'Zombie' Parasite Takes Over Insects Through Mind Control | National Geographic"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Ophiocordyceps_unilateralis",
+        "title": "Ophiocordyceps unilateralis - Wikipedia"
+      }
+    },
+    "Cicada saltshaker fungus": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=Q8ShKbhDAUg",
+        "start": 0,
+        "kind": "youtube",
+        "title": "How Cicadas Become Flying Saltshakers of Death | Podcast | Overheard at National Geographic"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Massospora_cicadina",
+        "title": "Massospora cicadina - Wikipedia"
+      }
+    },
+    "Fly-killing fungus": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=C2Jw5ib-s_I",
+        "start": 0,
+        "kind": "youtube",
+        "title": "This Killer Fungus Turns Flies into Zombies | Deep Look"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Entomophthora_muscae",
+        "title": "Entomophthora muscae - Wikipedia"
+      }
+    },
+    "Wood ant summit fungus": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Pandora_(fungus)",
+        "title": "Pandora (fungus) - Wikipedia"
+      }
+    },
+    "Caterpillar fungus": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=7VIcoEdZ-1k",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Turns Out, Caterpillar Fungus is Crunchy | Primal Survivor"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Ophiocordyceps_sinensis",
+        "title": "Ophiocordyceps sinensis - Wikipedia"
+      }
+    },
+    "Amphibian chytrid": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Batrachochytrium_dendrobatidis",
+        "title": "Batrachochytrium dendrobatidis - Wikipedia"
+      }
+    },
+    "Humongous fungus": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Armillaria_ostoyae",
+        "title": "Armillaria ostoyae - Wikipedia"
+      }
+    },
+    "Coconut flower mushroom": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=mEgDU55C8MA",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Fungo emite luz verde"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Neonothopanus_gardneri",
+        "title": "Neonothopanus gardneri - Wikipedia"
+      }
+    },
+    "Nematode lasso fungus": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Arthrobotrys_oligospora",
+        "title": "Arthrobotrys oligospora - Wikipedia"
+      }
+    },
+    "Oyster mushroom": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Pleurotus_ostreatus",
+        "title": "Pleurotus ostreatus - Wikipedia"
+      }
+    },
+    "Shaggy ink cap": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Coprinus_comatus",
+        "title": "Coprinus comatus - Wikipedia"
+      }
+    },
+    "Leafcutter ant fungus": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=-6oKJ5FGk24",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Where Are the Ants Carrying All Those Leaves? | Deep Look"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Leucocoprinus_gongylophorus",
+        "title": "Leucocoprinus gongylophorus - Wikipedia"
+      }
+    },
+    "Termite mushroom": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Termitomyces_titanicus",
+        "title": "Termitomyces titanicus - Wikipedia"
+      }
+    },
+    "Ambrosia beetle gardens": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Xyleborinus_saxesenii",
+        "title": "Xyleborinus saxesenii - Wikipedia"
+      }
+    },
+    "Many-headed slime mould": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=K8HEDqoTPgk",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Are You Smarter Than A Slime Mold?"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Physarum_polycephalum",
+        "title": "Physarum polycephalum - Wikipedia"
+      }
+    },
+    "Social amoeba": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=5h8WOWEqP6o",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Dictyostelium - a cellular slime mold"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Dictyostelium_discoideum",
+        "title": "Dictyostelium discoideum - Wikipedia"
+      }
+    },
+    "Wood wide web": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=Un2yBgIAxYs",
+        "start": 0,
+        "kind": "youtube",
+        "title": "How trees talk to each other | Suzanne Simard"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Mycorrhizal_network",
+        "title": "Mycorrhizal network - Wikipedia"
+      }
+    },
+    "Radiation-loving black fungi": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=d6WGH8RXbJw",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Godzilla, CHUDs and Radioactive Fungi | Monster Science #21"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Cladosporium_sphaerospermum",
+        "title": "Cladosporium sphaerospermum - Wikipedia"
+      }
+    }
+  }
+}

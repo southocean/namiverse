@@ -1,0 +1,966 @@
+{
+ "phenomena.json": {
+  "Penitentes": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=P-rUeMXyRRA",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Drone 4K sobre los Penitentes del Paso de Agua Negra"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Penitente_(snow_formation)",
+    "title": "Penitente (snow formation) - Wikipedia"
+   }
+  },
+  "Tidal bores": {
+   "video": {
+    "url": "https://www.youtube.com/hashtag/qiantangrivertide",
+    "start": 0,
+    "kind": "short",
+    "title": "Qiantang River Tide: The Spectacular Natural Tidal Bore in China #chinavlog"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Tidal_bore",
+    "title": "Tidal bore - Wikipedia"
+   }
+  },
+  "Naga fireballs": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/pNodDxdJ-EQ",
+    "start": 0,
+    "kind": "short",
+    "title": "Fireballs Shoot Out of This River Every Year #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Naga_fireball",
+    "title": "Naga fireball - Wikipedia"
+   }
+  },
+  "Milky seas": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/2ftPFznOo4k",
+    "start": 0,
+    "kind": "short",
+    "title": "Milky Sea lights spotted from space #milkysea #science #bioluminescence"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Milky_seas_effect",
+    "title": "Milky seas effect - Wikipedia"
+   }
+  },
+  "Rogue waves": {
+   "video": {
+    "url": "https://m.youtube.com/shorts/EDqp1KFSSb8",
+    "start": 0,
+    "kind": "short",
+    "title": "Massive Rogue Wave Slams North Sea Ship"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Rogue_wave",
+    "title": "Rogue wave - Wikipedia"
+   }
+  },
+  "Brinicles": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=LMhBuSBemRk",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Brinicle - Ice Finger of Death (BBC Frozen Planet)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Brinicle",
+    "title": "Brinicle - Wikipedia"
+   }
+  },
+  "Red tides": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/zDsSN1azs2M",
+    "start": 0,
+    "kind": "short",
+    "title": "Every Red Tide Explained: The Sea That Turns Red #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Red_tide",
+    "title": "Red tide - Wikipedia"
+   }
+  },
+  "Moskstraumen maelstrom": {
+   "video": {
+    "url": "https://www.youtube.com/hashtag/moskstraumen",
+    "start": 0,
+    "kind": "short",
+    "title": "The Real Maelstrom: Norway's Whirlpool That Inspired Poe (#shorts)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Moskstraumen",
+    "title": "Moskstraumen - Wikipedia"
+   }
+  },
+  "Ice volcanoes": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/gLEh9s6k0Ww",
+    "start": 0,
+    "kind": "short",
+    "title": "Lake Michigan builds ice volcanoes that erupt slush with every wave #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ice_volcano",
+    "title": "Ice volcano - Wikipedia"
+   }
+  },
+  "The Boiling River": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/SNcjNyXZ6wE",
+    "start": 0,
+    "kind": "short",
+    "title": "The Boiling River of the Amazon (True Story) #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Shanay-timpishka",
+    "title": "Shanay-timpishka - Wikipedia"
+   }
+  },
+  "Blood Falls": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/MJYXlup2Cjw",
+    "start": 0,
+    "kind": "short",
+    "title": "Blood Falls in Antarctica Looks Like a Glacier Is Bleeding (#shorts)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Blood_Falls",
+    "title": "Blood Falls - Wikipedia"
+   }
+  },
+  "Underwater brine pools": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/KPed04I_uLg",
+    "start": 0,
+    "kind": "short",
+    "title": "A Lake Under the Ocean? | Deep-Sea Brine Pool"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Brine_pool",
+    "title": "Brine pool - Wikipedia"
+   }
+  },
+  "Skyquakes (mistpouffers)": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/oZnXNEzhTko",
+    "start": 0,
+    "kind": "short",
+    "title": "Mysterious Skyquakes: Earth's Unexplained Loud Booms! #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Skyquake",
+    "title": "Skyquake - Wikipedia"
+   }
+  },
+  "The Hum": {
+   "video": {
+    "url": "https://m.youtube.com/shorts/D9IkOT9UJNI",
+    "start": 0,
+    "kind": "short",
+    "title": "Taos Hum vs. Bristol Hum — The Mysterious Low-Frequency Noise Haunting Two Cities #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/The_Hum",
+    "title": "The Hum - Wikipedia"
+   }
+  },
+  "The Bloop": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/yDIaLdbn9vg",
+    "start": 0,
+    "kind": "short",
+    "title": "The Bloop: Hear the Real NOAA Recording"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bloop",
+    "title": "Bloop - Wikipedia"
+   }
+  },
+  "Booming dunes": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/bJIebsHovDY",
+    "start": 0,
+    "kind": "short",
+    "title": "The Dunes That Sing: Real Booming Sand"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Singing_sand",
+    "title": "Singing sand - Wikipedia"
+   }
+  },
+  "Ringing rocks": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/8AvgeS0Wp5M",
+    "start": 0,
+    "kind": "short",
+    "title": "Ringing Rocks Park: Pennsylvania Boulders That Ring Like Bells"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ringing_rocks",
+    "title": "Ringing rocks - Wikipedia"
+   }
+  },
+  "Tunguska event": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/L8FrYRxKt84",
+    "start": 0,
+    "kind": "short",
+    "title": "The Tunguska Event: Siberia's 1908 Explosion #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Tunguska_event",
+    "title": "Tunguska event - Wikipedia"
+   }
+  },
+  "The Year Without a Summer": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=L1TK4R6stGQ",
+    "start": 0,
+    "kind": "short",
+    "title": "The Year Without a Summer: How Tambora Froze 1816"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Year_Without_a_Summer",
+    "title": "Year Without a Summer - Wikipedia"
+   }
+  },
+  "Carrington event": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/zrzJOyGDqeA",
+    "start": 0,
+    "kind": "short",
+    "title": "The Carrington Event: The Solar Storm of 1859 #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Carrington_Event",
+    "title": "Carrington Event - Wikipedia"
+   }
+  },
+  "Lake Nyos limnic eruption": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/2tyCFt4p-80",
+    "start": 0,
+    "kind": "short",
+    "title": "Lake Nyos 1986: The Invisible Disaster #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Lake_Nyos_disaster",
+    "title": "Lake Nyos disaster - Wikipedia"
+   }
+  },
+  "Krakatoa eruption": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/lAKhgptT0bA",
+    "start": 0,
+    "kind": "short",
+    "title": "The 1883 Krakatoa Eruption: A blast heard around the world #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa",
+    "title": "1883 eruption of Krakatoa - Wikipedia"
+   }
+  },
+  "New England's Dark Day": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/Kt9JZ12BItA",
+    "start": 0,
+    "kind": "short",
+    "title": "New England's Dark Day: Night at Noon in 1780 #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/New_England%27s_Dark_Day",
+    "title": "New England's Dark Day - Wikipedia"
+   }
+  },
+  "Lisbon earthquake": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/0prAkYqMKwI",
+    "start": 0,
+    "kind": "short",
+    "title": "The Day the Sea Walked Away (Lisbon, 1755) #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/1755_Lisbon_earthquake",
+    "title": "1755 Lisbon earthquake - Wikipedia"
+   }
+  },
+  "Chelyabinsk meteor": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/tDA5KFCkqMQ",
+    "start": 0,
+    "kind": "short",
+    "title": "The Chelyabinsk meteorite: an explosion captured on a regular dashcam"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Chelyabinsk_meteor",
+    "title": "Chelyabinsk meteor - Wikipedia"
+   }
+  },
+  "Toba supereruption": {
+   "video": {
+    "url": "https://m.youtube.com/shorts/1g2YnF_Zq28",
+    "start": 0,
+    "kind": "short",
+    "title": "Toba Supervolcano Erupted 74,000 Years Ago — And Changed Everything"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Youngest_Toba_eruption",
+    "title": "Youngest Toba eruption - Wikipedia"
+   }
+  },
+  "Storegga slide": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/IkSAwrjhoFw",
+    "start": 0,
+    "kind": "short",
+    "title": "The Storegga Slide: A Stone Age Tsunami Off Norway"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Storegga_Slide",
+    "title": "Storegga Slide - Wikipedia"
+   }
+  },
+  "Shaanxi earthquake": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/Q9StB6Nn_B8",
+    "start": 0,
+    "kind": "short",
+    "title": "The deadliest earthquake in recorded history | Shaanxi, 1556"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/1556_Shaanxi_earthquake",
+    "title": "1556 Shaanxi earthquake - Wikipedia"
+   }
+  },
+  "Lituya Bay megatsunami": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/-2fdlgLeuAY",
+    "start": 0,
+    "kind": "short",
+    "title": "A wave 524 metres tall | 1958 Lituya Bay Earthquake And Megatsunami #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/1958_Lituya_Bay_earthquake_and_megatsunami",
+    "title": "1958 Lituya Bay earthquake and megatsunami - Wikipedia"
+   }
+  },
+  "1931 China floods": {
+   "video": {
+    "url": "https://www.youtube.com/hashtag/1931floods",
+    "start": 0,
+    "kind": "short",
+    "title": "The 1931 China Floods: The Disaster That Killed Millions! #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/1931_China_floods",
+    "title": "1931 China floods - Wikipedia"
+   }
+  },
+  "Tri-State Tornado": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/2uaVwWoWghA",
+    "start": 0,
+    "kind": "short",
+    "title": "The Tri-State Tornado (1925): 219 Miles of Destruction #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/1925_Tri-State_tornado",
+    "title": "1925 Tri-State tornado - Wikipedia"
+   }
+  },
+  "Bhola cyclone": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/3O_BtqVdpSY",
+    "start": 0,
+    "kind": "short",
+    "title": "Cyclone Bhola 1970 — The Deadliest Storm in History! #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/1970_Bhola_cyclone",
+    "title": "1970 Bhola cyclone - Wikipedia"
+   }
+  },
+  "Mount Pelée eruption": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/3CRQIPiJmzA",
+    "start": 0,
+    "kind": "short",
+    "title": "A Volcanic Cloud Destroyed Saint-Pierre in Minutes in 1902 #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/1902_eruption_of_Mount_Pel%C3%A9e",
+    "title": "1902 eruption of Mount Pelée - Wikipedia"
+   }
+  },
+  "Eruption of Mount Vesuvius": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/k73Rnh4A9OI",
+    "start": 0,
+    "kind": "short",
+    "title": "The Day Pompeii Disappeared | The Eruption of Mount Vesuvius (79 AD) #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD",
+    "title": "Eruption of Mount Vesuvius in 79 AD - Wikipedia"
+   }
+  },
+  "Laki eruption and the Haze Famine": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/oWc_tJvhKZ8",
+    "start": 0,
+    "kind": "short",
+    "title": "The Haze Famine: The Volcano That Starved Iceland (1783) #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Laki",
+    "title": "Laki - Wikipedia"
+   }
+  },
+  "Valdivia earthquake": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/w0aCWwfP41U",
+    "start": 0,
+    "kind": "short",
+    "title": "Valdivia 1960: The Strongest Earthquake in History"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/1960_Valdivia_earthquake",
+    "title": "1960 Valdivia earthquake - Wikipedia"
+   }
+  },
+  "Indian Ocean tsunami": {
+   "video": {
+    "url": "https://www.youtube.com/hashtag/2004tsunami",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Raw Footage Of The World's Worst Natural Disaster | Tsunami: Caught on Camera"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami",
+    "title": "2004 Indian Ocean earthquake and tsunami - Wikipedia"
+   }
+  },
+  "Daulatpur-Saturia tornado": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/RkpoVC_7-BM",
+    "start": 0,
+    "kind": "short",
+    "title": "The Deadliest Tornado — Daulatpur–Saturia, 1989"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Daulatpur%E2%80%93Saturia_tornado",
+    "title": "Daulatpur–Saturia tornado - Wikipedia"
+   }
+  },
+  "Black Sunday dust storm": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/rtcC7Y_CrDo",
+    "start": 0,
+    "kind": "short",
+    "title": "Black Sunday 1935: The Dust Storm That Turned Day Into Night"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Black_Sunday_(storm)",
+    "title": "Black Sunday (storm) - Wikipedia"
+   }
+  },
+  "Armero tragedy": {
+   "video": {
+    "url": "https://m.youtube.com/shorts/EWoCfQK58PY",
+    "start": 0,
+    "kind": "short",
+    "title": "Nevado del Ruiz: The 1985 Armero Volcanic Tragedy #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Armero_tragedy",
+    "title": "Armero tragedy - Wikipedia"
+   }
+  },
+  "Huascarán avalanche": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/EZm6jX2GE_s",
+    "start": 0,
+    "kind": "short",
+    "title": "The 1970 Yungay Avalanche Tragedy #shorts #history"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/1970_Huascar%C3%A1n_debris_avalanche",
+    "title": "1970 Huascarán debris avalanche - Wikipedia"
+   }
+  },
+  "Missoula floods": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/QUEiUjjno6o",
+    "start": 0,
+    "kind": "short",
+    "title": "Mystery of the Missoula Megafloods #shorts #topography"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Missoula_floods",
+    "title": "Missoula floods - Wikipedia"
+   }
+  },
+  "Chicxulub impact": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/CYKX3vOc_fc",
+    "start": 0,
+    "kind": "short",
+    "title": "the Chicxulub asteroid impact that ended the dinosaurs #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Chicxulub_crater",
+    "title": "Chicxulub crater - Wikipedia"
+   }
+  },
+  "Thera eruption": {
+   "video": {
+    "url": "https://m.youtube.com/shorts/7ABANRJXdhs",
+    "start": 0,
+    "kind": "short",
+    "title": "Thera #Shorts - One Volcano Nearly Erased a Civilization"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Minoan_eruption",
+    "title": "Minoan eruption - Wikipedia"
+   }
+  },
+  "Glacial lake outburst floods": {
+   "video": {
+    "url": "https://www.youtube.com/hashtag/glacialhazards",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Glacial Lake Outburst Flood (GLOF) near Huaraz, Peru – April 28, 2025"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Glacial_lake_outburst_flood",
+    "title": "Glacial lake outburst flood - Wikipedia"
+   }
+  },
+  "Mount Nyiragongo lava drain": {
+   "video": {
+    "url": "https://m.youtube.com/shorts/Zd1G5TSzhLQ",
+    "start": 0,
+    "kind": "short",
+    "title": "The 1977 Nyiragongo Eruption #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Mount_Nyiragongo",
+    "title": "Mount Nyiragongo - Wikipedia"
+   }
+  },
+  "Cyclone Mahina": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/7flq5DIeOFw",
+    "start": 0,
+    "kind": "short",
+    "title": "Australian Story Cyclone Mahina 1899 #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Cyclone_Mahina",
+    "title": "Cyclone Mahina - Wikipedia"
+   }
+  }
+ },
+ "plants.json": {
+  "Venus flytrap": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/sNKDFomVViQ",
+    "start": 0,
+    "kind": "short",
+    "title": "Venus Flytrap Catches and Eats a Fly #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Venus_flytrap",
+    "title": "Venus flytrap - Wikipedia"
+   }
+  },
+  "Bladderwort": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=EpsrwfXEnhE",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Utricularia Australis Capturing a Mosquito Larva as a Prey"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Utricularia",
+    "title": "Utricularia - Wikipedia"
+   }
+  },
+  "Giant pitcher plant": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/s_3XynZNeTY",
+    "start": 0,
+    "kind": "short",
+    "title": "Inside the Massive Trap of Borneo's Most Famous Pitcher Plant! #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Nepenthes_rajah",
+    "title": "Nepenthes rajah - Wikipedia"
+   }
+  },
+  "Cobra lily": {
+   "video": {
+    "url": "https://m.youtube.com/shorts/gzSG0TTh8Vk",
+    "start": 0,
+    "kind": "short",
+    "title": "This Plant Looks Like a Cobra Snake! | Darlingtonia californica #naturefacts #plantfacts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Darlingtonia_californica",
+    "title": "Darlingtonia californica - Wikipedia"
+   }
+  },
+  "Catapult sundew": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/Tf1yLNwK_8Y",
+    "start": 0,
+    "kind": "short",
+    "title": "This Tiny Plant FIRES Insects Into Its Trap! | Nature's Living Catapult #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Drosera_glanduligera",
+    "title": "Drosera glanduligera - Wikipedia"
+   }
+  },
+  "Rafflesia": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/19EfiFw0f1s",
+    "start": 0,
+    "kind": "short",
+    "title": "The World's Largest, Foul Smelling Flower #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Rafflesia_arnoldii",
+    "title": "Rafflesia arnoldii - Wikipedia"
+   }
+  },
+  "Jackal food": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/TYpCVwhYH5M",
+    "start": 0,
+    "kind": "short",
+    "title": "Hydnora Africana | One of the World's Strangest Flowers | Amazing Life Cycle. #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hydnora_africana",
+    "title": "Hydnora africana - Wikipedia"
+   }
+  },
+  "Dodder": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=JZoks-zOaAA",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Amazing Australian Dodder growing process Timelapse"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Cuscuta",
+    "title": "Cuscuta - Wikipedia"
+   }
+  },
+  "Strangler fig": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/ZNvEyrh0QEI",
+    "start": 0,
+    "kind": "short",
+    "title": "Strangler Fig: The Rainforest Tree-Killer in Costa Rica #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Strangler_fig",
+    "title": "Strangler fig - Wikipedia"
+   }
+  },
+  "Ghost pipe": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=LJsK6f8sJwo",
+    "start": 0,
+    "kind": "short",
+    "title": "Ghost Pipe: Vampire Plant of the Forest #ghostpipe #parasite #botany"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Monotropa_uniflora",
+    "title": "Monotropa uniflora - Wikipedia"
+   }
+  },
+  "Corpse flower": {
+   "video": {
+    "url": "https://www.youtube.com/live/3OAeDPDAwuc?pp=QAFIAQ%3D%3D",
+    "start": 0,
+    "kind": "short",
+    "title": "Our 2023 Corpse Flower Blooming! #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Amorphophallus_titanum",
+    "title": "Amorphophallus titanum - Wikipedia"
+   }
+  },
+  "Ophrys orchids": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/2xiAJCe7NP4",
+    "start": 0,
+    "kind": "short",
+    "title": "A deceitful flower mimics female bee to attract male bees | Weird Pollination Strategy adopted by plants | Bee Orchid | Ophrys | #shorts #wildlife"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ophrys",
+    "title": "Ophrys - Wikipedia"
+   }
+  },
+  "Boquila vine": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/M-KZfNzKqSs",
+    "start": 0,
+    "kind": "short",
+    "title": "This Vine Seems to Copy Other Plants. But How? #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Boquila",
+    "title": "Boquila - Wikipedia"
+   }
+  },
+  "Living stones": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/aad167Q80z0",
+    "start": 0,
+    "kind": "short",
+    "title": "Rock or Plant? Meet Lithops, the Living Stones #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Lithops",
+    "title": "Lithops - Wikipedia"
+   }
+  },
+  "Sensitive plant": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/lhd8OhnUNSQ",
+    "start": 0,
+    "kind": "short",
+    "title": "Touch This Leaf and Watch It Fold | Mimosa pudica #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Mimosa_pudica",
+    "title": "Mimosa pudica - Wikipedia"
+   }
+  },
+  "Sandbox tree": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/xT53lyXYNcc",
+    "start": 0,
+    "kind": "short",
+    "title": "The Real \"Dynamite Tree\" Whose Fruit Explodes And Fires Seeds At 150 MPH #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hura_crepitans",
+    "title": "Hura crepitans - Wikipedia"
+   }
+  },
+  "Squirting cucumber": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/Iu7Cj4xHBNU",
+    "start": 0,
+    "kind": "short",
+    "title": "Squirting cucumber releasing seeds #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ecballium",
+    "title": "Ecballium - Wikipedia"
+   }
+  },
+  "Eucalyptus": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/9gPuZvPx5K0",
+    "start": 0,
+    "kind": "short",
+    "title": "The Incredible Comeback: Eucalyptus Trees After Bushfires"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Eucalyptus",
+    "title": "Eucalyptus - Wikipedia"
+   }
+  },
+  "Giant sequoia": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/YN0HyKsgQbA",
+    "start": 0,
+    "kind": "short",
+    "title": "The BIGGEST TREE on Earth! Meet General Sherman! #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sequoiadendron_giganteum",
+    "title": "Sequoiadendron giganteum - Wikipedia"
+   }
+  },
+  "Telegraph plant": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/UOFXiEWl8wc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Codariocalyx motorius: The Telegraph Plant"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Codariocalyx_motorius",
+    "title": "Codariocalyx motorius - Wikipedia"
+   }
+  },
+  "Gympie-gympie": {
+   "video": {
+    "url": "https://m.youtube.com/shorts/Wr38YATmxFA",
+    "start": 0,
+    "kind": "short",
+    "title": "Don't Touch This Leaf! Australia's Stinging Tree ⚠️"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Dendrocnide_moroides",
+    "title": "Dendrocnide moroides - Wikipedia"
+   }
+  },
+  "Manchineel": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/2qRBOLaKBoA",
+    "start": 0,
+    "kind": "short",
+    "title": "Manchineel Tree: The Deadliest Tree On Earth #Plants #Trees #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Manchineel",
+    "title": "Manchineel - Wikipedia"
+   }
+  },
+  "Bullhorn acacia": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/VZgZqwFeemU",
+    "start": 0,
+    "kind": "short",
+    "title": "This Tree Pays an ANT ARMY #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Vachellia_cornigera",
+    "title": "Vachellia cornigera - Wikipedia"
+   }
+  },
+  "Wild tobacco": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/ZkPxLVnnn8M",
+    "start": 0,
+    "kind": "short",
+    "title": "This Plant Changes Its Schedule to Survive"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Nicotiana_attenuata",
+    "title": "Nicotiana attenuata - Wikipedia"
+   }
+  },
+  "Pando": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/O0Ah1J-261U",
+    "start": 0,
+    "kind": "short",
+    "title": "Pando: The Forest That's Really One Living Thing"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pando_(tree)",
+    "title": "Pando (tree) - Wikipedia"
+   }
+  },
+  "Great Basin bristlecone pine": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/C4T2ZWwEOSI",
+    "start": 0,
+    "kind": "short",
+    "title": "Methuselah: Why the World's Oldest Tree's Location Is Secret #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pinus_longaeva",
+    "title": "Pinus longaeva - Wikipedia"
+   }
+  },
+  "Welwitschia": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/jc7WoNgG9uY",
+    "start": 0,
+    "kind": "short",
+    "title": "Welwitschia Mirabilis: The 1,000-Year-Old Desert Plant! #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Welwitschia",
+    "title": "Welwitschia - Wikipedia"
+   }
+  },
+  "Judean date palm": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/fpF-jJBHI6g",
+    "start": 0,
+    "kind": "short",
+    "title": "A 2,000-Year-Old Seed From Masada Grew Into a Tree #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Judean_date_palm",
+    "title": "Judean date palm - Wikipedia"
+   }
+  },
+  "Resurrection plant": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/-a67uzounmY",
+    "start": 0,
+    "kind": "short",
+    "title": "Selaginella lepidophylla Resurrection Plant #plants #timelapse"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Selaginella_lepidophylla",
+    "title": "Selaginella lepidophylla - Wikipedia"
+   }
+  },
+  "Dragon's blood tree": {
+   "video": {
+    "url": "https://www.youtube.com/hashtag/dracaenacinnabari",
+    "start": 0,
+    "kind": "short",
+    "title": "Dragon's Blood Trees Bleed Red"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Dracaena_cinnabari",
+    "title": "Dracaena cinnabari - Wikipedia"
+   }
+  },
+  "Beach evening primrose": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=GmbGa2TxL90",
+    "start": 0,
+    "kind": "short",
+    "title": "This Flower Changes Its Nectar When It Hears Bees! | Oenothera drummondii"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Oenothera_drummondii",
+    "title": "Oenothera drummondii - Wikipedia"
+   }
+  },
+  "Thale cress": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=XGJXqk94u6I",
+    "start": 0,
+    "kind": "short",
+    "title": "Arabidopsis thaliana: The Tiny Plant Revolutionizing Science!"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Arabidopsis_thaliana",
+    "title": "Arabidopsis thaliana - Wikipedia"
+   }
+  },
+  "Sagebrush": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/ZFD8dxLqmy0",
+    "start": 0,
+    "kind": "short",
+    "title": "Sagebrush Plants Warn Each Other of Insect Attacks"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Artemisia_tridentata",
+    "title": "Artemisia tridentata - Wikipedia"
+   }
+  }
+ }
+}

@@ -45,7 +45,17 @@
     "heat"
    ],
    "wiki": "Venus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Venus_from_Mariner_10.jpg/960px-Venus_from_Mariner_10.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Venus_from_Mariner_10.jpg/960px-Venus_from_Mariner_10.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=TVZJWxsLtZw",
+    "start": 0,
+    "kind": "youtube",
+    "title": "A Day on Venus Is Longer Than Its Year 🤯"
+   },
+   "article": {
+    "url": "https://spaceplace.nasa.gov/all-about-venus/",
+    "title": "Venus Facts - NASA Science"
+   }
   },
   {
    "name": "Diamond rain on Neptune and Uranus",
@@ -62,7 +72,17 @@
     "chemistry"
    ],
    "wiki": "Neptune",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Neptune_Voyager2_color_calibrated.png/960px-Neptune_Voyager2_color_calibrated.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Neptune_Voyager2_color_calibrated.png/960px-Neptune_Voyager2_color_calibrated.png",
+   "video": {
+    "url": "https://www.youtube.com/shorts/KA4QGv5E5yI",
+    "start": 0,
+    "kind": "short",
+    "title": "It Might Be Raining Diamonds Inside Neptune 💎 #space #shorts"
+   },
+   "article": {
+    "url": "https://www.llnl.gov/article/43621/scientists-create-diamond-rain-forms-interior-icy-giant-planets-neptune",
+    "title": "Making Diamond Rain on Uranus and Neptune - Lawrence Livermore National Laboratory"
+   }
   },
   {
    "name": "Io: the volcanic moon",
@@ -79,7 +99,17 @@
     "jupiter"
    ],
    "wiki": "Io (moon)",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Io_highest_resolution_natural_color.png/960px-Io_highest_resolution_natural_color.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Io_highest_resolution_natural_color.png/960px-Io_highest_resolution_natural_color.png",
+   "video": {
+    "url": "https://www.youtube.com/shorts/q23RrJWid-o",
+    "start": 0,
+    "kind": "short",
+    "title": "La plus grosse éruption jamais vue sur Io !"
+   },
+   "article": {
+    "url": "https://science.nasa.gov/jupiter/jupiter-moons/io/",
+    "title": "Io: Jupiter's Volcanic Moon - NASA Science"
+   }
   },
   {
    "name": "Enceladus: the geyser moon",
@@ -96,7 +126,17 @@
     "saturn"
    ],
    "wiki": "Enceladus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/PIA17202_-_Approaching_Enceladus.jpg/960px-PIA17202_-_Approaching_Enceladus.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/PIA17202_-_Approaching_Enceladus.jpg/960px-PIA17202_-_Approaching_Enceladus.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/rdavwmUQc5w",
+    "start": 0,
+    "kind": "short",
+    "title": "Why Saturn's Tiny Moon Enceladus Shoots Giant Ice Plumes Into Space #space #shorts"
+   },
+   "article": {
+    "url": "https://science.nasa.gov/saturn/moons/enceladus/",
+    "title": "Enceladus - NASA Science"
+   }
   },
   {
    "name": "Olympus Mons",
@@ -113,7 +153,17 @@
     "geology"
    ],
    "wiki": "Olympus Mons",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Olympus_Mons_-_ESA_Mars_Express_-_Flickr_-_Andrea_Luck.png/960px-Olympus_Mons_-_ESA_Mars_Express_-_Flickr_-_Andrea_Luck.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Olympus_Mons_-_ESA_Mars_Express_-_Flickr_-_Andrea_Luck.png/960px-Olympus_Mons_-_ESA_Mars_Express_-_Flickr_-_Andrea_Luck.png",
+   "video": {
+    "url": "https://www.youtube.com/shorts/TB1-BkJfy2E",
+    "start": 0,
+    "kind": "short",
+    "title": "Mars Has the Biggest Volcano in the Solar System! 🌋 #shorts #mars"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Olympus_Mons",
+    "title": "Olympus Mons - Wikipedia"
+   }
   },
   {
    "name": "Miranda and Verona Rupes",
@@ -130,7 +180,17 @@
     "tectonics"
    ],
    "wiki": "Verona Rupes",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Miranda_High_Resolution_of_Large_Fault_%28rotated%29.jpg/960px-Miranda_High_Resolution_of_Large_Fault_%28rotated%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Miranda_High_Resolution_of_Large_Fault_%28rotated%29.jpg/960px-Miranda_High_Resolution_of_Large_Fault_%28rotated%29.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/tpTIAPjzyQI",
+    "start": 0,
+    "kind": "short",
+    "title": "The Tallest Cliff in the Solar System? #space #universe #science #astronomy #cosmos"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Verona_Rupes",
+    "title": "Verona Rupes - Wikipedia"
+   }
   },
   {
    "name": "Kepler-16b: the two-sun planet",
@@ -147,7 +207,17 @@
     "kepler"
    ],
    "wiki": "Kepler-16b",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Kepler-16.jpg/960px-Kepler-16.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Kepler-16.jpg/960px-Kepler-16.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/N9GkMr70oAI",
+    "start": 0,
+    "kind": "short",
+    "title": "Two suns. One planet. 🌅🌅Kepler-16b circles two stars every 229 days #shorts"
+   },
+   "article": {
+    "url": "https://science.nasa.gov/exoplanet-catalog/kepler-16b/",
+    "title": "Kepler-16b - NASA Exoplanet Exploration"
+   }
   },
   {
    "name": "HD 189733b: sideways glass rain",
@@ -164,7 +234,17 @@
     "hot-jupiter"
    ],
    "wiki": "HD 189733 b",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/HD_189733_b_comparison.png/960px-HD_189733_b_comparison.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/HD_189733_b_comparison.png/960px-HD_189733_b_comparison.png",
+   "video": {
+    "url": "https://www.youtube.com/shorts/yQzo-Gyxny8",
+    "start": 0,
+    "kind": "short",
+    "title": "A Planet Where It Rains Glass Sideways! 🌌 | HD 189733b #Shorts"
+   },
+   "article": {
+    "url": "https://www.nasa.gov/image-article/rains-of-terror-exoplanet-hd-189733b/",
+    "title": "HD 189733 b - NASA Exoplanet Exploration"
+   }
   },
   {
    "name": "WASP-76b: iron rain on the nightside",
@@ -181,7 +261,13 @@
     "weather"
    ],
    "wiki": "WASP-76b",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/WASP-76bEffetdeGloire.jpg/960px-WASP-76bEffetdeGloire.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/WASP-76bEffetdeGloire.jpg/960px-WASP-76bEffetdeGloire.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/ZzkVmKM-f4k",
+    "start": 0,
+    "kind": "short",
+    "title": "The Planet Where It Rains Iron 🪐🔥 (WASP-76b)"
+   }
   },
   {
    "name": "55 Cancri e: the magma super-Earth",
@@ -198,7 +284,17 @@
     "jwst"
    ],
    "wiki": "55 Cancri Ae",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Super-Earth_Exoplanet_55_Cancri_e_%28Artist%E2%80%99s_Concept%29_%282024-102%29.png/960px-Super-Earth_Exoplanet_55_Cancri_e_%28Artist%E2%80%99s_Concept%29_%282024-102%29.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Super-Earth_Exoplanet_55_Cancri_e_%28Artist%E2%80%99s_Concept%29_%282024-102%29.png/960px-Super-Earth_Exoplanet_55_Cancri_e_%28Artist%E2%80%99s_Concept%29_%282024-102%29.png",
+   "video": {
+    "url": "https://www.youtube.com/shorts/BXujRXLZG-M",
+    "start": 0,
+    "kind": "short",
+    "title": "Lava Ocean Super-Earth: Worlds of Magma Seas (55 Cancri e)"
+   },
+   "article": {
+    "url": "https://science.nasa.gov/missions/webb/nasas-webb-hints-at-possible-atmosphere-surrounding-rocky-exoplanet/",
+    "title": "NASA's Webb Hints at Possible Atmosphere Surrounding Rocky Exoplanet 55 Cancri e"
+   }
   },
   {
    "name": "The Methuselah star (HD 140283)",
@@ -215,7 +311,17 @@
     "metal-poor"
    ],
    "wiki": "HD 140283",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Oldest_star_in_solar_neighbourhood.jpg/960px-Oldest_star_in_solar_neighbourhood.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Oldest_star_in_solar_neighbourhood.jpg/960px-Oldest_star_in_solar_neighbourhood.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=IXCGBwvhlXk&vl=ml",
+    "start": 0,
+    "kind": "youtube",
+    "title": "This Star Is Older Than the Universe — And We Finally Know Why"
+   },
+   "article": {
+    "url": "https://science.nasa.gov/asset/hubble/oldest-star-in-solar-neighborhood/",
+    "title": "Hubble Finds Birth Certificate of Oldest Known Star - NASA"
+   }
   },
   {
    "name": "UY Scuti and Stephenson 2-18: hypergiant stars",
@@ -232,7 +338,17 @@
     "milky-way"
    ],
    "wiki": "UY Scuti",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/UY_Scuti_PanSTARRS_DR1.png/960px-UY_Scuti_PanSTARRS_DR1.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/UY_Scuti_PanSTARRS_DR1.png/960px-UY_Scuti_PanSTARRS_DR1.png",
+   "video": {
+    "url": "https://www.youtube.com/shorts/IbSppDBArv8",
+    "start": 0,
+    "kind": "short",
+    "title": "Stephenson 2-18, la plus grand étoile jamais découverte #univers #science #astronomie #nasa #astro"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Stephenson_2_DFK_1",
+    "title": "Stephenson 2 DFK 1 - Wikipedia"
+   }
   },
   {
    "name": "R136a1: the heaviest known star",
@@ -249,7 +365,17 @@
     "luminous"
    ],
    "wiki": "R136a1",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/The_young_cluster_R136.jpg/960px-The_young_cluster_R136.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/The_young_cluster_R136.jpg/960px-The_young_cluster_R136.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/jIo_8C_0B0s",
+    "start": 0,
+    "kind": "short",
+    "title": "The Most Extreme Star in the Universe"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/R136a1",
+    "title": "R136a1 - Wikipedia"
+   }
   },
   {
    "name": "Earendel (WHL0137-LS): the farthest known star",
@@ -266,7 +392,17 @@
     "hubble"
    ],
    "wiki": "Earendel (astronomical object)",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Earendel_and_the_Sunrise_Arc_in_the_galaxy_cluster_WHL0137-08_%28sunrisearc2%29.jpg/960px-Earendel_and_the_Sunrise_Arc_in_the_galaxy_cluster_WHL0137-08_%28sunrisearc2%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Earendel_and_the_Sunrise_Arc_in_the_galaxy_cluster_WHL0137-08_%28sunrisearc2%29.jpg/960px-Earendel_and_the_Sunrise_Arc_in_the_galaxy_cluster_WHL0137-08_%28sunrisearc2%29.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/Apf6-E3ntYI",
+    "start": 0,
+    "kind": "short",
+    "title": "Earendel, the MOST DISTANT Star #Shorts #600K"
+   },
+   "article": {
+    "url": "https://science.nasa.gov/missions/webb/webb-reveals-colors-of-earendel-most-distant-star-ever-detected/",
+    "title": "Webb Reveals Colors of Earendel, Most Distant Star Ever Detected - NASA"
+   }
   },
   {
    "name": "PSR J1748-2446ad: the fastest-spinning star",
@@ -283,7 +419,17 @@
     "speed"
    ],
    "wiki": "PSR J1748−2446ad",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Location_of_PSR_J1748-2446ad.png/960px-Location_of_PSR_J1748-2446ad.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Location_of_PSR_J1748-2446ad.png/960px-Location_of_PSR_J1748-2446ad.png",
+   "video": {
+    "url": "https://www.youtube.com/shorts/nub48D9thfY",
+    "start": 0,
+    "kind": "short",
+    "title": "The Fastest Pulsar in the Universe – PSR J1748−2446ad #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/PSR_J1748%E2%88%922446ad",
+    "title": "PSR J1748−2446ad - Wikipedia"
+   }
   },
   {
    "name": "Przybylski's Star",
@@ -300,7 +446,17 @@
     "mystery"
    ],
    "wiki": "Przybylski's Star",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Przybylski%27s_Star.jpg/960px-Przybylski%27s_Star.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Przybylski%27s_Star.jpg/960px-Przybylski%27s_Star.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/mMJ9GTIbPZg",
+    "start": 0,
+    "kind": "short",
+    "title": "Przybylski's Star: The Mysterious Star With Radioactive Elements! #shorts #spaceexploration"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Przybylski%27s_Star",
+    "title": "Przybylski's Star - Wikipedia"
+   }
   },
   {
    "name": "Neutron star density",
@@ -317,7 +473,17 @@
     "gravity"
    ],
    "wiki": "Neutron star",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Moving_heart_of_the_Crab_Nebula.jpg/960px-Moving_heart_of_the_Crab_Nebula.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Moving_heart_of_the_Crab_Nebula.jpg/960px-Moving_heart_of_the_Crab_Nebula.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/mbD2OQIo6C0",
+    "start": 0,
+    "kind": "short",
+    "title": "A Teaspoon of a Neutron Star Weighs a Billion Tons — Explained in 30 Seconds 🌟"
+   },
+   "article": {
+    "url": "https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html",
+    "title": "Neutron Stars - NASA"
+   }
   },
   {
    "name": "Magnetars: the strongest magnets in space",
@@ -334,7 +500,17 @@
     "starquake"
    ],
    "wiki": "Magnetar",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Artist%E2%80%99s_impression_of_the_magnetar_in_the_star_cluster_Westerlund_1.jpg/960px-Artist%E2%80%99s_impression_of_the_magnetar_in_the_star_cluster_Westerlund_1.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Artist%E2%80%99s_impression_of_the_magnetar_in_the_star_cluster_Westerlund_1.jpg/960px-Artist%E2%80%99s_impression_of_the_magnetar_in_the_star_cluster_Westerlund_1.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/ucKzpDG48rg",
+    "start": 0,
+    "kind": "short",
+    "title": "Magnetars: The Most Powerful Magnets in the Universe #Shorts"
+   },
+   "article": {
+    "url": "https://imagine.gsfc.nasa.gov/science/featured_science/tenyear/magnetars.html",
+    "title": "Magnetars - NASA"
+   }
   },
   {
    "name": "The sound of a black hole (Perseus cluster)",
@@ -351,7 +527,17 @@
     "x-ray"
    ],
    "wiki": "Perseus Cluster",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Central_regions_Perseus_galaxy_cluster.jpg/960px-Central_regions_Perseus_galaxy_cluster.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Central_regions_Perseus_galaxy_cluster.jpg/960px-Central_regions_Perseus_galaxy_cluster.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/f-ieTTKAUxc",
+    "start": 0,
+    "kind": "short",
+    "title": "The Sound of a Black Hole | NASA Sonification #blackhole #sonification #spacesounds #shorts"
+   },
+   "article": {
+    "url": "https://science.nasa.gov/science-research/astrophysics/data-sonifications/",
+    "title": "New NASA Black Hole Sonifications with a Remix - NASA"
+   }
   },
   {
    "name": "TON 618 and Phoenix A: ultramassive black holes",
@@ -368,7 +554,17 @@
     "record"
    ],
    "wiki": "TON 618",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/e/e1/TON_618_SDSS9_version_3.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/e1/TON_618_SDSS9_version_3.jpg",
+   "video": {
+    "url": "https://m.youtube.com/shorts/gEXATkvhEYQ",
+    "start": 0,
+    "kind": "short",
+    "title": "TON 618 vs Phoenix A | Black Hole Size Comparison 💀"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/TON_618",
+    "title": "TON 618 - Wikipedia"
+   }
   },
   {
    "name": "M87*: the first photographed black hole",
@@ -385,7 +581,17 @@
     "imaging"
    ],
    "wiki": "Messier 87",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Messier_87_Hubble_WikiSky.jpg/960px-Messier_87_Hubble_WikiSky.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Messier_87_Hubble_WikiSky.jpg/960px-Messier_87_Hubble_WikiSky.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/J4FtRWVoHNg",
+    "start": 0,
+    "kind": "short",
+    "title": "First Photo of a Black Hole: M87* Revealed #Shorts"
+   },
+   "article": {
+    "url": "https://science.nasa.gov/resource/first-image-of-a-black-hole/",
+    "title": "Black Hole Image Makes History - NASA"
+   }
   },
   {
    "name": "Lucy (BPM 37093): the crystallising white dwarf",
@@ -402,7 +608,17 @@
     "dead-star"
    ],
    "wiki": "BPM 37093",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/V886CenLightCurve.png/960px-V886CenLightCurve.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/V886CenLightCurve.png/960px-V886CenLightCurve.png",
+   "video": {
+    "url": "https://www.youtube.com/shorts/PsLcCuJz3do",
+    "start": 0,
+    "kind": "short",
+    "title": "This diamond in space is bigger than Earth"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/BPM_37093",
+    "title": "BPM 37093 - Wikipedia"
+   }
   },
   {
    "name": "The Boomerang Nebula: the coldest known place",
@@ -419,7 +635,17 @@
     "dying-star"
    ],
    "wiki": "Boomerang Nebula",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Boomerang_nebula.jpg/960px-Boomerang_nebula.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Boomerang_nebula.jpg/960px-Boomerang_nebula.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/pydHaOc-gkc",
+    "start": 0,
+    "kind": "short",
+    "title": "Boomerang Nebula: The Coldest Place in the Universe ❄️ #Shorts"
+   },
+   "article": {
+    "url": "https://www.jpl.nasa.gov/news/boomerang-nebula-boasts-the-coolest-spot-in-the-universe/",
+    "title": "Boomerang Nebula - NASA"
+   }
   },
   {
    "name": "Sagittarius B2: the raspberry-flavoured cloud",
@@ -436,7 +662,17 @@
     "galactic-centre"
    ],
    "wiki": "Sagittarius B2",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Sagittarius_B2_%28MIRI_image%29_%2854809543600%29.jpg/960px-Sagittarius_B2_%28MIRI_image%29_%2854809543600%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Sagittarius_B2_%28MIRI_image%29_%2854809543600%29.jpg/960px-Sagittarius_B2_%28MIRI_image%29_%2854809543600%29.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/2yW2VjvBZwc",
+    "start": 0,
+    "kind": "short",
+    "title": "There's a Raspberry-Rum Cloud in Space… and It's Poison ☠️🍓 #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sagittarius_B2",
+    "title": "Sagittarius B2 - Wikipedia"
+   }
   },
   {
    "name": "APM 08279+5255: the largest water reservoir",
@@ -453,7 +689,17 @@
     "cloud"
    ],
    "wiki": "APM 08279+5255",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Quasar_in_Water_Vapor_concept.jpg/960px-Quasar_in_Water_Vapor_concept.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Quasar_in_Water_Vapor_concept.jpg/960px-Quasar_in_Water_Vapor_concept.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/m1lYvywEzkw",
+    "start": 0,
+    "kind": "short",
+    "title": "The Biggest Water Reservoir in the Universe"
+   },
+   "article": {
+    "url": "https://www.jpl.nasa.gov/news/astronomers-find-largest-most-distant-reservoir-of-water/",
+    "title": "Astronomers Find Largest, Most Distant Reservoir of Water - NASA"
+   }
   },
   {
    "name": "The Boötes Void",
@@ -470,7 +716,17 @@
     "galaxies"
    ],
    "wiki": "Boötes Void",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Boovoid.png"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Boovoid.png",
+   "video": {
+    "url": "https://www.youtube.com/shorts/-M1XzCNisJo",
+    "start": 0,
+    "kind": "short",
+    "title": "The Boötes Void: The Great Nothing #space #astronomy #universe"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bo%C3%B6tes_Void",
+    "title": "Boötes Void - Wikipedia"
+   }
   },
   {
    "name": "The Hercules-Corona Borealis Great Wall",
@@ -487,7 +743,17 @@
     "disputed"
    ],
    "wiki": "Hercules–Corona Borealis Great Wall",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Horv%C3%A1th_et_al._-_New_data_support_the_existence_of_the_Hercules-Corona_Borealis_Great_Wall_-_Distribution_of_GRBs_with_measured_redshift.svg/960px-Horv%C3%A1th_et_al._-_New_data_support_the_existence_of_the_Hercules-Corona_Borealis_Great_Wall_-_Distribution_of_GRBs_with_measured_redshift.svg.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Horv%C3%A1th_et_al._-_New_data_support_the_existence_of_the_Hercules-Corona_Borealis_Great_Wall_-_Distribution_of_GRBs_with_measured_redshift.svg/960px-Horv%C3%A1th_et_al._-_New_data_support_the_existence_of_the_Hercules-Corona_Borealis_Great_Wall_-_Distribution_of_GRBs_with_measured_redshift.svg.png",
+   "video": {
+    "url": "https://www.youtube.com/shorts/XYeLLVFi7uQ",
+    "start": 0,
+    "kind": "short",
+    "title": "The Hercules-Corona Borealis Great Wall"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hercules%E2%80%93Corona_Borealis_Great_Wall",
+    "title": "Hercules–Corona Borealis Great Wall - Wikipedia"
+   }
   },
   {
    "name": "The Great Attractor",
@@ -504,7 +770,17 @@
     "galaxies"
    ],
    "wiki": "Great Attractor",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Gran_Atractor.jpg/960px-Gran_Atractor.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Gran_Atractor.jpg/960px-Gran_Atractor.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/Ftn9K-px6o4",
+    "start": 0,
+    "kind": "short",
+    "title": "The Great Attractor and Laniakea"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Great_Attractor",
+    "title": "Great Attractor - Wikipedia"
+   }
   },
   {
    "name": "Hoag's Object: the ring galaxy",
@@ -521,7 +797,17 @@
     "puzzle"
    ],
    "wiki": "Hoag's Object",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Hoag%27s_object.jpg/960px-Hoag%27s_object.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Hoag%27s_object.jpg/960px-Hoag%27s_object.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/VJ_auwHwMkg",
+    "start": 0,
+    "kind": "short",
+    "title": "Hoag's Object: The Ring Galaxy Nobody Can Explain #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hoag%27s_Object",
+    "title": "Hoag's Object - Wikipedia"
+   }
   },
   {
    "name": "Tabby's Star (KIC 8462852)",
@@ -538,7 +824,17 @@
     "disputed"
    ],
    "wiki": "Tabby's Star",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/5/5e/KIC_8462852_in_IR_and_UV.png"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/5e/KIC_8462852_in_IR_and_UV.png",
+   "video": {
+    "url": "https://www.youtube.com/shorts/bIwSIujf-Zs",
+    "start": 0,
+    "kind": "short",
+    "title": "KIC 8462852 (Tabby's Star): The Alien Megastructure That Confused Scientists for 5 Year"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Tabby%27s_Star",
+    "title": "Tabby's Star - Wikipedia"
+   }
   },
   {
    "name": "'Oumuamua: the first interstellar visitor",
@@ -555,7 +851,17 @@
     "disputed"
    ],
    "wiki": "1I/ʻOumuamua",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/A2017U1_5gsmoothWHT_enhanced.jpg/960px-A2017U1_5gsmoothWHT_enhanced.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/A2017U1_5gsmoothWHT_enhanced.jpg/960px-A2017U1_5gsmoothWHT_enhanced.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/H07iM0eScCU",
+    "start": 0,
+    "kind": "short",
+    "title": "ʻOumuamua: The First Interstellar Object Ever Discovered"
+   },
+   "article": {
+    "url": "https://science.nasa.gov/solar-system/comets/oumuamua/",
+    "title": "'Oumuamua - NASA Science"
+   }
   },
   {
    "name": "The Wow! signal",
@@ -572,7 +878,17 @@
     "unexplained"
    ],
    "wiki": "Wow! signal",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Wow_signal.jpg/960px-Wow_signal.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Wow_signal.jpg/960px-Wow_signal.jpg",
+   "video": {
+    "url": "https://music.youtube.com/podcast/RjmyBAErWlA",
+    "start": 0,
+    "kind": "short",
+    "title": "The Wow! Signal: 1977 Alien Radio Mystery #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Wow!_signal",
+    "title": "Wow! signal - Wikipedia"
+   }
   },
   {
    "name": "Fast radio bursts (FRBs)",
@@ -589,7 +905,17 @@
     "deep-space"
    ],
    "wiki": "Fast radio burst",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Frb_1.png/960px-Frb_1.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Frb_1.png/960px-Frb_1.png",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=rkJH96Na6pI",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Fast Radio Bursts: Space's Deepest Mystery"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Fast_radio_burst",
+    "title": "Fast radio burst - Wikipedia"
+   }
   },
   {
    "name": "The Cosmic Cold Spot",
@@ -606,7 +932,17 @@
     "disputed"
    ],
    "wiki": "CMB cold spot",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/5/57/Eridanus_supervoid_in_celestial_sphere.png"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/57/Eridanus_supervoid_in_celestial_sphere.png",
+   "video": {
+    "url": "https://www.youtube.com/shorts/gnX8cgLkIsg",
+    "start": 0,
+    "kind": "short",
+    "title": "Did Another Universe Collide With Ours? The Mystery of the CMB Cold Spot #CMBColdSpot #space"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/CMB_cold_spot",
+    "title": "CMB cold spot - Wikipedia"
+   }
   },
   {
    "name": "Planet Nine: the suspected hidden world",
@@ -623,7 +959,17 @@
     "disputed"
    ],
    "wiki": "Planet Nine",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Planet_nine_artistic_plain.png/960px-Planet_nine_artistic_plain.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Planet_nine_artistic_plain.png/960px-Planet_nine_artistic_plain.png",
+   "video": {
+    "url": "https://www.youtube.com/shorts/yC0gK5KpoAg",
+    "start": 0,
+    "kind": "short",
+    "title": "The Terrifying Mystery of Planet Nine: Is a Giant World Hiding in Our Solar System? 🪐🌑 #shorts"
+   },
+   "article": {
+    "url": "https://science.nasa.gov/solar-system/planet-x/",
+    "title": "Hypothetical Planet X / Planet Nine - NASA Science"
+   }
   }
  ],
  "patterns": {

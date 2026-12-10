@@ -11,7 +11,11 @@
    "folklore": "Often taken as a ghost, a demon or a visiting soul. During the Great Thunderstorm of Widecombe-in-the-Moor, England, in 1638, a fireball burst into a church mid-service, killing four, and locals blamed the Devil, who was said to have struck a bargain with a local gambler.",
    "wiki": "Ball lightning",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Ball_lightning.png/960px-Ball_lightning.png",
-   "src": "https://commons.wikimedia.org/wiki/File:Ball_lightning.png"
+   "src": "https://commons.wikimedia.org/wiki/File:Ball_lightning.png",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ball_lightning",
+    "title": "Ball lightning - Wikipedia"
+   }
   },
   {
    "name": "Red sprites",
@@ -22,7 +26,11 @@
    "folklore": "Little recorded folklore, because so few people could see them. The scientific names themselves (sprites, elves, trolls, gnomes, pixies) were borrowed from fairy lore by the researchers.",
    "wiki": "Sprite (lightning)",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Sprites-Argentina-2014-02-02.png/960px-Sprites-Argentina-2014-02-02.png",
-   "src": "https://commons.wikimedia.org/wiki/File:Sprites-Argentina-2014-02-02.png"
+   "src": "https://commons.wikimedia.org/wiki/File:Sprites-Argentina-2014-02-02.png",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sprite_(lightning)",
+    "title": "Sprite (lightning) - Wikipedia"
+   }
   },
   {
    "name": "Brocken spectre",
@@ -33,7 +41,21 @@
    "folklore": "The Brocken is the legendary meeting place of witches on Walpurgis Night, and the spectre fed that reputation. In Scotland the Ben Macdui legend of the Big Grey Man (Am Fear Liath Mòr) may be partly explained by the same effect.",
    "wiki": "Brocken spectre",
    "img": "https://upload.wikimedia.org/wikipedia/commons/2/2e/View%2C_with_Brocken_Spectre%2C_from_top_of_cliff_-_geograph.org.uk_-_1043735.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:View,_with_Brocken_Spectre,_from_top_of_cliff_-_geograph.org.uk_-_1043735.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:View,_with_Brocken_Spectre,_from_top_of_cliff_-_geograph.org.uk_-_1043735.jpg",
+   "geo": [
+    51.799,
+    10.616
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=T2fFu13BKYQ",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Brocken Spectre: The Giant Ghost in the Fog That's Actually Your Shadow"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Brocken_spectre",
+    "title": "Brocken spectre - Wikipedia"
+   }
   },
   {
    "name": "Fire rainbow (circumhorizontal arc)",
@@ -43,7 +65,11 @@
    "cause": "Sunlight refracting through flat, plate-shaped ice crystals lying horizontally in cirrus cloud, possible only when the sun is higher than about 58 degrees.",
    "folklore": "Little recorded folklore; viral modern photos are often labelled as omens or signs from heaven.",
    "wiki": "Circumhorizontal arc",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Circumhorizontal_arc_%28Fire_Rainbow%29_in_the_Nepal_Himalayas.jpg/960px-Circumhorizontal_arc_%28Fire_Rainbow%29_in_the_Nepal_Himalayas.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Circumhorizontal_arc_%28Fire_Rainbow%29_in_the_Nepal_Himalayas.jpg/960px-Circumhorizontal_arc_%28Fire_Rainbow%29_in_the_Nepal_Himalayas.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Circumhorizontal_arc",
+    "title": "Circumhorizontal arc - Wikipedia"
+   }
   },
   {
    "name": "Catatumbo lightning",
@@ -53,7 +79,21 @@
    "cause": "Warm winds from the Caribbean meet cold air falling from the Andes over a hot, humid basin, creating thunderstorms almost every night.",
    "folklore": "Called the Lighthouse of Maracaibo by sailors. Legend says it lit up Sir Francis Drake's ships and spoiled a night attack in 1595, and a lightning bolt now sits on the flag of Zulia state.",
    "wiki": "Catatumbo lightning",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Catatumbo_Lightning_%28141677107%29.jpeg/960px-Catatumbo_Lightning_%28141677107%29.jpeg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Catatumbo_Lightning_%28141677107%29.jpeg/960px-Catatumbo_Lightning_%28141677107%29.jpeg",
+   "geo": [
+    9.342,
+    -71.713
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=seWRO9Gf8mE",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Catatumbo Lightning - The Neverending Storm (A Short Film by Jonas Piontek)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Catatumbo_lightning",
+    "title": "Catatumbo lightning - Wikipedia"
+   }
   },
   {
    "name": "Light pillars",
@@ -63,7 +103,11 @@
    "cause": "Flat ice crystals floating near the ground reflect lights below, so each lamp sends a pillar upward. Sun pillars form the same way at sunrise or sunset.",
    "folklore": "Commonly reported as UFOs or portals in modern times. Sun pillars have been read as heavenly swords or crosses, especially in medieval accounts of signs in the sky.",
    "wiki": "Light pillar",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Light_Pillars_and_Diamond_Dust_in_London_Ontario_Canada.jpg/960px-Light_Pillars_and_Diamond_Dust_in_London_Ontario_Canada.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Light_Pillars_and_Diamond_Dust_in_London_Ontario_Canada.jpg/960px-Light_Pillars_and_Diamond_Dust_in_London_Ontario_Canada.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Light_pillar",
+    "title": "Light pillar - Wikipedia"
+   }
   },
   {
    "name": "Green flash",
@@ -73,7 +117,11 @@
    "cause": "The atmosphere bends light like a prism, separating colours at the very edge of the sun; green is the last colour visible before the sun sets.",
    "folklore": "Jules Verne's 1882 novel The Green Ray draws on a Scottish legend that whoever sees it will no longer be deceived in matters of love. Sailors also say it shows that someone at sea is about to be lost, or that the viewer can see into their own heart.",
    "wiki": "Green flash",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Development_of_Green_Flash.jpg/960px-Development_of_Green_Flash.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Development_of_Green_Flash.jpg/960px-Development_of_Green_Flash.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Green_flash",
+    "title": "Green flash - Wikipedia"
+   }
   },
   {
    "name": "St Elmo's fire",
@@ -83,7 +131,17 @@
    "cause": "A corona discharge: the strong electric field of a storm ionises the air around sharp points, making it glow.",
    "folklore": "Named after St Erasmus, patron saint of sailors, and seen as his sign of protection. Ancient Greeks called a pair of lights Castor and Pollux and took it as good luck, while a single light (Helen) was a bad omen.",
    "wiki": "St. Elmo's fire",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Elmo%27s_fire-2.jpg/960px-Elmo%27s_fire-2.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Elmo%27s_fire-2.jpg/960px-Elmo%27s_fire-2.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=OpuxqBp-CXw",
+    "start": 0,
+    "kind": "youtube",
+    "title": "British Airways Flight 9 (Jakarta incident) - Falling From The Sky"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/St._Elmo%27s_fire",
+    "title": "St. Elmo's fire - Wikipedia"
+   }
   },
   {
    "name": "Earthquake lights",
@@ -93,7 +151,11 @@
    "cause": "Unknown and debated; some scientists doubt many reports. A leading theory says stressed rocks release electrical charges (positive holes) that reach the surface and ionise the air.",
    "folklore": "In Japan, lights before quakes were linked to the giant catfish Namazu stirring under the ground. In many cultures they were read as the sky warning of disaster.",
    "wiki": "Earthquake light",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Earthquake_light_at_Ebingen.png/960px-Earthquake_light_at_Ebingen.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Earthquake_light_at_Ebingen.png/960px-Earthquake_light_at_Ebingen.png",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Earthquake_light",
+    "title": "Earthquake light - Wikipedia"
+   }
   },
   {
    "name": "Noctilucent clouds",
@@ -103,7 +165,11 @@
    "cause": "Ice crystals forming on meteor dust at the edge of space, still lit by the sun from below the horizon. They were first reported in 1885, two years after Krakatoa erupted, and are becoming more common.",
    "folklore": "Little recorded folklore, since they seem to be a modern phenomenon. Some scientists link their spread to climate change, which makes them a modern omen.",
    "wiki": "Noctilucent cloud",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Noctilucent-clouds-msu-6817.jpg/960px-Noctilucent-clouds-msu-6817.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Noctilucent-clouds-msu-6817.jpg/960px-Noctilucent-clouds-msu-6817.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Noctilucent_cloud",
+    "title": "Noctilucent cloud - Wikipedia"
+   }
   },
   {
    "name": "Hessdalen lights",
@@ -112,7 +178,15 @@
    "what": "Balls of white, yellow or red light float above the valley, hover for minutes, then race away or vanish. In the early 1980s they appeared up to 20 times a week, and a research station still watches for them.",
    "cause": "Unknown. Theories include burning dust from the valley's minerals, natural plasma, and a kind of natural battery formed by rocks and the river.",
    "folklore": "Locals and visitors have linked them to UFOs and spirits. Few older legends are recorded, which makes the sudden 1980s outbreak more eerie.",
-   "wiki": "Hessdalen lights"
+   "wiki": "Hessdalen lights",
+   "geo": [
+    62.822,
+    11.196
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hessdalen_lights",
+    "title": "Hessdalen lights - Wikipedia"
+   }
   },
   {
    "name": "STEVE",
@@ -122,7 +196,17 @@
    "cause": "A river of very hot, fast-moving charged gas in the upper atmosphere. It is not a true aurora, and scientists still do not fully understand how it forms.",
    "folklore": "Named Steve by aurora watchers in Alberta in 2016, after a joke in the film Over the Hedge; scientists later turned the name into an acronym (Strong Thermal Emission Velocity Enhancement).",
    "wiki": "STEVE",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Optical_Steve.jpg/960px-Optical_Steve.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Optical_Steve.jpg/960px-Optical_Steve.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=slM_VBTnKn8",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Purple Streak Named 'Steve' Is a Whole New Type of Aurora | National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Steve_(atmospheric_phenomenon)",
+    "title": "Steve (atmospheric phenomenon) - Wikipedia"
+   }
   },
   {
    "name": "Fata Morgana",
@@ -132,7 +216,15 @@
    "cause": "A complex mirage made by layers of warm air lying on cold air, which bend light and stack distorted images of distant objects.",
    "folklore": "Named after Morgan le Fay, the sorceress of Arthurian legend, believed to build castles in the air to lure sailors. It is a likely source of the Flying Dutchman ghost ship story.",
    "wiki": "Fata Morgana (mirage)",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20160607_Ferry_FataMorgana_Mirage_BalticSea_DSC01734_PtrQs.jpg/960px-20160607_Ferry_FataMorgana_Mirage_BalticSea_DSC01734_PtrQs.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20160607_Ferry_FataMorgana_Mirage_BalticSea_DSC01734_PtrQs.jpg/960px-20160607_Ferry_FataMorgana_Mirage_BalticSea_DSC01734_PtrQs.jpg",
+   "geo": [
+    38.246,
+    15.635
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Fata_Morgana_(mirage)",
+    "title": "Fata Morgana (mirage) - Wikipedia"
+   }
   },
   {
    "name": "Novaya Zemlya effect",
@@ -142,7 +234,15 @@
    "cause": "A polar mirage: light from the sun below the horizon is bent along a layer of cold air, so its image rises early.",
    "folklore": "Little recorded folklore, but it is the kind of false dawn that can make freezing travellers believe they are saved.",
    "wiki": "Novaya Zemlya effect",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Green_flash_05-16-08-1.jpg/960px-Green_flash_05-16-08-1.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Green_flash_05-16-08-1.jpg/960px-Green_flash_05-16-08-1.jpg",
+   "geo": [
+    74.0,
+    56.0
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Novaya_Zemlya_effect",
+    "title": "Novaya Zemlya effect - Wikipedia"
+   }
   },
   {
    "name": "Min Min lights",
@@ -152,7 +252,21 @@
    "cause": "Not settled. A 2003 study proposed it is an inverted mirage carrying the light of distant headlights or campfires far beyond the horizon.",
    "folklore": "Aboriginal stories of the region speak of spirit lights, and settler legend says anyone who chases the light and catches it never returns. The name comes from the Min Min hotel, a burnt-out pub near a graveyard.",
    "wiki": "Min Min light",
-   "noimg": true
+   "noimg": true,
+   "geo": [
+    -22.91,
+    139.91
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Gc3xCrbxCGE",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Min Min Lights - Boulia"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Min_Min_light",
+    "title": "Min Min light - Wikipedia"
+   }
   },
   {
    "name": "Volcanic lightning",
@@ -162,7 +276,11 @@
    "cause": "Ash particles, ice and rock fragments collide and build up static charge in the plume, which then discharges as lightning.",
    "folklore": "Fed images of gods battling in the mountain. Many volcano cultures, from Iceland to the Pacific, saw eruptions with lightning as divine anger.",
    "wiki": "Volcanic lightning",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Taal_Lightning_Strike_During_Eruption_%28retouched%29.jpg/960px-Taal_Lightning_Strike_During_Eruption_%28retouched%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Taal_Lightning_Strike_During_Eruption_%28retouched%29.jpg/960px-Taal_Lightning_Strike_During_Eruption_%28retouched%29.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Volcanic_lightning",
+    "title": "Volcanic lightning - Wikipedia"
+   }
   },
   {
    "name": "Sun dogs and three suns",
@@ -173,7 +291,11 @@
    "folklore": "Before the Battle of Mortimer's Cross in 1461, Edward of York's army saw three suns and he declared it a sign of the Holy Trinity; he won and took the sun in splendour as his badge. Shakespeare put the scene in Henry VI.",
    "wiki": "Sun dog",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Halo_and_sun_dog_-_NOAA.jpg/960px-Halo_and_sun_dog_-_NOAA.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Halo_and_sun_dog_-_NOAA.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Halo_and_sun_dog_-_NOAA.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sun_dog",
+    "title": "Sun dog - Wikipedia"
+   }
   },
   {
    "name": "Will-o'-the-wisp",
@@ -183,7 +305,11 @@
    "cause": "Not confirmed. The leading idea is spontaneous burning of marsh gas (methane with phosphine) from rotting plants, but it has never been fully reproduced in the field, and reports have become rare.",
    "folklore": "Known as Jack-o'-lantern, ignis fatuus (foolish fire), corpse candles in Wales and hinkypunk in the West Country. In Japan the similar kitsunebi (fox fire) were lanterns of foxes, and Swedes saw them as souls of the unbaptised.",
    "wiki": "Will-o'-the-wisp",
-   "noimg": true
+   "noimg": true,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Will-o%27-the-wisp",
+    "title": "Will-o'-the-wisp - Wikipedia"
+   }
   },
   {
    "name": "Raining animals",
@@ -192,7 +318,15 @@
    "what": "Fish, frogs or worms fall from the sky with rain, sometimes alive and flapping on the streets. In Yoro, people say small fish fall almost every year after a summer storm.",
    "cause": "Usually explained by waterspouts or strong updrafts lifting small animals from lakes and dropping them miles away. For Yoro, some suggest the fish come up from underground rivers during floods.",
    "folklore": "Yoro holds a yearly Festival of the Rain of Fish and credits a 19th century priest, Father Subirana, who prayed for food for the poor. Pliny the Elder wrote of rains of frogs and fish in ancient Rome.",
-   "wiki": "Rain of animals"
+   "wiki": "Rain of animals",
+   "geo": [
+    15.137,
+    -87.127
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Rain_of_animals",
+    "title": "Rain of animals - Wikipedia"
+   }
   },
   {
    "name": "Blood rain",
@@ -201,7 +335,17 @@
    "what": "Red rain falls and stains clothes, walls and puddles as if the sky were bleeding. In Kerala in 2001 it fell on and off for two months.",
    "cause": "Usually red dust from the Sahara carried by wind. The Kerala red rain was traced to spores of a local alga, though one physicist claimed the cells came from space.",
    "folklore": "In Homer's Iliad, Zeus rains blood to mourn the death of his son Sarpedon. Medieval chronicles read blood rain as a sign of war, plague or God's anger.",
-   "wiki": "Blood rain"
+   "wiki": "Blood rain",
+   "geo": [
+    9.592,
+    76.522
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/e0/WaterSample.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:WaterSample.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Blood_rain",
+    "title": "Blood rain - Wikipedia"
+   }
   },
   {
    "name": "Fire whirls",
@@ -211,7 +355,12 @@
    "cause": "Intense heat creates a rising column of air that starts to spin when wind or terrain adds rotation, like a dust devil made of fire.",
    "folklore": "After the 1923 Great Kantō earthquake, a fire whirl swept an open ground in Tokyo where people had fled, killing around 38,000. It is remembered as the Dragon Twist, tatsumaki of fire.",
    "wiki": "Fire whirl",
-   "noimg": true
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Fire_whirl_%28FWS%29.jpg/960px-Fire_whirl_%28FWS%29.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Fire_whirl_(FWS).jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Fire_whirl",
+    "title": "Fire whirl - Wikipedia"
+   }
   },
   {
    "name": "Morning Glory cloud",
@@ -221,7 +370,21 @@
    "cause": "A solitary wave in the atmosphere, created where sea breezes from both sides of Cape York collide overnight. Its exact trigger is still being studied.",
    "folklore": "Local Aboriginal Garawa people know it as a seasonal sign. Today it draws glider pilots who surf the cloud on a kind of pilgrimage.",
    "wiki": "Morning Glory cloud",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/MorningGloryCloudBurketownFromPlane.jpg/960px-MorningGloryCloudBurketownFromPlane.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/MorningGloryCloudBurketownFromPlane.jpg/960px-MorningGloryCloudBurketownFromPlane.jpg",
+   "geo": [
+    -17.742,
+    139.546
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=RzurOLMD1BM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Hang Gliding a Morning Glory ( Jonny Durand ) Surfing the biggest wave Ever"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Morning_Glory_cloud",
+    "title": "Morning Glory cloud - Wikipedia"
+   }
   },
   {
    "name": "Haboob",
@@ -231,7 +394,21 @@
    "cause": "Cold air rushing down from a collapsing thunderstorm hits the ground and spreads outward, lifting a front of dust and sand.",
    "folklore": "The word comes from the Arabic for 'blowing'. Herodotus tells of the army of the Persian king Cambyses, 50,000 men, swallowed by a sandstorm in the Egyptian desert, a story long treated as legend.",
    "wiki": "Haboob",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Haboob_Ransom_Canyon_Texas_2009.jpg/960px-Haboob_Ransom_Canyon_Texas_2009.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Haboob_Ransom_Canyon_Texas_2009.jpg/960px-Haboob_Ransom_Canyon_Texas_2009.jpg",
+   "geo": [
+    15.501,
+    32.56
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Vl73rZDtBOM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "What's the difference between a haboob and a dust storm?"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Haboob",
+    "title": "Haboob - Wikipedia"
+   }
   },
   {
    "name": "Thundersnow",
@@ -241,7 +418,11 @@
    "cause": "Strong rising air inside a winter storm, often over warmer water, builds the charge needed for lightning even when it is cold enough to snow.",
    "folklore": "Old English weather lore treats winter thunder as a bad omen, with sayings linking it to a poor harvest or deaths to come.",
    "wiki": "Thundersnow",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/6/62/Occludedfront.gif"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/62/Occludedfront.gif",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Thundersnow",
+    "title": "Thundersnow - Wikipedia"
+   }
   },
   {
    "name": "Frost flowers",
@@ -251,7 +432,11 @@
    "cause": "On sea ice, water vapour freezes onto salty spots on very cold calm days; these flowers are salty and full of bacteria. On plants, sap is pushed out of the stem and freezes as it emerges.",
    "folklore": "Little recorded folklore.",
    "wiki": "Frost flower (sea ice)",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Frostflowers2.png"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Frostflowers2.png",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Frost_flower_(sea_ice)",
+    "title": "Frost flower (sea ice) - Wikipedia"
+   }
   },
   {
    "name": "Needle ice",
@@ -261,7 +446,11 @@
    "cause": "Water in the soil is drawn upward to the freezing surface, where it freezes in long needles that keep growing from the base.",
    "folklore": "Called shimobashira (frost pillars) in Japan, a word also given to a plant whose dead stems grow ice ribbons in winter.",
    "wiki": "Needle ice",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Needle_Ice.JPG/960px-Needle_Ice.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Needle_Ice.JPG/960px-Needle_Ice.JPG",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Needle_ice",
+    "title": "Needle ice - Wikipedia"
+   }
   },
   {
    "name": "Hair ice",
@@ -271,7 +460,15 @@
    "cause": "A fungus, Exidiopsis effusa, living in the wood shapes the ice as it freezes; the link was proven only in 2015, though Alfred Wegener suspected a fungus in 1918.",
    "folklore": "Known as ice wool or frost beard. Its overnight appearance on dead wood easily reads as the hair of a forest spirit or an old man of the woods.",
    "wiki": "Hair ice",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Seidenhaarige_Eiskristalle_im_Bergischen_Land%2C_Naafbachtal.jpg/960px-Seidenhaarige_Eiskristalle_im_Bergischen_Land%2C_Naafbachtal.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Seidenhaarige_Eiskristalle_im_Bergischen_Land%2C_Naafbachtal.jpg/960px-Seidenhaarige_Eiskristalle_im_Bergischen_Land%2C_Naafbachtal.jpg",
+   "geo": [
+    51.0,
+    7.3
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hair_ice",
+    "title": "Hair ice - Wikipedia"
+   }
   },
   {
    "name": "Snow rollers",
@@ -281,7 +478,11 @@
    "cause": "Wind pushes a thin, sticky top layer of snow over icy ground beneath, rolling it into a cylinder.",
    "folklore": "Little recorded folklore, but they look exactly like the work of invisible hands.",
    "wiki": "Snow roller",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Snow_Roller_in_Rocky_Mountain_National_Park.jpg/960px-Snow_Roller_in_Rocky_Mountain_National_Park.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Snow_Roller_in_Rocky_Mountain_National_Park.jpg/960px-Snow_Roller_in_Rocky_Mountain_National_Park.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Snow_roller",
+    "title": "Snow roller - Wikipedia"
+   }
   },
   {
    "name": "Sailing stones",
@@ -291,7 +492,15 @@
    "cause": "Solved in 2014 by time-lapse: thin sheets of ice form on a shallow layer of rainwater, break up in the sun, and light winds push the ice panels, which shove the rocks.",
    "folklore": "For decades, explanations ranged from magnetism to aliens and pranksters. The stones moved so rarely that no one had ever seen them move.",
    "wiki": "Sailing stones",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Racetrack_Playa_in_Death_Valley_National_Park.jpg/960px-Racetrack_Playa_in_Death_Valley_National_Park.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Racetrack_Playa_in_Death_Valley_National_Park.jpg/960px-Racetrack_Playa_in_Death_Valley_National_Park.jpg",
+   "geo": [
+    36.679,
+    -117.562
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sailing_stones",
+    "title": "Sailing stones - Wikipedia"
+   }
   },
   {
    "name": "Mud volcanoes",
@@ -301,7 +510,21 @@
    "cause": "Gas and water under pressure push mud up through cracks, often near oil and gas fields; methane can ignite. Whether Lusi was triggered by gas drilling or an earthquake is still debated.",
    "folklore": "Burning mud volcanoes and gas vents in Azerbaijan, 'land of fire', are linked to ancient fire worship and Zoroastrian sacred sites.",
    "wiki": "Mud volcano",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Gobustan_State_Reserve_04.png/960px-Gobustan_State_Reserve_04.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Gobustan_State_Reserve_04.png/960px-Gobustan_State_Reserve_04.png",
+   "geo": [
+    40.1,
+    49.38
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Ek1buV2HA68",
+    "start": 0,
+    "kind": "youtube",
+    "title": "World's Only Moving Mud Puddle"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Mud_volcano",
+    "title": "Mud volcano - Wikipedia"
+   }
   },
   {
    "name": "Darvaza gas crater",
@@ -311,7 +534,21 @@
    "cause": "Usually said to be a Soviet gas drilling site that collapsed, after which geologists set the methane alight to stop it spreading. The date and details are poorly documented.",
    "folklore": "Known as the Door to Hell or the Gates of Hell, a modern name that quickly became legend.",
    "wiki": "Darvaza gas crater",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Darvasa_gas_crater_panorama.jpg/960px-Darvasa_gas_crater_panorama.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Darvasa_gas_crater_panorama.jpg/960px-Darvasa_gas_crater_panorama.jpg",
+   "geo": [
+    40.253,
+    58.44
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=JkWq1xJqUQ4",
+    "start": 0,
+    "kind": "youtube",
+    "title": "[4K Drone] Darvaza Gas Crater (The Door to Hell) Turkmenistan"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Darvaza_gas_crater",
+    "title": "Darvaza gas crater - Wikipedia"
+   }
   },
   {
    "name": "Sinkholes",
@@ -321,7 +558,15 @@
    "cause": "Water slowly dissolves rock or washes away soil underneath, leaving a cavity until the surface collapses. Leaking pipes and heavy rain speed it up.",
    "folklore": "The Maya saw the cenotes of the Yucatán as entrances to Xibalba, the underworld, and threw offerings and people into them.",
    "wiki": "Sinkhole",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/07_Imotski_Crveno_Jezero_%281%29.jpg/960px-07_Imotski_Crveno_Jezero_%281%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/07_Imotski_Crveno_Jezero_%281%29.jpg/960px-07_Imotski_Crveno_Jezero_%281%29.jpg",
+   "geo": [
+    14.652,
+    -90.506
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sinkhole",
+    "title": "Sinkhole - Wikipedia"
+   }
   },
   {
    "name": "Frost quakes",
@@ -331,7 +576,11 @@
    "cause": "Called cryoseisms: water in saturated ground freezes quickly after a sudden temperature drop, expands, and cracks soil or rock with a bang.",
    "folklore": "Little recorded folklore, but the sudden bang with no visible source fits tales of house spirits and night knockings.",
    "wiki": "Cryoseism",
-   "noimg": true
+   "noimg": true,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Cryoseism",
+    "title": "Cryoseism - Wikipedia"
+   }
   },
   {
    "name": "Fairy circles",
@@ -341,7 +590,15 @@
    "cause": "Debated: one camp blames sand termites eating grass roots, another says grasses self-organise to share scarce water, as predicted by Alan Turing's pattern maths. Both may play a part.",
    "folklore": "In Namibia they are said to be footprints of the gods or marks left by a dragon breathing from underground. Aboriginal Martu people in Western Australia call them linyji and link them to termites.",
    "wiki": "Fairy circle (arid grass formation)",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Feenkreis_Marienflusstal_Namibia.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Feenkreis_Marienflusstal_Namibia.jpg",
+   "geo": [
+    -25.0,
+    15.95
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Fairy_circle_(arid_grass_formation)",
+    "title": "Fairy circle (arid grass formation) - Wikipedia"
+   }
   },
   {
    "name": "Eternal flames",
@@ -351,7 +608,15 @@
    "cause": "Natural gas, mostly methane, seeping up through cracks and kept alight once lit.",
    "folklore": "The Yanartaş fires are linked to the fire-breathing Chimera of Greek myth. Baba Gurgur is claimed in tradition as Nebuchadnezzar's fiery furnace, and the flames at Jwalamukhi are worshipped as the goddess Jwala Devi.",
    "wiki": "Yanartaş",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Chimaera_%287023446981%29.jpg/960px-Chimaera_%287023446981%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Chimaera_%287023446981%29.jpg/960px-Chimaera_%287023446981%29.jpg",
+   "geo": [
+    36.431,
+    30.456
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Yanarta%C5%9F",
+    "title": "Yanartaş - Wikipedia"
+   }
   },
   {
    "name": "Siberian blowout craters",
@@ -359,7 +624,15 @@
    "where": "Yamal and Gydan peninsulas, Arctic Siberia",
    "what": "Deep round holes appear suddenly in the tundra, some 20 to 50 metres wide, with earth thrown around them as if by an explosion. The first was spotted from a helicopter in 2014.",
    "cause": "Methane builds up under thawing permafrost in a mound until it bursts. Warming climate seems to make them more common.",
-   "folklore": "Yamal means 'end of the land' in the language of the Nenets reindeer herders. Early news stories linked the craters to missiles and meteorites."
+   "folklore": "Yamal means 'end of the land' in the language of the Nenets reindeer herders. Early news stories linked the craters to missiles and meteorites.",
+   "geo": [
+    69.971,
+    68.37
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Gas_emission_crater",
+    "title": "Gas emission crater - Wikipedia"
+   }
   },
   {
    "name": "Burning coal seams",
@@ -369,7 +642,15 @@
    "cause": "Underground coal catches fire, from lightning, bushfire or human activity, and slowly burns along the seam, impossible to put out.",
    "folklore": "Settlers first thought Burning Mountain was a volcano. The Wonnarua people of the area have their own Dreaming story for the fire.",
    "wiki": "Coal-seam fire",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Kohlebrand_Detail.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Kohlebrand_Detail.jpg",
+   "geo": [
+    40.804,
+    -76.341
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Coal-seam_fire",
+    "title": "Coal-seam fire - Wikipedia"
+   }
   },
   {
    "name": "Trovants",
@@ -379,7 +660,11 @@
    "cause": "Sandstone concretions: mineral-rich water slowly adds layers of cement to the stone, so they really do grow, but only a few centimetres in a thousand years.",
    "folklore": "Locals call them the living stones and say they breed, grow and even move.",
    "wiki": "Concretion",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/%D0%9A%D0%BE%D0%BD%D0%BA%D1%80%D0%B5%D1%86%D0%B8%D0%B8_%D0%B2_%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D0%BE%D0%BC_%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD%D0%B5._Concretions._Western_Kazakhstan.JPG/960px-%D0%9A%D0%BE%D0%BD%D0%BA%D1%80%D0%B5%D1%86%D0%B8%D0%B8_%D0%B2_%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D0%BE%D0%BC_%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD%D0%B5._Concretions._Western_Kazakhstan.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/%D0%9A%D0%BE%D0%BD%D0%BA%D1%80%D0%B5%D1%86%D0%B8%D0%B8_%D0%B2_%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D0%BE%D0%BC_%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD%D0%B5._Concretions._Western_Kazakhstan.JPG/960px-%D0%9A%D0%BE%D0%BD%D0%BA%D1%80%D0%B5%D1%86%D0%B8%D0%B8_%D0%B2_%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D0%BE%D0%BC_%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD%D0%B5._Concretions._Western_Kazakhstan.JPG",
+   "geo": [
+    45.14,
+    24.069
+   ]
   },
   {
    "name": "Mima mounds",
@@ -389,7 +674,15 @@
    "cause": "Unknown, debated for 150 years. Theories include generations of burrowing gophers, earthquake shaking, wind and erosion.",
    "folklore": "Settlers suspected ancient burial mounds, and later stories added aliens. No burials have been found.",
    "wiki": "Mima mounds",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/MIMA_MOUNDS.jpg/960px-MIMA_MOUNDS.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/MIMA_MOUNDS.jpg/960px-MIMA_MOUNDS.jpg",
+   "geo": [
+    46.89,
+    -123.049
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Mima_mounds",
+    "title": "Mima mounds - Wikipedia"
+   }
   },
   {
    "name": "Penitentes",
@@ -399,7 +692,21 @@
    "cause": "In thin, dry air the sun turns ice straight to vapour; small dips grow deeper and leave tall spikes between them.",
    "folklore": "Named because they look like rows of hooded penitent monks in procession. Darwin described them in 1835 and was told by locals they were made by the wind.",
    "wiki": "Penitente (snow formation)",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Penitentes_Upper_Rio_Blanco_Argentine.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Penitentes_Upper_Rio_Blanco_Argentine.jpg",
+   "geo": [
+    -32.653,
+    -70.011
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=P-rUeMXyRRA",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Paso de Agua Negra, el paso fronterizo mas alto del mundo! Argentina - Chile"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Penitente_(snow_formation)",
+    "title": "Penitente (snow formation) - Wikipedia"
+   }
   },
   {
    "name": "Tidal bores",
@@ -409,7 +716,21 @@
    "cause": "A strong incoming tide is squeezed into a funnel-shaped estuary and the water piles up into a moving wave.",
    "folklore": "In China the bore is said to be driven by the angry spirit of Wu Zixu, a loyal general whose body was thrown into the river; crowds gather around the 18th day of the eighth lunar month. Pororoca comes from the Tupi for 'great roar'.",
    "wiki": "Tidal bore",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/4/48/Tidal_Bore_-_geograph.org.uk_-_324581.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/48/Tidal_Bore_-_geograph.org.uk_-_324581.jpg",
+   "geo": [
+    30.4,
+    120.53
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/qiantangrivertide",
+    "start": 0,
+    "kind": "short",
+    "title": "Qiantang River Tide: The Spectacular Natural Tidal Bore in China #chinavlog"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Tidal_bore",
+    "title": "Tidal bore - Wikipedia"
+   }
   },
   {
    "name": "Naga fireballs",
@@ -419,7 +740,21 @@
    "cause": "Disputed. A 2002 Thai TV programme filmed what looked like soldiers firing tracer rounds on the Lao bank; others propose gas from the riverbed, which most scientists find unlikely.",
    "folklore": "Called bang fai phaya nak: the serpent king Naga, who lives under the Mekong, shoots fireballs to honour the Buddha's return from heaven.",
    "wiki": "Naga fireball",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Beung_Fai_Phraya_Nag_%28187%29_ball.JPG/960px-Beung_Fai_Phraya_Nag_%28187%29_ball.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Beung_Fai_Phraya_Nag_%28187%29_ball.JPG/960px-Beung_Fai_Phraya_Nag_%28187%29_ball.JPG",
+   "geo": [
+    17.878,
+    102.742
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/pNodDxdJ-EQ",
+    "start": 0,
+    "kind": "short",
+    "title": "Fireballs Shoot Out of This River Every Year 🔥🐍 #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Naga_fireball",
+    "title": "Naga fireball - Wikipedia"
+   }
   },
   {
    "name": "Milky seas",
@@ -429,7 +764,21 @@
    "cause": "Thought to be vast colonies of glowing bacteria, possibly Vibrio harveyi, living on algae blooms. Few have been sampled.",
    "folklore": "Sailors' accounts go back centuries and were often dismissed as tall tales. Jules Verne's Nautilus passes through a milk sea in Twenty Thousand Leagues Under the Seas.",
    "wiki": "Milky seas effect",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Mixed_phytoplankton_community_2.png/960px-Mixed_phytoplankton_community_2.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Mixed_phytoplankton_community_2.png/960px-Mixed_phytoplankton_community_2.png",
+   "geo": [
+    10.0,
+    55.0
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/2ftPFznOo4k",
+    "start": 0,
+    "kind": "short",
+    "title": "Milky Sea lights spotted from space #milkysea #science #bioluminescence"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Milky_seas_effect",
+    "title": "Milky seas effect - Wikipedia"
+   }
   },
   {
    "name": "Rogue waves",
@@ -439,7 +788,21 @@
    "cause": "Waves combine and focus energy, sometimes helped by currents; the exact mechanisms are still studied. The first measured one hit the Draupner platform on 1 January 1995, about 26 metres high.",
    "folklore": "For centuries sailors' stories of 'walls of water' were dismissed as exaggeration. They fit old tales of sea monsters and the anger of the sea gods.",
    "wiki": "Rogue wave",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Wea00800%2C1.jpg/960px-Wea00800%2C1.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Wea00800%2C1.jpg/960px-Wea00800%2C1.jpg",
+   "geo": [
+    58.189,
+    2.47
+   ],
+   "video": {
+    "url": "https://m.youtube.com/shorts/EDqp1KFSSb8",
+    "start": 0,
+    "kind": "short",
+    "title": "Massive Rogue Wave Slams North Sea Ship 🌊"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Rogue_wave",
+    "title": "Rogue wave - Wikipedia"
+   }
   },
   {
    "name": "Brinicles",
@@ -449,7 +812,15 @@
    "cause": "Very cold, salty brine leaks from forming sea ice, sinks, and freezes the seawater around it into a tube.",
    "folklore": "Little recorded folklore; first filmed in 2011 by the BBC, it was nicknamed the icicle of death.",
    "wiki": "Brinicle",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Brinicle_formation.png/960px-Brinicle_formation.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Brinicle_formation.png/960px-Brinicle_formation.png",
+   "geo": [
+    -77.683,
+    166.517
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Brinicle",
+    "title": "Brinicle - Wikipedia"
+   }
   },
   {
    "name": "Red tides",
@@ -459,7 +830,17 @@
    "cause": "Algal blooms of microorganisms such as Karenia brevis, which produce toxins that kill fish and poison shellfish.",
    "folklore": "Often linked to the first plague of Egypt in Exodus, when the Nile turned to blood and the fish died.",
    "wiki": "Harmful algal bloom",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/1/19/Blue-gree_algae_bloom_Lake_Erie.png"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/19/Blue-gree_algae_bloom_Lake_Erie.png",
+   "video": {
+    "url": "https://www.youtube.com/shorts/zDsSN1azs2M",
+    "start": 0,
+    "kind": "short",
+    "title": "Every Red Tide Explained: The Sea That Turns Red #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Red_tide",
+    "title": "Red tide - Wikipedia"
+   }
   },
   {
    "name": "Moskstraumen maelstrom",
@@ -469,7 +850,21 @@
    "cause": "Strong tides forced through a narrow, shallow channel between open sea and fjord create violent eddies.",
    "folklore": "In Norse myth the sea is salty because the magic mill Grótti grinds salt at the bottom, making a whirlpool. Edgar Allan Poe and Jules Verne made it a vortex that swallows ships, and it gave the word maelstrom to other languages.",
    "wiki": "Moskstraumen",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Moskstraumen.jpg/960px-Moskstraumen.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Moskstraumen.jpg/960px-Moskstraumen.jpg",
+   "geo": [
+    67.8,
+    12.8
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/moskstraumen",
+    "start": 0,
+    "kind": "short",
+    "title": "The Real Maelstrom: Norway's Whirlpool That Inspired Poe (#shorts)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Moskstraumen",
+    "title": "Moskstraumen - Wikipedia"
+   }
   },
   {
    "name": "Ice volcanoes",
@@ -479,7 +874,21 @@
    "cause": "Waves drive water under the shore ice and force it up through holes, where it freezes around the opening into a cone.",
    "folklore": "Little recorded folklore.",
    "wiki": "Ice volcano",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Ice_Volcano_over_Lake_Michigan%2C_March_2013.jpg/960px-Ice_Volcano_over_Lake_Michigan%2C_March_2013.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Ice_Volcano_over_Lake_Michigan%2C_March_2013.jpg/960px-Ice_Volcano_over_Lake_Michigan%2C_March_2013.jpg",
+   "geo": [
+    42.66,
+    -86.215
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/gLEh9s6k0Ww",
+    "start": 0,
+    "kind": "short",
+    "title": "Lake Michigan builds ice volcanoes that erupt slush with every wave #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ice_volcano",
+    "title": "Ice volcano - Wikipedia"
+   }
   },
   {
    "name": "The Boiling River",
@@ -490,7 +899,21 @@
    "folklore": "The name means 'boiled with the heat of the sun'. It is a sacred healing site for local Asháninka shamans, linked to Yacumama, the great serpent mother of waters.",
    "wiki": "Shanay-timpishka",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Boiling_River_%26_Ashaninka_shaman_Maestro_Juan_Flores_PC_Sof%C3%ADa_Ruzo.jpg/960px-Boiling_River_%26_Ashaninka_shaman_Maestro_Juan_Flores_PC_Sof%C3%ADa_Ruzo.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Boiling_River_%26_Ashaninka_shaman_Maestro_Juan_Flores_PC_Sof%C3%ADa_Ruzo.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Boiling_River_%26_Ashaninka_shaman_Maestro_Juan_Flores_PC_Sof%C3%ADa_Ruzo.jpg",
+   "geo": [
+    -8.813,
+    -74.736
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/SNcjNyXZ6wE",
+    "start": 0,
+    "kind": "short",
+    "title": "The Boiling River of the Amazon (True Story) #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Shanay-timpishka",
+    "title": "Shanay-timpishka - Wikipedia"
+   }
   },
   {
    "name": "Blood Falls",
@@ -500,7 +923,21 @@
    "cause": "Very salty, iron-rich water trapped under the glacier for over a million years seeps out and rusts in the air. It hosts microbes living without light or oxygen.",
    "folklore": "Little recorded folklore; first blamed on red algae.",
    "wiki": "Blood Falls",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Blood_Falls_by_Peter_Rejcek.jpg/960px-Blood_Falls_by_Peter_Rejcek.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Blood_Falls_by_Peter_Rejcek.jpg/960px-Blood_Falls_by_Peter_Rejcek.jpg",
+   "geo": [
+    -77.722,
+    162.273
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/MJYXlup2Cjw",
+    "start": 0,
+    "kind": "short",
+    "title": "The Blood Falls Mystery in Antarctica 🌍🩸"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Blood_Falls",
+    "title": "Blood Falls - Wikipedia"
+   }
   },
   {
    "name": "Underwater brine pools",
@@ -510,7 +947,21 @@
    "cause": "Ancient salt layers dissolve and form super-dense brine that pools on the seafloor without mixing, often with methane and hydrogen sulphide.",
    "folklore": "Little recorded folklore, since they were only found by submersibles.",
    "wiki": "Brine pool",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/4/4d/NOAAseep_600CratersBrinePools.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/4d/NOAAseep_600CratersBrinePools.jpg",
+   "geo": [
+    27.717,
+    -91.267
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/KPed04I_uLg",
+    "start": 0,
+    "kind": "short",
+    "title": "A Lake Under the Ocean? | Deep-Sea Brine Pool"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Brine_pool",
+    "title": "Brine pool - Wikipedia"
+   }
   },
   {
    "name": "Skyquakes (mistpouffers)",
@@ -519,7 +970,21 @@
    "what": "Deep booms like distant cannon fire roll across water or land from a clear sky. They come with no visible source and no shaking ground.",
    "cause": "Unknown. Theories include distant thunder carried by the atmosphere, small offshore earthquakes, gas bursting from the seabed, and sonic booms.",
    "folklore": "In Bangladesh the Barisal guns were once blamed on unseen battles or spirits. James Fenimore Cooper's 1850 story The Lake Gun drew on Seneca Lake legend.",
-   "wiki": "Skyquake"
+   "wiki": "Skyquake",
+   "geo": [
+    22.701,
+    90.353
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/oZnXNEzhTko",
+    "start": 0,
+    "kind": "short",
+    "title": "Mysterious Skyquakes-Earth's Unexplained Loud Booms!"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Skyquake",
+    "title": "Skyquake - Wikipedia"
+   }
   },
   {
    "name": "The Hum",
@@ -529,7 +994,21 @@
    "cause": "Unknown, and may differ by place. Windsor's hum was linked to an industrial island nearby; elsewhere theories include tinnitus, low-frequency industrial noise and natural ocean vibrations.",
    "folklore": "Modern folklore blames secret military projects, mind control and communications with submarines. Sufferers form online communities to map it.",
    "wiki": "The Hum",
-   "noimg": true
+   "noimg": true,
+   "geo": [
+    51.455,
+    -2.588
+   ],
+   "video": {
+    "url": "https://m.youtube.com/shorts/D9IkOT9UJNI",
+    "start": 0,
+    "kind": "short",
+    "title": "타오스 험 VS 브리스톨 험 — 두 도시를 괴롭히는 정체불명의 저음 #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/The_Hum",
+    "title": "The Hum - Wikipedia"
+   }
   },
   {
    "name": "The Bloop",
@@ -539,7 +1018,21 @@
    "cause": "Now identified by NOAA as an icequake: an Antarctic iceberg cracking and breaking apart.",
    "folklore": "The source lay near the fictional sunken city of R'lyeh in H. P. Lovecraft's stories, so fans claimed it was Cthulhu waking.",
    "wiki": "Bloop",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Bloop.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Bloop.jpg",
+   "geo": [
+    -50.0,
+    -100.0
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/yDIaLdbn9vg",
+    "start": 0,
+    "kind": "short",
+    "title": "The Bloop: Hear the Real NOAA Recording"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bloop",
+    "title": "Bloop - Wikipedia"
+   }
   },
   {
    "name": "Booming dunes",
@@ -549,7 +1042,21 @@
    "cause": "Grains of dry, rounded sand avalanche together and vibrate in sync; why only some dunes sing is still argued.",
    "folklore": "Marco Polo wrote that spirits in the Gobi called travellers by name and lured them away with music and drums. Arabic traditions credit djinn, and Mingsha Shan means Singing Sand Mountain.",
    "wiki": "Singing sand",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Altynemel_dune.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Altynemel_dune.jpg",
+   "geo": [
+    40.088,
+    94.666
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/bJIebsHovDY",
+    "start": 0,
+    "kind": "short",
+    "title": "The Dunes That Sing: Real Booming Sand"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Singing_sand",
+    "title": "Singing sand - Wikipedia"
+   }
   },
   {
    "name": "Ringing rocks",
@@ -559,7 +1066,22 @@
    "cause": "Not fully understood. The rock is a dense volcanic diabase, and weathering stresses may let it vibrate, but why only some ring is unclear.",
    "folklore": "Local stories say no birds or animals live in the field and that compasses go wrong there. Native American tradition in Montana is said to treat its ringing rocks as sacred.",
    "wiki": "Ringing rocks",
-   "noimg": true
+   "geo": [
+    40.562,
+    -75.128
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Boulder_field%2C_Ringing_Rocks_Park%2C_Bridgeton_Township%2C_PA.jpg/960px-Boulder_field%2C_Ringing_Rocks_Park%2C_Bridgeton_Township%2C_PA.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Boulder_field,_Ringing_Rocks_Park,_Bridgeton_Township,_PA.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/8AvgeS0Wp5M",
+    "start": 0,
+    "kind": "short",
+    "title": "Ringing Rocks Park: Pennsylvania Boulders That Ring Like Bells 🔔🪨"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ringing_rocks",
+    "title": "Ringing rocks - Wikipedia"
+   }
   },
   {
    "name": "Tunguska event",
@@ -569,7 +1091,21 @@
    "cause": "An asteroid or comet fragment exploded in the air a few kilometres above the ground.",
    "folklore": "Local Evenki people saw it as a visit from the thunder god Ogdy, or the curse of a shaman, and avoided the area. Later theories added antimatter, black holes and a crashed alien ship.",
    "wiki": "Tunguska event",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Tunguska_Ereignis-1.jpg/960px-Tunguska_Ereignis-1.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Tunguska_Ereignis-1.jpg/960px-Tunguska_Ereignis-1.jpg",
+   "geo": [
+    60.886,
+    101.894
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/L8FrYRxKt84",
+    "start": 0,
+    "kind": "short",
+    "title": "The Tunguska Event: Siberia's 1908 Explosion #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Tunguska_event",
+    "title": "Tunguska event - Wikipedia"
+   }
   },
   {
    "name": "The Year Without a Summer",
@@ -579,7 +1115,21 @@
    "cause": "Tambora threw so much sulphur into the stratosphere that it dimmed sunlight across the globe.",
    "folklore": "Americans called it Eighteen Hundred and Froze to Death. Kept indoors by storms at Lake Geneva, Mary Shelley began Frankenstein and John Polidori wrote The Vampyre.",
    "wiki": "Year Without a Summer",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/1816_summer.png/960px-1816_summer.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/1816_summer.png/960px-1816_summer.png",
+   "geo": [
+    -8.248,
+    117.991
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=L1TK4R6stGQ",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Why It Snowed in June 1816 | The Year Without a Summer"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Year_Without_a_Summer",
+    "title": "Year Without a Summer - Wikipedia"
+   }
   },
   {
    "name": "Carrington event",
@@ -589,7 +1139,17 @@
    "cause": "A massive solar flare and coronal mass ejection hit the earth's magnetic field, the strongest geomagnetic storm on record.",
    "folklore": "Many took the blood-red skies as signs of the end of the world or of war; some thought distant cities were on fire.",
    "wiki": "Carrington Event",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Carrington_Richard_drawing_of_1859_sunspots.jpeg/960px-Carrington_Richard_drawing_of_1859_sunspots.jpeg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Carrington_Richard_drawing_of_1859_sunspots.jpeg/960px-Carrington_Richard_drawing_of_1859_sunspots.jpeg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/zrzJOyGDqeA",
+    "start": 0,
+    "kind": "short",
+    "title": "The Carrington Event: The Solar Storm of 1859 #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Carrington_Event",
+    "title": "Carrington Event - Wikipedia"
+   }
   },
   {
    "name": "Lake Nyos limnic eruption",
@@ -599,7 +1159,21 @@
    "cause": "Volcanic carbon dioxide had built up in the deep water, and something, possibly a landslide, triggered its sudden release. Pipes now degas the lake.",
    "folklore": "Local traditions spoke of lake spirits and of lakes that could kill, and some survivors blamed angry spirits or a secret weapon. A similar smaller event at Lake Monoun in 1984 killed 37.",
    "wiki": "Lake Nyos disaster",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Tml15-16_Nc.jpg/960px-Tml15-16_Nc.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Tml15-16_Nc.jpg/960px-Tml15-16_Nc.jpg",
+   "geo": [
+    6.438,
+    10.299
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/2tyCFt4p-80",
+    "start": 0,
+    "kind": "short",
+    "title": "Lake Nyos 1986: The Invisible Disaster #shorts  #history #historyreopenedtv #facts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Lake_Nyos_disaster",
+    "title": "Lake Nyos disaster - Wikipedia"
+   }
   },
   {
    "name": "Krakatoa eruption",
@@ -609,7 +1183,21 @@
    "cause": "A violent volcanic eruption and collapse, followed by tsunamis that killed more than 36,000 people.",
    "folklore": "Fire crews in New York were called out because the red sky looked like a great fire. Some suggest the sky in Edvard Munch's The Scream echoes those sunsets.",
    "wiki": "1883 eruption of Krakatoa",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/De_uitbarsting_van_de_Krakatau%2C_KITLV_5888.tiff/lossy-page1-960px-De_uitbarsting_van_de_Krakatau%2C_KITLV_5888.tiff.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/De_uitbarsting_van_de_Krakatau%2C_KITLV_5888.tiff/lossy-page1-960px-De_uitbarsting_van_de_Krakatau%2C_KITLV_5888.tiff.jpg",
+   "geo": [
+    -6.102,
+    105.423
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/lAKhgptT0bA",
+    "start": 0,
+    "kind": "short",
+    "title": "The 1883 Krakatoa Eruption: A blast heard around the world #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa",
+    "title": "1883 eruption of Krakatoa - Wikipedia"
+   }
   },
   {
    "name": "New England's Dark Day",
@@ -619,7 +1207,21 @@
    "cause": "Smoke from huge wildfires in Ontario, combined with fog and cloud.",
    "folklore": "Many believed Judgement Day had come. In the Connecticut legislature Abraham Davenport refused to adjourn, saying if it was the end he would be found doing his duty, and asked for candles.",
    "wiki": "New England's Dark Day",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/1780_Raynal_and_Bonne_Map_of_New_England_and_the_Maritime_Provinces_-_Geographicus_-_Canada-bonne-1780.jpg/960px-1780_Raynal_and_Bonne_Map_of_New_England_and_the_Maritime_Provinces_-_Geographicus_-_Canada-bonne-1780.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/1780_Raynal_and_Bonne_Map_of_New_England_and_the_Maritime_Provinces_-_Geographicus_-_Canada-bonne-1780.jpg/960px-1780_Raynal_and_Bonne_Map_of_New_England_and_the_Maritime_Provinces_-_Geographicus_-_Canada-bonne-1780.jpg",
+   "geo": [
+    41.766,
+    -72.673
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/Kt9JZ12BItA",
+    "start": 0,
+    "kind": "short",
+    "title": "New England's Dark Day: Night at Noon in 1780 #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/New_England%27s_Dark_Day",
+    "title": "New England's Dark Day - Wikipedia"
+   }
   },
   {
    "name": "Lisbon earthquake",
@@ -629,7 +1231,21 @@
    "cause": "A great earthquake in the Atlantic seafloor southwest of Portugal.",
    "folklore": "The timing on a holy day while the city prayed shook faith across Europe; preachers called it divine punishment, while Voltaire mocked that idea in Candide.",
    "wiki": "1755 Lisbon earthquake",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f9/1755_Lisbon_Earthquake_Location.png"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f9/1755_Lisbon_Earthquake_Location.png",
+   "geo": [
+    38.722,
+    -9.139
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/0prAkYqMKwI",
+    "start": 0,
+    "kind": "short",
+    "title": "The Day the Sea Walked Away (Lisbon, 1755) #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/1755_Lisbon_earthquake",
+    "title": "1755 Lisbon earthquake - Wikipedia"
+   }
   },
   {
    "name": "Chelyabinsk meteor",
@@ -639,7 +1255,21 @@
    "cause": "A rock about 20 metres wide exploded in the air. By coincidence, a different asteroid passed close to the earth that same day; the two were unrelated.",
    "folklore": "Some locals feared war or the end of the world, and a fragment pulled from Lake Chebarkul became a near-sacred object in the local museum.",
    "wiki": "Chelyabinsk meteor",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/8/82/Meteorite_explosion_over_Chelyabinsk_on_February_15%2C_2013.gif"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/8/82/Meteorite_explosion_over_Chelyabinsk_on_February_15%2C_2013.gif",
+   "geo": [
+    55.164,
+    61.437
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/tDA5KFCkqMQ",
+    "start": 0,
+    "kind": "short",
+    "title": "Челябинский метеорит: взрыв, который снял обычный видеорегистратор"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Chelyabinsk_meteor",
+    "title": "Chelyabinsk meteor - Wikipedia"
+   }
   },
   {
    "name": "Toba supereruption",
@@ -649,7 +1279,21 @@
    "cause": "A supervolcano magma chamber collapsed in a single colossal eruption. One famous theory claims the resulting volcanic winter nearly wiped out early humans, but recent archaeological finds in India and South Africa suggest many groups survived with little disruption, so the bottleneck idea is disputed.",
    "folklore": "Batak legend says Lake Toba formed when a man broke a promise to his fish-wife and angry rains flooded the valley, with Samosir Island left behind as their son.",
    "wiki": "Youngest Toba eruption",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Tobaeruption.png/960px-Tobaeruption.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Tobaeruption.png/960px-Tobaeruption.png",
+   "geo": [
+    2.685,
+    98.876
+   ],
+   "video": {
+    "url": "https://m.youtube.com/shorts/1g2YnF_Zq28",
+    "start": 0,
+    "kind": "short",
+    "title": "Toba Supervolcano Erupted 74,000 Years Ago — And Changed Everything"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Youngest_Toba_eruption",
+    "title": "Youngest Toba eruption - Wikipedia"
+   }
   },
   {
    "name": "Storegga slide",
@@ -659,7 +1303,21 @@
    "cause": "An underwater landslide on the edge of the continental shelf, possibly triggered by an earthquake and melting methane hydrates after the last ice age. It flooded parts of Doggerland, the low land that once joined Britain to Europe, though rising seas had already drowned most of it.",
    "folklore": "No written memory survives, but archaeologists suggest the sudden loss of coastal camps may have lingered in prehistoric oral tales of drowned lands.",
    "wiki": "Storegga Slide",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/0/0e/StoreggaFLCommonsZone.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/0e/StoreggaFLCommonsZone.jpg",
+   "geo": [
+    64.5,
+    4.0
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/IkSAwrjhoFw",
+    "start": 0,
+    "kind": "short",
+    "title": "The Storegga Slide: A Stone Age Tsunami Off Norway"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Storegga_Slide",
+    "title": "Storegga Slide - Wikipedia"
+   }
   },
   {
    "name": "Shaanxi earthquake",
@@ -669,7 +1327,21 @@
    "cause": "A roughly magnitude 8 earthquake struck a region where millions lived in yaodong, caves carved into soft loess cliffs that collapsed on top of them in the middle of winter.",
    "folklore": "Ming scholars saw the disaster as a warning from Heaven about imperial misrule, and local chronicles recorded lights in the sky and strange animal behaviour beforehand.",
    "wiki": "1556 Shaanxi earthquake",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Shaanxi_1556_earthquake_map_of_provinces.png"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Shaanxi_1556_earthquake_map_of_provinces.png",
+   "geo": [
+    34.5,
+    109.7
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/Q9StB6Nn_B8",
+    "start": 0,
+    "kind": "short",
+    "title": "The deadliest earthquake in recorded history | Shaanxi, 1556"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/1556_Shaanxi_earthquake",
+    "title": "1556 Shaanxi earthquake - Wikipedia"
+   }
   },
   {
    "name": "Lituya Bay megatsunami",
@@ -679,7 +1351,21 @@
    "cause": "A magnitude 7.8 earthquake shook loose about 30 million cubic metres of rock from a steep cliff into the narrow fjord, sending a splash straight across the inlet.",
    "folklore": "Local Tlingit tradition already knew Lituya Bay as a dangerous place haunted by Kah Lituya, a sea monster that shook the water like a blanket to drown intruders.",
    "wiki": "1958 Lituya Bay earthquake and megatsunami",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/5/52/1958_Lituya_Bay_earthquake_and_megatsunami.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/52/1958_Lituya_Bay_earthquake_and_megatsunami.jpg",
+   "geo": [
+    58.64,
+    -137.57
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/-2fdlgLeuAY",
+    "start": 0,
+    "kind": "short",
+    "title": "A wave 524 metres tall | 1958 Lituya Bay Earthquake And Megatsunami"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/1958_Lituya_Bay_earthquake_and_megatsunami",
+    "title": "1958 Lituya Bay earthquake and megatsunami - Wikipedia"
+   }
   },
   {
    "name": "1931 China floods",
@@ -689,7 +1375,21 @@
    "cause": "Two years of drought ended with heavy winter snow, spring rain and seven cyclones in July alone, overwhelming dykes already weakened by war and neglect.",
    "folklore": "Many rural people blamed the floods on angry river dragons or the loss of the Mandate of Heaven during China's civil turmoil.",
    "wiki": "1931 China floods",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Hankow_city_hall.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Hankow_city_hall.jpg",
+   "geo": [
+    30.593,
+    114.305
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/1931floods",
+    "start": 0,
+    "kind": "short",
+    "title": "The 1931 China Floods: The Disaster That Killed Millions! #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/1931_China_floods",
+    "title": "1931 China floods - Wikipedia"
+   }
   },
   {
    "name": "Tri-State Tornado",
@@ -699,7 +1399,21 @@
    "cause": "A severe supercell storm moving at about 100 km/h produced a wide, low cloud of boiling dust that looked like fog rather than a funnel, giving people little warning. Meteorologists still debate whether it was one continuous tornado or a tight family of tornadoes.",
    "folklore": "Survivors spoke of a roaring like a hundred freight trains and of farms lifted clean away while a single lamp or jar sat untouched on a table.",
    "wiki": "1925 Tri-State tornado",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Tri_State_Tornado_Drawing.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Tri_State_Tornado_Drawing.jpg",
+   "geo": [
+    37.764,
+    -89.335
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/2uaVwWoWghA",
+    "start": 0,
+    "kind": "short",
+    "title": "The Tri-State Tornado (1925): 219 Miles of Destruction #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/1925_Tri-State_tornado",
+    "title": "1925 Tri-State tornado - Wikipedia"
+   }
   },
   {
    "name": "Bhola cyclone",
@@ -709,7 +1423,21 @@
    "cause": "A strong cyclone in the Bay of Bengal coincided with a high tide, funnelled into the shallow, low-lying delta where few storm shelters existed.",
    "folklore": "Anger over the central government's slow relief effort helped spark the 1971 war that created Bangladesh, making the storm a turning point in national memory.",
    "wiki": "1970 Bhola cyclone",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/0/01/15B_1970-11-12_0956Z.png"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/01/15B_1970-11-12_0956Z.png",
+   "geo": [
+    22.686,
+    90.648
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/3O_BtqVdpSY",
+    "start": 0,
+    "kind": "short",
+    "title": "Cyclone Bhola 1970 — The Deadliest Storm in History! | UNTOLD EARTH #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/1970_Bhola_cyclone",
+    "title": "1970 Bhola cyclone - Wikipedia"
+   }
   },
   {
    "name": "Mount Pelée eruption",
@@ -719,7 +1447,22 @@
    "cause": "A sudden pyroclastic surge burst from the side of the volcano after weeks of ash falls and steam. Politicians had urged residents to stay in town for an upcoming election.",
    "folklore": "Sylbaris was badly burned but survived four days in his cell before rescue, and later toured with Barnum and Bailey's circus as 'the man who lived through Doomsday'.",
    "wiki": "1902 eruption of Mount Pelée",
-   "noimg": true
+   "geo": [
+    14.744,
+    -61.176
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Pelee_1902_3.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Pelee_1902_3.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/3CRQIPiJmzA",
+    "start": 0,
+    "kind": "short",
+    "title": "A Volcanic Cloud Destroyed Saint-Pierre in Minutes in 1902 #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/1902_eruption_of_Mount_Pel%C3%A9e",
+    "title": "1902 eruption of Mount Pelée - Wikipedia"
+   }
   },
   {
    "name": "Eruption of Mount Vesuvius",
@@ -728,7 +1471,23 @@
    "what": "For two days, Vesuvius buried Pompeii, Herculaneum and nearby villas under metres of pumice, ash and fast-moving clouds of hot gas. Pliny the Younger left the first detailed eyewitness account of an eruption, while his uncle Pliny the Elder died trying to rescue friends by boat.",
    "cause": "A violent explosive eruption followed by collapsing ash columns that swept down the slopes. The traditional date is 24 August, though inscriptions and autumn fruit found in Pompeii suggest it may have happened in October.",
    "folklore": "Romans had forgotten Vesuvius was a volcano, and some blamed the disaster on the anger of the gods; later Christian writers read it as punishment for Pompeii's sins.",
-   "wiki": "Eruption of Mount Vesuvius in 79 AD"
+   "wiki": "Eruption of Mount Vesuvius in 79 AD",
+   "geo": [
+    40.821,
+    14.426
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Pompeii_Plaster_cast_of_a_victim.jpg/960px-Pompeii_Plaster_cast_of_a_victim.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Pompeii_Plaster_cast_of_a_victim.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/k73Rnh4A9OI",
+    "start": 0,
+    "kind": "short",
+    "title": "The Day Pompeii Disappeared | The Eruption of Mount Vesuvius🌋(79 AD) #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD",
+    "title": "Eruption of Mount Vesuvius in 79 AD - Wikipedia"
+   }
   },
   {
    "name": "Laki eruption and the Haze Famine",
@@ -738,7 +1497,21 @@
    "cause": "A prolonged fissure eruption injected vast amounts of poisonous gas into the lower atmosphere and cooled the northern hemisphere for years.",
    "folklore": "Icelanders called it the Móðuharðindin, the Mist Hardships. Priest Jón Steingrímsson preached a famous 'Fire Sermon' as lava stopped just short of his church at Kirkjubæjarklaustur, which locals saw as a miracle.",
    "wiki": "Laki",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Laki_fissure_%283%29.jpg/960px-Laki_fissure_%283%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Laki_fissure_%283%29.jpg/960px-Laki_fissure_%283%29.jpg",
+   "geo": [
+    64.065,
+    -18.225
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/oWc_tJvhKZ8",
+    "start": 0,
+    "kind": "short",
+    "title": "The Haze Famine: The Volcano That Starved Iceland (1783) #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Laki",
+    "title": "Laki - Wikipedia"
+   }
   },
   {
    "name": "Valdivia earthquake",
@@ -749,7 +1522,21 @@
    "folklore": "Mapuche tradition tells of the serpents Trentren Vilu and Caicai Vilu battling by raising mountains and flooding the sea; after the quake, some coastal communities revived old rituals to calm the water.",
    "wiki": "1960 Valdivia earthquake",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Valdivia_after_earthquake%2C_1960.jpg/960px-Valdivia_after_earthquake%2C_1960.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Valdivia_after_earthquake,_1960.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Valdivia_after_earthquake,_1960.jpg",
+   "geo": [
+    -38.143,
+    -73.407
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/w0aCWwfP41U",
+    "start": 0,
+    "kind": "short",
+    "title": "Valdivia 1960: The Strongest Earthquake in History 🌍"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/1960_Valdivia_earthquake",
+    "title": "1960 Valdivia earthquake - Wikipedia"
+   }
   },
   {
    "name": "Indian Ocean tsunami",
@@ -760,7 +1547,21 @@
    "folklore": "On Simeulue Island, just off the epicentre, almost everyone survived because oral tradition since a 1907 tsunami taught them that when the sea pulls back after a quake, the smong is coming and you run for the hills.",
    "wiki": "2004 Indian Ocean earthquake and tsunami",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/2004-tsunami.jpg/960px-2004-tsunami.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:2004-tsunami.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:2004-tsunami.jpg",
+   "geo": [
+    3.295,
+    95.982
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/2004tsunami",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Raw Footage Of The World's Worst Natural Disaster | Tsunami: Caught on Camera"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami",
+    "title": "2004 Indian Ocean earthquake and tsunami - Wikipedia"
+   }
   },
   {
    "name": "Daulatpur-Saturia tornado",
@@ -769,7 +1570,21 @@
    "what": "The deadliest tornado ever recorded worldwide, about 1.5 km wide, tore through the towns of Daulatpur and Saturia in minutes, leaving almost every building flat. Around 1,300 people were killed, 12,000 injured and 80,000 made homeless, though exact figures are uncertain.",
    "cause": "Hot, humid air from the Bay of Bengal collided with cool, dry air off the Himalayas after a six-month drought, sparking an extreme storm.",
    "folklore": "In rural Bengal, sudden spring storms are known as Kalbaisakhi, the calamities of the month of Baisakh, long feared as a season when the sky turns without warning.",
-   "wiki": "Daulatpur–Saturia tornado"
+   "wiki": "Daulatpur–Saturia tornado",
+   "geo": [
+    23.946,
+    90.025
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/RkpoVC_7-BM",
+    "start": 0,
+    "kind": "short",
+    "title": "The Deadliest Tornado — Daulatpur–Saturia, 1989"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Daulatpur%E2%80%93Saturia_tornado",
+    "title": "Daulatpur–Saturia tornado - Wikipedia"
+   }
   },
   {
    "name": "Black Sunday dust storm",
@@ -780,7 +1595,21 @@
    "folklore": "A reporter covering the storm coined the name 'Dust Bowl', and Woody Guthrie wrote songs about the day people thought the world had ended.",
    "wiki": "Black Sunday (storm)",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Dust_storm_approaching_Stratford%2C_Texas.jpg/960px-Dust_storm_approaching_Stratford%2C_Texas.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Dust_storm_approaching_Stratford,_Texas.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Dust_storm_approaching_Stratford,_Texas.jpg",
+   "geo": [
+    36.336,
+    -102.072
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/rtcC7Y_CrDo",
+    "start": 0,
+    "kind": "short",
+    "title": "Black Sunday 1935: The Dust Storm That Turned Day Into Night"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Black_Sunday_(storm)",
+    "title": "Black Sunday (storm) - Wikipedia"
+   }
   },
   {
    "name": "Armero tragedy",
@@ -791,7 +1620,21 @@
    "folklore": "Local rumours claimed a priest had cursed Armero decades earlier; today the ruins are a quiet memorial visited by pilgrims who leave flowers and messages.",
    "wiki": "Armero tragedy",
    "img": "https://upload.wikimedia.org/wikipedia/commons/5/51/Armero_aftermath_Marso.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Armero_aftermath_Marso.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Armero_aftermath_Marso.jpg",
+   "geo": [
+    5.031,
+    -74.885
+   ],
+   "video": {
+    "url": "https://m.youtube.com/shorts/EWoCfQK58PY",
+    "start": 0,
+    "kind": "short",
+    "title": "Nevado del Ruiz: The 1985 Armero Volcanic Tragedy #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Armero_tragedy",
+    "title": "Armero tragedy - Wikipedia"
+   }
   },
   {
    "name": "Huascarán avalanche",
@@ -802,7 +1645,21 @@
    "folklore": "In Andean belief, high snow peaks called apus are living mountain spirits; survivors noted that only four palm trees from the main plaza and the statue of Christ on the cemetery hill remained standing.",
    "wiki": "1970 Ancash earthquake",
    "img": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Yungay_avalanche_labels.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Yungay_avalanche_labels.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Yungay_avalanche_labels.jpg",
+   "geo": [
+    -9.139,
+    -77.745
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/EZm6jX2GE_s",
+    "start": 0,
+    "kind": "short",
+    "title": "The 1970 Yungay Avalanche Tragedy #shorts #history"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/1970_Huascar%C3%A1n_debris_avalanche",
+    "title": "1970 Huascarán debris avalanche - Wikipedia"
+   }
   },
   {
    "name": "Missoula floods",
@@ -813,7 +1670,21 @@
    "folklore": "When geologist J Harlen Bretz proposed the floods in the 1920s, peers mocked the idea as biblical catastrophism for decades before satellite images proved him right.",
    "wiki": "Missoula floods",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Above_Dry_Falls_02.jpg/960px-Above_Dry_Falls_02.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Above_Dry_Falls_02.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Above_Dry_Falls_02.jpg",
+   "geo": [
+    47.606,
+    -119.364
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/QUEiUjjno6o",
+    "start": 0,
+    "kind": "short",
+    "title": "Mystery of the Missoula Megafloods #shorts #topography"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Missoula_floods",
+    "title": "Missoula floods - Wikipedia"
+   }
   },
   {
    "name": "Chicxulub impact",
@@ -823,7 +1694,21 @@
    "cause": "A hypervelocity asteroid impact vapourised sulphur-rich rock and threw dust and soot high into the stratosphere. Some scientists argue huge volcanic eruptions in India's Deccan Traps were already stressing life before the strike.",
    "folklore": "The buried crater sits beneath a ring of sinkholes, or cenotes, which the Maya revered as entrances to the underworld long before oil geologists found the impact ring in 1978.",
    "wiki": "Chicxulub crater",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/2/24/Yucatan_chix_crater.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/24/Yucatan_chix_crater.jpg",
+   "geo": [
+    21.333,
+    -89.517
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/CYKX3vOc_fc",
+    "start": 0,
+    "kind": "short",
+    "title": "the Chicxulub asteroid impact that ended the dinosaurs #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Chicxulub_crater",
+    "title": "Chicxulub crater - Wikipedia"
+   }
   },
   {
    "name": "Thera eruption",
@@ -834,7 +1719,21 @@
    "folklore": "Many writers have linked the catastrophe to Plato's tale of Atlantis, though most historians think Atlantis was Plato's own invention. Some also connect the ash cloud to the biblical plague of darkness.",
    "wiki": "Minoan eruption",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Santorin_%28GR%29%2C_Akrotiri%2C_Caldera_--_2017_--_3005.jpg/960px-Santorin_%28GR%29%2C_Akrotiri%2C_Caldera_--_2017_--_3005.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Santorin_(GR),_Akrotiri,_Caldera_--_2017_--_3005.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Santorin_(GR),_Akrotiri,_Caldera_--_2017_--_3005.jpg",
+   "geo": [
+    36.404,
+    25.396
+   ],
+   "video": {
+    "url": "https://m.youtube.com/shorts/7ABANRJXdhs",
+    "start": 0,
+    "kind": "short",
+    "title": "One Volcano Nearly Erased a Civilization | Thera #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Minoan_eruption",
+    "title": "Minoan eruption - Wikipedia"
+   }
   },
   {
    "name": "Glacial lake outburst floods",
@@ -844,7 +1743,21 @@
    "cause": "Retreating glaciers leave meltwater trapped behind fragile moraine dams; an icefall, rockslide or sudden melt can overtop the dam and cut through it in moments.",
    "folklore": "In the Andes these sudden mud torrents are called aluviones, and in the Himalayas some mountain lakes are regarded as the homes of spirits that must not be disturbed.",
    "wiki": "Glacial lake outburst flood",
-   "noimg": true
+   "noimg": true,
+   "geo": [
+    -9.396,
+    -77.381
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/glacialhazards",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Glacial Lake Outburst Flood (GLOF) near Huaraz, Peru – April 28, 2025"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Glacial_lake_outburst_flood",
+    "title": "Glacial lake outburst flood - Wikipedia"
+   }
   },
   {
    "name": "Mount Nyiragongo lava drain",
@@ -854,7 +1767,21 @@
    "cause": "Nyiragongo's magma is unusually low in silica, making it nearly as runny as heavy oil, so when fissures open in the volcano's flank the lake empties at terrifying speed.",
    "folklore": "Local tradition views the glowing summit crater as a place of spirits, and after the 2002 eruption residents rebuilt right on top of the cooling black lava.",
    "wiki": "Mount Nyiragongo",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/An_aerial_view_of_the_towering_volcanic_peak_of_Mt._Nyiragongo.jpg/960px-An_aerial_view_of_the_towering_volcanic_peak_of_Mt._Nyiragongo.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/An_aerial_view_of_the_towering_volcanic_peak_of_Mt._Nyiragongo.jpg/960px-An_aerial_view_of_the_towering_volcanic_peak_of_Mt._Nyiragongo.jpg",
+   "geo": [
+    -1.522,
+    29.25
+   ],
+   "video": {
+    "url": "https://m.youtube.com/shorts/Zd1G5TSzhLQ",
+    "start": 0,
+    "kind": "short",
+    "title": "The 1977 Nyiragongo Eruption #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Mount_Nyiragongo",
+    "title": "Mount Nyiragongo - Wikipedia"
+   }
   },
   {
    "name": "Cyclone Mahina",
@@ -864,7 +1791,21 @@
    "cause": "An intense tropical cyclone slammed straight into a funnel-shaped bay at low barometric pressure, piling seawater against the coast.",
    "folklore": "Pearling crews remembered the sudden dead calm of the eye followed by a wall of sea, and Aboriginal people who rescued survivors on the shore were later given medals by the Queensland government.",
    "wiki": "Cyclone Mahina",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Storm_path_of_Cyclone_Mahina%2C_1899.jpg/960px-Storm_path_of_Cyclone_Mahina%2C_1899.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Storm_path_of_Cyclone_Mahina%2C_1899.jpg/960px-Storm_path_of_Cyclone_Mahina%2C_1899.jpg",
+   "geo": [
+    -14.25,
+    144.333
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/7flq5DIeOFw",
+    "start": 0,
+    "kind": "short",
+    "title": "Australian Story Cyclone Mahina 1899 #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Cyclone_Mahina",
+    "title": "Cyclone Mahina - Wikipedia"
+   }
   }
  ],
  "patterns": {

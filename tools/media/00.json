@@ -1,0 +1,755 @@
+{
+ "animals-insects.json": {
+  "Amazon ant": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Polyergus",
+    "title": "Polyergus - Wikipedia"
+   }
+  },
+  "Rebel slave ants": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=zTzX-P14zxI",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Raiders from the sky: slavemaker founding queens select for aggressive host colonies"
+   },
+   "article": {
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/jeb.12846",
+    "title": "The influence of space and time on the evolution of altruistic defence: the case of ant slave rebellion"
+   }
+  },
+  "Leafcutter ant": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=-6oKJ5FGk24",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Where Are the Ants Carrying All Those Leaves? | Deep Look"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Leafcutter_ant",
+    "title": "Leafcutter ant - Wikipedia"
+   }
+  },
+  "Exploding ant": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=m9BlT_y_eJs",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Exploding Ants Sacrifice Themselves To Save Their Colony"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Colobopsis_explodens",
+    "title": "Colobopsis explodens - Wikipedia"
+   }
+  },
+  "Army ant": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=4BdjxYUdJS8",
+    "start": 0,
+    "kind": "youtube",
+    "title": "See How Ants Build Bridges in Mid-Air With Just Their Bodies | National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Eciton_burchellii",
+    "title": "Eciton burchellii - Wikipedia"
+   }
+  },
+  "Honeypot ant": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Myrmecocystus",
+    "title": "Myrmecocystus - Wikipedia"
+   }
+  },
+  "Funeral ants": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Necrophoresis",
+    "title": "Necrophoresis - Wikipedia"
+   }
+  },
+  "Matabele ant": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=e-sqzXkgmro",
+    "start": 0,
+    "kind": "youtube",
+    "title": "\"Paramedic\" Ants Save the Wounded in Termite Wars | National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Megaponera",
+    "title": "Megaponera - Wikipedia"
+   }
+  },
+  "Self-sealing ant": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Forelius_pusillus",
+    "title": "Forelius pusillus - Wikipedia"
+   }
+  },
+  "Aphid-farming ants": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Black_garden_ant",
+    "title": "Black garden ant - Wikipedia"
+   }
+  },
+  "Fungus-growing termite": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Macrotermes_michaelseni",
+    "title": "Macrotermes michaelseni - Wikipedia"
+   }
+  },
+  "Blue backpack termite": {
+   "video": null,
+   "article": {
+    "url": "https://www.science.org/doi/10.1126/science.1219129",
+    "title": "Explosive Backpacks in Old Termite Workers"
+   }
+  },
+  "Magnetic termite": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Amitermes_meridionalis",
+    "title": "Amitermes meridionalis - Wikipedia"
+   }
+  },
+  "Japanese subterranean termite": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Reticulitermes_speratus",
+    "title": "Reticulitermes speratus - Wikipedia"
+   }
+  },
+  "Honeybee swarm": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=3tG2FpAQLGc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Thousands of Bees Hidden Inside This Tree! (Full Removal)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Western_honey_bee",
+    "title": "Western honey bee - Wikipedia"
+   }
+  },
+  "Japanese honeybee": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=K6m40W1s0Wc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Hornet cooked by bees"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Apis_cerana_japonica",
+    "title": "Apis cerana japonica - Wikipedia"
+   }
+  },
+  "Honeybee drone": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=zbzhzVb73kU",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Virgin queen bee fly to mate with drone | bees mating"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Drone_(bee)",
+    "title": "Drone (bee) - Wikipedia"
+   }
+  },
+  "Vulture bee": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Vulture_bee",
+    "title": "Vulture bee - Wikipedia"
+   }
+  },
+  "Bombardier beetle": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=BWwgLS5tK80",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Bombardier Beetle And Its Crazy Chemical Cannon | Deep Look"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bombardier_beetle",
+    "title": "Bombardier beetle - Wikipedia"
+   }
+  },
+  "Dung beetle": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Scarabaeus_satyrus",
+    "title": "Scarabaeus satyrus - Wikipedia"
+   }
+  },
+  "Australian jewel beetle": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Julodimorpha_bakewelli",
+    "title": "Julodimorpha bakewelli - Wikipedia"
+   }
+  },
+  "Femme fatale firefly": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Photuris",
+    "title": "Photuris - Wikipedia"
+   }
+  },
+  "Redback spider": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Redback_spider",
+    "title": "Redback spider - Wikipedia"
+   }
+  },
+  "Peacock spider": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=d_yYC5r8xMI",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Peacock Spider 7 (Maratus speciosus)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Maratus",
+    "title": "Maratus - Wikipedia"
+   }
+  },
+  "Bolas spider": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Mastophora_(spider)",
+    "title": "Mastophora (spider) - Wikipedia"
+   }
+  },
+  "Diving bell spider": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Argyroneta_aquatica",
+    "title": "Argyroneta aquatica - Wikipedia"
+   }
+  },
+  "Portia jumping spider": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Portia_fimbriata",
+    "title": "Portia fimbriata - Wikipedia"
+   }
+  },
+  "Desert spider": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Stegodyphus_lineatus",
+    "title": "Stegodyphus lineatus - Wikipedia"
+   }
+  },
+  "Trashline orb weaver": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Ce7hWBivPFM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "These Spiders Build Decoy Dummies of Themselves | National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Cyclosa",
+    "title": "Cyclosa - Wikipedia"
+   }
+  },
+  "Ant-corpse assassin bug": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Acanthaspis_petax",
+    "title": "Acanthaspis petax - Wikipedia"
+   }
+  },
+  "European beewolf": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/European_beewolf",
+    "title": "European beewolf - Wikipedia"
+   }
+  },
+  "Fig wasp": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Agaonidae",
+    "title": "Agaonidae - Wikipedia"
+   }
+  },
+  "Alcon blue butterfly": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Phengaris_alcon",
+    "title": "Phengaris alcon - Wikipedia"
+   }
+  },
+  "Korean water strider": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Gerris",
+    "title": "Gerris - Wikipedia"
+   }
+  },
+  "Moorland hawker": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=TY4uR3JBGzc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Level 1 to 10: Dragonfly Abilities That Seem Impossible"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Common_hawker",
+    "title": "Common hawker - Wikipedia"
+   }
+  },
+  "Orchid mantis": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hymenopus_coronatus",
+    "title": "Hymenopus coronatus - Wikipedia"
+   }
+  },
+  "Desert locust": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=6bx5JUGVahk",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Swarm Of Locusts DEVOUR Everything in Their Path | Planet Earth | BBC Earth"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Desert_locust",
+    "title": "Desert locust - Wikipedia"
+   }
+  }
+ },
+ "animals-land.json": {
+  "Hairy frog": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hairy_frog",
+    "title": "Hairy frog - Wikipedia"
+   }
+  },
+  "Iberian ribbed newt": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Iberian_ribbed_newt",
+    "title": "Iberian ribbed newt - Wikipedia"
+   }
+  },
+  "Texas horned lizard": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=gEl6TXrkZnk",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Blood Squirting Lizard | National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Texas_horned_lizard",
+    "title": "Texas horned lizard - Wikipedia"
+   }
+  },
+  "Eastern hognose snake": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=lCPVGstdNjU",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Eastern Hognose Plays Dead"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Eastern_hognose_snake",
+    "title": "Eastern hognose snake - Wikipedia"
+   }
+  },
+  "Spotted hyena": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Spotted_hyena",
+    "title": "Spotted hyena - Wikipedia"
+   }
+  },
+  "Naked mole-rat": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=GJ6Hxz0ESks",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Naked Mole Rats Dig Carbon Dioxide (Get It?)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Naked_mole-rat",
+    "title": "Naked mole-rat - Wikipedia"
+   }
+  },
+  "Asian elephant": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Asian_elephant",
+    "title": "Asian elephant - Wikipedia"
+   }
+  },
+  "West African chimpanzee": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Western_chimpanzee",
+    "title": "Western chimpanzee - Wikipedia"
+   }
+  },
+  "Gelada": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=5pw-NzDPLW0",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Gelada Baboons | National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Gelada",
+    "title": "Gelada - Wikipedia"
+   }
+  },
+  "Sumatran orangutan": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sumatran_orangutan",
+    "title": "Sumatran orangutan - Wikipedia"
+   }
+  },
+  "White-faced capuchin": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/White-faced_capuchin",
+    "title": "White-faced capuchin - Wikipedia"
+   }
+  },
+  "Bearded capuchin": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Black-striped_capuchin",
+    "title": "Black-striped capuchin - Wikipedia"
+   }
+  },
+  "African crested rat": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Maned_rat",
+    "title": "Maned rat - Wikipedia"
+   }
+  },
+  "Slow loris": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Slow_loris",
+    "title": "Slow loris - Wikipedia"
+   }
+  },
+  "Star-nosed mole": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=SZ7X2mrUj6o",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The bizarre star-nosed mole: The world's fastest eater"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Star-nosed_mole",
+    "title": "Star-nosed mole - Wikipedia"
+   }
+  },
+  "Komodo dragon": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Komodo_dragon",
+    "title": "Komodo dragon - Wikipedia"
+   }
+  },
+  "Central bearded dragon": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Central_bearded_dragon",
+    "title": "Central bearded dragon - Wikipedia"
+   }
+  },
+  "Taita African caecilian": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Boulengerula_taitana",
+    "title": "Boulengerula taitana - Wikipedia"
+   }
+  },
+  "Southern gastric-brooding frog": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Rheobatrachus_silus",
+    "title": "Rheobatrachus silus - Wikipedia"
+   }
+  },
+  "Wood frog": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=U9Vj_GQFGHQ",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Living Dead Frogs | World's Weirdest"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Wood_frog",
+    "title": "Wood frog - Wikipedia"
+   }
+  },
+  "African spiny mouse": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Spiny_mouse",
+    "title": "Spiny mouse - Wikipedia"
+   }
+  },
+  "Common hippopotamus": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hippopotamus",
+    "title": "Hippopotamus - Wikipedia"
+   }
+  },
+  "Meerkat": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=mMO6WnL3Z1w",
+    "start": 0,
+    "kind": "short",
+    "title": "Die Geräusche des Erdmännchens #LoveNature #Tiergeräusche #Suricatasuricatta"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Meerkat",
+    "title": "Meerkat - Wikipedia"
+   }
+  },
+  "Brown antechinus": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Brown_antechinus",
+    "title": "Brown antechinus - Wikipedia"
+   }
+  },
+  "Common wombat": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=msPfytokftw",
+    "start": 0,
+    "kind": "youtube",
+    "title": "How does a wombat poo in cubes?"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Common_wombat",
+    "title": "Common wombat - Wikipedia"
+   }
+  },
+  "Armadillo girdled lizard": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Armadillo_girdled_lizard",
+    "title": "Armadillo girdled lizard - Wikipedia"
+   }
+  },
+  "Thorny devil": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=5NLKH-0UXns",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Thorny Devil! Australia Day 4"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Thorny_devil",
+    "title": "Thorny devil - Wikipedia"
+   }
+  },
+  "Marine iguana": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Marine_iguana",
+    "title": "Marine iguana - Wikipedia"
+   }
+  },
+  "California ground squirrel": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/California_ground_squirrel",
+    "title": "California ground squirrel - Wikipedia"
+   }
+  },
+  "Kakapo": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/K%C4%81k%C4%81p%C5%8D",
+    "title": "Kākāpō - Wikipedia"
+   }
+  },
+  "Reindeer": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=xv8UtXWk8UI",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Reindeer Cyclone"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Reindeer",
+    "title": "Reindeer - Wikipedia"
+   }
+  },
+  "Red-necked wallaby": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Red-necked_wallaby",
+    "title": "Red-necked wallaby - Wikipedia"
+   }
+  },
+  "Brown rat": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=d-84UJpYFRM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "See What Happens When You Tickle a Rat | National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Brown_rat",
+    "title": "Brown rat - Wikipedia"
+   }
+  },
+  "Banded mongoose": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Banded_mongoose",
+    "title": "Banded mongoose - Wikipedia"
+   }
+  },
+  "Greater white-toothed shrew": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Greater_white-toothed_shrew",
+    "title": "Greater white-toothed shrew - Wikipedia"
+   }
+  },
+  "Pen-tailed treeshrew": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Zwgt49tnaAY",
+    "start": 0,
+    "kind": "youtube",
+    "title": "10 CUTE Animals That Get DRUNK (#1 Can Outdrink Any Human)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pen-tailed_treeshrew",
+    "title": "Pen-tailed treeshrew - Wikipedia"
+   }
+  },
+  "Common shrew": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Common_shrew",
+    "title": "Common shrew - Wikipedia"
+   }
+  }
+ },
+ "animals-parasites.json": {
+  "Green-banded broodsac": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Leucochloridium_paradoxum",
+    "title": "Leucochloridium paradoxum - Wikipedia"
+   }
+  },
+  "Toxoplasma": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=BjSqhjOU2S0",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Case of the Fearless Rat | Mindsuckers"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Toxoplasma_gondii",
+    "title": "Toxoplasma gondii - Wikipedia"
+   }
+  },
+  "Lancet liver fluke": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=lGSUU3E9ZoM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Parasitic Mind Control | National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Dicrocoelium_dendriticum",
+    "title": "Dicrocoelium dendriticum - Wikipedia"
+   }
+  },
+  "Killifish brain fluke": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wT2MG67BoBo",
+    "start": 0,
+    "kind": "youtube",
+    "title": "A Parasite's Perspective | Kevin Lafferty | TEDxSonomaCounty"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Euhaplorchis",
+    "title": "Euhaplorchis - Wikipedia"
+   }
+  },
+  "Hairworm": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Spinochordodes_tellinii",
+    "title": "Spinochordodes tellinii - Wikipedia"
+   }
+  },
+  "Emerald jewel wasp": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ovo_T0KqdYg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Neuro-parasitology of the Jewel Wasp and its Zombie Cockroach Host"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Emerald_cockroach_wasp",
+    "title": "Emerald cockroach wasp - Wikipedia"
+   }
+  },
+  "Bodyguard caterpillar wasp": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Glyptapanteles",
+    "title": "Glyptapanteles - Wikipedia"
+   }
+  },
+  "Ladybird zombie wasp": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Dinocampus_coccinellae",
+    "title": "Dinocampus coccinellae - Wikipedia"
+   }
+  },
+  "Spider-web hijacking wasp": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hymenoepimecis_argyraphaga",
+    "title": "Hymenoepimecis argyraphaga - Wikipedia"
+   }
+  },
+  "Tongue-eating louse": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Cymothoa_exigua",
+    "title": "Cymothoa exigua - Wikipedia"
+   }
+  },
+  "Crab castrator barnacle": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sacculina_carcini",
+    "title": "Sacculina carcini - Wikipedia"
+   }
+  },
+  "Common cuckoo": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Common_cuckoo",
+    "title": "Common cuckoo - Wikipedia"
+   }
+  }
+ }
+}

@@ -50,7 +50,21 @@
     "scavengers"
    ],
    "wiki": "Sky burial",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Sky_burial_site%2C_Yerpa_Valley.JPG"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Sky_burial_site%2C_Yerpa_Valley.JPG",
+   "geo": [
+    29.74,
+    91.281
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/g8CLvCXc9Tc",
+    "start": 0,
+    "kind": "short",
+    "title": "JHANTOR"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sky_burial",
+    "title": "Sky burial - Wikipedia"
+   }
   },
   {
    "name": "Zoroastrian Towers of Silence (Dakhma)",
@@ -67,7 +81,21 @@
     "ecology"
    ],
    "wiki": "Tower of Silence",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Parsee_Tower_of_Silence%2C_Bombay.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Parsee_Tower_of_Silence%2C_Bombay.jpg",
+   "geo": [
+    18.957,
+    72.806
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/NdcHcGx2874",
+    "start": 0,
+    "kind": "short",
+    "title": "Towers of Silence (Dakhma), Yazd | The Location Files #shorts #unexplained"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Yazd_Tower_of_Silence",
+    "title": "Tower of Silence - Wikipedia"
+   }
   },
   {
    "name": "Hanging coffins of Sagada",
@@ -85,7 +113,21 @@
    ],
    "wiki": "Hanging coffins",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Sagada_Hanging_Coffin.jpg/960px-Sagada_Hanging_Coffin.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Sagada_Hanging_Coffin.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Sagada_Hanging_Coffin.jpg",
+   "geo": [
+    17.084,
+    120.903
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/aDP2xd2uLV0",
+    "start": 0,
+    "kind": "short",
+    "title": "Hanging Coffins of Sagada #philippines #ytshorts"
+   },
+   "article": {
+    "url": "https://www.atlasobscura.com/places/hanging-coffins-of-sagada",
+    "title": "Hanging Coffins of Sagada - Atlas Obscura"
+   }
   },
   {
    "name": "Yanomami funerary ash-eating",
@@ -101,7 +143,21 @@
     "amazon",
     "cremation"
    ],
-   "wiki": "Endocannibalism"
+   "wiki": "Endocannibalism",
+   "geo": [
+    2.5,
+    -63.5
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=XCzzlf38L3U",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Bí ẩn tục lệ lạ đời của bộ tộc Amazon: Vì sao họ hòa tro cốt người thân vào súp chuối? | Chuyện lạ"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Endocannibalism",
+    "title": "Endocannibalism - Wikipedia"
+   }
   },
   {
    "name": "Trunyan open-air tree burial",
@@ -119,7 +175,21 @@
    ],
    "wiki": "Trunyan",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Human_skulls%2C_Trunyan%2C_Lake_Batur%2C_Bali.jpg/960px-Human_skulls%2C_Trunyan%2C_Lake_Batur%2C_Bali.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Human_skulls,_Trunyan,_Lake_Batur,_Bali.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Human_skulls,_Trunyan,_Lake_Batur,_Bali.jpg",
+   "geo": [
+    -8.257,
+    115.424
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/5qsE4_asfNU",
+    "start": 0,
+    "kind": "short",
+    "title": "The Mysterious Burial Ritual of Bali’s Trunyan Village #shorts"
+   },
+   "article": {
+    "url": "https://disparda.baliprov.go.id/trunyan-village",
+    "title": "Trunyan Village Open-Air Burial Tradition - Bali Provincial Government"
+   }
   },
   {
    "name": "Hollow-log and platform burial (Larrakitj)",
@@ -136,7 +206,21 @@
     "australia"
    ],
    "wiki": "Memorial pole",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/7/74/Aboriginal_hollow_log_tombs02_detail.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/74/Aboriginal_hollow_log_tombs02_detail.jpg",
+   "geo": [
+    -12.253,
+    136.89
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=_NgbCuNa8W0",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Yirrkala drawings - Ḻarrakitj"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Memorial_pole",
+    "title": "Larrakitj - Wikipedia"
+   }
   },
   {
    "name": "Toraja living with the dead (To Makula')",
@@ -153,7 +237,21 @@
     "buffalo"
    ],
    "wiki": "Torajan people",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/C%C3%A9l%C3%A8bes_6543a.jpg/960px-C%C3%A9l%C3%A8bes_6543a.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/C%C3%A9l%C3%A8bes_6543a.jpg/960px-C%C3%A9l%C3%A8bes_6543a.jpg",
+   "geo": [
+    -2.97,
+    119.898
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/JUyYBcJZtnE",
+    "start": 0,
+    "kind": "short",
+    "title": "Indonesia 🇮🇩, where people live with dead bodies #sulawesi #torajavlog #indonesia #manene"
+   },
+   "article": {
+    "url": "https://terra-cultura.com/toraja-funeral-rites-traditions-and-ancestral-symbols/",
+    "title": "Toraja Funerals and Living with the Dead (To Makula') - Terra Cultura"
+   }
   },
   {
    "name": "Anga smoked mummies",
@@ -169,7 +267,21 @@
     "cliffs",
     "ancestors"
    ],
-   "wiki": "Angas people"
+   "wiki": "Angas people",
+   "geo": [
+    -7.35,
+    146.193
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/OKgw88QIMHo",
+    "start": 0,
+    "kind": "short",
+    "title": "The Smoked Mummies of Papua New Guinea"
+   },
+   "article": {
+    "url": "https://www.nationalgeographic.com/photography/article/mummy-photography-ulla-lohmann",
+    "title": "Smoked Mummies of Papua New Guinea - National Geographic"
+   }
   },
   {
    "name": "Capuchin Catacombs of Palermo",
@@ -186,7 +298,21 @@
     "display"
    ],
    "wiki": "Catacombe dei Cappuccini",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Professionalists%27_Corridor.jpg/960px-Professionalists%27_Corridor.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Professionalists%27_Corridor.jpg/960px-Professionalists%27_Corridor.jpg",
+   "geo": [
+    38.112,
+    13.339
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/VQUwEcbBfVU",
+    "start": 0,
+    "kind": "short",
+    "title": "Inside Palermo’s Terrifying Catacombs | 2,000 Real Mummies Still Preserved"
+   },
+   "article": {
+    "url": "https://www.palermocatacombs.com/visit/opening-hours",
+    "title": "Capuchin Catacombs of Palermo - Official Guide"
+   }
   },
   {
    "name": "Victorian post-mortem photography",
@@ -203,7 +329,21 @@
     "portraits"
    ],
    "wiki": "Post-mortem photography",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Bernhard_Cathrinus_Pauss%2C_post_portem-portrett%2C_november_1907.jpg/960px-Bernhard_Cathrinus_Pauss%2C_post_portem-portrett%2C_november_1907.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Bernhard_Cathrinus_Pauss%2C_post_portem-portrett%2C_november_1907.jpg/960px-Bernhard_Cathrinus_Pauss%2C_post_portem-portrett%2C_november_1907.jpg",
+   "geo": [
+    51.507,
+    -0.128
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=oF29vcZNMQY",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Postmortem Photography of the Victorian Era | History"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Post-mortem_photography",
+    "title": "Post-mortem photography - Wikipedia"
+   }
   },
   {
    "name": "Chinchorro artificial mummies",
@@ -220,7 +360,21 @@
     "clay"
    ],
    "wiki": "Chinchorro mummies",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Chinchorro_mummy_heads_Arica.jpg/960px-Chinchorro_mummy_heads_Arica.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Chinchorro_mummy_heads_Arica.jpg/960px-Chinchorro_mummy_heads_Arica.jpg",
+   "geo": [
+    -18.478,
+    -70.313
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/LgjceQWYw60",
+    "start": 0,
+    "kind": "short",
+    "title": "Older Than Egypt — The Chinchorro Mummies of Chile #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Chinchorro_mummies",
+    "title": "Chinchorro mummies - Wikipedia"
+   }
   },
   {
    "name": "Sedlec Ossuary (Bone Church)",
@@ -237,7 +391,21 @@
     "plague"
    ],
    "wiki": "Sedlec Ossuary",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Kostnice_Sedlec.JPG/960px-Kostnice_Sedlec.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Kostnice_Sedlec.JPG/960px-Kostnice_Sedlec.JPG",
+   "geo": [
+    49.962,
+    15.288
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/97x9AlP1m4A",
+    "start": 0,
+    "kind": "short",
+    "title": "Title:The Bone Church of Czechia! 40,000 Human Skeletons Used as Decor?! #shorts"
+   },
+   "article": {
+    "url": "https://sedlecossuary.com/visit-sedlec-ossuary/",
+    "title": "Sedlec Ossuary (Bone Church) - Official Information"
+   }
   },
   {
    "name": "Dani finger amputation (Ikipalin)",
@@ -254,7 +422,22 @@
     "banned"
    ],
    "wiki": "Dani people",
-   "noimg": true
+   "geo": [
+    -4.098,
+    138.949
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Dani_people_traditional_house_near_Wamena%2C_Papua%2C_Indonesia_02.jpg/960px-Dani_people_traditional_house_near_Wamena%2C_Papua%2C_Indonesia_02.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Dani_people_traditional_house_near_Wamena,_Papua,_Indonesia_02.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/J30e4oneuEg",
+    "start": 0,
+    "kind": "short",
+    "title": "Shocking story of Dani tribe women in Indonesia who cut their fingers when a family member dies"
+   },
+   "article": {
+    "url": "https://www.snopes.com/fact-check/indonesia-dani-tribe-amputation/",
+    "title": "Dani Tribe Finger Amputation (Ikipalin) - Snopes"
+   }
   },
   {
    "name": "Luo Tero Buru cattle drive",
@@ -271,7 +454,21 @@
     "kenya"
    ],
    "wiki": "Luo people",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/e/ea/COLLECTIE_TROPENMUSEUM_Luo_dansers_in_krijgskostuum_tijdens_de_Eldoret_Agricultural_Show_TMnr_20014318.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/ea/COLLECTIE_TROPENMUSEUM_Luo_dansers_in_krijgskostuum_tijdens_de_Eldoret_Agricultural_Show_TMnr_20014318.jpg",
+   "geo": [
+    -0.092,
+    34.768
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=2l2FEKfu58o",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Tero Buru | Luo Traditional Funeral Rite"
+   },
+   "article": {
+    "url": "https://www.standardmedia.co.ke/newsbeat/article/2001535246/tero-buru-inside-luo-funeral-ritual-of-driving-away-bad-spirit-of-death",
+    "title": "Tero Buru: The Luo Traditional Funeral Cattle Drive - The Standard"
+   }
   },
   {
    "name": "Professional mourners",
@@ -288,7 +485,17 @@
     "global"
    ],
    "wiki": "Professional mourning",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Mourner_E27247_mp3h9194.jpg/960px-Mourner_E27247_mp3h9194.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Mourner_E27247_mp3h9194.jpg/960px-Mourner_E27247_mp3h9194.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/BicAIfGeJvA",
+    "start": 0,
+    "kind": "short",
+    "title": "THE PROFESSIONAL MOURNER! Crying for People She Never Knew! #viral #shortsfeed #shortvideo #funny"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Professional_mourning",
+    "title": "Professional mourning - Wikipedia"
+   }
   },
   {
    "name": "Taiwanese funeral strippers (Electric Flower Cars)",
@@ -305,7 +512,21 @@
     "taiwan"
    ],
    "wiki": "Funeral stripper",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/%E6%A1%83%E5%9C%92%E5%A7%8A%E5%A6%B9%E7%B6%9C%E8%97%9D%E5%9C%98_RL-041_20080530f.jpg/960px-%E6%A1%83%E5%9C%92%E5%A7%8A%E5%A6%B9%E7%B6%9C%E8%97%9D%E5%9C%98_RL-041_20080530f.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/%E6%A1%83%E5%9C%92%E5%A7%8A%E5%A6%B9%E7%B6%9C%E8%97%9D%E5%9C%98_RL-041_20080530f.jpg/960px-%E6%A1%83%E5%9C%92%E5%A7%8A%E5%A6%B9%E7%B6%9C%E8%97%9D%E5%9C%98_RL-041_20080530f.jpg",
+   "geo": [
+    23.48,
+    120.449
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/VfsbIeEwxRQ",
+    "start": 0,
+    "kind": "short",
+    "title": "They Hired DANCERS for a Funeral in Taiwan?! 💃🕺 #shorts #travel #fyp"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Taiwanese_Electric_Flower_Car",
+    "title": "Funeral stripper - Wikipedia"
+   }
   },
   {
    "name": "New Orleans jazz funerals (Second Line)",
@@ -322,7 +543,17 @@
     "brass-band"
    ],
    "wiki": "Jazz funeral",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/DrummersBarkerFuneral.jpg/960px-DrummersBarkerFuneral.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/DrummersBarkerFuneral.jpg/960px-DrummersBarkerFuneral.jpg",
+   "geo": [
+    29.951,
+    -90.072
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/86-vJTwB_0E",
+    "start": 0,
+    "kind": "short",
+    "title": "Iconicos Funerales de New Orleans, explicados #SecondLine #BrassBand"
+   }
   },
   {
    "name": "Ghanaian dancing pallbearers",
@@ -340,7 +571,21 @@
    ],
    "wiki": "Dancing Pallbearers",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Undertakers_01.jpg/960px-Undertakers_01.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Undertakers_01.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Undertakers_01.jpg",
+   "geo": [
+    5.71,
+    0.111
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/fMbb1o9t90A",
+    "start": 0,
+    "kind": "short",
+    "title": "The Funeral Where People Dance With Coffins! Ghana's Dancing Pallbearers #shortsfeed"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Dancing_Pallbearers",
+    "title": "Dancing Pallbearers - Wikipedia"
+   }
   },
   {
    "name": "Sokushinbutsu (self-mummification)",
@@ -356,7 +601,21 @@
     "buddhism",
     "banned"
    ],
-   "wiki": "Sokushinbutsu"
+   "wiki": "Sokushinbutsu",
+   "geo": [
+    38.548,
+    139.985
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/khKg1eGJXq0",
+    "start": 0,
+    "kind": "short",
+    "title": "Sokushinbutsu: Japan's Self-Mummified Monks"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sokushinbutsu",
+    "title": "Sokushinbutsu - Wikipedia"
+   }
   },
   {
    "name": "Ghanaian fantasy coffins (Abebuu Adekai)",
@@ -373,7 +632,21 @@
     "ghana"
    ],
    "wiki": "Fantasy coffin",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Kane_Kwei_Carpentry_Workshop.jpg/960px-Kane_Kwei_Carpentry_Workshop.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Kane_Kwei_Carpentry_Workshop.jpg/960px-Kane_Kwei_Carpentry_Workshop.jpg",
+   "geo": [
+    5.584,
+    -0.107
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=4WE0TMtF8ZU",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Meet the fantasy coffin makers in Ghana"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Fantasy_coffin",
+    "title": "Fantasy coffin - Wikipedia"
+   }
   },
   {
    "name": "Sallekhana (Jain ritual fasting)",
@@ -390,7 +663,21 @@
     "voluntary"
    ],
    "wiki": "Sallekhana",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Nishidhi_stone_with_14th_century_Old_Kannada_inscription_from_Tavanandi_forest.JPG/960px-Nishidhi_stone_with_14th_century_Old_Kannada_inscription_from_Tavanandi_forest.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Nishidhi_stone_with_14th_century_Old_Kannada_inscription_from_Tavanandi_forest.JPG/960px-Nishidhi_stone_with_14th_century_Old_Kannada_inscription_from_Tavanandi_forest.JPG",
+   "geo": [
+    12.857,
+    76.487
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=kZ0GQaaIKwQ",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Jainism’s Santhara Ritual: Spiritual Fasting or Suicide? | Religious Freedom vs Law  | StudyIQ"
+   },
+   "article": {
+    "url": "https://time.com/4016774/jains-santhara-fast-death-supreme-court-suspended/",
+    "title": "Sallekhana (Santhara): Jain Ritual Fasting - TIME"
+   }
   },
   {
    "name": "Swedish death cleaning (Döstädning)",
@@ -407,7 +694,21 @@
     "ageing"
    ],
    "wiki": "Swedish death cleaning",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Swedish_Death_Cleaning.jpg/960px-Swedish_Death_Cleaning.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Swedish_Death_Cleaning.jpg/960px-Swedish_Death_Cleaning.jpg",
+   "geo": [
+    59.329,
+    18.069
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/WQAlHw0gbMQ",
+    "start": 0,
+    "kind": "short",
+    "title": "Swedish Death Cleaning: Declutter Your Life for Loved Ones? #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Swedish_death_cleaning",
+    "title": "Swedish death cleaning - Wikipedia"
+   }
   },
   {
    "name": "Kashi Labh Mukti Bhawan (Death Hotel)",
@@ -422,7 +723,21 @@
     "pilgrimage",
     "hinduism",
     "varanasi"
-   ]
+   ],
+   "geo": [
+    25.311,
+    83.006
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/2vXqWg_Kazs",
+    "start": 0,
+    "kind": "short",
+    "title": "The Death Hotel Of Varanasi | Where People Go To Die! Mukti Bhawan"
+   },
+   "article": {
+    "url": "https://www.cnn.com/interactive/2014/04/world/india-hotel-death/index.html",
+    "title": "Inside India's 'Death Hotel' (Mukti Bhawan) - CNN"
+   }
   },
   {
    "name": "Safety coffins",
@@ -439,7 +754,21 @@
     "bells"
    ],
    "wiki": "Safety coffin",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Safetycoffin.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Safetycoffin.jpg",
+   "geo": [
+    52.376,
+    9.732
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/3wzK0MOgc_8",
+    "start": 0,
+    "kind": "short",
+    "title": "Victorians Buried Bells With Their Dead #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Safety_coffin",
+    "title": "Safety coffin - Wikipedia"
+   }
   },
   {
    "name": "Chinese joss paper and ghost mansions",
@@ -456,7 +785,21 @@
     "offerings"
    ],
    "wiki": "Joss paper",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/StacksofJossPaper.jpg/960px-StacksofJossPaper.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/StacksofJossPaper.jpg/960px-StacksofJossPaper.jpg",
+   "geo": [
+    22.319,
+    114.169
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ulwBvdlVWjM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Burning Paper Food and Clothes for the Afterlife"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Joss_paper",
+    "title": "Joss paper - Wikipedia"
+   }
   },
   {
    "name": "Balinese Ngaben cremation towers",
@@ -473,7 +816,21 @@
     "reincarnation"
    ],
    "wiki": "Ngaben",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/BaliCremationTower.jpg/960px-BaliCremationTower.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/BaliCremationTower.jpg/960px-BaliCremationTower.jpg",
+   "geo": [
+    -8.507,
+    115.262
+   ],
+   "video": {
+    "url": "https://youtu.be/jFozGuoFrTM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Cremation Ceremony in BALI #Shorts"
+   },
+   "article": {
+    "url": "https://www.indonesia.travel/gb/en/travel-ideas/culture/upacara-ngaben",
+    "title": "Ngaben: The Balinese Cremation Ceremony - Indonesia Travel"
+   }
   },
   {
    "name": "Ancient Egyptian shabti servants",
@@ -490,7 +847,21 @@
     "labour"
    ],
    "wiki": "Ushabti",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Shabti_of_Khabekhnet_and_Iineferty_MET_DT202025.jpg/960px-Shabti_of_Khabekhnet_and_Iineferty_MET_DT202025.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Shabti_of_Khabekhnet_and_Iineferty_MET_DT202025.jpg/960px-Shabti_of_Khabekhnet_and_Iineferty_MET_DT202025.jpg",
+   "geo": [
+    25.74,
+    32.601
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/ushabti",
+    "start": 0,
+    "kind": "short",
+    "title": "3,000-Year-Old Egyptian Shabti Figurine | Faience Ushabti"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ushabti",
+    "title": "Ushabti - Wikipedia"
+   }
   },
   {
    "name": "Yoruba Egungun ancestor masquerades",
@@ -507,7 +878,21 @@
     "west-africa"
    ],
    "wiki": "Egungun",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Egungun_yoruba_1.jpg/960px-Egungun_yoruba_1.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Egungun_yoruba_1.jpg/960px-Egungun_yoruba_1.jpg",
+   "geo": [
+    7.85,
+    3.933
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/u5F7AAGiEpc",
+    "start": 0,
+    "kind": "short",
+    "title": "Egungun on the Roof! 😱 Masquerade Festival You Can’t Miss in Nigeria #fyp #wakaplanet #travel"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Egungun",
+    "title": "Egungun - Wikipedia"
+   }
   },
   {
    "name": "Forensic body farms",
@@ -524,7 +909,21 @@
     "donation"
    ],
    "wiki": "Body farm",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Looking_at_Deer_Carcasses_-_51769307357.jpg/960px-Looking_at_Deer_Carcasses_-_51769307357.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Looking_at_Deer_Carcasses_-_51769307357.jpg/960px-Looking_at_Deer_Carcasses_-_51769307357.jpg",
+   "geo": [
+    35.941,
+    -83.944
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/OnGiArgJHx4",
+    "start": 0,
+    "kind": "short",
+    "title": "The Body Farm: Where Death Helps Solve Murders"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/University_of_Tennessee_Anthropological_Research_Facility",
+    "title": "Body farm - Wikipedia"
+   }
   },
   {
    "name": "Memorial coral reef balls",
@@ -541,7 +940,21 @@
     "ecology"
    ],
    "wiki": "Artificial reef",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Lake_Pontchartrain_Basin_Foundation_Reef_Balls%2C_close.jpg/960px-Lake_Pontchartrain_Basin_Foundation_Reef_Balls%2C_close.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Lake_Pontchartrain_Basin_Foundation_Reef_Balls%2C_close.jpg/960px-Lake_Pontchartrain_Basin_Foundation_Reef_Balls%2C_close.jpg",
+   "geo": [
+    27.336,
+    -82.531
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=g_w6kO3C8_Q",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Memory Balls Reviving Ocean Reefs"
+   },
+   "article": {
+    "url": "https://www.theguardian.com/environment/2022/feb/21/reef-ball-burials-the-new-trend-for-becoming-coral-when-you-die",
+    "title": "Eternal Reefs: Memorial Coral Reef Balls - The Guardian"
+   }
   },
   {
    "name": "Human composting (Terramation)",
@@ -557,7 +970,21 @@
     "green-burial",
     "climate"
    ],
-   "wiki": "Human composting"
+   "wiki": "Human composting",
+   "geo": [
+    47.606,
+    -122.332
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/jqzRYwKnqvs",
+    "start": 0,
+    "kind": "short",
+    "title": "Human Composting, Soil Transformation, or Natural Organic Reduction? | Earth Funeral FAQs"
+   },
+   "article": {
+    "url": "https://www.pbs.org/newshour/nation/washington-becomes-1st-state-to-allow-composting-of-human-remains",
+    "title": "Human Composting (Natural Organic Reduction) - PBS"
+   }
   },
   {
    "name": "Cryonics (freezing the dead)",
@@ -574,7 +1001,21 @@
     "preservation"
    ],
    "wiki": "Cryonics",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/7/76/Cryo_surgery.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/76/Cryo_surgery.jpg",
+   "geo": [
+    33.621,
+    -111.911
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=LhLTy6AKAxg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Alcor Freezes People For A Shot At Immortality | CNBC"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Alcor_Life_Extension_Foundation",
+    "title": "Cryonics - Wikipedia"
+   }
   },
   {
    "name": "Space burials",
@@ -591,7 +1032,17 @@
     "memorial"
    ],
    "wiki": "Space burial",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Thunderstorms_over_the_Pacific_seen_from_Earth_orbit_on_STS-64.jpg/960px-Thunderstorms_over_the_Pacific_seen_from_Earth_orbit_on_STS-64.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Thunderstorms_over_the_Pacific_seen_from_Earth_orbit_on_STS-64.jpg/960px-Thunderstorms_over_the_Pacific_seen_from_Earth_orbit_on_STS-64.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=fhZhh8fEsmA",
+    "start": 0,
+    "kind": "youtube",
+    "title": "A Tribute That Lives Among the Stars"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Celestis",
+    "title": "Space burial - Wikipedia"
+   }
   },
   {
    "name": "Alkaline hydrolysis (Water cremation)",
@@ -608,7 +1059,17 @@
     "cremation"
    ],
    "wiki": "Water cremation",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Alkaline_hydrolysis_vat.jpg/960px-Alkaline_hydrolysis_vat.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Alkaline_hydrolysis_vat.jpg/960px-Alkaline_hydrolysis_vat.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/CYE-iRReo9U",
+    "start": 0,
+    "kind": "short",
+    "title": "What is water cremation (alkaline hydrolysis)?"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Water_cremation",
+    "title": "Water cremation (Alkaline hydrolysis) - Wikipedia"
+   }
   }
  ],
  "patterns": {

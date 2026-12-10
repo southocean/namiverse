@@ -16,7 +16,21 @@
     "death"
    ],
    "wiki": "Ophiocordyceps unilateralis",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Ophiocordyceps_unilateralis.png/960px-Ophiocordyceps_unilateralis.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Ophiocordyceps_unilateralis.png/960px-Ophiocordyceps_unilateralis.png",
+   "geo": [
+    14.439,
+    101.372
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=vijGdWn5-h8",
+    "start": 0,
+    "kind": "youtube",
+    "title": "'Zombie' Parasite Cordyceps Fungus Takes Over Insects Through Mind Control | National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ophiocordyceps_unilateralis",
+    "title": "Ophiocordyceps unilateralis - Wikipedia"
+   }
   },
   {
    "name": "Cicada saltshaker fungus",
@@ -33,7 +47,21 @@
    ],
    "wiki": "Massospora cicadina",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Cicada_with_extensive_abdomen_fungus_2021-05-31_093621_1_crop.jpg/960px-Cicada_with_extensive_abdomen_fungus_2021-05-31_093621_1_crop.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Cicada_with_extensive_abdomen_fungus_2021-05-31_093621_1_crop.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Cicada_with_extensive_abdomen_fungus_2021-05-31_093621_1_crop.jpg",
+   "geo": [
+    39.63,
+    -79.956
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Q8ShKbhDAUg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "How Cicadas Become Flying Saltshakers of Death | Podcast | Overheard at National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Massospora_cicadina",
+    "title": "Massospora cicadina - Wikipedia"
+   }
   },
   {
    "name": "Fly-killing fungus",
@@ -49,7 +77,17 @@
     "deception"
    ],
    "wiki": "Entomophthora muscae",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Entomophthora_muscae_on_Scathophaga_stercoraria_%28lateral_view%29.jpg/960px-Entomophthora_muscae_on_Scathophaga_stercoraria_%28lateral_view%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Entomophthora_muscae_on_Scathophaga_stercoraria_%28lateral_view%29.jpg/960px-Entomophthora_muscae_on_Scathophaga_stercoraria_%28lateral_view%29.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=C2Jw5ib-s_I",
+    "start": 0,
+    "kind": "youtube",
+    "title": "This Killer Fungus Turns Flies into Zombies | Deep Look"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Entomophthora_muscae",
+    "title": "Entomophthora muscae - Wikipedia"
+   }
   },
   {
    "name": "Wood ant summit fungus",
@@ -63,7 +101,15 @@
     "mind-control",
     "death"
    ],
-   "wiki": "Pandora formicae"
+   "wiki": "Pandora formicae",
+   "geo": [
+    51.166,
+    10.452
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pandora_(fungus)",
+    "title": "Pandora (fungus) - Wikipedia"
+   }
   },
   {
    "name": "Caterpillar fungus",
@@ -78,7 +124,21 @@
     "extreme-body"
    ],
    "wiki": "Ophiocordyceps sinensis",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Cordyceps_sinensis.jpg/960px-Cordyceps_sinensis.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Cordyceps_sinensis.jpg/960px-Cordyceps_sinensis.jpg",
+   "geo": [
+    32.5,
+    95.0
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=7VIcoEdZ-1k",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Turns Out, Caterpillar Fungus is Crunchy | Primal Survivor"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ophiocordyceps_sinensis",
+    "title": "Ophiocordyceps sinensis - Wikipedia"
+   }
   },
   {
    "name": "Amphibian chytrid",
@@ -92,7 +152,11 @@
     "extreme-body"
    ],
    "wiki": "Batrachochytrium dendrobatidis",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Batrachochytrium_dendrobatidis.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Batrachochytrium_dendrobatidis.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Batrachochytrium_dendrobatidis",
+    "title": "Batrachochytrium dendrobatidis - Wikipedia"
+   }
   },
   {
    "name": "Humongous fungus",
@@ -108,7 +172,15 @@
     "death"
    ],
    "wiki": "Armillaria ostoyae",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Armillaria_ostoyae.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Armillaria_ostoyae.jpg",
+   "geo": [
+    44.45,
+    -118.6
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Armillaria_ostoyae",
+    "title": "Armillaria ostoyae - Wikipedia"
+   }
   },
   {
    "name": "Coconut flower mushroom",
@@ -121,7 +193,21 @@
     "light",
     "deception"
    ],
-   "wiki": "Neonothopanus gardneri"
+   "wiki": "Neonothopanus gardneri",
+   "geo": [
+    -7.5,
+    -43.0
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=mEgDU55C8MA",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Fungo emite luz verde"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Neonothopanus_gardneri",
+    "title": "Neonothopanus gardneri - Wikipedia"
+   }
   },
   {
    "name": "Nematode lasso fungus",
@@ -137,7 +223,11 @@
    ],
    "wiki": "Carnivorous fungus",
    "img": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Dead_nematod%2C_constricted.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Dead_nematod,_constricted.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Dead_nematod,_constricted.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Arthrobotrys_oligospora",
+    "title": "Arthrobotrys oligospora - Wikipedia"
+   }
   },
   {
    "name": "Oyster mushroom",
@@ -151,7 +241,11 @@
     "death"
    ],
    "wiki": "Pleurotus ostreatus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Pleurotus_ostreatus_JPG7.jpg/960px-Pleurotus_ostreatus_JPG7.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Pleurotus_ostreatus_JPG7.jpg/960px-Pleurotus_ostreatus_JPG7.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pleurotus_ostreatus",
+    "title": "Pleurotus ostreatus - Wikipedia"
+   }
   },
   {
    "name": "Shaggy ink cap",
@@ -166,7 +260,11 @@
     "extreme-body"
    ],
    "wiki": "Coprinus comatus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Coprinus_comatus%2C_the_shaggy_ink_cap%2C_lawyer%27s_wig%2C_or_shaggy_mane_mushroom.jpg/960px-Coprinus_comatus%2C_the_shaggy_ink_cap%2C_lawyer%27s_wig%2C_or_shaggy_mane_mushroom.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Coprinus_comatus%2C_the_shaggy_ink_cap%2C_lawyer%27s_wig%2C_or_shaggy_mane_mushroom.jpg/960px-Coprinus_comatus%2C_the_shaggy_ink_cap%2C_lawyer%27s_wig%2C_or_shaggy_mane_mushroom.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Coprinus_comatus",
+    "title": "Coprinus comatus - Wikipedia"
+   }
   },
   {
    "name": "Leafcutter ant fungus",
@@ -180,7 +278,21 @@
     "cooperation"
    ],
    "wiki": "Leucocoprinus gongylophorus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Leucoagaricus_gongylophorus_%28Singer%29_M%C3%B6ller_214876.jpg/960px-Leucoagaricus_gongylophorus_%28Singer%29_M%C3%B6ller_214876.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Leucoagaricus_gongylophorus_%28Singer%29_M%C3%B6ller_214876.jpg/960px-Leucoagaricus_gongylophorus_%28Singer%29_M%C3%B6ller_214876.jpg",
+   "geo": [
+    9.152,
+    -79.847
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=-6oKJ5FGk24",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Where Are the Ants Carrying All Those Leaves? | Deep Look"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Leucocoprinus_gongylophorus",
+    "title": "Leucocoprinus gongylophorus - Wikipedia"
+   }
   },
   {
    "name": "Termite mushroom",
@@ -195,7 +307,15 @@
     "extreme-body"
    ],
    "wiki": "Termitomyces titanicus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Termitomyces_titanicus.jpg/960px-Termitomyces_titanicus.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Termitomyces_titanicus.jpg/960px-Termitomyces_titanicus.jpg",
+   "geo": [
+    4.0,
+    12.0
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Termitomyces_titanicus",
+    "title": "Termitomyces titanicus - Wikipedia"
+   }
   },
   {
    "name": "Ambrosia beetle gardens",
@@ -210,7 +330,11 @@
    ],
    "wiki": "Ambrosia beetle",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Persea_palustris.jpg/960px-Persea_palustris.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Persea_palustris.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Persea_palustris.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Xyleborinus_saxesenii",
+    "title": "Xyleborinus saxesenii - Wikipedia"
+   }
   },
   {
    "name": "Many-headed slime mould",
@@ -224,7 +348,18 @@
     "network"
    ],
    "wiki": "Physarum polycephalum",
-   "noimg": true
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Physarum_polycephalum_plasmodium.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Physarum_polycephalum_plasmodium.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=K8HEDqoTPgk",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Are You Smarter Than A Slime Mold?"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Physarum_polycephalum",
+    "title": "Physarum polycephalum - Wikipedia"
+   }
   },
   {
    "name": "Social amoeba",
@@ -241,7 +376,17 @@
    ],
    "wiki": "Dictyostelium discoideum",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Dictyostelium_discoideum_09.tif/lossy-page1-960px-Dictyostelium_discoideum_09.tif.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Dictyostelium_discoideum_09.tif"
+   "src": "https://commons.wikimedia.org/wiki/File:Dictyostelium_discoideum_09.tif",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=5h8WOWEqP6o",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Dictyostelium - a Cellular Slime Mold"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Dictyostelium_discoideum",
+    "title": "Dictyostelium discoideum - Wikipedia"
+   }
   },
   {
    "name": "Wood wide web",
@@ -256,7 +401,17 @@
    ],
    "wiki": "Mycorrhizal network",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Arbuscular_mycorrhizal_fungi_%2810.3897-mycokeys.42.26118%29_Figure_3.jpg/960px-Arbuscular_mycorrhizal_fungi_%2810.3897-mycokeys.42.26118%29_Figure_3.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Arbuscular_mycorrhizal_fungi_(10.3897-mycokeys.42.26118)_Figure_3.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Arbuscular_mycorrhizal_fungi_(10.3897-mycokeys.42.26118)_Figure_3.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Un2yBgIAxYs",
+    "start": 0,
+    "kind": "youtube",
+    "title": "How trees talk to each other | Suzanne Simard"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Mycorrhizal_network",
+    "title": "Mycorrhizal network - Wikipedia"
+   }
   },
   {
    "name": "Radiation-loving black fungi",
@@ -270,7 +425,21 @@
     "immortality"
    ],
    "wiki": "Radiotrophic fungus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Cryptococcus_neoformans_using_a_light_India_ink_staining_preparation_PHIL_3771_lores.jpg/960px-Cryptococcus_neoformans_using_a_light_India_ink_staining_preparation_PHIL_3771_lores.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Cryptococcus_neoformans_using_a_light_India_ink_staining_preparation_PHIL_3771_lores.jpg/960px-Cryptococcus_neoformans_using_a_light_India_ink_staining_preparation_PHIL_3771_lores.jpg",
+   "geo": [
+    51.389,
+    30.099
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=d6WGH8RXbJw",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Godzilla, CHUDs and Radioactive Fungi | Monster Science #21"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Cladosporium_sphaerospermum",
+    "title": "Cladosporium sphaerospermum - Wikipedia"
+   }
   },
   {
    "name": "Plastic-eating fungus",
@@ -284,7 +453,21 @@
    ],
    "wiki": "Pestalotiopsis microspora",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Pestalotiopsis_microspora_%28Speg.%29_G.C._Zhao_%26_N._Li_%28517923%29.jpg/960px-Pestalotiopsis_microspora_%28Speg.%29_G.C._Zhao_%26_N._Li_%28517923%29.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Pestalotiopsis_microspora_(Speg.)_G.C._Zhao_%26_N._Li_(517923).jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Pestalotiopsis_microspora_(Speg.)_G.C._Zhao_%26_N._Li_(517923).jpg",
+   "geo": [
+    -0.674,
+    -76.397
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/DPfh0LeLvfg",
+    "start": 0,
+    "kind": "short",
+    "title": "The Amazon Fungus That Eats Plastic! 🍄♻️ Pestalotiopsis microspora Explained #fungus #study #news"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pestalotiopsis_microspora",
+    "title": "Pestalotiopsis microspora - Wikipedia"
+   }
   },
   {
    "name": "Hat thrower",
@@ -298,7 +481,17 @@
     "light"
    ],
    "wiki": "Pilobolus crystallinus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Pilobolus_crystallinus_%28F.H._Wigg.%29_Tode_1013949.jpg/960px-Pilobolus_crystallinus_%28F.H._Wigg.%29_Tode_1013949.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Pilobolus_crystallinus_%28F.H._Wigg.%29_Tode_1013949.jpg/960px-Pilobolus_crystallinus_%28F.H._Wigg.%29_Tode_1013949.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=T8OAmcUnm4g",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Fungus Cannon In Super Slow Motion | Slo Mo | The Travel Edit"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pilobolus_crystallinus",
+    "title": "Pilobolus crystallinus - Wikipedia"
+   }
   },
   {
    "name": "Stinkhorn",
@@ -313,7 +506,21 @@
     "sex"
    ],
    "wiki": "Phallus impudicus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Phallus_impudicus_LC0235.jpg/960px-Phallus_impudicus_LC0235.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Phallus_impudicus_LC0235.jpg/960px-Phallus_impudicus_LC0235.jpg",
+   "geo": [
+    51.0,
+    10.0
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/DTmUqcexlNY",
+    "start": 0,
+    "kind": "short",
+    "title": "Common Stinkhorn - Phallus impudicus"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Phallus_impudicus",
+    "title": "Phallus impudicus - Wikipedia"
+   }
   },
   {
    "name": "Lichen",
@@ -328,7 +535,17 @@
     "extreme-body"
    ],
    "wiki": "Lichen",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Letharia_vulpina_JHollinger_crop.jpg/960px-Letharia_vulpina_JHollinger_crop.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Letharia_vulpina_JHollinger_crop.jpg/960px-Letharia_vulpina_JHollinger_crop.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/VsI44Id9FXk",
+    "start": 0,
+    "kind": "short",
+    "title": "This Lichen Survived 18 Months in Open Space 🧡🚀 #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Rusavskia_elegans",
+    "title": "Xanthoria elegans - Wikipedia"
+   }
   },
   {
    "name": "Ergot",
@@ -343,7 +560,17 @@
     "body-snatching"
    ],
    "wiki": "Claviceps purpurea",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Claviceps_purpurea.JPG/960px-Claviceps_purpurea.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Claviceps_purpurea.JPG/960px-Claviceps_purpurea.JPG",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=EH_n5oN-kpI",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Life Cycle of Ergot Fungus | Claviceps purpurea"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Claviceps_purpurea",
+    "title": "Claviceps purpurea - Wikipedia"
+   }
   },
   {
    "name": "White-nose fungus",
@@ -357,7 +584,21 @@
     "extreme-body"
    ],
    "wiki": "Pseudogymnoascus destructans",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Little_Brown_Bat_with_White_Nose_Syndrome_%28Greeley_Mine%2C_cropped%29.jpg/960px-Little_Brown_Bat_with_White_Nose_Syndrome_%28Greeley_Mine%2C_cropped%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Little_Brown_Bat_with_White_Nose_Syndrome_%28Greeley_Mine%2C_cropped%29.jpg/960px-Little_Brown_Bat_with_White_Nose_Syndrome_%28Greeley_Mine%2C_cropped%29.jpg",
+   "geo": [
+    42.695,
+    -74.399
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/Oii52ibWcVc",
+    "start": 0,
+    "kind": "short",
+    "title": "A Fungus Wiped Out Millions of American Bats 🦇"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pseudogymnoascus_destructans",
+    "title": "Pseudogymnoascus destructans - Wikipedia"
+   }
   },
   {
    "name": "Lobster mushroom",
@@ -371,7 +612,21 @@
     "extreme-body"
    ],
    "wiki": "Hypomyces lactifluorum",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Hypomyces_lactifluorum.JPG/960px-Hypomyces_lactifluorum.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Hypomyces_lactifluorum.JPG/960px-Hypomyces_lactifluorum.JPG",
+   "geo": [
+    45.5,
+    -122.0
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/hypomyceslactifluorum",
+    "start": 0,
+    "kind": "short",
+    "title": "Lobster Mushroom (Hypomyces lactifluorum) ASMR Slicing and Tapping"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hypomyces_lactifluorum",
+    "title": "Hypomyces lactifluorum - Wikipedia"
+   }
   },
   {
    "name": "Beetle-hanger fungi",
@@ -385,7 +640,17 @@
     "extreme-body"
    ],
    "wiki": "Laboulbeniales",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Harmonia.axyridis.with.Laboulbeniales.jpg/960px-Harmonia.axyridis.with.Laboulbeniales.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Harmonia.axyridis.with.Laboulbeniales.jpg/960px-Harmonia.axyridis.with.Laboulbeniales.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=2zGXTcZu5a0",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Laboulbeniales: Biology, Ecology and the environment - Dr  Patricia Kaishian"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Laboulbeniales",
+    "title": "Laboulbeniales - Wikipedia"
+   }
   },
   {
    "name": "Attenborough's spider fungus",
@@ -401,7 +666,21 @@
    ],
    "wiki": "Gibellula attenboroughii",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Spider-killing_Fungus_%2823018654880%29.jpg/960px-Spider-killing_Fungus_%2823018654880%29.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Spider-killing_Fungus_(23018654880).jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Spider-killing_Fungus_(23018654880).jpg",
+   "geo": [
+    54.525,
+    -5.694
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/2N__gTp9PMk",
+    "start": 0,
+    "kind": "short",
+    "title": "This Fungus Turns Spiders Into Zombies"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Gibellula",
+    "title": "Gibellula attenboroughii - Wikipedia"
+   }
   },
   {
    "name": "Foxfire",
@@ -412,7 +691,19 @@
    "tags": [
     "glow"
    ],
-   "wiki": "Foxfire"
+   "wiki": "Foxfire",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/PanellusStipticusAug12_2009.jpg/960px-PanellusStipticusAug12_2009.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:PanellusStipticusAug12_2009.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=a2Bopi5AfAQ",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Armillaria bioluminescence (with timelapses)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Foxfire",
+    "title": "Foxfire - Wikipedia"
+   }
   },
   {
    "name": "Glowing mushrooms",
@@ -423,7 +714,23 @@
    "tags": [
     "glow"
    ],
-   "wiki": "Mycena chlorophos"
+   "wiki": "Mycena chlorophos",
+   "geo": [
+    33.112,
+    139.79
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/01/Mycena_chlorophos.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Mycena_chlorophos.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/0vWqCsjj4W0",
+    "start": 0,
+    "kind": "short",
+    "title": "Mycena Chlorophos: The Mushroom with Magical Glow | #shorts #wildlife #Mushroom"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Mycena_chlorophos",
+    "title": "Mycena chlorophos - Wikipedia"
+   }
   }
  ],
  "patterns": {

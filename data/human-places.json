@@ -50,7 +50,21 @@
     "heat"
    ],
    "wiki": "Coober Pedy",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Coober_Pedy_-_panoramio_%284%29.jpg/960px-Coober_Pedy_-_panoramio_%284%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Coober_Pedy_-_panoramio_%284%29.jpg/960px-Coober_Pedy_-_panoramio_%284%29.jpg",
+   "geo": [
+    -29.014,
+    134.754
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/VCYPUpHeykU",
+    "start": 0,
+    "kind": "short",
+    "title": "Coober Pedy: the Australian town that lives underground"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Coober_Pedy",
+    "title": "Coober Pedy - Wikipedia"
+   }
   },
   {
    "name": "Matmata",
@@ -68,7 +82,21 @@
    ],
    "wiki": "Matmata, Tunisia",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Matmata_landscape.jpg/960px-Matmata_landscape.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Matmata_landscape.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Matmata_landscape.jpg",
+   "geo": [
+    33.544,
+    9.972
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/matmata",
+    "start": 0,
+    "kind": "short",
+    "title": "Matmata Underground Troglodyte Homes in Tunisia #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Matmata,_Tunisia",
+    "title": "Matmata, Tunisia - Wikipedia"
+   }
   },
   {
    "name": "Derinkuyu",
@@ -86,7 +114,21 @@
    ],
    "wiki": "Derinkuyu underground city",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Derinkuyu_Underground_City_9831_Nevit.jpg/960px-Derinkuyu_Underground_City_9831_Nevit.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City_9831_Nevit.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City_9831_Nevit.jpg",
+   "geo": [
+    38.374,
+    34.735
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/4i6bp06lYd8",
+    "start": 0,
+    "kind": "short",
+    "title": "Derinkuyu: Cappadocia’s Ancient Underground City"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city",
+    "title": "Derinkuyu underground city - Wikipedia"
+   }
   },
   {
    "name": "Setenil de las Bodegas",
@@ -103,7 +145,21 @@
     "medieval"
    ],
    "wiki": "Setenil de las Bodegas",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Setenil_de_las_Bodegas_-_Wallpaper.jpg/960px-Setenil_de_las_Bodegas_-_Wallpaper.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Setenil_de_las_Bodegas_-_Wallpaper.jpg/960px-Setenil_de_las_Bodegas_-_Wallpaper.jpg",
+   "geo": [
+    36.864,
+    -5.181
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/wsJ2F1zwiNk",
+    "start": 0,
+    "kind": "short",
+    "title": "Explore Setenil de las Bodegas, Spain, with houses beneath massive rock overhangs."
+   },
+   "article": {
+    "url": "https://es.wikipedia.org/wiki/Setenil_de_las_Bodegas",
+    "title": "Setenil de las Bodegas - Wikipedia"
+   }
   },
   {
    "name": "Kandovan",
@@ -121,7 +177,21 @@
    ],
    "wiki": "Kandovan, East Azerbaijan",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Kandavan_village.jpg/960px-Kandavan_village.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Kandavan_village.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Kandavan_village.jpg",
+   "geo": [
+    37.795,
+    46.249
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/A2ZGAJ1AHiM",
+    "start": 0,
+    "kind": "short",
+    "title": "Exploring Kandovan: Iran's Incredible Ancient Cave Village #shorts #rock #travel"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kandovan,_Osku",
+    "title": "Kandovan, East Azerbaijan - Wikipedia"
+   }
   },
   {
    "name": "Yaodong cave dwellings",
@@ -138,7 +208,21 @@
     "rural"
    ],
    "wiki": "Yaodong",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Cave_houses_shanxi_6.jpg/960px-Cave_houses_shanxi_6.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Cave_houses_shanxi_6.jpg/960px-Cave_houses_shanxi_6.jpg",
+   "geo": [
+    36.585,
+    109.49
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/yaodong",
+    "start": 0,
+    "kind": "short",
+    "title": "Yaodong Cave Dwellings on China's Loess Plateau #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Yaodong",
+    "title": "Yaodong - Wikipedia"
+   }
   },
   {
    "name": "La Rinconada",
@@ -155,7 +239,21 @@
     "extreme"
    ],
    "wiki": "La Rinconada, Peru",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Rinconadapuno.JPG/960px-Rinconadapuno.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Rinconadapuno.JPG/960px-Rinconadapuno.JPG",
+   "geo": [
+    -14.631,
+    -69.446
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/RCMfTEgOIDk",
+    "start": 0,
+    "kind": "short",
+    "title": "La Rinconada: The Highest Town on Earth at 5,100 m"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/La_Rinconada,_Peru",
+    "title": "La Rinconada, Peru - Wikipedia"
+   }
   },
   {
    "name": "Oymyakon",
@@ -172,7 +270,21 @@
     "village"
    ],
    "wiki": "Oymyakon",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Oymyakon_-_190228_DSC_5642.jpg/960px-Oymyakon_-_190228_DSC_5642.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Oymyakon_-_190228_DSC_5642.jpg/960px-Oymyakon_-_190228_DSC_5642.jpg",
+   "geo": [
+    63.464,
+    142.774
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/KaiqmT2Y5pk",
+    "start": 0,
+    "kind": "short",
+    "title": "Would you dare do this? (the COLDEST VILLAGE in Russia - Oymyakon)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Oymyakon",
+    "title": "Oymyakon - Wikipedia"
+   }
   },
   {
    "name": "Longyearbyen",
@@ -189,7 +301,21 @@
     "treaty"
    ],
    "wiki": "Longyearbyen",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Longyearbyen-spisshus-2022.jpg/960px-Longyearbyen-spisshus-2022.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Longyearbyen-spisshus-2022.jpg/960px-Longyearbyen-spisshus-2022.jpg",
+   "geo": [
+    78.223,
+    15.627
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/3lcKv1y0ILI",
+    "start": 0,
+    "kind": "short",
+    "title": "Northern most town in the world #svalbard #shorts #norway #longyearbyen"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Longyearbyen",
+    "title": "Longyearbyen - Wikipedia"
+   }
   },
   {
    "name": "McMurdo Station",
@@ -206,7 +332,21 @@
     "isolated"
    ],
    "wiki": "McMurdo Station",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/McMurdo_Station_From_The_Top_Of_Observation_Hill.jpg/960px-McMurdo_Station_From_The_Top_Of_Observation_Hill.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/McMurdo_Station_From_The_Top_Of_Observation_Hill.jpg/960px-McMurdo_Station_From_The_Top_Of_Observation_Hill.jpg",
+   "geo": [
+    -77.842,
+    166.686
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/mcmurdo",
+    "start": 0,
+    "kind": "short",
+    "title": "Life at McMurdo Station, Antarctica #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/McMurdo_Station",
+    "title": "McMurdo Station - Wikipedia"
+   }
   },
   {
    "name": "Alert",
@@ -224,7 +364,21 @@
    ],
    "wiki": "Alert, Nunavut",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/NOAA_-_Alert_observatory.jpg/960px-NOAA_-_Alert_observatory.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:NOAA_-_Alert_observatory.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:NOAA_-_Alert_observatory.jpg",
+   "geo": [
+    82.502,
+    -62.348
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/QoEbe9wcN8w",
+    "start": 0,
+    "kind": "short",
+    "title": "Alert, Nunavut — World's Northernmost Permanently Inhabited Place"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/CFS_Alert",
+    "title": "Alert, Nunavut - Wikipedia"
+   }
   },
   {
    "name": "Uros floating islands",
@@ -242,7 +396,21 @@
    ],
    "wiki": "Uros",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Reed_Islands_of_Lake_Titicaca.jpg/960px-Reed_Islands_of_Lake_Titicaca.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Reed_Islands_of_Lake_Titicaca.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Reed_Islands_of_Lake_Titicaca.jpg",
+   "geo": [
+    -15.818,
+    -69.971
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/Y4NyjZ3fu-c",
+    "start": 0,
+    "kind": "short",
+    "title": "How to Visit Uros Floatings Islands on Lake Titicaca #travel #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Uru_people",
+    "title": "Uru people - Wikipedia"
+   }
   },
   {
    "name": "Ganvie",
@@ -259,7 +427,21 @@
     "canoes"
    ],
    "wiki": "Ganvie",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Ganvi%C3%A9_fishing_village_on_stilts_in_Benin_%2810282059623%29_%282%29.jpg/960px-Ganvi%C3%A9_fishing_village_on_stilts_in_Benin_%2810282059623%29_%282%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Ganvi%C3%A9_fishing_village_on_stilts_in_Benin_%2810282059623%29_%282%29.jpg/960px-Ganvi%C3%A9_fishing_village_on_stilts_in_Benin_%2810282059623%29_%282%29.jpg",
+   "geo": [
+    6.467,
+    2.417
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/Q7usKMAyVSA",
+    "start": 0,
+    "kind": "short",
+    "title": "Ganvié often called the “Venice of Africa - Benin"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ganvie",
+    "title": "Ganvie - Wikipedia"
+   }
   },
   {
    "name": "Makoko",
@@ -276,7 +458,21 @@
     "fishing"
    ],
    "wiki": "Makoko",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Okoh_collins_photography_landscape_shots_all_over_Nigeria.jpg/960px-Okoh_collins_photography_landscape_shots_all_over_Nigeria.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Okoh_collins_photography_landscape_shots_all_over_Nigeria.jpg/960px-Okoh_collins_photography_landscape_shots_all_over_Nigeria.jpg",
+   "geo": [
+    6.496,
+    3.393
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/7tzrABkiA2A",
+    "start": 0,
+    "kind": "short",
+    "title": "Makoko: The Floating City Nigeria Won't Count"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Makoko",
+    "title": "Makoko - Wikipedia"
+   }
   },
   {
    "name": "Bajau stilt villages",
@@ -293,7 +489,21 @@
     "stateless"
    ],
    "wiki": "Sama-Bajau",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Semporna_Sabah_Malaysia_Igal-Dancer-01.jpg/960px-Semporna_Sabah_Malaysia_Igal-Dancer-01.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Semporna_Sabah_Malaysia_Igal-Dancer-01.jpg/960px-Semporna_Sabah_Malaysia_Igal-Dancer-01.jpg",
+   "geo": [
+    4.482,
+    118.611
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=zbHU3oaU0pM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "How Bajau People Live Underwater | The Only Sea Nomads Tribe Left | 4K Travel Documentary"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sama-Bajau",
+    "title": "Sama-Bajau - Wikipedia"
+   }
   },
   {
    "name": "Kampong Ayer",
@@ -310,7 +520,21 @@
     "water taxis"
    ],
    "wiki": "Kampong Ayer",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Kampong_Ayer_Brunei_Darussalam.jpg/960px-Kampong_Ayer_Brunei_Darussalam.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Kampong_Ayer_Brunei_Darussalam.jpg/960px-Kampong_Ayer_Brunei_Darussalam.jpg",
+   "geo": [
+    4.883,
+    114.943
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/1w0OXijyXak",
+    "start": 0,
+    "kind": "short",
+    "title": "This Is Kampong Ayer in Brunei | The Amazing Village Built on Water #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kampong_Ayer",
+    "title": "Kampong Ayer - Wikipedia"
+   }
   },
   {
    "name": "Venice",
@@ -327,7 +551,21 @@
     "historic"
    ],
    "wiki": "Venice",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Venezia_aerial_view.jpg/960px-Venezia_aerial_view.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Venezia_aerial_view.jpg/960px-Venezia_aerial_view.jpg",
+   "geo": [
+    45.441,
+    12.315
+   ],
+   "video": {
+    "url": "https://m.youtube.com/shorts/aySveX0u-hA",
+    "start": 0,
+    "kind": "short",
+    "title": "Venice, Italy 🇮🇹 The Magical City of Canals & Gondolas! #venice #venezia #italy #gondola #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Venice",
+    "title": "Venice - Wikipedia"
+   }
   },
   {
    "name": "Tristan da Cunha",
@@ -344,7 +582,21 @@
     "volcano"
    ],
    "wiki": "Tristan da Cunha",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Flag_of_Tristan_da_Cunha.svg/960px-Flag_of_Tristan_da_Cunha.svg.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Flag_of_Tristan_da_Cunha.svg/960px-Flag_of_Tristan_da_Cunha.svg.png",
+   "geo": [
+    -37.067,
+    -12.311
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/efjt7lH8FHM",
+    "start": 0,
+    "kind": "short",
+    "title": "The Most Remote Island on Earth… Tristan Da Cunha!  #tristandacunha #travel #travelshorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Tristan_da_Cunha",
+    "title": "Tristan da Cunha - Wikipedia"
+   }
   },
   {
    "name": "North Sentinel Island",
@@ -362,7 +614,21 @@
    ],
    "wiki": "North Sentinel Island",
    "img": "https://upload.wikimedia.org/wikipedia/commons/0/02/Gallery-1491391768-north-sentinel-island.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Gallery-1491391768-north-sentinel-island.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Gallery-1491391768-north-sentinel-island.jpg",
+   "geo": [
+    11.55,
+    92.233
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/SbPwC-S7-A8",
+    "start": 0,
+    "kind": "short",
+    "title": "Encounter With the Hostile Sentinelese Tribe #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/North_Sentinel_Island",
+    "title": "North Sentinel Island - Wikipedia"
+   }
   },
   {
    "name": "Korowai treehouses",
@@ -380,7 +646,21 @@
    ],
    "wiki": "Korowai people",
    "img": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Korowai_Treehouse_5.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Korowai_Treehouse_5.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Korowai_Treehouse_5.jpg",
+   "geo": [
+    -5.55,
+    139.65
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/1_2uCaQodY4",
+    "start": 0,
+    "kind": "short",
+    "title": "Korowai Tribe: Life in the Jungle Treehouses of Papua"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Korowai_people",
+    "title": "Korowai people - Wikipedia"
+   }
   },
   {
    "name": "Palmerston Island",
@@ -397,7 +677,22 @@
     "no airport"
    ],
    "wiki": "Palmerston Island",
-   "noimg": true
+   "geo": [
+    -18.057,
+    -163.16
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Palmerston_Atoll%2C_Cook_Islands_%28ISS018-E-18155%29.jpg/960px-Palmerston_Atoll%2C_Cook_Islands_%28ISS018-E-18155%29.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Palmerston_Atoll,_Cook_Islands_(ISS018-E-18155).jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/nF_9q2u5qsQ",
+    "start": 0,
+    "kind": "short",
+    "title": "One of the World's Most Isolated Places: Palmerston Island #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Palmerston_Island",
+    "title": "Palmerston Island - Wikipedia"
+   }
   },
   {
    "name": "Aogashima",
@@ -414,7 +709,21 @@
     "geothermal"
    ],
    "wiki": "Aogashima",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/%E9%9D%92%E3%83%B6%E5%B3%B6.jpg/960px-%E9%9D%92%E3%83%B6%E5%B3%B6.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/%E9%9D%92%E3%83%B6%E5%B3%B6.jpg/960px-%E9%9D%92%E3%83%B6%E5%B3%B6.jpg",
+   "geo": [
+    32.457,
+    139.76
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/AT1QMoDhtCo",
+    "start": 0,
+    "kind": "short",
+    "title": "This is TOKYO too. A Village Inside a Volcano | Aogashima #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Aogashima",
+    "title": "Aogashima - Wikipedia"
+   }
   },
   {
    "name": "Supai",
@@ -431,7 +740,21 @@
     "indigenous"
    ],
    "wiki": "Supai, Arizona",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/SupaiNondenomBibleChurch.jpg/960px-SupaiNondenomBibleChurch.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/SupaiNondenomBibleChurch.jpg/960px-SupaiNondenomBibleChurch.jpg",
+   "geo": [
+    36.237,
+    -112.689
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/IX12aRArwEk",
+    "start": 0,
+    "kind": "short",
+    "title": "The Last Town Where Mules Carry the Mail 🫏 #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Supai,_Arizona",
+    "title": "Supai, Arizona - Wikipedia"
+   }
   },
   {
    "name": "Kowloon Walled City",
@@ -448,7 +771,21 @@
     "demolished"
    ],
    "wiki": "Kowloon Walled City",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Kowloon_Walled_City_-_1989_Aerial.jpg/960px-Kowloon_Walled_City_-_1989_Aerial.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Kowloon_Walled_City_-_1989_Aerial.jpg/960px-Kowloon_Walled_City_-_1989_Aerial.jpg",
+   "geo": [
+    22.332,
+    114.19
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/fX_a45oHAOY",
+    "start": 0,
+    "kind": "short",
+    "title": "'Living in Hong Kong's Kowloon Walled City was so tough ' - BBC World Service #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kowloon_Walled_City",
+    "title": "Kowloon Walled City - Wikipedia"
+   }
   },
   {
    "name": "Hong Kong cage homes",
@@ -465,7 +802,21 @@
     "crowded"
    ],
    "wiki": "Bedspace apartment",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/A_market_street_in_mong_kok.jpg/960px-A_market_street_in_mong_kok.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/A_market_street_in_mong_kok.jpg/960px-A_market_street_in_mong_kok.jpg",
+   "geo": [
+    22.319,
+    114.169
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/l5uhMjVpOzI",
+    "start": 0,
+    "kind": "short",
+    "title": "World's Smallest Apartments: Hong Kong's Coffin Homes #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bedspace_apartment",
+    "title": "Bedspace apartment - Wikipedia"
+   }
   },
   {
    "name": "Tokyo net cafe and capsule homes",
@@ -482,7 +833,21 @@
     "capsules"
    ],
    "wiki": "Net café refugee",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/0/02/Internet_cafe_in_Japan_3.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/02/Internet_cafe_in_Japan_3.jpg",
+   "geo": [
+    35.69,
+    139.7
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/ynpKsBQ8aTc",
+    "start": 0,
+    "kind": "short",
+    "title": "The Japanese people who live in 2-meter boxes... 📦💻 #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Net_caf%C3%A9_refugee",
+    "title": "Net cafe refugee - Wikipedia"
+   }
   },
   {
    "name": "Dharavi",
@@ -499,7 +864,21 @@
     "dense"
    ],
    "wiki": "Dharavi",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Dharavi_India.jpg/960px-Dharavi_India.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Dharavi_India.jpg/960px-Dharavi_India.jpg",
+   "geo": [
+    19.044,
+    72.855
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/KTT8Kqxj0a0",
+    "start": 0,
+    "kind": "short",
+    "title": "Inside Dharavi, Mumbai 🇮🇳 | Dharavi Slum Tour #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Dharavi",
+    "title": "Dharavi - Wikipedia"
+   }
   },
   {
    "name": "City of the Dead",
@@ -516,7 +895,21 @@
     "historic"
    ],
    "wiki": "City of the Dead (Cairo)",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Wiki_city_of_the_dead_DSCF0114_Edit.jpg/960px-Wiki_city_of_the_dead_DSCF0114_Edit.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Wiki_city_of_the_dead_DSCF0114_Edit.jpg/960px-Wiki_city_of_the_dead_DSCF0114_Edit.jpg",
+   "geo": [
+    30.044,
+    31.275
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/Uq4NWD90Eqk",
+    "start": 0,
+    "kind": "short",
+    "title": "THE CITY OF THE DEAD: The Mysterious Egyptian City Where People Live Among Tombs! #ancientarsenal"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/City_of_the_Dead_(Cairo)",
+    "title": "City of the Dead (Cairo) - Wikipedia"
+   }
   },
   {
    "name": "Santa Cruz del Islote",
@@ -533,7 +926,21 @@
     "mosquito-free"
    ],
    "wiki": "Santa Cruz del Islote",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Santa_Cruz_del_Islote_view.JPG/960px-Santa_Cruz_del_Islote_view.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Santa_Cruz_del_Islote_view.JPG/960px-Santa_Cruz_del_Islote_view.JPG",
+   "geo": [
+    9.786,
+    -75.859
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/zlEU5Plrw9w",
+    "start": 0,
+    "kind": "short",
+    "title": "The Most Crowded Island on Earth — Santa Cruz del Islote #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Santa_Cruz_del_Islote",
+    "title": "Santa Cruz del Islote - Wikipedia"
+   }
   },
   {
    "name": "Whittier",
@@ -550,7 +957,21 @@
     "snow"
    ],
    "wiki": "Whittier, Alaska",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Whittier%2C_Alaska_aerial_view_2026.jpg/960px-Whittier%2C_Alaska_aerial_view_2026.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Whittier%2C_Alaska_aerial_view_2026.jpg/960px-Whittier%2C_Alaska_aerial_view_2026.jpg",
+   "geo": [
+    60.773,
+    -148.684
+   ],
+   "video": {
+    "url": "https://m.youtube.com/shorts/zzGxmbol9Xs",
+    "start": 0,
+    "kind": "short",
+    "title": "The Town Where Everyone Lives Under One Single Roof | Whittier, Alaska #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Begich_Towers",
+    "title": "Begich Towers / Whittier, Alaska - Wikipedia"
+   }
   },
   {
    "name": "Monowi",
@@ -567,7 +988,21 @@
     "america"
    ],
    "wiki": "Monowi, Nebraska",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Population_sign%2C_Monowi%2C_Nebraska%2C_USA.jpg/960px-Population_sign%2C_Monowi%2C_Nebraska%2C_USA.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Population_sign%2C_Monowi%2C_Nebraska%2C_USA.jpg/960px-Population_sign%2C_Monowi%2C_Nebraska%2C_USA.jpg",
+   "geo": [
+    42.83,
+    -98.33
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/MeHno1Jdb-0",
+    "start": 0,
+    "kind": "short",
+    "title": "Monowi, Nebraska: The Town With a Population of One 🏚️"
+   },
+   "article": {
+    "url": "https://simple.wikipedia.org/wiki/Monowi,_Nebraska",
+    "title": "Monowi, Nebraska - Wikipedia"
+   }
   },
   {
    "name": "Slab City",
@@ -584,7 +1019,21 @@
     "no government"
    ],
    "wiki": "Slab City, California",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Slab_City_Welcome.jpg/960px-Slab_City_Welcome.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Slab_City_Welcome.jpg/960px-Slab_City_Welcome.jpg",
+   "geo": [
+    33.259,
+    -115.466
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/6bOSwfA77zg",
+    "start": 0,
+    "kind": "short",
+    "title": "Inside Slab City: America’s Off-Grid Desert Community 😳🏜️"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Slab_City,_California",
+    "title": "Slab City, California - Wikipedia"
+   }
   },
   {
    "name": "Arcosanti",
@@ -601,7 +1050,21 @@
     "unfinished"
    ],
    "wiki": "Arcosanti",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Arcosanti_Cliff_View.png/960px-Arcosanti_Cliff_View.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Arcosanti_Cliff_View.png/960px-Arcosanti_Cliff_View.png",
+   "geo": [
+    34.343,
+    -112.101
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=-2yZFYAPMq0",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The City of the Future Is Already Here"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Arcosanti",
+    "title": "Arcosanti - Wikipedia"
+   }
   },
   {
    "name": "Freetown Christiania",
@@ -618,7 +1081,21 @@
     "commune"
    ],
    "wiki": "Freetown Christiania",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Freetown_Christiania_-_main_entrance.jpg/960px-Freetown_Christiania_-_main_entrance.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Freetown_Christiania_-_main_entrance.jpg/960px-Freetown_Christiania_-_main_entrance.jpg",
+   "geo": [
+    55.673,
+    12.6
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/AcwiE3xEgYM",
+    "start": 0,
+    "kind": "short",
+    "title": "A Day in Freetown Christiania: Copenhagen's Counter-Culture Community #shorts #travel #copenhagen"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Freetown_Christiania",
+    "title": "Freetown Christiania - Wikipedia"
+   }
   },
   {
    "name": "Hashima Island (Gunkanjima)",
@@ -635,7 +1112,21 @@
     "island"
    ],
    "wiki": "Hashima Island",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Battle-Ship_Island_Nagasaki_Japan.jpg/960px-Battle-Ship_Island_Nagasaki_Japan.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Battle-Ship_Island_Nagasaki_Japan.jpg/960px-Battle-Ship_Island_Nagasaki_Japan.jpg",
+   "geo": [
+    32.628,
+    129.738
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/uQRsj_yCSeE",
+    "start": 0,
+    "kind": "short",
+    "title": "Hashima: The Abandoned Island That Emptied Overnight? (Gunkanjima) THE DARK ARCHIVE S01E03 #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hashima_Island",
+    "title": "Hashima Island - Wikipedia"
+   }
   },
   {
    "name": "Neft Dashlari (Oil Rocks)",
@@ -652,7 +1143,21 @@
     "industrial"
    ],
    "wiki": "Neft Daşları",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Oil_Rocks_monuments.jpg/960px-Oil_Rocks_monuments.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Oil_Rocks_monuments.jpg/960px-Oil_Rocks_monuments.jpg",
+   "geo": [
+    40.251,
+    50.838
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/kWcWVSyt97E",
+    "start": 0,
+    "kind": "short",
+    "title": "This City Was Built in the Middle of the Sea 😳 | Neft Daşları, Azerbaijan"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Neft_Da%C5%9Flar%C4%B1",
+    "title": "Neft Daşları - Wikipedia"
+   }
   }
  ],
  "patterns": {

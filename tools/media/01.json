@@ -1,0 +1,895 @@
+{
+ "animals-parasites.json": {
+  "Brown-headed cowbird": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=49KAMk9m-PE",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Brown Headed Cowbirds - A Brood Parasite"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Brown-headed_cowbird",
+    "title": "Brown-headed cowbird - Wikipedia"
+   }
+  },
+  "Greater honeyguide": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=GJuyogZGYN8",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Episode 44: The Greater Honeyguide (Bird Call Audio)—The Guide of the Wild"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Greater_honeyguide",
+    "title": "Greater honeyguide - Wikipedia"
+   }
+  },
+  "Slave-making ant": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Qsbe1pD8ocE",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Horror of the Slaver Ant"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Slave-making_ant",
+    "title": "Slave-making ant - Wikipedia"
+   }
+  },
+  "Alcon and mountain Alcon blue": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=GCo2uCLXvhk",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Butterfly Eggs and Caterpillar Survival | Life In The Undergrowth | BBC"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Phengaris_alcon",
+    "title": "Phengaris alcon - Wikipedia"
+   }
+  },
+  "Magnificent frigatebird": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=oWYXBqPVMMs",
+    "start": 0,
+    "kind": "youtube",
+    "title": "'Pirate Birds' of the Tropics 180 | National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Magnificent_frigatebird",
+    "title": "Magnificent frigatebird - Wikipedia"
+   }
+  },
+  "Pearlfish": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=o6NIG3KkwLE",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Pearlfish's Gross Hiding Spot | BBC Earth"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pearlfish",
+    "title": "Pearlfish - Wikipedia"
+   }
+  },
+  "Candiru": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=uJ56tz7CK_M",
+    "start": 0,
+    "kind": "youtube",
+    "title": "How to Survive a Sucking Candiru Swarm"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Vandellia_cirrhosa",
+    "title": "Vandellia cirrhosa - Wikipedia"
+   }
+  },
+  "Guinea worm": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=c57OTqcx1oA",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Longest Parasitic Nematode #parasitology"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Dracunculiasis",
+    "title": "Dracunculiasis - Wikipedia"
+   }
+  },
+  "African eye worm": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Loa_loa",
+    "title": "Loa loa - Wikipedia"
+   }
+  },
+  "Human botfly": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=dEWD-mZSuKk",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Larva Removed from a Girl's Scalp | World's Weirdest"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Dermatobia_hominis",
+    "title": "Dermatobia hominis - Wikipedia"
+   }
+  },
+  "Blood fluke": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Schistosoma",
+    "title": "Schistosoma - Wikipedia"
+   }
+  },
+  "Wandering brain tapeworm": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sparganosis",
+    "title": "Sparganosis - Wikipedia"
+   }
+  },
+  "Salmon jellyfish parasite": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Henneguya_zschokkei",
+    "title": "Henneguya zschokkei - Wikipedia"
+   }
+  },
+  "Extra-leg frog fluke": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=J-bAKh_dYls",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Why Does This Frog Have So Many Legs?!"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ribeiroia_ondatrae",
+    "title": "Ribeiroia ondatrae - Wikipedia"
+   }
+  },
+  "Ant-decapitating fly": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pseudacteon",
+    "title": "Pseudacteon - Wikipedia"
+   }
+  },
+  "Twisted-wing parasite": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=lyaPfR-Mj98",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Strepsipteran emergence"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Xenos_vesparum",
+    "title": "Xenos vesparum - Wikipedia"
+   }
+  },
+  "Tree-top disease virus": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Lymantria_dispar_multicapsid_nuclear_polyhedrosis_virus",
+    "title": "Lymantria dispar multicapsid nuclear polyhedrosis virus - Wikipedia"
+   }
+  },
+  "Duck spiny-headed worm": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Polymorphus",
+    "title": "Polymorphus - Wikipedia"
+   }
+  },
+  "Wolbachia": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Wolbachia",
+    "title": "Wolbachia - Wikipedia"
+   }
+  },
+  "Russian-doll fish fluke": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Gyrodactylus",
+    "title": "Gyrodactylus - Wikipedia"
+   }
+  },
+  "Deep-sea anglerfish": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=XhsyZnVx2rQ",
+    "start": 0,
+    "kind": "youtube",
+    "title": "First-Ever Footage of Deep-Sea Anglerfish Mating Pair | Nat Geo Wild"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ceratioidei",
+    "title": "Ceratioidei - Wikipedia"
+   }
+  },
+  "Cuckoo catfish": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Synodontis_multipunctatus",
+    "title": "Synodontis multipunctatus - Wikipedia"
+   }
+  },
+  "Malaria parasite": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=MxiWp8vkRFI",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Malaria Lifecycle Part 2: Mosquito Host (2016)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Plasmodium_falciparum",
+    "title": "Plasmodium falciparum - Wikipedia"
+   }
+  },
+  "Meningeal brain worm": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Parelaphostrongylus_tenuis",
+    "title": "Parelaphostrongylus tenuis - Wikipedia"
+   }
+  },
+  "Wingless bat flies": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Nycteribiidae",
+    "title": "Nycteribiidae - Wikipedia"
+   }
+  },
+  "Varroa mite": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=_59JZgzXoeg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Parasite Behind the Collapse of Honey Bees"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Varroa_destructor",
+    "title": "Varroa destructor - Wikipedia"
+   }
+  },
+  "Whale lice": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Whale_louse",
+    "title": "Whale louse - Wikipedia"
+   }
+  },
+  "Python roundworm in a human brain": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=dB0aoCFGcl0",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Living worm removed from Australian woman's brain"
+   },
+   "article": {
+    "url": "https://www.theguardian.com/australia-news/2023/aug/28/oh-my-god-live-worm-found-in-australian-womans-brain-in-world-first-discovery",
+    "title": "'Oh my God': live worm found in Australian woman's brain in world-first discovery | The Guardian"
+   }
+  }
+ },
+ "animals-sky.json": {
+  "Great bowerbird": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=1XkPeN3AWIE",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Bowerbird's Grand Performance! | Life Story | BBC Earth"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Great_bowerbird",
+    "title": "Great bowerbird - Wikipedia"
+   }
+  },
+  "Superb lyrebird": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=mSB71jNq-yQ",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Attenborough: the amazing Lyre Bird sings like a chainsaw! Now in high quality"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Superb_lyrebird",
+    "title": "Superb lyrebird - Wikipedia"
+   }
+  },
+  "Fork-tailed drongo": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=pR-9RtA91YY",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Fork-tailed Drongo | The Bird That Lies For A Living | Dumb Stupid Birds #31"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Fork-tailed_drongo",
+    "title": "Fork-tailed drongo - Wikipedia"
+   }
+  },
+  "Common cuckoo": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=HNBc6LrDLA0",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Common Cuckoo Chick Ejects Eggs Of Reed Warbler Out Of The Nest"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Common_cuckoo",
+    "title": "Common cuckoo - Wikipedia"
+   }
+  },
+  "Greater honeyguide": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=GJuyogZGYN8",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Episode 44: The Greater Honeyguide (Bird Call Audio)—The Guide of the Wild"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Greater_honeyguide",
+    "title": "Greater honeyguide - Wikipedia"
+   }
+  },
+  "Common vampire bat": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=319G_351G18",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Vampire Bats feeding on Sea Lions | The Dark: Nature's Nighttime World"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Common_vampire_bat",
+    "title": "Common vampire bat - Wikipedia"
+   }
+  },
+  "Firehawk raptors": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=5zcJs16aZ5s",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Firehawks: Nature's Arsonists"
+   },
+   "article": {
+    "url": "https://www.nationalgeographic.com/animals/article/how-australias-aboriginal-people-fight-fire-with-fire",
+    "title": "How Australia's Aboriginal people fight fire with fire | National Geographic"
+   }
+  },
+  "Bar-tailed godwit": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bar-tailed_godwit",
+    "title": "Bar-tailed godwit - Wikipedia"
+   }
+  },
+  "Great frigatebird": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Great_frigatebird",
+    "title": "Great frigatebird - Wikipedia"
+   }
+  },
+  "Bearded vulture": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=zxj9YO4Qtx0",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Wild African vulture birds scavage bones of dead animals - BBC wildlife"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bearded_vulture",
+    "title": "Bearded vulture - Wikipedia"
+   }
+  },
+  "New Caledonian crow": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=cbSu2PXOTOc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Problem solving by a clever crow"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/New_Caledonian_crow",
+    "title": "New Caledonian crow - Wikipedia"
+   }
+  },
+  "American crow": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=EpPCCwBKSgo",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Nature: A Murder of Crows"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/American_crow",
+    "title": "American crow - Wikipedia"
+   }
+  },
+  "Hoatzin": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=4sNNP6Y19lw",
+    "start": 0,
+    "kind": "youtube",
+    "title": "A Baby Hoatzin's First Escape Could Be Its Last | Full Life Cycle"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hoatzin",
+    "title": "Hoatzin - Wikipedia"
+   }
+  },
+  "Oilbird": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=WCr9ayAUSo0",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Oilbird"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Oilbird",
+    "title": "Oilbird - Wikipedia"
+   }
+  },
+  "Club-winged manakin": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=7FHSQQMnOko",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Bird Feathers \"Sing\" | National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Club-winged_manakin",
+    "title": "Club-winged manakin - Wikipedia"
+   }
+  },
+  "Long-tailed manakin": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Long-tailed_manakin",
+    "title": "Long-tailed manakin - Wikipedia"
+   }
+  },
+  "Ruff": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=diFo07uEZ2c",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Elaborate Mating Strategies of Male Ruffs | Wild Scandinavia | BBC Earth"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ruff_(bird)",
+    "title": "Ruff (bird) - Wikipedia"
+   }
+  },
+  "Loggerhead shrike": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=okQYO10MT3c",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Butchering Bird | World's Deadliest"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Loggerhead_shrike",
+    "title": "Loggerhead shrike - Wikipedia"
+   }
+  },
+  "Hammerkop": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=dkq50LY_S4U",
+    "start": 0,
+    "kind": "youtube",
+    "title": "L'ombrette africaine bâtit des nids qui pourraient porter un homme. Regarde-le de très près."
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hamerkop",
+    "title": "Hamerkop - Wikipedia"
+   }
+  },
+  "Sociable weaver": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=_jPibkNv7lM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Social Weaver Birds Nest in a Tree in Africa | David Attenborough | BBC Studios"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sociable_weaver",
+    "title": "Sociable weaver - Wikipedia"
+   }
+  },
+  "Malleefowl": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Malleefowl",
+    "title": "Malleefowl - Wikipedia"
+   }
+  },
+  "Bohemian waxwing": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bohemian_waxwing",
+    "title": "Bohemian waxwing - Wikipedia"
+   }
+  },
+  "Fringe-lipped bat": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Fringe-lipped_bat",
+    "title": "Fringe-lipped bat - Wikipedia"
+   }
+  },
+  "Greater short-nosed fruit bat": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Greater_short-nosed_fruit_bat",
+    "title": "Greater short-nosed fruit bat - Wikipedia"
+   }
+  },
+  "Dayak fruit bat": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Dayak_fruit_bat",
+    "title": "Dayak fruit bat - Wikipedia"
+   }
+  },
+  "Spix's disc-winged bat": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Spix%27s_disk-winged_bat",
+    "title": "Spix's disk-winged bat - Wikipedia"
+   }
+  },
+  "Honduran white bat": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Honduran_white_bat",
+    "title": "Honduran white bat - Wikipedia"
+   }
+  },
+  "Anna's hummingbird": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=JyqY64ovjfY",
+    "start": 0,
+    "kind": "youtube",
+    "title": "What Happens When You Put a Hummingbird in a Wind Tunnel? | Deep Look"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Anna%27s_hummingbird",
+    "title": "Anna's hummingbird - Wikipedia"
+   }
+  },
+  "Flying fish": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=QUufx-FFGKU",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Flying Fish Picked Off From Above And Below | 4K UHD | The Hunt | BBC Earth"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Flying_fish",
+    "title": "Flying fish - Wikipedia"
+   }
+  },
+  "Flying dragon": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/I3rClBazG1M",
+    "start": 0,
+    "kind": "short",
+    "title": "The Flying Draco Lizard 🦎 | BBC Earth"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Draco_volans",
+    "title": "Draco volans - Wikipedia"
+   }
+  },
+  "Green heron": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=kSClutBjeHk",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Green Heron using my bread as fishing bait !!"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Green_heron",
+    "title": "Green heron - Wikipedia"
+   }
+  },
+  "Kea": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=7W7hEUGtv4U",
+    "start": 0,
+    "kind": "youtube",
+    "title": "That's One Smart Bird | Animal All-Stars"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kea",
+    "title": "Kea - Wikipedia"
+   }
+  },
+  "Superb fairywren": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/syaMdlzUKNA",
+    "start": 0,
+    "kind": "short",
+    "title": "The Cheekiest of Birds - The Superb Fairy Wren #nikonz8 #fairywren"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Superb_fairywren",
+    "title": "Superb fairywren - Wikipedia"
+   }
+  },
+  "Burrowing owl": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Burrowing_owl",
+    "title": "Burrowing owl - Wikipedia"
+   }
+  },
+  "Brown-headed cowbird": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=49KAMk9m-PE",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Brown Headed Cowbirds - A Brood Parasite"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Brown-headed_cowbird",
+    "title": "Brown-headed cowbird - Wikipedia"
+   }
+  },
+  "Nazca booby": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=vSDHpPZB9Ng",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Nazca Booby Siblicide | Deadly Instincts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Nazca_booby",
+    "title": "Nazca booby - Wikipedia"
+   }
+  },
+  "Hooded pitohui": {
+   "video": {
+    "url": "https://www.youtube.com/shorts/gVCxrnXReu4",
+    "start": 0,
+    "kind": "short",
+    "title": "Hooded Pitohui"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hooded_pitohui",
+    "title": "Hooded pitohui - Wikipedia"
+   }
+  }
+ },
+ "animals-swarms.json": {
+  "Synchronous fireflies": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=0xtFZrm5620",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Firefly Light Show | America's National Parks"
+   },
+   "article": {
+    "url": "https://www.nps.gov/grsm/learn/nature/fireflies.htm",
+    "title": "Synchronous Fireflies - Great Smoky Mountains National Park (U.S. National Park Service)"
+   }
+  },
+  "Red crab migration": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=EWPmsWlZ_aw",
+    "start": 0,
+    "kind": "youtube",
+    "title": "120 Million Crabs Spawning on One Beach | Trials Of Life | BBC Earth"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Christmas_Island_crab_migration",
+    "title": "Christmas Island crab migration - Wikipedia"
+   }
+  },
+  "Starling murmurations": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=iRNqhi2ka9k",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Murmuration"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Flocking_(behavior)",
+    "title": "Flocking (behavior) - Wikipedia"
+   }
+  },
+  "Periodical cicadas": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Q8ShKbhDAUg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "How Cicadas Become Flying Saltshakers of Death | Podcast | Overheard at National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Periodical_cicadas",
+    "title": "Periodical cicadas - Wikipedia"
+   }
+  },
+  "Monarch overwintering": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=fJ6emHEBAeo",
+    "start": 0,
+    "kind": "youtube",
+    "title": "A Breathtaking Swarm of 100 Million Butterflies | Earth's Great Seasons"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Monarch_butterfly_migration",
+    "title": "Monarch butterfly migration - Wikipedia"
+   }
+  },
+  "Spider ballooning (angel hair)": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=lT2DTnL-tRo",
+    "start": 0,
+    "kind": "youtube",
+    "title": "It's Raining Spiders in Australia?? - The Drop Presented by ADD | All Def"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ballooning_(spider)",
+    "title": "Ballooning (spider) - Wikipedia"
+   }
+  },
+  "Jatinga bird phenomenon": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=bc0QpYz1AtY",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Mini Switzerland of Assam - Jatinga Bird suicide mystery - Halflong - চৰাই বোৰে কিয় আত্মহত্যা কৰে ?"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Jatinga",
+    "title": "Jatinga - Wikipedia"
+   }
+  },
+  "The sardine run": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=xyBGCDJQdHc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "A natural wonder: The Sardine Run"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sardine_run",
+    "title": "Sardine run - Wikipedia"
+   }
+  },
+  "Radar-sized mayfly hatches": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=1r1wxLKhE2o",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Mayfly Madness | Wild Mississippi"
+   },
+   "article": {
+    "url": "https://www.weather.gov/arx/mayfly_tracking",
+    "title": "Mayfly Tracking - National Weather Service"
+   }
+  },
+  "Desert locust plagues": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=6bx5JUGVahk",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Swarm Of Locusts DEVOUR Everything in Their Path | Planet Earth | BBC Earth"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/2019%E2%80%932022_locust_infestation",
+    "title": "2019–2022 locust infestation - Wikipedia"
+   }
+  },
+  "The Serengeti migration": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=OeaATiv08RA",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Great Migration's Deadliest Test | Full Documentary (Part 1)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Serengeti",
+    "title": "Serengeti - Wikipedia"
+   }
+  },
+  "Bracken Cave bat emergence": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=yJ9Ls53T-jE",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Bat Conservation, Sea Turtles & Becoming a Warden | Texas Parks & Wildlife Series (Full Episode)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bracken,_Texas",
+    "title": "Bracken, Texas - Wikipedia"
+   }
+  },
+  "Bioluminescent bays": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Puerto_Mosquito",
+    "title": "Puerto Mosquito - Wikipedia"
+   }
+  },
+  "Coral mass spawning": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wsaZ8-I7akg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Blue Planet: Coral Sea: GBR - Coral Spawning"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Great_Barrier_Reef",
+    "title": "Great Barrier Reef - Wikipedia"
+   }
+  },
+  "Army ant swarms and death spirals": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=N0HoqjxfvJ4",
+    "start": 0,
+    "kind": "youtube",
+    "title": "GeoVideo 0020 Army Ant Death Spiral 1080p"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ant_mill",
+    "title": "Ant mill - Wikipedia"
+   }
+  },
+  "Bogong moth migration": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bogong_moth",
+    "title": "Bogong moth - Wikipedia"
+   }
+  },
+  "Snow goose blizzards": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bosque_del_Apache_National_Wildlife_Refuge",
+    "title": "Bosque del Apache National Wildlife Refuge - Wikipedia"
+   }
+  },
+  "Lake Natron flamingos": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Lake_Natron",
+    "title": "Lake Natron - Wikipedia"
+   }
+  },
+  "Mass jellyfish blooms": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=v365dK17jeM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Giant Swarm of Jellyfish | National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Nomura's_jellyfish",
+    "title": "Nomura's jellyfish - Wikipedia"
+   }
+  },
+  "Synchronised bamboo flowering and mautam": {
+   "video": null,
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Mautam",
+    "title": "Mautam - Wikipedia"
+   }
+  },
+  "Pacific salmon runs": {
+   "video": {
+    "url": "https://www.youtube.com/watch?v=nlWf9uN_A9A",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Dangerous Salmon Fishing with a Bear | BBC Earth"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Salmon_run",
+    "title": "Salmon run - Wikipedia"
+   }
+  }
+ }
+}

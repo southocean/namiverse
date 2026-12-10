@@ -16,7 +16,15 @@
    ],
    "wiki": "Hairy frog",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Hairy_frog_%28Trichobatrachus_robustus%29.jpg/960px-Hairy_frog_%28Trichobatrachus_robustus%29.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Hairy_frog_(Trichobatrachus_robustus).jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Hairy_frog_(Trichobatrachus_robustus).jpg",
+   "geo": [
+    4.9,
+    9.95
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hairy_frog",
+    "title": "Hairy frog - Wikipedia"
+   }
   },
   {
    "name": "Iberian ribbed newt",
@@ -31,7 +39,15 @@
     "regeneration"
    ],
    "wiki": "Iberian ribbed newt",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Pleorodeles_waltl_crop.jpg/960px-Pleorodeles_waltl_crop.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Pleorodeles_waltl_crop.jpg/960px-Pleorodeles_waltl_crop.jpg",
+   "geo": [
+    37.0,
+    -6.45
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Iberian_ribbed_newt",
+    "title": "Iberian ribbed newt - Wikipedia"
+   }
   },
   {
    "name": "Texas horned lizard",
@@ -46,7 +62,21 @@
    ],
    "wiki": "Texas horned lizard",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Phrynosoma_cornutum_293505046.jpg/960px-Phrynosoma_cornutum_293505046.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Phrynosoma_cornutum_293505046.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Phrynosoma_cornutum_293505046.jpg",
+   "geo": [
+    30.359,
+    -103.661
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=gEl6TXrkZnk",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Blood Squirting Lizard | National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Texas_horned_lizard",
+    "title": "Texas horned lizard - Wikipedia"
+   }
   },
   {
    "name": "Eastern hognose snake",
@@ -62,7 +92,21 @@
    ],
    "wiki": "Eastern hognose snake",
    "img": "https://upload.wikimedia.org/wikipedia/commons/1/14/Eastern_Hognose_Snake.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Eastern_Hognose_Snake.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Eastern_Hognose_Snake.jpg",
+   "geo": [
+    37.541,
+    -77.436
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=lCPVGstdNjU",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Eastern Hognose Plays Dead"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Eastern_hognose_snake",
+    "title": "Eastern hognose snake - Wikipedia"
+   }
   },
   {
    "name": "Spotted hyena",
@@ -77,7 +121,15 @@
     "cruelty"
    ],
    "wiki": "Spotted hyena",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Spotted_hyena_%28Crocuta_crocuta%29.jpg/960px-Spotted_hyena_%28Crocuta_crocuta%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Spotted_hyena_%28Crocuta_crocuta%29.jpg/960px-Spotted_hyena_%28Crocuta_crocuta%29.jpg",
+   "geo": [
+    -1.406,
+    35.008
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Spotted_hyena",
+    "title": "Spotted hyena - Wikipedia"
+   }
   },
   {
    "name": "Naked mole-rat",
@@ -92,7 +144,21 @@
     "communication"
    ],
    "wiki": "Naked mole-rat",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Webs180130-rat.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Webs180130-rat.jpg",
+   "geo": [
+    0.6,
+    37.55
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=GJ6Hxz0ESks",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Naked Mole Rats Dig Carbon Dioxide (Get It?)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Naked_mole-rat",
+    "title": "Naked mole-rat - Wikipedia"
+   }
   },
   {
    "name": "Asian elephant",
@@ -106,7 +172,15 @@
     "parenting"
    ],
    "wiki": "Asian elephant",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Elephas_maximus_%28Bandipur%29.jpg/960px-Elephas_maximus_%28Bandipur%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Elephas_maximus_%28Bandipur%29.jpg/960px-Elephas_maximus_%28Bandipur%29.jpg",
+   "geo": [
+    26.7,
+    88.85
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Asian_elephant",
+    "title": "Asian elephant - Wikipedia"
+   }
   },
   {
    "name": "West African chimpanzee",
@@ -120,7 +194,15 @@
     "communication"
    ],
    "wiki": "Western chimpanzee",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Chimpanz%C3%A9_de_Bossou_27.jpg/960px-Chimpanz%C3%A9_de_Bossou_27.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Chimpanz%C3%A9_de_Bossou_27.jpg/960px-Chimpanz%C3%A9_de_Bossou_27.jpg",
+   "geo": [
+    7.641,
+    -8.5
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Western_chimpanzee",
+    "title": "Western chimpanzee - Wikipedia"
+   }
   },
   {
    "name": "Gelada",
@@ -134,7 +216,21 @@
     "parenting"
    ],
    "wiki": "Gelada",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Gelada_%28Theropithecus_gelada_gelada%29_male_2.jpg/960px-Gelada_%28Theropithecus_gelada_gelada%29_male_2.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Gelada_%28Theropithecus_gelada_gelada%29_male_2.jpg/960px-Gelada_%28Theropithecus_gelada_gelada%29_male_2.jpg",
+   "geo": [
+    13.183,
+    38.067
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=5pw-NzDPLW0",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Gelada Baboons | National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Gelada",
+    "title": "Gelada - Wikipedia"
+   }
   },
   {
    "name": "Sumatran orangutan",
@@ -148,7 +244,15 @@
     "regeneration"
    ],
    "wiki": "Sumatran orangutan",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Sumatra-Orang-Utan_im_Pongoland.jpg/960px-Sumatra-Orang-Utan_im_Pongoland.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Sumatra-Orang-Utan_im_Pongoland.jpg/960px-Sumatra-Orang-Utan_im_Pongoland.jpg",
+   "geo": [
+    3.074,
+    97.417
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sumatran_orangutan",
+    "title": "Sumatran orangutan - Wikipedia"
+   }
   },
   {
    "name": "White-faced capuchin",
@@ -163,7 +267,15 @@
     "cooperation"
    ],
    "wiki": "Colombian white-faced capuchin",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Cebus_capucinus_at_the_Bronx_Zoo_001.jpg/960px-Cebus_capucinus_at_the_Bronx_Zoo_001.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Cebus_capucinus_at_the_Bronx_Zoo_001.jpg/960px-Cebus_capucinus_at_the_Bronx_Zoo_001.jpg",
+   "geo": [
+    10.506,
+    -85.374
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/White-faced_capuchin",
+    "title": "White-faced capuchin - Wikipedia"
+   }
   },
   {
    "name": "Bearded capuchin",
@@ -177,7 +289,15 @@
     "play"
    ],
    "wiki": "Black-striped capuchin",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Macaco-prego_Sapajus_libidinosus_2012_28146.jpg/960px-Macaco-prego_Sapajus_libidinosus_2012_28146.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Macaco-prego_Sapajus_libidinosus_2012_28146.jpg/960px-Macaco-prego_Sapajus_libidinosus_2012_28146.jpg",
+   "geo": [
+    -8.833,
+    -42.55
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Black-striped_capuchin",
+    "title": "Black-striped capuchin - Wikipedia"
+   }
   },
   {
    "name": "African crested rat",
@@ -192,7 +312,15 @@
     "extreme-body"
    ],
    "wiki": "Maned rat",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Lophiomys_imhausi.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Lophiomys_imhausi.jpg",
+   "geo": [
+    0.283,
+    36.883
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Maned_rat",
+    "title": "Maned rat - Wikipedia"
+   }
   },
   {
    "name": "Slow loris",
@@ -207,7 +335,15 @@
     "mimicry"
    ],
    "wiki": "Slow loris",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Nycticebus_coucang_002.jpg/960px-Nycticebus_coucang_002.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Nycticebus_coucang_002.jpg/960px-Nycticebus_coucang_002.jpg",
+   "geo": [
+    -7.283,
+    107.767
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Slow_loris",
+    "title": "Slow loris - Wikipedia"
+   }
   },
   {
    "name": "Star-nosed mole",
@@ -223,7 +359,15 @@
    ],
    "wiki": "Star-nosed mole",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Condylura_cristata_MHNT.INS.6.jpg/960px-Condylura_cristata_MHNT.INS.6.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Condylura_cristata_MHNT.INS.6.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Condylura_cristata_MHNT.INS.6.jpg",
+   "geo": [
+    41.5,
+    -76.5
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Star-nosed_mole",
+    "title": "Star-nosed mole - Wikipedia"
+   }
   },
   {
    "name": "Komodo dragon",
@@ -238,7 +382,15 @@
    ],
    "wiki": "Komodo dragon",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Komodo_dragon_%28Varanus_komodoensis%29.jpg/960px-Komodo_dragon_%28Varanus_komodoensis%29.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Komodo_dragon_(Varanus_komodoensis).jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Komodo_dragon_(Varanus_komodoensis).jpg",
+   "geo": [
+    -8.55,
+    119.45
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Komodo_dragon",
+    "title": "Komodo dragon - Wikipedia"
+   }
   },
   {
    "name": "Central bearded dragon",
@@ -253,7 +405,15 @@
    ],
    "wiki": "Central bearded dragon",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/383_-_Head_of_central_bearded_dragon_%28Pogona_vitticeps%29.jpg/960px-383_-_Head_of_central_bearded_dragon_%28Pogona_vitticeps%29.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:383_-_Head_of_central_bearded_dragon_(Pogona_vitticeps).jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:383_-_Head_of_central_bearded_dragon_(Pogona_vitticeps).jpg",
+   "geo": [
+    -27.5,
+    141.5
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Central_bearded_dragon",
+    "title": "Central bearded dragon - Wikipedia"
+   }
   },
   {
    "name": "Taita African caecilian",
@@ -269,7 +429,15 @@
    ],
    "wiki": "Boulengerula taitana",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Boulengerula_taitanus_2.jpg/960px-Boulengerula_taitanus_2.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Boulengerula_taitanus_2.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Boulengerula_taitanus_2.jpg",
+   "geo": [
+    -3.4,
+    38.35
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Boulengerula_taitana",
+    "title": "Boulengerula taitana - Wikipedia"
+   }
   },
   {
    "name": "Southern gastric-brooding frog",
@@ -284,7 +452,15 @@
     "sacrifice"
    ],
    "wiki": "Rheobatrachus silus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Rheobatrachus_silus.jpg/960px-Rheobatrachus_silus.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Rheobatrachus_silus.jpg/960px-Rheobatrachus_silus.jpg",
+   "geo": [
+    -26.7,
+    152.617
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Rheobatrachus_silus",
+    "title": "Rheobatrachus silus - Wikipedia"
+   }
   },
   {
    "name": "Wood frog",
@@ -298,7 +474,21 @@
     "regeneration"
    ],
    "wiki": "Wood frog",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Lithobates_sylvaticus_%28Woodfrog%29.jpg/960px-Lithobates_sylvaticus_%28Woodfrog%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Lithobates_sylvaticus_%28Woodfrog%29.jpg/960px-Lithobates_sylvaticus_%28Woodfrog%29.jpg",
+   "geo": [
+    64.838,
+    -147.716
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=U9Vj_GQFGHQ",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Living Dead Frogs | World's Weirdest"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Wood_frog",
+    "title": "Wood frog - Wikipedia"
+   }
   },
   {
    "name": "African spiny mouse",
@@ -313,7 +503,15 @@
     "extreme-body"
    ],
    "wiki": "Spiny mouse",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Sinaistachelmaus.jpg/960px-Sinaistachelmaus.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Sinaistachelmaus.jpg/960px-Sinaistachelmaus.jpg",
+   "geo": [
+    28.539,
+    33.975
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Spiny_mouse",
+    "title": "Spiny mouse - Wikipedia"
+   }
   },
   {
    "name": "Common hippopotamus",
@@ -327,7 +525,15 @@
     "communication"
    ],
    "wiki": "Hippopotamus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Portrait_Hippopotamus_in_the_water.jpg/960px-Portrait_Hippopotamus_in_the_water.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Portrait_Hippopotamus_in_the_water.jpg/960px-Portrait_Hippopotamus_in_the_water.jpg",
+   "geo": [
+    -0.197,
+    29.883
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hippopotamus",
+    "title": "Hippopotamus - Wikipedia"
+   }
   },
   {
    "name": "Meerkat",
@@ -342,7 +548,21 @@
     "parenting"
    ],
    "wiki": "Meerkat",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Meerkat_%28Suricata_suricatta%29_Tswalu.jpg/960px-Meerkat_%28Suricata_suricatta%29_Tswalu.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Meerkat_%28Suricata_suricatta%29_Tswalu.jpg/960px-Meerkat_%28Suricata_suricatta%29_Tswalu.jpg",
+   "geo": [
+    -26.979,
+    21.832
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=mMO6WnL3Z1w",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Die Geräusche des Erdmännchens #LoveNature #Tiergeräusche #Suricatasuricatta"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Meerkat",
+    "title": "Meerkat - Wikipedia"
+   }
   },
   {
    "name": "Brown antechinus",
@@ -357,7 +577,15 @@
     "death"
    ],
    "wiki": "Brown antechinus",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Brown_Antechinus.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Brown_Antechinus.jpg",
+   "geo": [
+    -33.7,
+    150.3
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Brown_antechinus",
+    "title": "Brown antechinus - Wikipedia"
+   }
   },
   {
    "name": "Common wombat",
@@ -371,7 +599,21 @@
     "extreme-body"
    ],
    "wiki": "Common wombat",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Vombatus_ursinus_-Maria_Island_National_Park.jpg/960px-Vombatus_ursinus_-Maria_Island_National_Park.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Vombatus_ursinus_-Maria_Island_National_Park.jpg/960px-Vombatus_ursinus_-Maria_Island_National_Park.jpg",
+   "geo": [
+    -42.633,
+    148.067
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=msPfytokftw",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Why is wombat poo square? | Surprising Science"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Common_wombat",
+    "title": "Common wombat - Wikipedia"
+   }
   },
   {
    "name": "Armadillo girdled lizard",
@@ -386,7 +628,15 @@
     "cooperation"
    ],
    "wiki": "Armadillo girdled lizard",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Ouroborus_cataphractus_29188261.jpg/960px-Ouroborus_cataphractus_29188261.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Ouroborus_cataphractus_29188261.jpg/960px-Ouroborus_cataphractus_29188261.jpg",
+   "geo": [
+    -29.667,
+    17.883
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Armadillo_girdled_lizard",
+    "title": "Armadillo girdled lizard - Wikipedia"
+   }
   },
   {
    "name": "Thorny devil",
@@ -401,7 +651,21 @@
     "defense"
    ],
    "wiki": "Thorny devil",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Thornydevil.jpg/960px-Thornydevil.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Thornydevil.jpg/960px-Thornydevil.jpg",
+   "geo": [
+    -25.344,
+    131.037
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=5NLKH-0UXns",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Thorny Devil!  Australia Day 4"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Thorny_devil",
+    "title": "Thorny devil - Wikipedia"
+   }
   },
   {
    "name": "Marine iguana",
@@ -415,7 +679,15 @@
     "regeneration"
    ],
    "wiki": "Marine iguana",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Amblyrhynchus_cristatus_%283838137696%29.jpg/960px-Amblyrhynchus_cristatus_%283838137696%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Amblyrhynchus_cristatus_%283838137696%29.jpg/960px-Amblyrhynchus_cristatus_%283838137696%29.jpg",
+   "geo": [
+    -0.367,
+    -91.55
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Marine_iguana",
+    "title": "Marine iguana - Wikipedia"
+   }
   },
   {
    "name": "California ground squirrel",
@@ -430,7 +702,15 @@
     "defense"
    ],
    "wiki": "California ground squirrel",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/CA_Ground_Squirrel_on_rock.jpg/960px-CA_Ground_Squirrel_on_rock.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/CA_Ground_Squirrel_on_rock.jpg/960px-CA_Ground_Squirrel_on_rock.jpg",
+   "geo": [
+    37.515,
+    -121.831
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/California_ground_squirrel",
+    "title": "California ground squirrel - Wikipedia"
+   }
   },
   {
    "name": "Kakapo",
@@ -445,7 +725,15 @@
     "extreme-body"
    ],
    "wiki": "Kākāpō",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Sirocco_full_length_portrait.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Sirocco_full_length_portrait.jpg",
+   "geo": [
+    -46.775,
+    167.633
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/K%C4%81k%C4%81p%C5%8D",
+    "title": "Kākāpō - Wikipedia"
+   }
   },
   {
    "name": "Reindeer",
@@ -459,7 +747,21 @@
     "senses"
    ],
    "wiki": "Reindeer",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Reinbukken_p%C3%A5_frisk_gr%C3%B8nt_beite._-_panoramio.jpg/960px-Reinbukken_p%C3%A5_frisk_gr%C3%B8nt_beite._-_panoramio.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Reinbukken_p%C3%A5_frisk_gr%C3%B8nt_beite._-_panoramio.jpg/960px-Reinbukken_p%C3%A5_frisk_gr%C3%B8nt_beite._-_panoramio.jpg",
+   "geo": [
+    59.0,
+    160.0
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=xv8UtXWk8UI",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Reindeer Cyclone"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Reindeer",
+    "title": "Reindeer - Wikipedia"
+   }
   },
   {
    "name": "Red-necked wallaby",
@@ -474,7 +776,15 @@
    ],
    "wiki": "Red-necked wallaby",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Red-necked_wallaby442.jpg/960px-Red-necked_wallaby442.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Red-necked_wallaby442.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Red-necked_wallaby442.jpg",
+   "geo": [
+    -41.85,
+    147.25
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Red-necked_wallaby",
+    "title": "Red-necked wallaby - Wikipedia"
+   }
   },
   {
    "name": "Brown rat",
@@ -488,7 +798,17 @@
     "communication"
    ],
    "wiki": "Brown rat",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Brown_Rat_%28Rattus_norvegicus%29.jpg/960px-Brown_Rat_%28Rattus_norvegicus%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Brown_Rat_%28Rattus_norvegicus%29.jpg/960px-Brown_Rat_%28Rattus_norvegicus%29.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=d-84UJpYFRM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "See What Happens When You Tickle a Rat | National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Brown_rat",
+    "title": "Brown rat - Wikipedia"
+   }
   },
   {
    "name": "Banded mongoose",
@@ -504,7 +824,15 @@
     "parenting"
    ],
    "wiki": "Banded mongoose",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Banded_Mongoose_Nose_Detail%2C_crop.jpg/960px-Banded_Mongoose_Nose_Detail%2C_crop.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Banded_Mongoose_Nose_Detail%2C_crop.jpg/960px-Banded_Mongoose_Nose_Detail%2C_crop.jpg",
+   "geo": [
+    -0.19,
+    29.898
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Banded_mongoose",
+    "title": "Banded mongoose - Wikipedia"
+   }
   },
   {
    "name": "Greater white-toothed shrew",
@@ -519,7 +847,15 @@
     "defense"
    ],
    "wiki": "Greater white-toothed shrew",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Crocidura_HC2.JPG/960px-Crocidura_HC2.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Crocidura_HC2.JPG/960px-Crocidura_HC2.JPG",
+   "geo": [
+    47.0,
+    2.0
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Greater_white-toothed_shrew",
+    "title": "Greater white-toothed shrew - Wikipedia"
+   }
   },
   {
    "name": "Pen-tailed treeshrew",
@@ -533,7 +869,21 @@
     "extreme-body"
    ],
    "wiki": "Pen-tailed treeshrew",
-   "noimg": true
+   "noimg": true,
+   "geo": [
+    4.317,
+    100.6
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Zwgt49tnaAY",
+    "start": 0,
+    "kind": "youtube",
+    "title": "10 CUTE Animals That Get DRUNK (#1 Can Outdrink Any Human)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pen-tailed_treeshrew",
+    "title": "Pen-tailed treeshrew - Wikipedia"
+   }
   },
   {
    "name": "Common shrew",
@@ -547,7 +897,342 @@
     "regeneration"
    ],
    "wiki": "Common shrew",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Sorex-araneus.jpg/960px-Sorex-araneus.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Sorex-araneus.jpg/960px-Sorex-araneus.jpg",
+   "geo": [
+    52.7,
+    23.867
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Common_shrew",
+    "title": "Common shrew - Wikipedia"
+   }
+  },
+  {
+   "name": "Blue wildebeest",
+   "latin": "Connochaetes taurinus",
+   "where": "Southern Serengeti plains, Tanzania",
+   "behavior": "Half a million calves are born in three weeks to swamp predators.",
+   "detail": "Between late January and March, up to 500,000 wildebeest calves drop on the short grass plains around Ndutu, peaking at roughly 8,000 births a day. Calves stand within minutes and can outrun a hyena within a day. Lions, hyenas and cheetahs eat their fill, yet most calves survive simply because there are too many at once.",
+   "why": "Synchronised birth is called predator satiation: flooding the plains with young leaves every hunter full before the herd is badly dented. Calves born outside the peak window suffer far higher mortality.",
+   "tags": [
+    "parenting",
+    "defense",
+    "cooperation"
+   ],
+   "wiki": "Blue wildebeest",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Blue_Wildebeest%2C_Ngorongoro.jpg/960px-Blue_Wildebeest%2C_Ngorongoro.jpg",
+   "geo": [
+    -3.01,
+    35.01
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=P22O3GsyiDo",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Wildebeest Migration River Crossing | Serengeti National Park, Tanzania"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Blue_wildebeest",
+    "title": "Blue wildebeest - Wikipedia"
+   }
+  },
+  {
+   "name": "Brown-throated three-toed sloth",
+   "latin": "Bradypus variegatus",
+   "where": "Central and South America, rainforest canopy",
+   "behavior": "Climbs down once a week to defecate, running a tiny ecosystem in its fur.",
+   "detail": "Moving at only a few metres a minute, the sloth digests a meal of leaves over weeks. Roughly once a week it descends to the forest floor to defecate, a risky trip that exposes it to jaguars and dogs. Sloth moths (Cryptoses choloepi) live in its fur, lay eggs in the fresh dung, and fly back to the canopy as adults; their waste fertilises green algae growing in grooves along the sloth's hairs.",
+   "why": "The algae tint the sloth green for camouflage and provide extra lipids when the sloth grooms and eats them. Scientists propose the weekly descent maintains this moth-and-algae partnership, though the exact reason for the risky trip is still debated.",
+   "tags": [
+    "cooperation",
+    "extreme-body",
+    "defense"
+   ],
+   "wiki": "Brown-throated sloth",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Bicho-pregui%C3%A7a_3.jpg/960px-Bicho-pregui%C3%A7a_3.jpg",
+   "geo": [
+    9.152,
+    -79.846
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Brown-throated_sloth",
+    "title": "Brown-throated sloth - Wikipedia"
+   }
+  },
+  {
+   "name": "Adélie penguin",
+   "latin": "Pygoscelis adeliae",
+   "where": "Antarctic coast and islands",
+   "behavior": "Males woo mates with smooth pebbles and steal them from neighbours.",
+   "detail": "On bare Antarctic rock, penguins build raised nests of small stones to keep eggs out of icy meltwater. Males present pebbles to females during courtship, and good stones are so scarce that birds raid unguarded nests behind their neighbours' backs. Researchers in the 1990s also documented a few females mating with unpaired males in exchange for stones.",
+   "why": "A high, dry nest can decide whether eggs freeze or hatch. Stealing saves a long walk to the shore, turning pebbles into a breeding-season currency.",
+   "tags": [
+    "courtship",
+    "theft",
+    "parenting"
+   ],
+   "wiki": "Adélie penguin",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Hope_Bay-2016-Trinity_Peninsula%E2%80%93Ad%C3%A9lie_penguin_%28Pygoscelis_adeliae%29_04.jpg/960px-Hope_Bay-2016-Trinity_Peninsula%E2%80%93Ad%C3%A9lie_penguin_%28Pygoscelis_adeliae%29_04.jpg",
+   "geo": [
+    -66.663,
+    140.001
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/lfs8e85bTYc",
+    "start": 0,
+    "kind": "short",
+    "title": "An Adélie Penguin Slid Right Past Us in Antarctica | The Dodo"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ad%C3%A9lie_penguin",
+    "title": "Adélie penguin - Wikipedia"
+   }
+  },
+  {
+   "name": "Darwin's frog",
+   "latin": "Rhinoderma darwinii",
+   "where": "Southern Chile and Argentina, temperate forest",
+   "behavior": "Fathers swallow their tadpoles and cough up baby frogs weeks later.",
+   "detail": "After the female lays eggs on damp leaf litter, the male guards them for about three weeks until the embryos begin to wriggle. He then scoops up to 19 tadpoles into his mouth and slides them into his vocal sac, not his stomach. There they absorb nutrients through his sac lining until they transform and hop out of his mouth as tiny froglets.",
+   "why": "Carrying young inside the body shields them from predators and dry spells. It is the only known amphibian where males brood young in a vocal sac.",
+   "tags": [
+    "parenting",
+    "extreme-body",
+    "sacrifice"
+   ],
+   "wiki": "Darwin's frog",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Ranita_de_Darwin_%28Rhinoderma_darwinii%29.png/960px-Ranita_de_Darwin_%28Rhinoderma_darwinii%29.png",
+   "geo": [
+    -42.6,
+    -73.95
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/ZYV3UKGJeHg",
+    "start": 0,
+    "kind": "short",
+    "title": "Darwin's Frog 🐸 The Dad Who Carries Babies in His Mouth! #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Darwin%27s_frog",
+    "title": "Darwin's frog - Wikipedia"
+   }
+  },
+  {
+   "name": "American alligator",
+   "latin": "Alligator mississippiensis",
+   "where": "Southeastern United States, swamps and marshes",
+   "behavior": "Low mating bellows make water dance in fountains off its back.",
+   "detail": "During spring courtship, males float in shallow water, arch their heads and tails, and produce deep bellows around 19 to 20 hertz, at the edge of human hearing. The low-frequency vibrations travel through the flanks and kick up a spray of leaping droplets across the alligator's back, known as the water dance. Females also bellow, though less loudly.",
+   "why": "Low sound travels far through water and announces the caller's size to rivals and mates. The dancing spray turns an underwater rumble into a visual show at close range.",
+   "tags": [
+    "courtship",
+    "communication",
+    "extreme-body"
+   ],
+   "wiki": "American alligator",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/American_Alligator.jpg/960px-American_Alligator.jpg",
+   "geo": [
+    25.746,
+    -80.766
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/QfGDyCSHY9c",
+    "start": 0,
+    "kind": "short",
+    "title": "Why This Gator Makes the Water Dance 🐊 | Alligator Bellowing Explained #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/American_alligator",
+    "title": "American alligator - Wikipedia"
+   }
+  },
+  {
+   "name": "African lion",
+   "latin": "Panthera leo",
+   "where": "Sub-Saharan Africa, savanna",
+   "behavior": "Misses most of its hunts and regularly steals kills from hyenas.",
+   "detail": "Solo lions succeed on roughly 15 to 20 percent of hunts, rising to around 25 to 30 percent in groups; Bengal tigers succeed even less often, in roughly 5 to 10 percent of attempts. Despite their reputation as noble hunters, lions in the Serengeti and Ngorongoro Crater frequently scavenge from spotted hyenas. Male lions listen for the whooping calls of feeding hyenas and trot over to drive them off their own kill.",
+   "why": "Chasing fast prey burns energy and risks broken bones from hooves. Bullying smaller predators off a fresh carcass is cheaper and safer than hunting.",
+   "tags": [
+    "hunting",
+    "theft",
+    "cooperation"
+   ],
+   "wiki": "Lion",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg/960px-020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+   "geo": [
+    -1.406,
+    35.017
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/6wlyYwJKiQ4",
+    "start": 0,
+    "kind": "short",
+    "title": "A Lion Breathing Slowly in the African Savanna 🦁🌿 | Wild Nature #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Lion",
+    "title": "Lion - Wikipedia"
+   }
+  },
+  {
+   "name": "Bakoun chimpanzees",
+   "latin": "Pan troglodytes verus",
+   "where": "Bakoun, northern Guinea, savanna woodland",
+   "behavior": "Fish for freshwater algae using sticks up to four metres long.",
+   "detail": "In 2016 researchers using camera traps documented chimpanzees selecting and stripping long wooden poles, some over 4 metres long, and dipping them into forest streams to twirl up strands of Spirogyra algae. Individuals of all ages spent up to an hour at a stretch fishing during the dry season, pulling out hundreds of grams of algae. Neighbouring groups in similar habitat did not use the technique.",
+   "why": "Algae provide protein, minerals and moisture when dry-season fruit is scarce. Because only certain communities do it, algae fishing is counted as a learned cultural tradition.",
+   "tags": [
+    "tools",
+    "cooperation"
+   ],
+   "wiki": "Western chimpanzee",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Chimpanz%C3%A9_de_Bossou_27.jpg/960px-Chimpanz%C3%A9_de_Bossou_27.jpg",
+   "geo": [
+    11.65,
+    -10.65
+   ]
+  },
+  {
+   "name": "Aldabra giant tortoise",
+   "latin": "Aldabrachelys gigantea",
+   "where": "Frégate Island, Seychelles",
+   "behavior": "A giant herbivore was filmed stalking and killing a seabird chick.",
+   "detail": "In July 2020 researchers on Frégate Island filmed an adult female tortoise slowly pursuing a flightless lesser noddy tern chick along a fallen log for seven minutes. She snapped her jaws straight onto the chick's head, killed it and swallowed it whole. Tortoises had been seen eating carrion before, but this was the first documented case of deliberate hunting by any tortoise species.",
+   "why": "Breeding females need extra calcium and protein for egg shells, and dense seabird colonies drop helpless chicks onto the forest floor. How widespread hunting is among tortoises remains unknown.",
+   "tags": [
+    "hunting",
+    "extreme-body"
+   ],
+   "wiki": "Aldabra giant tortoise",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Giant_Tortoise.JPG/960px-Giant_Tortoise.JPG",
+   "geo": [
+    -4.586,
+    55.939
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=5NsaR576XqQ",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Giant tortoise kills and eats baby bird"
+   },
+   "article": {
+    "url": "https://www.cam.ac.uk/research/news/vegetarian-giant-tortoise-filmed-attacking-and-eating-seabird",
+    "title": "First video evidence of a tortoise hunting and eating a bird | University of Cambridge"
+   }
+  },
+  {
+   "name": "Fennec fox",
+   "latin": "Vulpes zerda",
+   "where": "Sahara Desert, North Africa",
+   "behavior": "Radiates desert heat through giant ears and listens for prey underground.",
+   "detail": "Weighing around 1 kg, the world's smallest wild fox has ears up to 15 cm long, packed with blood vessels near the skin that shed body heat. The same ears pick up beetles, lizards and rodents moving beneath the sand. Thick fur covers the soles of its feet like sandals on scorching dunes, and it can survive without drinking by taking moisture from its food.",
+   "why": "In extreme heat, shedding warmth without losing water is the main challenge. Oversized ears act as both radiators and acoustic dishes.",
+   "tags": [
+    "extreme-body",
+    "senses",
+    "hunting"
+   ],
+   "wiki": "Fennec fox",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Fennec_Fox_Vulpes_zerda.jpg/960px-Fennec_Fox_Vulpes_zerda.jpg",
+   "geo": [
+    22.785,
+    5.523
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/B0oPHp-tmhQ",
+    "start": 0,
+    "kind": "short",
+    "title": "Meet The Fennec Fox: Smallest Fox in the World! #animals #wildlife #nature #fox #facts #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Fennec_fox",
+    "title": "Fennec fox - Wikipedia"
+   }
+  },
+  {
+   "name": "Indian leopard",
+   "latin": "Panthera pardus fusca",
+   "where": "Sanjay Gandhi National Park, Mumbai, India",
+   "behavior": "Dozens of leopards live inside a megacity and hunt its stray dogs.",
+   "detail": "Around 40 to 50 leopards inhabit a 104 square km forest island hemmed in by roughly 20 million Mumbai residents. At night they slip through apartment walls and alleyways, with domestic and feral dogs making up around 40 percent of their diet. A 2018 study estimated their hunting removes roughly 1,500 stray dogs a year, likely preventing thousands of dog bites and dozens of human rabies cases.",
+   "why": "Leopards are adaptable, silent and nocturnal, thriving wherever cover and prey meet. Stray dogs are abundant and easier to catch than forest deer.",
+   "tags": [
+    "hunting",
+    "deception"
+   ],
+   "wiki": "Indian leopard",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Indian_leopard_in_Jawai_Bandh_April_2025_by_Tisha_Mukherjee_02.jpg/960px-Indian_leopard_in_Jawai_Bandh_April_2025_by_Tisha_Mukherjee_02.jpg",
+   "geo": [
+    19.215,
+    72.911
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=b4wwJH11GuM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Mumbai's Leopards: Living with the World's Densest City |THT Films"
+   },
+   "article": {
+    "url": "https://theethicalist.com/king-urban-jungle-protecting-leopards-of-mumbai/",
+    "title": "King Of The Urban Jungle: The Leopards Of Mumbai | The Ethicalist"
+   }
+  },
+  {
+   "name": "Highway elephants",
+   "latin": "Elephas maximus",
+   "where": "Forest roads near Yala, Sri Lanka, and Khao Yai, Thailand",
+   "behavior": "Wild bulls block lorries on forest roads to collect a sugarcane toll.",
+   "detail": "Along roads cutting through reserves in Sri Lanka and Thailand, individual male elephants wait beside the tarmac and step out to stop passing fruit and sugarcane trucks. They reach into the cargo bed with their trunks or wait until drivers toss bundles of cane or bananas to clear the lane. Park rangers warn drivers not to feed them, as the habit increases road collisions and aggression.",
+   "why": "Crop lorries offer dense calories in seconds compared with hours of forest browsing. The behaviour is learned locally and spreads as younger bulls watch older ones.",
+   "tags": [
+    "theft",
+    "communication"
+   ],
+   "wiki": "Asian elephant",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Elephas_maximus_%28Bandipur%29.jpg/960px-Elephas_maximus_%28Bandipur%29.jpg",
+   "geo": [
+    6.42,
+    81.33
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=tAIn8JJd0eQ",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Highway Toll Collector: Wild Elephant Stops Traffic in Sri Lanka! | 4K Wildlife Encounter"
+   },
+   "article": {
+    "url": "https://thousandtravelmiles.nl/en/sri-lanka/b35-elephant-road",
+    "title": "Buttala-Kataragama Road (B35) - Yala National Park Elephants"
+   }
+  },
+  {
+   "name": "Strawberry poison frog",
+   "latin": "Oophaga pumilio",
+   "where": "Nicaragua, Costa Rica and Panama, rainforest",
+   "behavior": "Mothers carry tadpoles one by one up trees to separate nurseries.",
+   "detail": "After eggs hatch on the forest floor, the mother lets one tadpole wriggle onto her wet back and climbs metres up into the canopy to drop it in a rainwater pool inside a bromeliad leaf. She repeats the climb for each tadpole, putting every one in its own pool so they do not eat each other. For six to eight weeks she remembers every pool and returns to lay unfertilised eggs for each tadpole to eat.",
+   "why": "Tree pools are free of fish and large predators, but contain almost no food. Raising young separately forces intense maternal care and strong spatial memory.",
+   "tags": [
+    "parenting",
+    "sacrifice"
+   ],
+   "wiki": "Strawberry poison dart frog",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Strawberry_poison_dart_frog_%2870539%29.jpg/960px-Strawberry_poison_dart_frog_%2870539%29.jpg",
+   "geo": [
+    9.31,
+    -82.14
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/zsQKVkNLnQ8",
+    "start": 0,
+    "kind": "short",
+    "title": "Strawberry Poison Dart Frog Moms Stock Tadpole Nurseries With Eggs! #Frogs #Nature"
+   },
+   "article": {
+    "url": "https://simple.wikipedia.org/wiki/Strawberry_poison-dart_frog",
+    "title": "Strawberry poison-dart frog - Wikipedia"
+   }
   }
  ],
  "patterns": {

@@ -15,7 +15,22 @@
     "courtship"
    ],
    "wiki": "Photinus carolinus",
-   "noimg": true
+   "geo": [
+    35.654,
+    -83.58
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Photinus_carolinus_Great_Smoky_Mountains.jpg/960px-Photinus_carolinus_Great_Smoky_Mountains.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Photinus_carolinus_Great_Smoky_Mountains.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=0xtFZrm5620",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Firefly Light Show | America's National Parks"
+   },
+   "article": {
+    "url": "https://www.nps.gov/grsm/learn/nature/fireflies.htm",
+    "title": "Synchronous Fireflies - Great Smoky Mountains National Park (U.S. National Park Service)"
+   }
   },
   {
    "name": "Red crab migration",
@@ -29,7 +44,21 @@
    ],
    "wiki": "Christmas Island red crab",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Crab_migration_extra_-_chris_bray-1.jpg/960px-Crab_migration_extra_-_chris_bray-1.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Crab_migration_extra_-_chris_bray-1.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Crab_migration_extra_-_chris_bray-1.jpg",
+   "geo": [
+    -10.448,
+    105.69
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=EWPmsWlZ_aw",
+    "start": 0,
+    "kind": "youtube",
+    "title": "120 Million Crabs Spawning on One Beach | Trials Of Life | BBC Earth"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Christmas_Island_crab_migration",
+    "title": "Christmas Island crab migration - Wikipedia"
+   }
   },
   {
    "name": "Starling murmurations",
@@ -43,7 +72,21 @@
    ],
    "wiki": "Black sun (bird phenomenon)",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Murmuration_11-2025.jpg/960px-Murmuration_11-2025.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Murmuration_11-2025.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Murmuration_11-2025.jpg",
+   "geo": [
+    54.933,
+    8.75
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=iRNqhi2ka9k",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Murmuration (Official Video) by Sophie Windsor Clive & Liberty Smith"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Flocking_(behavior)",
+    "title": "Flocking (behavior) - Wikipedia"
+   }
   },
   {
    "name": "Periodical cicadas",
@@ -56,7 +99,21 @@
     "cycles"
    ],
    "wiki": "Periodical cicadas",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Magicicada_septendecim_TPopp.jpg/960px-Magicicada_septendecim_TPopp.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Magicicada_septendecim_TPopp.jpg/960px-Magicicada_septendecim_TPopp.jpg",
+   "geo": [
+    38.907,
+    -77.037
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Q8ShKbhDAUg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "How Cicadas Become Flying Saltshakers of Death | Podcast | Overheard at National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Periodical_cicadas",
+    "title": "Periodical cicadas - Wikipedia"
+   }
   },
   {
    "name": "Monarch overwintering",
@@ -69,7 +126,21 @@
     "swarm"
    ],
    "wiki": "Monarch Butterfly Biosphere Reserve",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Abies_religiosa_Chincua_5.jpg/960px-Abies_religiosa_Chincua_5.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Abies_religiosa_Chincua_5.jpg/960px-Abies_religiosa_Chincua_5.jpg",
+   "geo": [
+    19.605,
+    -100.242
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=fJ6emHEBAeo",
+    "start": 0,
+    "kind": "youtube",
+    "title": "A Breathtaking Swarm of 100 Million Butterflies | Earth's Great Seasons | BBC Earth"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Monarch_butterfly_migration",
+    "title": "Monarch butterfly migration - Wikipedia"
+   }
   },
   {
    "name": "Spider ballooning (angel hair)",
@@ -82,7 +153,21 @@
     "migration"
    ],
    "wiki": "Ballooning (spider)",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Ballooning_spiderlings.jpg/960px-Ballooning_spiderlings.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Ballooning_spiderlings.jpg/960px-Ballooning_spiderlings.jpg",
+   "geo": [
+    -35.108,
+    147.36
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=lT2DTnL-tRo",
+    "start": 0,
+    "kind": "youtube",
+    "title": "It's Raining Spiders in Australia?? - The Drop Presented by ADD | All Def"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ballooning_(spider)",
+    "title": "Ballooning (spider) - Wikipedia"
+   }
   },
   {
    "name": "Jatinga bird phenomenon",
@@ -96,7 +181,21 @@
     "mystery"
    ],
    "wiki": "Jatinga",
-   "noimg": true
+   "noimg": true,
+   "geo": [
+    25.125,
+    93.025
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=bc0QpYz1AtY",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Mini Switzerland of Assam - Jatinga Bird suicide mystery - Halflong - চৰাই বোৰে কিয় আত্মহত্যা কৰে ?"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Jatinga",
+    "title": "Jatinga - Wikipedia"
+   }
   },
   {
    "name": "The sardine run",
@@ -110,7 +209,21 @@
     "ocean"
    ],
    "wiki": "Sardine run",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/3/37/Agulhas_chla.png"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/37/Agulhas_chla.png",
+   "geo": [
+    -31.629,
+    29.537
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=xyBGCDJQdHc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "A natural wonder: The Sardine Run"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sardine_run",
+    "title": "Sardine run - Wikipedia"
+   }
   },
   {
    "name": "Radar-sized mayfly hatches",
@@ -125,7 +238,17 @@
     "death"
    ],
    "wiki": "Mayfly",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Rhithrogena_germanica_subimago_on_Equisetum_hyemale.jpg/960px-Rhithrogena_germanica_subimago_on_Equisetum_hyemale.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Rhithrogena_germanica_subimago_on_Equisetum_hyemale.jpg/960px-Rhithrogena_germanica_subimago_on_Equisetum_hyemale.jpg",
+   "geo": [
+    43.801,
+    -91.24
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=1r1wxLKhE2o",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Mayfly Madness | Wild Mississippi"
+   }
   },
   {
    "name": "Desert locust plagues",
@@ -139,7 +262,21 @@
     "plague"
    ],
    "wiki": "Desert locust",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f2/SGR_laying.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f2/SGR_laying.jpg",
+   "geo": [
+    1.5,
+    38.0
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=6bx5JUGVahk",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Swarm Of Locusts DEVOUR Everything in Their Path | Planet Earth | BBC Earth"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/2019%E2%80%932022_locust_infestation",
+    "title": "2019–2022 locust infestation - Wikipedia"
+   }
   },
   {
    "name": "The Serengeti migration",
@@ -153,7 +290,21 @@
     "cycles"
    ],
    "wiki": "Serengeti",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Parks_Tanzania.svg/960px-Parks_Tanzania.svg.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Parks_Tanzania.svg/960px-Parks_Tanzania.svg.png",
+   "geo": [
+    -2.333,
+    34.833
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=OeaATiv08RA",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Great Migration's Deadliest Test | Full Documentary (Part 1)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Serengeti",
+    "title": "Serengeti - Wikipedia"
+   }
   },
   {
    "name": "Bracken Cave bat emergence",
@@ -167,7 +318,21 @@
     "migration"
    ],
    "wiki": "Bracken Cave",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Bracken_Cave_Bats.jpg/960px-Bracken_Cave_Bats.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Bracken_Cave_Bats.jpg/960px-Bracken_Cave_Bats.jpg",
+   "geo": [
+    29.687,
+    -98.352
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=yJ9Ls53T-jE",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Bat Conservation, Sea Turtles & Becoming a Warden | Texas Parks & Wildlife Series (Full Episode)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bracken,_Texas",
+    "title": "Bracken, Texas - Wikipedia"
+   }
   },
   {
    "name": "Bioluminescent bays",
@@ -180,7 +345,17 @@
     "ocean",
     "swarm"
    ],
-   "wiki": "Mosquito Bay"
+   "wiki": "Mosquito Bay",
+   "geo": [
+    18.099,
+    -65.445
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Noctiluca_scintillans.jpg/960px-Noctiluca_scintillans.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Noctiluca_scintillans.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Puerto_Mosquito",
+    "title": "Puerto Mosquito - Wikipedia"
+   }
   },
   {
    "name": "Coral mass spawning",
@@ -194,7 +369,21 @@
     "courtship"
    ],
    "wiki": "Coral",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Coral_Outcrop_Flynn_Reef.jpg/960px-Coral_Outcrop_Flynn_Reef.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Coral_Outcrop_Flynn_Reef.jpg/960px-Coral_Outcrop_Flynn_Reef.jpg",
+   "geo": [
+    -19.14,
+    146.84
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wsaZ8-I7akg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Blue Planet: Coral Sea: GBR - Coral Spawning"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Great_Barrier_Reef",
+    "title": "Great Barrier Reef - Wikipedia"
+   }
   },
   {
    "name": "Army ant swarms and death spirals",
@@ -207,7 +396,21 @@
     "death"
    ],
    "wiki": "Ant mill",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/6/64/Ant_mill.gif"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/64/Ant_mill.gif",
+   "geo": [
+    6.383,
+    -58.683
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=N0HoqjxfvJ4",
+    "start": 0,
+    "kind": "youtube",
+    "title": "GeoVideo 0020 Army Ant Death Spiral 1080p"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ant_mill",
+    "title": "Ant mill - Wikipedia"
+   }
   },
   {
    "name": "Bogong moth migration",
@@ -221,7 +424,15 @@
     "swarm"
    ],
    "wiki": "Bogong moth",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Agrotis_infusa.jpg/960px-Agrotis_infusa.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Agrotis_infusa.jpg/960px-Agrotis_infusa.jpg",
+   "geo": [
+    -36.456,
+    148.264
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bogong_moth",
+    "title": "Bogong moth - Wikipedia"
+   }
   },
   {
    "name": "Snow goose blizzards",
@@ -235,7 +446,15 @@
     "swarm"
    ],
    "wiki": "Snow goose",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Snow_goose_in_Central_Park_%2833138%29.jpg/960px-Snow_goose_in_Central_Park_%2833138%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Snow_goose_in_Central_Park_%2833138%29.jpg/960px-Snow_goose_in_Central_Park_%2833138%29.jpg",
+   "geo": [
+    33.805,
+    -106.892
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bosque_del_Apache_National_Wildlife_Refuge",
+    "title": "Bosque del Apache National Wildlife Refuge - Wikipedia"
+   }
   },
   {
    "name": "Lake Natron flamingos",
@@ -249,7 +468,15 @@
     "swarm"
    ],
    "wiki": "Lake Natron",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Lake_Natron_%28Tanzania%29_%E2%80%93_2017-03-06_%28very_early_in_rainy_season%29_%E2%80%93_satellite_image_%28cropped%29.jpg/960px-Lake_Natron_%28Tanzania%29_%E2%80%93_2017-03-06_%28very_early_in_rainy_season%29_%E2%80%93_satellite_image_%28cropped%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Lake_Natron_%28Tanzania%29_%E2%80%93_2017-03-06_%28very_early_in_rainy_season%29_%E2%80%93_satellite_image_%28cropped%29.jpg/960px-Lake_Natron_%28Tanzania%29_%E2%80%93_2017-03-06_%28very_early_in_rainy_season%29_%E2%80%93_satellite_image_%28cropped%29.jpg",
+   "geo": [
+    -2.417,
+    36.0
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Lake_Natron",
+    "title": "Lake Natron - Wikipedia"
+   }
   },
   {
    "name": "Mass jellyfish blooms",
@@ -263,7 +490,21 @@
     "plague"
    ],
    "wiki": "Nomura's jellyfish",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Nemopilema_nomurai1.jpg/960px-Nemopilema_nomurai1.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Nemopilema_nomurai1.jpg/960px-Nemopilema_nomurai1.jpg",
+   "geo": [
+    35.95,
+    135.95
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=v365dK17jeM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Giant Swarm of Jellyfish | National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Nomura's_jellyfish",
+    "title": "Nomura's jellyfish - Wikipedia"
+   }
   },
   {
    "name": "Synchronised bamboo flowering and mautam",
@@ -277,7 +518,15 @@
     "death"
    ],
    "wiki": "Mautam",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/BambooFlowering.jpg/960px-BambooFlowering.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/BambooFlowering.jpg/960px-BambooFlowering.jpg",
+   "geo": [
+    23.727,
+    92.718
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Mautam",
+    "title": "Mautam - Wikipedia"
+   }
   },
   {
    "name": "Pacific salmon runs",
@@ -291,7 +540,21 @@
     "death"
    ],
    "wiki": "Salmon run",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Grizzly_Bear_Fishing_Brooks_Falls_%28flipped%29.jpg/960px-Grizzly_Bear_Fishing_Brooks_Falls_%28flipped%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Grizzly_Bear_Fishing_Brooks_Falls_%28flipped%29.jpg/960px-Grizzly_Bear_Fishing_Brooks_Falls_%28flipped%29.jpg",
+   "geo": [
+    58.555,
+    -155.792
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=nlWf9uN_A9A",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Dangerous Salmon Fishing with a Bear | BBC Earth"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Salmon_run",
+    "title": "Salmon run - Wikipedia"
+   }
   },
   {
    "name": "The vanished Rocky Mountain locust",
@@ -305,7 +568,49 @@
     "mystery"
    ],
    "wiki": "Rocky Mountain locust",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Melanoplus_spretusAnnReportAgExpStaUM1902B.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Melanoplus_spretusAnnReportAgExpStaUM1902B.jpg",
+   "geo": [
+    40.814,
+    -96.703
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/gOWp_2SKhWY",
+    "start": 0,
+    "kind": "short",
+    "title": "Trillions Of Them Darkened The Sky — Then They Vanished Forever 😱"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Rocky_Mountain_locust",
+    "title": "Rocky Mountain locust - Wikipedia"
+   }
+  },
+  {
+   "name": "Soldier crab armies",
+   "where": "Estuaries and sandy beaches of Queensland and New South Wales, Australia",
+   "what": "At low tide, tens of thousands of round blue crabs burst out of the sand and march across the mudflats in tight, rippling armies that can cover hundreds of square metres. Unlike most crabs, they walk forward, and when a shadow passes overhead the whole army vanishes by corkscrewing straight down into the wet sand.",
+   "cause": "The crabs emerge to feed on tiny organic particles in the damp sand before the tide returns; marching in dense herds dilutes the risk of being picked off by wading birds and ibises.",
+   "folklore": "Named for their regimented blue-grey ranks, soldier crabs are a familiar sight to Australian beachgoers and fishermen, who watch whole beaches suddenly come alive and then empty in seconds.",
+   "tags": [
+    "swarm",
+    "cycles",
+    "ocean"
+   ],
+   "wiki": "Mictyris longicarpus",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Aus_soldier_Crab_%28lightened%29.jpg/960px-Aus_soldier_Crab_%28lightened%29.jpg",
+   "geo": [
+    -27.4,
+    153.4
+   ],
+   "video": {
+    "url": "https://m.youtube.com/shorts/NdzWqxrUB3Q",
+    "start": 0,
+    "kind": "short",
+    "title": "Thousands of Soldier Crabs March Across the Beach 🦀 #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Mictyris_longicarpus",
+    "title": "Mictyris longicarpus (Soldier crab) - Wikipedia"
+   }
   }
  ],
  "patterns": {

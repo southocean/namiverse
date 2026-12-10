@@ -50,7 +50,21 @@
     "fermented"
    ],
    "wiki": "Casu martzu",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Casu_Marzu_cheese.jpg/960px-Casu_Marzu_cheese.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Casu_Marzu_cheese.jpg/960px-Casu_Marzu_cheese.jpg",
+   "geo": [
+    40.121,
+    9.013
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/dT_OjcsVW9I",
+    "start": 0,
+    "kind": "short",
+    "title": "This Cheese Is Full of LIVE Maggots 🤯🧀 #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Casu_martzu",
+    "title": "Casu martzu - Wikipedia"
+   }
   },
   {
    "name": "Hákarl",
@@ -67,7 +81,21 @@
     "arctic"
    ],
    "wiki": "Hákarl",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Hakarl_near_Bjarnah%C3%B6fn_in_Iceland.JPG/960px-Hakarl_near_Bjarnah%C3%B6fn_in_Iceland.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Hakarl_near_Bjarnah%C3%B6fn_in_Iceland.JPG/960px-Hakarl_near_Bjarnah%C3%B6fn_in_Iceland.JPG",
+   "geo": [
+    64.998,
+    -22.97
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/h%C3%A1karl",
+    "start": 0,
+    "kind": "short",
+    "title": "Iceland's Fermented Shark: Would You Dare to Try It? #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/H%C3%A1karl",
+    "title": "Hákarl - Wikipedia"
+   }
   },
   {
    "name": "Surströmming",
@@ -84,7 +112,21 @@
     "banned"
    ],
    "wiki": "Surströmming",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Surstr%C3%B6mming.jpg/960px-Surstr%C3%B6mming.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Surstr%C3%B6mming.jpg/960px-Surstr%C3%B6mming.jpg",
+   "geo": [
+    63.022,
+    18.647
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/pgho1JYGavM",
+    "start": 0,
+    "kind": "short",
+    "title": "Surströmming is the smelliest food in the world. Fermented herring from Sweden."
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Surstr%C3%B6mming",
+    "title": "Surströmming - Wikipedia"
+   }
   },
   {
    "name": "Kiviak",
@@ -100,7 +142,21 @@
     "fermented",
     "botulism"
    ],
-   "wiki": "Kiviak"
+   "wiki": "Kiviak",
+   "geo": [
+    77.785,
+    -70.631
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/kiviak",
+    "start": 0,
+    "kind": "short",
+    "title": "Why Greenland Ferments Birds Inside a Seal Skin (Kiviak)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kiviak",
+    "title": "Kiviak - Wikipedia"
+   }
   },
   {
    "name": "Igunaq",
@@ -117,7 +173,21 @@
     "botulism"
    ],
    "wiki": "Igunaq",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Walrus_meat_1_1999-04-01.jpg/960px-Walrus_meat_1_1999-04-01.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Walrus_meat_1_1999-04-01.jpg/960px-Walrus_meat_1_1999-04-01.jpg",
+   "geo": [
+    71.291,
+    -156.789
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=UL6YNOa2w08",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Eating Decomposing Walrus | World Food and Cooking | BBC Studios"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Igunaq",
+    "title": "Igunaq - Wikipedia"
+   }
   },
   {
    "name": "Chicha de jora (chewed maize beer)",
@@ -134,7 +204,21 @@
     "andean"
    ],
    "wiki": "Chicha de jora",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Chicha_de_jora_en_vaso.JPG/960px-Chicha_de_jora_en_vaso.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Chicha_de_jora_en_vaso.JPG/960px-Chicha_de_jora_en_vaso.JPG",
+   "geo": [
+    -13.532,
+    -71.967
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=r2N0xeFyNyU",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Brewing in the Andes—Peruvian Chicha | Uncorked"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Chicha_de_jora",
+    "title": "Chicha de jora - Wikipedia"
+   }
   },
   {
    "name": "Fugu licensing",
@@ -151,7 +235,21 @@
     "sashimi"
    ],
    "wiki": "Fugu",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/2/25/Fugu_in_Tank.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/25/Fugu_in_Tank.jpg",
+   "geo": [
+    33.958,
+    130.941
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/oaCHeMuMTAA",
+    "start": 0,
+    "kind": "short",
+    "title": "In Japan, Chefs Need a License to Prepare This Fish 🐡 #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Fugu",
+    "title": "Fugu - Wikipedia"
+   }
   },
   {
    "name": "Sannakji (live octopus)",
@@ -168,7 +266,21 @@
     "raw"
    ],
    "wiki": "San-nakji",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Korean.cuisine-Sannakji.hoe-01.jpg/960px-Korean.cuisine-Sannakji.hoe-01.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Korean.cuisine-Sannakji.hoe-01.jpg/960px-Korean.cuisine-Sannakji.hoe-01.jpg",
+   "geo": [
+    35.097,
+    129.031
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/K3WBdaXppcE",
+    "start": 0,
+    "kind": "short",
+    "title": "Would you eat sannakji (live octopus)?! | South Korea #shorts"
+   },
+   "article": {
+    "url": "https://www.tasteatlas.com/sannakji",
+    "title": "Sannakji - TasteAtlas"
+   }
   },
   {
    "name": "Koi pla",
@@ -185,7 +297,15 @@
     "cancer"
    ],
    "wiki": "Koi (dish)",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/c/c6/%E0%B8%81%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B9%80%E0%B8%99%E0%B8%B7%E0%B9%89%E0%B8%AD_koi_neua_%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B9%88%E0%B8%AB%E0%B9%8C%E0%B8%A5%E0%B8%B2%E0%B8%9A%E0%B8%81%E0%B9%89%E0%B8%AD%E0%B8%A2_%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/c6/%E0%B8%81%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B9%80%E0%B8%99%E0%B8%B7%E0%B9%89%E0%B8%AD_koi_neua_%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B9%88%E0%B8%AB%E0%B9%8C%E0%B8%A5%E0%B8%B2%E0%B8%9A%E0%B8%81%E0%B9%89%E0%B8%AD%E0%B8%A2_%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99.jpg",
+   "geo": [
+    16.432,
+    102.824
+   ],
+   "article": {
+    "url": "https://www.theguardian.com/world/2017/jun/28/thai-doctor-fights-against-carcinogenic-raw-fish-dish-that-killed-his-parents",
+    "title": "Deadly dish: the dinner that can give you cancer (Koi pla) - The Guardian"
+   }
   },
   {
    "name": "Unripe ackee",
@@ -202,7 +322,21 @@
     "banned"
    ],
    "wiki": "Ackee",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Ackee_001.jpg/960px-Ackee_001.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Ackee_001.jpg/960px-Ackee_001.jpg",
+   "geo": [
+    18.018,
+    -76.809
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/LEvDQc45DKo",
+    "start": 0,
+    "kind": "short",
+    "title": "What Happens If You Eat Unripe Ackee? #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Jamaican_vomiting_sickness",
+    "title": "Jamaican vomiting sickness - Wikipedia"
+   }
   },
   {
    "name": "Bitter cassava",
@@ -219,7 +353,21 @@
     "chemistry"
    ],
    "wiki": "Cassava",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Manihot_esculenta_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-090.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Manihot_esculenta_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-090.jpg",
+   "geo": [
+    -3.119,
+    -60.022
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/7n-1crnv23s",
+    "start": 0,
+    "kind": "short",
+    "title": "⚠️ Cassava Can Release Cyanide?! The Truth About This Popular Root #Shorts"
+   },
+   "article": {
+    "url": "https://www.britannica.com/topic/How-did-Amazonian-peoples-make-poisonous-bitter-cassava-safe-to-eat",
+    "title": "Cassava Processing and Cyanide Detoxification - Encyclopedia Britannica"
+   }
   },
   {
    "name": "Giant African bullfrog (Omufuma)",
@@ -236,7 +384,17 @@
     "kidney"
    ],
    "wiki": "African bullfrog",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Pyxicephalus_adspersus_2zz.jpg/960px-Pyxicephalus_adspersus_2zz.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Pyxicephalus_adspersus_2zz.jpg/960px-Pyxicephalus_adspersus_2zz.jpg",
+   "geo": [
+    -17.788,
+    15.704
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=6iJGHgmiaMs",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Cooking 30 Kg Big Frogs | Most DISGUSTING but DELICIOUS recipe // African Village lifestyle"
+   }
   },
   {
    "name": "Extreme chilli eating contests",
@@ -252,7 +410,17 @@
     "contest",
     "endurance"
    ],
-   "noimg": true
+   "noimg": true,
+   "video": {
+    "url": "https://www.youtube.com/hashtag/carolinareaperchallenge",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Extreme Chilli Eating Contest"
+   },
+   "article": {
+    "url": "https://www.huckmag.com/article/competitive-chilli-eating-league-of-fire-shahina-waseem",
+    "title": "Inside the League of Fire: Competitive Chilli Eating - Huck Magazine"
+   }
   },
   {
    "name": "The Hindu cow taboo",
@@ -269,7 +437,21 @@
     "sacred"
    ],
    "wiki": "Cattle in religion and mythology",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cow_and_its_calf.jpg/960px-Cow_and_its_calf.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cow_and_its_calf.jpg/960px-Cow_and_its_calf.jpg",
+   "geo": [
+    25.318,
+    82.974
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/lVLoKKQLKVw",
+    "start": 0,
+    "kind": "short",
+    "title": "Why Is The Cow Sacred In Hinduism? The Answer Will Shock You 🐄✨"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Cattle_in_religion_and_mythology",
+    "title": "Cattle in religion and mythology - Wikipedia"
+   }
   },
   {
    "name": "Kosher and halal pork taboos",
@@ -286,7 +468,17 @@
     "identity"
    ],
    "wiki": "Religious restrictions on the consumption of pork",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sow_and_five_piglets.jpg/960px-Sow_and_five_piglets.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sow_and_five_piglets.jpg/960px-Sow_and_five_piglets.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=DZ_9x5Sz9Q0&vl=en",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Why Jews and Muslims Don’t Eat Pork — But Christians Do"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Religious_restrictions_on_the_consumption_of_pork",
+    "title": "Religious restrictions on the consumption of pork - Wikipedia"
+   }
   },
   {
    "name": "Jain root-vegetable taboo",
@@ -303,7 +495,21 @@
     "roots"
    ],
    "wiki": "Jain vegetarianism",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Jain_Vegetarianism_Illustration.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Jain_Vegetarianism_Illustration.jpg",
+   "geo": [
+    23.023,
+    72.571
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/bJM_c_6KwdQ",
+    "start": 0,
+    "kind": "short",
+    "title": "Why Jains don't eat Onion and Garlic? @PulkitSharma08"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Jain_vegetarianism",
+    "title": "Jain vegetarianism - Wikipedia"
+   }
   },
   {
    "name": "Durian bans",
@@ -320,7 +526,21 @@
     "fines"
    ],
    "wiki": "Durian",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Durian_in_black.jpg/960px-Durian_in_black.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Durian_in_black.jpg/960px-Durian_in_black.jpg",
+   "geo": [
+    1.352,
+    103.82
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/kXklctXY-18",
+    "start": 0,
+    "kind": "short",
+    "title": "This Fruit Is BANNED on Trains and in Hotels?! 🇵🇭 #Shorts"
+   },
+   "article": {
+    "url": "https://www.atlasobscura.com/foods/durian-smelly-fruit",
+    "title": "Durian Bans in Southeast Asia - Atlas Obscura"
+   }
   },
   {
    "name": "Māori tapu food rules",
@@ -337,7 +557,22 @@
     "custom"
    ],
    "wiki": "Tapu (Polynesian culture)",
-   "noimg": true
+   "geo": [
+    -38.137,
+    176.249
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Hangi_prepare.jpg/960px-Hangi_prepare.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Hangi_prepare.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=_q-iWm9kD3A",
+    "start": 0,
+    "kind": "youtube",
+    "title": "‘Don’t put your arse where you eat’: tikanga explained"
+   },
+   "article": {
+    "url": "https://teara.govt.nz/en/maori-feasts-and-ceremonial-eating-hakari/page-1",
+    "title": "Tapu and Noa Food Rules - Te Ara: The Encyclopedia of New Zealand"
+   }
   },
   {
    "name": "Fore mortuary cannibalism and kuru",
@@ -354,7 +589,21 @@
     "disease"
    ],
    "wiki": "Kuru (disease)",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Fore_child_in_advanced_kuru_stage.png"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Fore_child_in_advanced_kuru_stage.png",
+   "geo": [
+    -6.529,
+    145.611
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/SVZVS44sASY",
+    "start": 0,
+    "kind": "short",
+    "title": "The Deadly Brain Disease Known as Kuru"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kuru_(disease)",
+    "title": "Kuru (disease) - Wikipedia"
+   }
   },
   {
    "name": "Ortolan bunting",
@@ -371,7 +620,21 @@
     "luxury"
    ],
    "wiki": "Ortolan bunting",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Ortolan_bunting_in_Sierra_de_Guara%2C_Aragon%2C_Spain.jpg/960px-Ortolan_bunting_in_Sierra_de_Guara%2C_Aragon%2C_Spain.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Ortolan_bunting_in_Sierra_de_Guara%2C_Aragon%2C_Spain.jpg/960px-Ortolan_bunting_in_Sierra_de_Guara%2C_Aragon%2C_Spain.jpg",
+   "geo": [
+    43.891,
+    -0.5
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/1TFFMt3Pqqg",
+    "start": 0,
+    "kind": "short",
+    "title": "Ruth Reichl once ate ortolan"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ortolan_bunting",
+    "title": "Ortolan bunting - Wikipedia"
+   }
   },
   {
    "name": "Japanese tea ceremony (Chanoyu)",
@@ -388,7 +651,21 @@
     "ceremony"
    ],
    "wiki": "Japanese tea ceremony",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Chado.svg/960px-Chado.svg.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Chado.svg/960px-Chado.svg.png",
+   "geo": [
+    34.884,
+    135.8
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/-wfv2S0fY5w",
+    "start": 0,
+    "kind": "short",
+    "title": "My Tea Ceremony Journey Begins 🍵 #TeaCeremony #japaneseculture #wabisabi #matcha #chanoyu #japan"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Japanese_tea_ceremony",
+    "title": "Japanese tea ceremony - Wikipedia"
+   }
   },
   {
    "name": "Ethiopian coffee ceremony (Buna)",
@@ -405,7 +682,21 @@
     "social"
    ],
    "wiki": "Coffee ceremony of Ethiopia and Eritrea",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Ethcofcerm.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Ethcofcerm.jpg",
+   "geo": [
+    9.032,
+    38.747
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/8ZjWmyRN31I",
+    "start": 0,
+    "kind": "short",
+    "title": "Step-by-step Traditional Ethiopian Coffee Ceremony (Buna) #coffee #ethiopia #ethiopianfood"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Coffee_ceremony_of_Ethiopia_and_Eritrea",
+    "title": "Coffee ceremony of Ethiopia and Eritrea - Wikipedia"
+   }
   },
   {
    "name": "Kava ceremony (Yaqona)",
@@ -421,7 +712,23 @@
     "diplomacy",
     "ceremony"
    ],
-   "wiki": "Kava culture"
+   "wiki": "Kava culture",
+   "geo": [
+    -18.141,
+    178.441
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Fijian_kava_ceremony.jpg/960px-Fijian_kava_ceremony.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Fijian_kava_ceremony.jpg",
+   "video": {
+    "url": "https://www.youtube.com/hashtag/yaqona",
+    "start": 0,
+    "kind": "short",
+    "title": "Yaqona Kava Ceremony Preparation Fiji"
+   },
+   "article": {
+    "url": "https://kavakrave.com/blogs/news/kava-ceremonies-pacific-islands",
+    "title": "Kava Ceremony Traditions Across Fiji, Vanuatu, Tonga, and Samoa"
+   }
   },
   {
    "name": "Sikh langar",
@@ -438,7 +745,21 @@
     "scale"
    ],
    "wiki": "Langar (Sikhism)",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Langar.jpg/960px-Langar.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Langar.jpg/960px-Langar.jpg",
+   "geo": [
+    31.62,
+    74.876
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/YbfKerk88Yc",
+    "start": 0,
+    "kind": "short",
+    "title": "Golden Temple langar feeds 100,000 a day, free 🍛🙏"
+   },
+   "article": {
+    "url": "https://www.goldentempleamritsar.org/langar-community-kitchen/index.php",
+    "title": "Guru Ka Langar - Golden Temple Amritsar"
+   }
   },
   {
    "name": "Kopi luwak (civet coffee)",
@@ -455,7 +776,21 @@
     "welfare"
    ],
    "wiki": "Kopi luwak",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Kopi_luwak_090910-0075_lamb.JPG"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Kopi_luwak_090910-0075_lamb.JPG",
+   "geo": [
+    -6.917,
+    107.619
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/civetcatcoffee",
+    "start": 0,
+    "kind": "short",
+    "title": "Luwak Coffee, Bali (#shorts)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kopi_luwak",
+    "title": "Kopi luwak - Wikipedia"
+   }
   },
   {
    "name": "Edible bird's nest",
@@ -472,7 +807,21 @@
     "danger"
    ],
    "wiki": "Edible bird's nest",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/1/16/Edible-birds-nest-bowl-shape.png"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/16/Edible-birds-nest-bowl-shape.png",
+   "geo": [
+    5.529,
+    118.071
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/PepymYX4VHQ",
+    "start": 0,
+    "kind": "short",
+    "title": "How edible bird’s nests are harvested #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Edible_bird%27s_nest",
+    "title": "Edible bird's nest - Wikipedia"
+   }
   },
   {
    "name": "Saffron",
@@ -489,7 +838,21 @@
     "luxury"
    ],
    "wiki": "Saffron",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Saffron_-_premium_spice.jpg/960px-Saffron_-_premium_spice.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Saffron_-_premium_spice.jpg/960px-Saffron_-_premium_spice.jpg",
+   "geo": [
+    35.274,
+    59.219
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/7KZX6m7srNM",
+    "start": 0,
+    "kind": "short",
+    "title": "How Kashmir Saffron Is Harvested 🌸 | Expensive Spice Farming #Shorts #farming #farmersfirst"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Saffron",
+    "title": "Saffron - Wikipedia"
+   }
   },
   {
    "name": "Edible gold leaf",
@@ -506,7 +869,17 @@
     "display"
    ],
    "wiki": "Edible gold",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Golden_cake.jpg/960px-Golden_cake.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Golden_cake.jpg/960px-Golden_cake.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/Tq5DFIHiFpY",
+    "start": 0,
+    "kind": "short",
+    "title": "How to apply 24 Karat Edible Gold Transfer Sheets to a Cake"
+   },
+   "article": {
+    "url": "https://visitkanazawa.jp/en/trip-ideas/detail_396.html",
+    "title": "Kanazawa Gold Leaf (Kinpaku) - Visit Kanazawa"
+   }
   },
   {
    "name": "Beluga caviar",
@@ -523,7 +896,15 @@
     "luxury"
    ],
    "wiki": "Beluga caviar",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Caviar_and_spoon.jpg/960px-Caviar_and_spoon.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Caviar_and_spoon.jpg/960px-Caviar_and_spoon.jpg",
+   "geo": [
+    40.0,
+    50.5
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Beluga_caviar",
+    "title": "Beluga caviar - Wikipedia"
+   }
   },
   {
    "name": "Geophagy (eating clay)",
@@ -539,7 +920,23 @@
     "pregnancy",
     "markets"
    ],
-   "wiki": "Geophagia"
+   "wiki": "Geophagia",
+   "geo": [
+    6.458,
+    7.546
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/61/Kaolin.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Kaolin.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Acl2BpzCwAI",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Strange Tradition of Eating Clay or Chalk (And Why It Exists)"
+   },
+   "article": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1279487/",
+    "title": "Geophagy: Anthropological and Health Perspectives - NIH PMC"
+   }
   },
   {
    "name": "Maasai blood and milk",
@@ -556,7 +953,21 @@
     "live"
    ],
    "wiki": "Maasai people",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Maasai_tribe.jpg/960px-Maasai_tribe.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Maasai_tribe.jpg/960px-Maasai_tribe.jpg",
+   "geo": [
+    -3.162,
+    35.588
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/foZENTQVykc",
+    "start": 0,
+    "kind": "short",
+    "title": "#Shorts #Maasai #AfricanTraditions #blood"
+   },
+   "article": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11882341/",
+    "title": "Traditional Maasai Diet - NIH PMC"
+   }
   },
   {
    "name": "Kungu (lake fly cakes)",
@@ -573,7 +984,15 @@
     "seasonal"
    ],
    "wiki": "Kunga cake",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Lake_flies%2C_Lake_Malawi_%282499202894%29.jpg/960px-Lake_flies%2C_Lake_Malawi_%282499202894%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Lake_flies%2C_Lake_Malawi_%282499202894%29.jpg/960px-Lake_flies%2C_Lake_Malawi_%282499202894%29.jpg",
+   "geo": [
+    -12.183,
+    34.367
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kunga_cake",
+    "title": "Kunga cake - Wikipedia"
+   }
   },
   {
    "name": "Tongzi dan (virgin boy eggs)",
@@ -590,7 +1009,21 @@
     "spring"
    ],
    "wiki": "Virgin boy egg",
-   "noimg": true
+   "noimg": true,
+   "geo": [
+    29.289,
+    120.242
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/7lkXqMHedX8",
+    "start": 0,
+    "kind": "short",
+    "title": "Virgin Boy Eggs - Tong Zi Dan #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Virgin_boy_egg",
+    "title": "Virgin boy egg - Wikipedia"
+   }
   },
   {
    "name": "Balut",
@@ -607,7 +1040,21 @@
     "protein"
    ],
    "wiki": "Balut (food)",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/The_Balut.jpg/960px-The_Balut.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/The_Balut.jpg/960px-The_Balut.jpg",
+   "geo": [
+    14.545,
+    121.067
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/tEHZp74fg60",
+    "start": 0,
+    "kind": "short",
+    "title": "Eating Balut in the Philippines! #balut #filipinofood #filipinobalut"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Balut_(food)",
+    "title": "Balut (food) - Wikipedia"
+   }
   },
   {
    "name": "Snake wine (Rượu rắn)",
@@ -624,7 +1071,21 @@
     "medicine"
    ],
    "wiki": "Snake wine",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Ruou_thuoc_1.jpg/960px-Ruou_thuoc_1.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Ruou_thuoc_1.jpg/960px-Ruou_thuoc_1.jpg",
+   "geo": [
+    21.066,
+    105.901
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/snakewine",
+    "start": 0,
+    "kind": "short",
+    "title": "Snake Wine in Vietnam #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Snake_wine",
+    "title": "Snake wine - Wikipedia"
+   }
   },
   {
    "name": "Palolo worm feast",
@@ -641,7 +1102,21 @@
     "delicacy"
    ],
    "wiki": "Palola viridis",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Palolo00.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Palolo00.jpg",
+   "geo": [
+    -13.917,
+    -171.75
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=5zR3CjhpABU",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Palolo in Samoa"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Palola_viridis",
+    "title": "Palola viridis - Wikipedia"
+   }
   }
  ],
  "patterns": {

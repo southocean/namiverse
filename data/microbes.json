@@ -15,7 +15,11 @@
     "dormancy"
    ],
    "wiki": "Deinococcus radiodurans",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/7/73/Deinococcus_radiodurans.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/73/Deinococcus_radiodurans.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Deinococcus_radiodurans",
+    "title": "Deinococcus radiodurans - Wikipedia"
+   }
   },
   {
    "name": "Giant mangrove bacterium",
@@ -30,7 +34,15 @@
     "evolution"
    ],
    "wiki": "Thiomargarita magnifica",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Morphology_and_ultrastructure_of_Ca._T._magnifica.jpg/960px-Morphology_and_ultrastructure_of_Ca._T._magnifica.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Morphology_and_ultrastructure_of_Ca._T._magnifica.jpg/960px-Morphology_and_ultrastructure_of_Ca._T._magnifica.jpg",
+   "geo": [
+    16.265,
+    -61.551
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Thiomargarita_magnifica",
+    "title": "Thiomargarita magnifica - Wikipedia"
+   }
   },
   {
    "name": "Male-killing Wolbachia",
@@ -45,7 +57,11 @@
     "planet-scale"
    ],
    "wiki": "Wolbachia",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Wolbachia.png/960px-Wolbachia.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Wolbachia.png/960px-Wolbachia.png",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Wolbachia",
+    "title": "Wolbachia - Wikipedia"
+   }
   },
   {
    "name": "Cable bacteria",
@@ -60,7 +76,11 @@
     "weird-body"
    ],
    "wiki": "Cable bacteria",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Cable_bacteria_in_sediment.png/960px-Cable_bacteria_in_sediment.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Cable_bacteria_in_sediment.png/960px-Cable_bacteria_in_sediment.png",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Cable_bacteria",
+    "title": "Cable bacteria - Wikipedia"
+   }
   },
   {
    "name": "Deep-seafloor survivors",
@@ -75,7 +95,11 @@
     "deep-time"
    ],
    "wiki": "Deep biosphere",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/7/77/Subsurface_life_environments.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/77/Subsurface_life_environments.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Deep_biosphere",
+    "title": "Deep biosphere - Wikipedia"
+   }
   },
   {
    "name": "Magnetotactic bacteria",
@@ -90,7 +114,11 @@
    ],
    "wiki": "Magnetotactic bacteria",
    "img": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Magnetite_magnetosomes_in_Gammaproteobacteria.png",
-   "src": "https://commons.wikimedia.org/wiki/File:Magnetite_magnetosomes_in_Gammaproteobacteria.png"
+   "src": "https://commons.wikimedia.org/wiki/File:Magnetite_magnetosomes_in_Gammaproteobacteria.png",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Magnetotactic_bacteria",
+    "title": "Magnetotactic bacteria - Wikipedia"
+   }
   },
   {
    "name": "Squid-lighting bacteria",
@@ -104,7 +132,15 @@
     "senses"
    ],
    "wiki": "Aliivibrio fischeri",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Aliivibrio_Fischeri.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Aliivibrio_Fischeri.jpg",
+   "geo": [
+    21.439,
+    -157.796
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Aliivibrio_fischeri",
+    "title": "Aliivibrio fischeri - Wikipedia"
+   }
   },
   {
    "name": "Strain 121",
@@ -118,7 +154,16 @@
     "chemistry"
    ],
    "wiki": "Strain 121",
-   "noimg": true
+   "geo": [
+    47.92,
+    -129.1
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Expl2366_-_Flickr_-_NOAA_Photo_Library.jpg/960px-Expl2366_-_Flickr_-_NOAA_Photo_Library.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Expl2366_-_Flickr_-_NOAA_Photo_Library.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Strain_121",
+    "title": "Strain 121 - Wikipedia"
+   }
   },
   {
    "name": "Gold-mine loner",
@@ -133,7 +178,15 @@
     "deep-time"
    ],
    "wiki": "Desulforudis audaxviator",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Desulforudis_audaxviator.jpg/960px-Desulforudis_audaxviator.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Desulforudis_audaxviator.jpg/960px-Desulforudis_audaxviator.jpg",
+   "geo": [
+    -26.437,
+    27.431
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Desulforudis_audaxviator",
+    "title": "Desulforudis audaxviator - Wikipedia"
+   }
   },
   {
    "name": "Permafrost freezer",
@@ -146,7 +199,15 @@
     "extremophile",
     "dormancy"
    ],
-   "wiki": "Planococcus halocryophilus"
+   "wiki": "Planococcus halocryophilus",
+   "geo": [
+    79.989,
+    -85.94
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Planococcus_(bacterium)",
+    "title": "Planococcus (bacterium) - Wikipedia"
+   }
   },
   {
    "name": "Battery-acid archaeon",
@@ -160,7 +221,15 @@
     "chemistry"
    ],
    "wiki": "Picrophilus",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/0/03/723604.fig.001.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/03/723604.fig.001.jpg",
+   "geo": [
+    42.493,
+    141.143
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Picrophilus",
+    "title": "Picrophilus - Wikipedia"
+   }
   },
   {
    "name": "Square archaeon",
@@ -174,7 +243,15 @@
     "weird-body"
    ],
    "wiki": "Haloquadratum walsbyi",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/0/03/Haloquadratum_walsbyi00.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/03/Haloquadratum_walsbyi00.jpg",
+   "geo": [
+    28.133,
+    34.433
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Haloquadratum_walsbyi",
+    "title": "Haloquadratum walsbyi - Wikipedia"
+   }
   },
   {
    "name": "Ocean oxygen engine",
@@ -188,7 +265,11 @@
     "chemistry"
    ],
    "wiki": "Prochlorococcus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Prochlorococcus_marinus.jpg/960px-Prochlorococcus_marinus.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Prochlorococcus_marinus.jpg/960px-Prochlorococcus_marinus.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Prochlorococcus",
+    "title": "Prochlorococcus - Wikipedia"
+   }
   },
   {
    "name": "Vampire bacterium",
@@ -202,7 +283,11 @@
     "parasite"
    ],
    "wiki": "Bdellovibrio",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/3/33/Slice_from_electron_cryotomogram_of_Bdellovibrio_bacteriovorus_cell.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/33/Slice_from_electron_cryotomogram_of_Bdellovibrio_bacteriovorus_cell.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bdellovibrio_bacteriovorus",
+    "title": "Bdellovibrio bacteriovorus - Wikipedia"
+   }
   },
   {
    "name": "Wolf-pack bacteria",
@@ -217,7 +302,11 @@
     "dormancy"
    ],
    "wiki": "Myxococcus xanthus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/M._xanthus_development.png/960px-M._xanthus_development.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/M._xanthus_development.png/960px-M._xanthus_development.png",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Myxococcus_xanthus",
+    "title": "Myxococcus xanthus - Wikipedia"
+   }
   },
   {
    "name": "Rain-making bacterium",
@@ -231,7 +320,11 @@
     "chemistry"
    ],
    "wiki": "Pseudomonas syringae",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Pseudomonas_syringae_cultures.jpg/960px-Pseudomonas_syringae_cultures.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Pseudomonas_syringae_cultures.jpg/960px-Pseudomonas_syringae_cultures.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pseudomonas_syringae",
+    "title": "Pseudomonas syringae - Wikipedia"
+   }
   },
   {
    "name": "Plastic-eating bacterium",
@@ -245,7 +338,15 @@
     "evolution"
    ],
    "wiki": "Pseudideonella sakaiensis",
-   "noimg": true
+   "noimg": true,
+   "geo": [
+    34.573,
+    135.483
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ideonella_sakaiensis",
+    "title": "Ideonella sakaiensis - Wikipedia"
+   }
   },
   {
    "name": "Cleanroom survivor",
@@ -259,7 +360,15 @@
     "dormancy"
    ],
    "wiki": "Tersicoccus phoenicis",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/b/ba/PIA17369-NASA-Bacteria-TersicoccusPhoenicis-20131106.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/ba/PIA17369-NASA-Bacteria-TersicoccusPhoenicis-20131106.jpg",
+   "geo": [
+    28.573,
+    -80.649
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Tersicoccus_phoenicis",
+    "title": "Tersicoccus phoenicis - Wikipedia"
+   }
   },
   {
    "name": "Botulinum bacterium",
@@ -273,7 +382,11 @@
     "chemistry"
    ],
    "wiki": "Clostridium botulinum",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/5/58/Clostridium_botulinum_01.png"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/58/Clostridium_botulinum_01.png",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Clostridium_botulinum",
+    "title": "Clostridium botulinum - Wikipedia"
+   }
   },
   {
    "name": "Brain-eating amoeba",
@@ -287,7 +400,19 @@
     "predator",
     "deadly"
    ],
-   "wiki": "Naegleria fowleri"
+   "wiki": "Naegleria fowleri",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Naegleria_fowleri_1040x454.jpg/960px-Naegleria_fowleri_1040x454.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Naegleria_fowleri_1040x454.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=7OPg-ksxZ4Y",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Most Horrible Parasite: Brain Eating Amoeba"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Naegleria_fowleri",
+    "title": "Naegleria fowleri - Wikipedia"
+   }
   },
   {
    "name": "Eyeball microbe",
@@ -303,7 +428,11 @@
    ],
    "wiki": "Erythropsidinium",
    "img": "https://upload.wikimedia.org/wikipedia/commons/3/38/Bmc_evol_bio_hoppenrath_Erythropsidinium_ocelloid_piston_fig1r.png",
-   "src": "https://commons.wikimedia.org/wiki/File:Bmc_evol_bio_hoppenrath_Erythropsidinium_ocelloid_piston_fig1r.png"
+   "src": "https://commons.wikimedia.org/wiki/File:Bmc_evol_bio_hoppenrath_Erythropsidinium_ocelloid_piston_fig1r.png",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Erythropsidinium",
+    "title": "Erythropsidinium - Wikipedia"
+   }
   },
   {
    "name": "Five-in-one protist",
@@ -317,7 +446,15 @@
     "weird-body"
    ],
    "wiki": "Mixotricha",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/2/27/Mixotricha_paradoxa_color_and.png"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/27/Mixotricha_paradoxa_color_and.png",
+   "geo": [
+    -12.463,
+    130.846
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Mixotricha_paradoxa",
+    "title": "Mixotricha paradoxa - Wikipedia"
+   }
   },
   {
    "name": "Mimivirus",
@@ -334,7 +471,15 @@
    ],
    "wiki": "Mimivirus",
    "img": "https://upload.wikimedia.org/wikipedia/commons/6/68/Electron-micrographs-of-mimivirus-shirakomae-particles-eg.png",
-   "src": "https://commons.wikimedia.org/wiki/File:Electron-micrographs-of-mimivirus-shirakomae-particles-eg.png"
+   "src": "https://commons.wikimedia.org/wiki/File:Electron-micrographs-of-mimivirus-shirakomae-particles-eg.png",
+   "geo": [
+    53.796,
+    -1.759
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Mimivirus",
+    "title": "Mimivirus - Wikipedia"
+   }
   },
   {
    "name": "Permafrost giant",
@@ -350,7 +495,15 @@
     "deep-time"
    ],
    "wiki": "Pithovirus",
-   "noimg": true
+   "noimg": true,
+   "geo": [
+    68.0,
+    166.0
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Alphapithovirus",
+    "title": "Alphapithovirus - Wikipedia"
+   }
   },
   {
    "name": "Pandoravirus",
@@ -366,7 +519,15 @@
     "evolution"
    ],
    "wiki": "Pandoravirus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/41467_2018_4698_Fig1_HTML_Pandoraviruses.jpg/960px-41467_2018_4698_Fig1_HTML_Pandoraviruses.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/41467_2018_4698_Fig1_HTML_Pandoraviruses.jpg/960px-41467_2018_4698_Fig1_HTML_Pandoraviruses.jpg",
+   "geo": [
+    -33.279,
+    -71.658
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pandoravirus",
+    "title": "Pandoravirus - Wikipedia"
+   }
   },
   {
    "name": "Virus-hunting virophage",
@@ -381,7 +542,15 @@
     "hijack"
    ],
    "wiki": "Sputnik virophage",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Sputnik_virofago.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Sputnik_virofago.jpg",
+   "geo": [
+    48.857,
+    2.352
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sputnik_virophage",
+    "title": "Sputnik virophage - Wikipedia"
+   }
   },
   {
    "name": "Bacteriophages",
@@ -397,7 +566,17 @@
     "planet-scale"
    ],
    "wiki": "Bacteriophage",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/T4_Bacteriophage.gif/960px-T4_Bacteriophage.gif"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/T4_Bacteriophage.gif/960px-T4_Bacteriophage.gif",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=RbL3BZCGPA4",
+    "start": 0,
+    "kind": "youtube",
+    "title": "How DNA got into the bacteriophage"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bacteriophage",
+    "title": "Bacteriophage - Wikipedia"
+   }
   },
   {
    "name": "Wasp-domesticated viruses",
@@ -413,7 +592,11 @@
     "parasite"
    ],
    "wiki": "Polydnaviriformidae",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6e/GiBV-em.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6e/GiBV-em.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Polydnaviriformidae",
+    "title": "Polydnaviriformidae - Wikipedia"
+   }
   },
   {
    "name": "Rabies virus",
@@ -429,7 +612,17 @@
     "deadly"
    ],
    "wiki": "Rabies virus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Rabies_Virus_%2851706598561%29.jpg/960px-Rabies_Virus_%2851706598561%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Rabies_Virus_%2851706598561%29.jpg/960px-Rabies_Virus_%2851706598561%29.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=DCtyQcffO4M",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Rabies Survivor: Inside Hamid bin Ismail’s Miracle Recovery"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Rabies",
+    "title": "Rabies - Wikipedia"
+   }
   },
   {
    "name": "Human viral DNA",
@@ -445,7 +638,17 @@
     "deep-time"
    ],
    "wiki": "Endogenous retrovirus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Classes_of_ERVs.svg/960px-Classes_of_ERVs.svg.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Classes_of_ERVs.svg/960px-Classes_of_ERVs.svg.png",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=oXfDF5Ew3Gc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "DNA Evidence That Humans & Chimps Share A Common Ancestor: Endogenous Retroviruses"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Endogenous_retrovirus",
+    "title": "Endogenous retrovirus - Wikipedia"
+   }
   },
   {
    "name": "Origin of mitochondria",
@@ -461,7 +664,11 @@
    ],
    "wiki": "Mitochondrion",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Bathycoccus_prasinos_RCC1105_electron_micrograph.webp/960px-Bathycoccus_prasinos_RCC1105_electron_micrograph.webp",
-   "src": "https://commons.wikimedia.org/wiki/File:Bathycoccus_prasinos_RCC1105_electron_micrograph.webp"
+   "src": "https://commons.wikimedia.org/wiki/File:Bathycoccus_prasinos_RCC1105_electron_micrograph.webp",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Symbiogenesis",
+    "title": "Symbiogenesis - Wikipedia"
+   }
   },
   {
    "name": "Sea snot",
@@ -476,7 +683,15 @@
    ],
    "wiki": "Marine mucilage",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Sea_snot_in_the_Marmara_Sea_%28Copernicus%29.jpg/960px-Sea_snot_in_the_Marmara_Sea_%28Copernicus%29.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Sea_snot_in_the_Marmara_Sea_(Copernicus).jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Sea_snot_in_the_Marmara_Sea_(Copernicus).jpg",
+   "geo": [
+    40.7,
+    28.2
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Marine_mucilage",
+    "title": "Marine mucilage - Wikipedia"
+   }
   },
   {
    "name": "Prions",
@@ -490,7 +705,12 @@
     "deadly"
    ],
    "wiki": "Prion",
-   "noimg": true
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Spongiform_degeneration_in_Creutzfeldt-Jakob_disease.jpg/960px-Spongiform_degeneration_in_Creutzfeldt-Jakob_disease.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Spongiform_degeneration_in_Creutzfeldt-Jakob_disease.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Prion",
+    "title": "Prion - Wikipedia"
+   }
   }
  ],
  "patterns": {

@@ -61,7 +61,21 @@
    ],
    "wiki": "Balinese Hinduism",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/BALI%2C_INDONESIA_-_JULY_4%2C_2018_Balinese_children_on_a_traditional_ceremony._Baby_with_father._%2845085975702%29.jpg/960px-BALI%2C_INDONESIA_-_JULY_4%2C_2018_Balinese_children_on_a_traditional_ceremony._Baby_with_father._%2845085975702%29.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:BALI,_INDONESIA_-_JULY_4,_2018_Balinese_children_on_a_traditional_ceremony._Baby_with_father._(45085975702).jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:BALI,_INDONESIA_-_JULY_4,_2018_Balinese_children_on_a_traditional_ceremony._Baby_with_father._(45085975702).jpg",
+   "geo": [
+    -8.409,
+    115.189
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=EM9VwKDwMmA",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Sacred 3-Month Ritual of a Balinese Baby | Upacara Nelubulanin Bali | Putu Shiena"
+   },
+   "article": {
+    "url": "https://pressbooks.uiowa.edu/ghs2100-fhh-2024/chapter/bali-indonesia-nyambutin-birth-ceremony/",
+    "title": "Balinese Nyabutan Baby Ceremony - University of Iowa"
+   }
   },
   {
    "name": "Couvade (male sympathetic labour)",
@@ -78,7 +92,17 @@
     "cross-cultural"
    ],
    "wiki": "Couvade",
-   "noimg": true
+   "noimg": true,
+   "video": {
+    "url": "https://www.youtube.com/shorts/Ywd0h5xvBRQ",
+    "start": 0,
+    "kind": "short",
+    "title": "When Men Feel Pregnant #relationship"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Couvade",
+    "title": "Couvade - Wikipedia"
+   }
   },
   {
    "name": "Protective ugly names (Nergui)",
@@ -94,7 +118,15 @@
     "infancy",
     "protection"
    ],
-   "wiki": "Mongolian names"
+   "wiki": "Mongolian names",
+   "geo": [
+    47.919,
+    106.918
+   ],
+   "article": {
+    "url": "https://www.amicusmongolia.com/mongolian-names.html",
+    "title": "Mongolian Naming Traditions and Protective Names (Nergui) - Amicus Mongolia"
+   }
   },
   {
    "name": "Shrine baby tossing",
@@ -110,7 +142,21 @@
     "shrine",
     "banned"
    ],
-   "wiki": "Baba Umer Dargah"
+   "wiki": "Baba Umer Dargah",
+   "geo": [
+    17.659,
+    75.906
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=PF2oxgJAjHg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "World's Most Unique Parenting Practices : Unbelievable Baby Tossing Ritual in India"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Baba_Umer_Dargah",
+    "title": "Baby tossing - Wikipedia"
+   }
   },
   {
    "name": "Atiq (reincarnation naming)",
@@ -127,7 +173,22 @@
     "gender"
    ],
    "wiki": "Inuit religion",
-   "noimg": true
+   "geo": [
+    63.747,
+    -68.517
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Inuit_Amautiq_1995-06-15.jpg/960px-Inuit_Amautiq_1995-06-15.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Inuit_Amautiq_1995-06-15.jpg",
+   "video": {
+    "url": "https://www.youtube.com/user/kitikmeotheritage",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Inuit Naming Traditions (Atiq) - Kitikmeot Heritage Society"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Inuit_religion",
+    "title": "Inuit religion and Atiq - Wikipedia"
+   }
   },
   {
    "name": "Maasai spitting blessing",
@@ -144,7 +205,21 @@
     "pastoralist"
    ],
    "wiki": "Maasai people",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Maasai_tribe.jpg/960px-Maasai_tribe.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Maasai_tribe.jpg/960px-Maasai_tribe.jpg",
+   "geo": [
+    -2.098,
+    36.782
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=IHEQW85VFK8",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Spitting Tradition | Blessing In The Spit | Maasai Kenya People Tradition | Jai Swaraajya Tv"
+   },
+   "article": {
+    "url": "https://face2faceafrica.com/article/a-look-at-the-maasai-tribes-tradition-of-spitting-at-each-other-for-blessing-and-respect",
+    "title": "Why the Maasai Spit as a Sign of Respect and Blessing - Face2Face Africa"
+   }
   },
   {
    "name": "Sambia flute initiation",
@@ -160,7 +235,21 @@
     "warrior",
     "anthropology"
    ],
-   "wiki": "Simbari people"
+   "wiki": "Simbari people",
+   "geo": [
+    -6.867,
+    145.883
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=7hQEJIaciRM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Blood Initiation | National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Simbari_people",
+    "title": "Simbari (Sambia) people - Wikipedia"
+   }
   },
   {
    "name": "Mepandes (tooth filing)",
@@ -177,7 +266,21 @@
     "teeth"
    ],
    "wiki": "Human tooth sharpening",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/2/20/Ota_Benga_1904.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/20/Ota_Benga_1904.jpg",
+   "geo": [
+    -8.507,
+    115.262
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=lpyruwe5YjM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Metatah Teeth Filling Ceremony Bali"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Potong_gigi",
+    "title": "Potong gigi (Mepandes) - Wikipedia"
+   }
   },
   {
    "name": "Na'ii'ees (Apache Sunrise Dance)",
@@ -193,7 +296,15 @@
     "ceremony",
     "matrilineal"
    ],
-   "wiki": "Western Apache people"
+   "wiki": "Western Apache people",
+   "geo": [
+    33.842,
+    -109.965
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Apache_Crown_Dance",
+    "title": "Apache Crown Dance and Sunrise Ceremony - Wikipedia"
+   }
   },
   {
    "name": "Agoge and Krypteia",
@@ -209,7 +320,23 @@
     "ancient",
     "endurance"
    ],
-   "wiki": "Agoge"
+   "wiki": "Agoge",
+   "geo": [
+    37.082,
+    22.429
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Ancient_Sparta_ruins_%281%29.jpg/960px-Ancient_Sparta_ruins_%281%29.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Ancient_Sparta_ruins_(1).jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/VTAGnOVIwS0",
+    "start": 0,
+    "kind": "short",
+    "title": "SPARTAS TRIAL BY BLOOD - THE KRYPTEIA  #history #sparta #300 #warriors #ancientsparta #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Agoge",
+    "title": "Agoge - Wikipedia"
+   }
   },
   {
    "name": "Ulwaluko (bush school)",
@@ -226,7 +353,21 @@
     "endurance"
    ],
    "wiki": "Ulwaluko",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Abakwetha_in_the_forest.jpg/960px-Abakwetha_in_the_forest.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Abakwetha_in_the_forest.jpg/960px-Abakwetha_in_the_forest.jpg",
+   "geo": [
+    -31.589,
+    28.784
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=D6ZZgEe2Feg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The BUSH (Ulwaluko): An initiation from childhood to adulthood (Day 1 - Umphumo, & Day2 - Umgidi)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ulwaluko",
+    "title": "Ulwaluko - Wikipedia"
+   }
   },
   {
    "name": "Tucandeira (bullet ant gloves)",
@@ -243,7 +384,21 @@
     "warrior"
    ],
    "wiki": "Paraponera clavata",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Paraponera_clavata.jpg/960px-Paraponera_clavata.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Paraponera_clavata.jpg/960px-Paraponera_clavata.jpg",
+   "geo": [
+    -3.384,
+    -57.719
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/7g9reydMME0",
+    "start": 0,
+    "kind": "short",
+    "title": "The Bullet Ant Gloves Ritual 😖 #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Maw%C3%A9_people",
+    "title": "Sateré-Mawé - Wikipedia"
+   }
   },
   {
    "name": "Sepik crocodile scarification",
@@ -260,7 +415,21 @@
     "ancestors"
    ],
    "wiki": "Scarification",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/African_scarification_in_the_early_1940s_%28detailed%29.jpg/960px-African_scarification_in_the_early_1940s_%28detailed%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/African_scarification_in_the_early_1940s_%28detailed%29.jpg/960px-African_scarification_in_the_early_1940s_%28detailed%29.jpg",
+   "geo": [
+    -4.267,
+    143.1
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wc9dGK8ketg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Crocodile Scars | National Geographic"
+   },
+   "article": {
+    "url": "https://australian.museum/about/history/exhibitions/body-art/papua-new-guinea-scarification/",
+    "title": "Sepik River Crocodile Initiation - Australian Museum"
+   }
   },
   {
    "name": "Sharo (Fulani flogging test)",
@@ -276,7 +445,23 @@
     "stoicism",
     "pastoralist"
    ],
-   "wiki": "Sharo Festival"
+   "wiki": "Sharo Festival",
+   "geo": [
+    13.006,
+    5.248
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Traditional_Fulfulde_Youth_Beating_Contest_in_Auyo_Local_Government%2C_Jigawa_State_Nigeria.jpg/960px-Traditional_Fulfulde_Youth_Beating_Contest_in_Auyo_Local_Government%2C_Jigawa_State_Nigeria.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Traditional_Fulfulde_Youth_Beating_Contest_in_Auyo_Local_Government,_Jigawa_State_Nigeria.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Ysu8ptcpgqc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Get Flogged And Get A Bride - Shocking discovery Of The Fulani Sharo Festival"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sharo_Festival",
+    "title": "Sharo festival - Wikipedia"
+   }
   },
   {
    "name": "O-Kee-Pa (Mandan suspension ordeal)",
@@ -293,7 +478,21 @@
     "historical"
    ],
    "wiki": "Okipa",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Okipa_ceremony_by_Catlin._Plate_11._The_fasters_suspended_in_midair_%28cropped%29.jpg/960px-Okipa_ceremony_by_Catlin._Plate_11._The_fasters_suspended_in_midair_%28cropped%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Okipa_ceremony_by_Catlin._Plate_11._The_fasters_suspended_in_midair_%28cropped%29.jpg/960px-Okipa_ceremony_by_Catlin._Plate_11._The_fasters_suspended_in_midair_%28cropped%29.jpg",
+   "geo": [
+    47.333,
+    -101.385
+   ],
+   "video": {
+    "url": "https://m.youtube.com/watch?v=Ows1WcpiA2E",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Okipa Ceremony: Epic Rituals Behind the 7 Mysterious Sacrifices"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Okipa",
+    "title": "Okipa ceremony - Wikipedia"
+   }
   },
   {
    "name": "Mensur (academic fencing scars)",
@@ -310,7 +509,17 @@
     "fraternity"
    ],
    "wiki": "Academic fencing",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/6/66/M%C3%BChlberg_-_Auf_die_Mensur.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/66/M%C3%BChlberg_-_Auf_die_Mensur.jpg",
+   "geo": [
+    49.409,
+    8.694
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/H_Ok8Pcdvq4",
+    "start": 0,
+    "kind": "short",
+    "title": "Mensur duel with Longsword #shorts"
+   }
   },
   {
    "name": "Sennichi Kaihōgyō (marathon monks)",
@@ -327,7 +536,21 @@
     "fasting"
    ],
    "wiki": "Kaihōgyō",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Sanjusangendo_Thousand-armed_Kannon.JPG/960px-Sanjusangendo_Thousand-armed_Kannon.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Sanjusangendo_Thousand-armed_Kannon.JPG/960px-Sanjusangendo_Thousand-armed_Kannon.JPG",
+   "geo": [
+    35.07,
+    135.841
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/tnMoT_sVwL0",
+    "start": 0,
+    "kind": "short",
+    "title": "The Crazy 7-Year Running Pilgrimage of Mount Hiei.       #shorts"
+   },
+   "article": {
+    "url": "https://www.theguardian.com/lifeandstyle/2015/mar/31/japanese-monks-mount-hiei-1000-marathons-1000-days",
+    "title": "The Marathon Monks of Mount Hiei - The Guardian"
+   }
   },
   {
    "name": "Bomena (night hunting)",
@@ -343,7 +566,21 @@
     "mountain",
     "declining"
    ],
-   "wiki": "Bomena"
+   "wiki": "Bomena",
+   "geo": [
+    27.333,
+    91.554
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/bomena",
+    "start": 0,
+    "kind": "short",
+    "title": "Bomena: Bhutan's Night Hunting Courtship Tradition #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bomena",
+    "title": "Bomena - Wikipedia"
+   }
   },
   {
    "name": "Bundling (clothed courtship in bed)",
@@ -359,7 +596,21 @@
     "rural",
     "winter"
    ],
-   "wiki": "Bundling (tradition)"
+   "wiki": "Bundling (tradition)",
+   "geo": [
+    52.131,
+    -3.784
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/uf-629J1X54",
+    "start": 0,
+    "kind": "short",
+    "title": "Bundling (tarrying) - old tradition designed to restrain passionate impulses"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bundling_(tradition)",
+    "title": "Bundling (tradition) - Wikipedia"
+   }
   },
   {
    "name": "Kreung love huts",
@@ -376,7 +627,21 @@
     "indigenous"
    ],
    "wiki": "Kreung people",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Kreung_cabins_of_unmarried.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Kreung_cabins_of_unmarried.jpg",
+   "geo": [
+    13.739,
+    106.987
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=f1VKJ_ZG_2Y",
+    "start": 0,
+    "kind": "youtube",
+    "title": "See How Technology is Changing Traditional Teenage Dating in Cambodia | Short Film Showcase"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kreung_people",
+    "title": "Kreung people - Wikipedia"
+   }
   },
   {
    "name": "Pov Pob (ball-tossing courtship)",
@@ -393,7 +658,21 @@
     "clan"
    ],
    "wiki": "Hmong customs and culture",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/HmongHighSchoolStudentsDance1.jpg/960px-HmongHighSchoolStudentsDance1.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/HmongHighSchoolStudentsDance1.jpg/960px-HmongHighSchoolStudentsDance1.jpg",
+   "geo": [
+    19.45,
+    103.217
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=eBqMSZMzSgM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Pov Pob: Hmong New Year Ball Toss Tradition"
+   },
+   "article": {
+    "url": "https://www.latimes.com/archives/la-xpm-2011-jan-01-la-me-hmong-festival-20110101-story.html",
+    "title": "Hmong New Year Ball-Tossing Tradition (Pov Pob) - Los Angeles Times"
+   }
   },
   {
    "name": "Kickapoo whistled courtship",
@@ -409,7 +688,21 @@
     "whistling",
     "secrecy"
    ],
-   "wiki": "Kickapoo whistled speech"
+   "wiki": "Kickapoo whistled speech",
+   "geo": [
+    28.046,
+    -101.787
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=5ccC76CzTnY",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The ENTIRE History of the KICKAPOO TRIBE in 14 minutes | Native American History"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kickapoo_whistled_speech",
+    "title": "Kickapoo whistled speech - Wikipedia"
+   }
   },
   {
    "name": "Tidong three-day bathroom ban",
@@ -426,7 +719,21 @@
     "luck"
    ],
    "wiki": "Tidung people",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Traditional_marriage_attire_of_Tidung_people.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Traditional_marriage_attire_of_Tidung_people.jpg",
+   "geo": [
+    4.245,
+    117.891
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=UHPVgAFzLQI",
+    "start": 0,
+    "kind": "youtube",
+    "title": "No Bathroom for 3 Days!"
+   },
+   "article": {
+    "url": "https://guardian.ng/life/strange-wedding-traditions-from-around-the-world/",
+    "title": "Tidong Three-Day Wedding Bathroom Ban - The Guardian Nigeria"
+   }
   },
   {
    "name": "Minghun (Chinese ghost marriage)",
@@ -442,7 +749,21 @@
     "ancestors",
     "illegal"
    ],
-   "wiki": "Chinese ghost marriage"
+   "wiki": "Chinese ghost marriage",
+   "geo": [
+    37.871,
+    112.549
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wKQ8e3mVMzM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Entire Chinese Ghost Marriage in 9 Minutes"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Chinese_ghost_marriage",
+    "title": "Chinese ghost marriage - Wikipedia"
+   }
   },
   {
    "name": "Kujia (Tujia weeping marriage)",
@@ -459,7 +780,21 @@
     "grief"
    ],
    "wiki": "Tujia people",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Tujia_women.jpg/960px-Tujia_women.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Tujia_women.jpg/960px-Tujia_women.jpg",
+   "geo": [
+    30.272,
+    109.488
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=VR1VO1H70dA",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Tujia Custom of Cry Wedding"
+   },
+   "article": {
+    "url": "https://www.scmp.com/news/people-culture/article/3282316/china-crying-wedding-custom-sees-women-singing-farewell-laments-life-they-leave-behind",
+    "title": "Tujia Crying Marriage Tradition - South China Morning Post"
+   }
   },
   {
    "name": "Moorish divorce celebration",
@@ -476,7 +811,21 @@
     "nomadic"
    ],
    "wiki": "Women in Mauritania",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Mauritanian_women.jpg/960px-Mauritanian_women.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Mauritanian_women.jpg/960px-Mauritanian_women.jpg",
+   "geo": [
+    18.074,
+    -15.958
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=pyrzu0VX3vk",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Divorce Mauritania Style | Unreported World"
+   },
+   "article": {
+    "url": "https://observer.co.uk/news/international/article/mauritania-divorce-party",
+    "title": "Mauritania's Divorce Celebrations - The Observer"
+   }
   },
   {
    "name": "Blackening the bride and groom",
@@ -492,7 +841,21 @@
     "prank",
     "community"
    ],
-   "wiki": "Blackening (Scottish wedding custom)"
+   "wiki": "Blackening (Scottish wedding custom)",
+   "geo": [
+    57.15,
+    -2.094
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/m-Yh-du0Ado",
+    "start": 0,
+    "kind": "short",
+    "title": "The Scottish tradition of Blackening 😁🏴󠁧󠁢󠁳󠁣󠁴󠁿"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Blackening_(Scottish_wedding_custom)",
+    "title": "Blackening (Scottish wedding custom) - Wikipedia"
+   }
   },
   {
    "name": "Kumbh Vivah (marrying a tree or pot)",
@@ -509,7 +872,21 @@
     "ritual"
    ],
    "wiki": "Tree marriage",
-   "noimg": true
+   "noimg": true,
+   "geo": [
+    23.259,
+    77.413
+   ],
+   "video": {
+    "url": "https://m.youtube.com/shorts/43UPXZR6p_A",
+    "start": 0,
+    "kind": "short",
+    "title": "कुंभ विवाह क्या है? मिट्टी के घड़े से शादी क्यों? 🏺 | Kumbh Vivah Ritual"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Mangala_Dosha",
+    "title": "Mangala Dosha and Kumbh Vivah - Wikipedia"
+   }
   },
   {
    "name": "Tiwi prenatal betrothal",
@@ -526,7 +903,21 @@
     "indigenous"
    ],
    "wiki": "Tiwi people",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/MRF-D_25_3-_Marines_take_part_in_Tiwi_Culture_Festival_%289202804%29.jpg/960px-MRF-D_25_3-_Marines_take_part_in_Tiwi_Culture_Festival_%289202804%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/MRF-D_25_3-_Marines_take_part_in_Tiwi_Culture_Festival_%289202804%29.jpg/960px-MRF-D_25_3-_Marines_take_part_in_Tiwi_Culture_Festival_%289202804%29.jpg",
+   "geo": [
+    -11.763,
+    130.635
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=u9Gny5Rxaw8",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Australian Aboriginal Kinship 5: Alternative marriages and the children of such unions"
+   },
+   "article": {
+    "url": "https://ehrafworldcultures.yale.edu/cultures/oi20/documents/010",
+    "title": "Marriage Contracts among the Tiwi - eHRAF / Yale University"
+   }
   },
   {
    "name": "Tisese (Mosuo walking marriage)",
@@ -543,7 +934,21 @@
     "household"
    ],
    "wiki": "Mosuo",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Mosuo_girl_weaver_in_Old_town_Lijiang.JPG/960px-Mosuo_girl_weaver_in_Old_town_Lijiang.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Mosuo_girl_weaver_in_Old_town_Lijiang.JPG/960px-Mosuo_girl_weaver_in_Old_town_Lijiang.JPG",
+   "geo": [
+    27.714,
+    100.785
+   ],
+   "video": {
+    "url": "https://m.youtube.com/shorts/UsJrhEOyefg",
+    "start": 0,
+    "kind": "short",
+    "title": "Mosuo Walking Marriage:  He Visits at Midnight, Leaves Before Dawn"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Mosuo",
+    "title": "Mosuo - Wikipedia"
+   }
   },
   {
    "name": "Nyinba fraternal polyandry",
@@ -559,7 +964,21 @@
     "land",
     "himalaya"
    ],
-   "wiki": "Polyandry"
+   "wiki": "Polyandry",
+   "geo": [
+    29.974,
+    81.819
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wnsSZMzd560",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Why Do Brothers Share One Wife? The Secret Behind Nepal's Marriage Tradition"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Nyinba",
+    "title": "Fraternal polyandry in Nepal - Wikipedia"
+   }
   },
   {
    "name": "Partible paternity",
@@ -575,7 +994,21 @@
     "survival",
     "amazon"
    ],
-   "wiki": "Partible paternity"
+   "wiki": "Partible paternity",
+   "geo": [
+    9.5,
+    -72.8
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=NKG2vF3nOyU",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Semen from several sources: partible paternity - Anthropology Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Partible_paternity",
+    "title": "Partible paternity - Wikipedia"
+   }
   },
   {
    "name": "Nuer woman-to-woman marriage",
@@ -592,7 +1025,21 @@
     "inheritance"
    ],
    "wiki": "Nuer people",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/2/21/Le_Tour_du_monde-05-p385.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/21/Le_Tour_du_monde-05-p385.jpg",
+   "geo": [
+    9.233,
+    29.833
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Dyh5qlxv39U",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Types of Marriage| Women-Women marriage |Tree Marriage | Ghost Marriage| Evans Pritchard| Nuer Tribe"
+   },
+   "article": {
+    "url": "https://timesofmalta.com/article/Woman-to-woman-marriage.493805",
+    "title": "Woman-to-Woman Marriage Among the Nuer - Times of Malta"
+   }
   },
   {
    "name": "Burrnesha (Albanian sworn virgins)",
@@ -609,7 +1056,21 @@
     "inheritance"
    ],
    "wiki": "Balkan sworn virgins",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/2/28/Durham_2532.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/28/Durham_2532.jpg",
+   "geo": [
+    42.398,
+    19.776
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=mAPfugbPjPs",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Sworn Virgins of Albania: The end of an ancient tradition - BBC World Service Docs, 100 Women"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Balkan_sworn_virgins",
+    "title": "Balkan sworn virgins - Wikipedia"
+   }
   },
   {
    "name": "Trobriand maternal-uncle kinship",
@@ -625,7 +1086,21 @@
     "ancestors",
     "inheritance"
    ],
-   "wiki": "Trobriand people"
+   "wiki": "Trobriand people",
+   "geo": [
+    -8.545,
+    151.066
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=6AsjvbGgmFc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Trobriand y la familia matrilineal"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Avunculate",
+    "title": "Avunculate - Wikipedia"
+   }
   },
   {
    "name": "Mukoyōshi (adult son-in-law adoption)",
@@ -642,7 +1117,21 @@
     "inheritance"
    ],
    "wiki": "Japanese adult adoption",
-   "noimg": true
+   "noimg": true,
+   "geo": [
+    35.676,
+    139.65
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/oCGTRyWKAzQ",
+    "start": 0,
+    "kind": "short",
+    "title": "Why Japan Adopts Grown Men"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Mukoy%C5%8Dshi",
+    "title": "Mukoyōshi - Wikipedia"
+   }
   },
   {
    "name": "Doljabi (first-birthday object grab)",
@@ -659,7 +1148,21 @@
     "banquet"
    ],
    "wiki": "Doljanchi",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Dol.jpg/960px-Dol.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Dol.jpg/960px-Dol.jpg",
+   "geo": [
+    37.567,
+    126.978
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Of_l0OuOIqw",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Doljanchi: First Birthday Party in Korea | 돌잔치 👶"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Doljanchi",
+    "title": "Doljanchi - Wikipedia"
+   }
   },
   {
    "name": "Bairi Yan (hundred-day banquet)",
@@ -675,7 +1178,21 @@
     "gold",
     "luck"
    ],
-   "wiki": "Red egg and ginger party"
+   "wiki": "Red egg and ginger party",
+   "geo": [
+    39.904,
+    116.407
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/Es2lfB71Ewk",
+    "start": 0,
+    "kind": "short",
+    "title": "Chinese 100 Days party 💯  #chineseculture #china #travel #expat #lifeinchina #culturedifference"
+   },
+   "article": {
+    "url": "https://www.foodnetwork.com/holidays-and-parties/articles/what-is-a-babys-100th-day-ceremony",
+    "title": "Chinese 100-Day Baby Celebration - Food Network"
+   }
   },
   {
    "name": "Kpodziemo (Ga outdooring)",
@@ -692,7 +1209,22 @@
     "blessing"
    ],
    "wiki": "Outdooring",
-   "noimg": true
+   "geo": [
+    5.604,
+    -0.187
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/A_Ga-Adangme_Naming_Ceremony_01.jpg/960px-A_Ga-Adangme_Naming_Ceremony_01.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:A_Ga-Adangme_Naming_Ceremony_01.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=mBlxEQxXl9Q",
+    "start": 0,
+    "kind": "youtube",
+    "title": "WHEN A CHILD IS NAMED: KPODZIMO AT A CROSSROADS IN GA TRADITION REALITY"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Outdooring",
+    "title": "Ga-Adangbe people and Kpodziemo - Wikipedia"
+   }
   },
   {
    "name": "Mundan (first head-shaving)",
@@ -709,7 +1241,21 @@
     "pilgrimage"
    ],
    "wiki": "Head shaving in Hinduism",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a8/An_Indian_woman%27s_head_shaving_as_an_act_of_Hindu_religious_devotion.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a8/An_Indian_woman%27s_head_shaving_as_an_act_of_Hindu_religious_devotion.jpg",
+   "geo": [
+    29.946,
+    78.164
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/hgYKVzPefek",
+    "start": 0,
+    "kind": "short",
+    "title": "Kid First Mundan Ceremony 😍 Full Headshave Transformation | Indian Tonsure #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Head_shaving_in_Hinduism",
+    "title": "Head shaving in Hinduism (Chudakarana / Mundan) - Wikipedia"
+   }
   },
   {
    "name": "Rutuchikuy (Andean first haircut)",
@@ -724,7 +1270,21 @@
     "hair",
     "money",
     "godparents"
-   ]
+   ],
+   "geo": [
+    -13.532,
+    -71.967
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ZH2qFdp17fg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "\"Rutuchikuy\" Game AyniRaymi2026 (EN) School Amaru (Amaru, Pisac/Calca, Peru) Class 3rd Grade"
+   },
+   "article": {
+    "url": "https://www.scribd.com/document/953646221/RITE-OF-THE-CUTTING-OF-THE-FIRST-HAIR-IN-THE-ANDES-pdf",
+    "title": "Rutuchikuy: Traditional Andean First Haircut Ceremony"
+   }
   },
   {
    "name": "Hawaiian Baby Lūʻau",
@@ -741,7 +1301,21 @@
     "polynesia"
    ],
    "wiki": "Lūʻau",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Robert_Louis_Stevenson_at_Royal_Luau%2C_1889_%28PP-98-12-004%29_%28mono%29.jpg/960px-Robert_Louis_Stevenson_at_Royal_Luau%2C_1889_%28PP-98-12-004%29_%28mono%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Robert_Louis_Stevenson_at_Royal_Luau%2C_1889_%28PP-98-12-004%29_%28mono%29.jpg/960px-Robert_Louis_Stevenson_at_Royal_Luau%2C_1889_%28PP-98-12-004%29_%28mono%29.jpg",
+   "geo": [
+    21.307,
+    -157.858
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=0oZlRUGX6Ro",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Our Daughters First Birthday - A Hawaiian Baby Luau | Story From Water Birth to 1 Year Old!"
+   },
+   "article": {
+    "url": "https://www.fodors.com/world/north-america/usa/hawaii/experiences/news/in-hawaii-first-birthdays-are-celebrated-with-baby-luaus",
+    "title": "The Hawaiian Baby Luau Tradition - Fodor's"
+   }
   },
   {
    "name": "Danish cinnamon and pepper dousing",
@@ -757,7 +1331,21 @@
     "prank",
     "spices"
    ],
-   "noimg": true
+   "noimg": true,
+   "geo": [
+    56.163,
+    10.204
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/eCwsVoMAvoc",
+    "start": 0,
+    "kind": "short",
+    "title": "Is this the worst birthday tradition ever? #denmark #travel #shorts"
+   },
+   "article": {
+    "url": "https://www.thelocal.dk/20220218/why-do-danes-cover-each-other-in-cinnamon-on-their-25th-birthdays",
+    "title": "Why Danes throw cinnamon and pepper at unmarried 25 and 30 year olds - The Local Denmark"
+   }
   },
   {
    "name": "Sockenkranz and Domtreppenfegen",
@@ -772,7 +1360,21 @@
     "single",
     "prank",
     "street"
-   ]
+   ],
+   "geo": [
+    53.076,
+    8.808
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/GUJNIEU0nns",
+    "start": 0,
+    "kind": "short",
+    "title": "Mit 25 eine alte Socke"
+   },
+   "article": {
+    "url": "https://www.bremen.de/tourismus/treppenfegen-und-klinkenputzen",
+    "title": "Domtreppenfegen in Bremen - Bremen.de"
+   }
   },
   {
    "name": "Abraham and Sarah at 50",
@@ -789,7 +1391,21 @@
     "effigy"
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/IBM-schaaktoernooi%2C_8e_ronde_Donner_jarig_%2850_jaar%29_met_dochter_en_pop_van_Abra%2C_Bestanddeelnr_929-2571.jpg/960px-IBM-schaaktoernooi%2C_8e_ronde_Donner_jarig_%2850_jaar%29_met_dochter_en_pop_van_Abra%2C_Bestanddeelnr_929-2571.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:IBM-schaaktoernooi,_8e_ronde_Donner_jarig_(50_jaar)_met_dochter_en_pop_van_Abra,_Bestanddeelnr_929-2571.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:IBM-schaaktoernooi,_8e_ronde_Donner_jarig_(50_jaar)_met_dochter_en_pop_van_Abra,_Bestanddeelnr_929-2571.jpg",
+   "geo": [
+    52.091,
+    5.121
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=x5V9OoxqV7k",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Sarah 50 jaar opblaas pop huren"
+   },
+   "article": {
+    "url": "https://dutchreview.com/dutch-quirks/dutch-quirk-86-call-people-abraham-sarah-50th-birthday/",
+    "title": "Seeing Abraham and Sarah: The Dutch 50th Birthday Tradition - DutchReview"
+   }
   },
   {
    "name": "Quinceañera",
@@ -807,7 +1423,21 @@
    ],
    "wiki": "Quinceañera",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/NO_son_quincea%C3%B1eras_%284459533840%29.jpg/960px-NO_son_quincea%C3%B1eras_%284459533840%29.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:NO_son_quincea%C3%B1eras_(4459533840).jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:NO_son_quincea%C3%B1eras_(4459533840).jpg",
+   "geo": [
+    19.433,
+    -99.133
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/Cm1UnCe3Kw0",
+    "start": 0,
+    "kind": "short",
+    "title": "Quinceañera Tradition👑 #shorts #youtubeshorts #quinceañera #quince #15años #mexican #quinceañeras"
+   },
+   "article": {
+    "url": "https://www.britannica.com/topic/quinceanera",
+    "title": "Quinceañera | Encyclopaedia Britannica"
+   }
   },
   {
    "name": "Seijin no Hi (Coming of Age Day)",
@@ -824,7 +1454,21 @@
     "holiday"
    ],
    "wiki": "Coming of Age Day",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Young_ladies_at_Harajuku.jpg/960px-Young_ladies_at_Harajuku.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Young_ladies_at_Harajuku.jpg/960px-Young_ladies_at_Harajuku.jpg",
+   "geo": [
+    35.825,
+    139.68
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/seijinnohi",
+    "start": 0,
+    "kind": "short",
+    "title": "Seijin no Hi: Japan's Coming of Age Ceremony"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Coming_of_Age_Day",
+    "title": "Coming of Age Day - Wikipedia"
+   }
   },
   {
    "name": "Filipino Debut (18th birthday gala)",
@@ -840,7 +1484,21 @@
     "ball",
     "dance"
    ],
-   "wiki": "Philippine debut"
+   "wiki": "Philippine debut",
+   "geo": [
+    14.599,
+    120.984
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/EPhJQsqG_zc",
+    "start": 0,
+    "kind": "short",
+    "title": "18 Roses Dance #debut #débutante #philippines #filipino"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Philippine_debut",
+    "title": "Philippine debut - Wikipedia"
+   }
   },
   {
    "name": "Russefeiring (graduation party buses)",
@@ -857,7 +1515,21 @@
     "youth"
    ],
    "wiki": "Russefeiring",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Russ_i_tog.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Russ_i_tog.jpg",
+   "geo": [
+    59.914,
+    10.752
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ViXxXD1iJE4",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Inside Norway's Craziest Graduation Tradition (Russetid)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Russefeiring",
+    "title": "Russefeiring - Wikipedia"
+   }
   },
   {
    "name": "Promootio (doctoral sword and top hat)",
@@ -874,7 +1546,17 @@
     "academic"
    ],
    "wiki": "Doctoral hat",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Finnish_doctoral_hat.JPG/960px-Finnish_doctoral_hat.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Finnish_doctoral_hat.JPG/960px-Finnish_doctoral_hat.JPG",
+   "geo": [
+    60.17,
+    24.95
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/RJAlwaDI0SU",
+    "start": 0,
+    "kind": "short",
+    "title": "Finland Gives PhD Graduates a Sword – And It’s Awesome"
+   }
   },
   {
    "name": "Studenten (graduation lorry parades)",
@@ -891,7 +1573,21 @@
     "caps"
    ],
    "wiki": "Studentexamen",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/C._J._Stefan_Ridderstedt%2C_Lars_Ridderstedt_%26_Lars_Ridderstedt_II_1968.jpg/960px-C._J._Stefan_Ridderstedt%2C_Lars_Ridderstedt_%26_Lars_Ridderstedt_II_1968.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/C._J._Stefan_Ridderstedt%2C_Lars_Ridderstedt_%26_Lars_Ridderstedt_II_1968.jpg/960px-C._J._Stefan_Ridderstedt%2C_Lars_Ridderstedt_%26_Lars_Ridderstedt_II_1968.jpg",
+   "geo": [
+    59.329,
+    18.069
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Z133P2lmq_Q",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Funny crazy high school student graduation studentflak ceremony in Sweden parade 2026"
+   },
+   "article": {
+    "url": "https://www.thelocal.se/20210618/education-what-are-swedens-studenten-celebrations-sshl-tlccu",
+    "title": "Studenten and Studentflak: Sweden's Graduation Truck Parade - The Local Sweden"
+   }
   },
   {
    "name": "Gaokao exam send-offs",
@@ -908,7 +1604,21 @@
     "luck"
    ],
    "wiki": "Gaokao",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/2021%E9%99%95%E8%A5%BF%E9%AB%98%E8%80%83%E5%87%86%E8%80%83%E8%AF%81%E6%AD%A3%E9%9D%A2.jpg/960px-2021%E9%99%95%E8%A5%BF%E9%AB%98%E8%80%83%E5%87%86%E8%80%83%E8%AF%81%E6%AD%A3%E9%9D%A2.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/2021%E9%99%95%E8%A5%BF%E9%AB%98%E8%80%83%E5%87%86%E8%80%83%E8%AF%81%E6%AD%A3%E9%9D%A2.jpg/960px-2021%E9%99%95%E8%A5%BF%E9%AB%98%E8%80%83%E5%87%86%E8%80%83%E8%AF%81%E6%AD%A3%E9%9D%A2.jpg",
+   "geo": [
+    31.345,
+    116.597
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/0lhEY2ORkNs",
+    "start": 0,
+    "kind": "short",
+    "title": "🎓 Thousands Cheer on Students Ahead of China’s College Entrance Exam Gaokao🎉"
+   },
+   "article": {
+    "url": "https://www.sixthtone.com/news/1004115/the-viral-superstitions-surrounding-this-years-gaokao",
+    "title": "Gaokao Send-Off Traditions and Superstitions - Sixth Tone"
+   }
   },
   {
    "name": "Ula lole (graduation lolly and cash leis)",
@@ -925,7 +1635,21 @@
     "polynesia"
    ],
    "wiki": "Lei (garland)",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Lei_pikake.jpg/960px-Lei_pikake.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Lei_pikake.jpg/960px-Lei_pikake.jpg",
+   "geo": [
+    -13.833,
+    -171.751
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=xobVJvn8ILs",
+    "start": 0,
+    "kind": "youtube",
+    "title": "HOW TO MAKE ULA LOLE - Samoan Lolly Necklace"
+   },
+   "article": {
+    "url": "https://www.thecoconet.tv/how-to/tonga/how-to-make-kahoa-lole/",
+    "title": "Ula Lole: Samoan Lolly Leis - The Coconet TV"
+   }
   },
   {
    "name": "La Recibida (graduation egg-and-flour ambush)",
@@ -940,7 +1664,21 @@
     "prank",
     "mess",
     "university"
-   ]
+   ],
+   "geo": [
+    -34.604,
+    -58.382
+   ],
+   "video": {
+    "url": "https://m.youtube.com/watch?v=kwl7Vr8G26w",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Graduations Are Wild Here!! Argentina’s Messiest Tradition"
+   },
+   "article": {
+    "url": "https://globalpressjournal.com/americas/argentina/argentine-student-messy-celebration/index.html",
+    "title": "Argentina's Messy Graduation Egg and Flour Tradition - Global Press Journal"
+   }
   },
   {
    "name": "Nigerian money spraying",
@@ -957,7 +1695,21 @@
     "status"
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Traditional_wedding_19.jpg/960px-Traditional_wedding_19.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Traditional_wedding_19.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Traditional_wedding_19.jpg",
+   "geo": [
+    6.524,
+    3.379
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/3wqasNI7Tjw",
+    "start": 0,
+    "kind": "short",
+    "title": "Money spraying at Lagos wedding #wedding #nigerianwedding #engagement #bride  #shorts #weddingday"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Money_spraying",
+    "title": "Money spraying - Wikipedia"
+   }
   },
   {
    "name": "Indian Big Fat Wedding and Baraat",
@@ -974,7 +1726,22 @@
     "feast"
    ],
    "wiki": "Baraat",
-   "noimg": true
+   "geo": [
+    28.614,
+    77.209
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/A_wedding_procession_with_the_bridegroom_on_a_horse%2C_Pushkar%2C_Rajasthan.jpg/960px-A_wedding_procession_with_the_bridegroom_on_a_horse%2C_Pushkar%2C_Rajasthan.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:A_wedding_procession_with_the_bridegroom_on_a_horse,_Pushkar,_Rajasthan.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/jYWYL0qLP3U",
+    "start": 0,
+    "kind": "short",
+    "title": "Epic Indian Groom Entry: Groom Dancing on Horse in Baraat!🏇🔥#love #couple #couplevlog #wedding"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Baraat",
+    "title": "Baraat - Wikipedia"
+   }
   },
   {
    "name": "Mexican Tornaboda and La Víbora de la Mar",
@@ -989,7 +1756,21 @@
     "sponsors",
     "dance",
     "multi-day"
-   ]
+   ],
+   "geo": [
+    20.66,
+    -103.35
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/DTpEwq2eW1I",
+    "start": 0,
+    "kind": "short",
+    "title": "La Vibora de La Mar: A Mexican Wedding Tradition"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/La_v%C3%ADbora_de_la_mar",
+    "title": "La Víbora de la Mar - Wikipedia"
+   }
   },
   {
    "name": "Indonesian mass Resepsi",
@@ -1005,7 +1786,21 @@
     "money",
     "hospitality"
    ],
-   "noimg": true
+   "noimg": true,
+   "geo": [
+    -6.209,
+    106.846
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=3ZHKsjvQTnQ",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Pernikahan Adat Sunda (Akad) Minang (Resepsi) Jalu & Raisa by IKK Wedding Indonesia (Red White)"
+   },
+   "article": {
+    "url": "https://www.theknot.com/content/indonesian-wedding-traditions",
+    "title": "Indonesian Wedding Traditions and Resepsi - The Knot"
+   }
   },
   {
    "name": "Moroccan seven-outfit Amariya wedding",
@@ -1022,7 +1817,21 @@
     "all-night"
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/2/24/Mari%C3%A9e_en_lebssa_Fessia_sur_Amariya.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Mari%C3%A9e_en_lebssa_Fessia_sur_Amariya.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Mari%C3%A9e_en_lebssa_Fessia_sur_Amariya.jpg",
+   "geo": [
+    34.033,
+    -5.0
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/wegLnUblTIE",
+    "start": 0,
+    "kind": "short",
+    "title": "Why Does a Moroccan Bride Wear 7 Outfits? 🇲🇦 | Brides of the World"
+   },
+   "article": {
+    "url": "https://friendlymorocco.com/moroccan-wedding-secrets-and-traditions-youve-never-heard-of/",
+    "title": "Moroccan Wedding Traditions: Seven Outfits and the Amariya"
+   }
   },
   {
    "name": "Golden and Diamond Wedding Anniversaries",
@@ -1039,7 +1848,17 @@
     "royal"
    ],
    "wiki": "Wedding anniversary",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/6/65/Fifty_years_since_our_wedding_day-George_Hare.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/65/Fifty_years_since_our_wedding_day-George_Hare.jpg",
+   "video": {
+    "url": "https://www.youtube.com/hashtag/goldenjubileeanniversary",
+    "start": 0,
+    "kind": "short",
+    "title": "Golden and Diamond Wedding Anniversary Celebration #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Wedding_anniversary",
+    "title": "Wedding anniversary - Wikipedia"
+   }
   },
   {
    "name": "Auf der Walz (journeyman's three-year road trip)",
@@ -1056,7 +1875,21 @@
     "craft"
    ],
    "wiki": "Wandering journeyman",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Zwei_wandernde_Gesellen%2C_2006.jpg/960px-Zwei_wandernde_Gesellen%2C_2006.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Zwei_wandernde_Gesellen%2C_2006.jpg/960px-Zwei_wandernde_Gesellen%2C_2006.jpg",
+   "geo": [
+    49.452,
+    11.077
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=zH4UG_o2TiE",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Die Walz | Karambolage | ARTE"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Wandering_journeyman",
+    "title": "Wandering journeyman - Wikipedia"
+   }
   },
   {
    "name": "Daruma eye-painting",
@@ -1073,7 +1906,21 @@
     "luck"
    ],
    "wiki": "Daruma doll",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Daruma_doll%2C_cut_out%2C_03.jpg/960px-Daruma_doll%2C_cut_out%2C_03.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Daruma_doll%2C_cut_out%2C_03.jpg/960px-Daruma_doll%2C_cut_out%2C_03.jpg",
+   "geo": [
+    36.322,
+    139.003
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/wnmJWQGv498",
+    "start": 0,
+    "kind": "short",
+    "title": "Paint and Bring Home Your Own Daruma in Osaka! 🎨🇯🇵"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Daruma_doll",
+    "title": "Daruma doll - Wikipedia"
+   }
   },
   {
    "name": "Crossing the Line (Shellback ceremony)",
@@ -1090,7 +1937,17 @@
     "ceremony"
    ],
    "wiki": "Line-crossing ceremony",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Line-crossing_ceremony_aboard_M%C3%A9duse-Jules_de_Caudin-IMG_4783-cropped.JPG/960px-Line-crossing_ceremony_aboard_M%C3%A9duse-Jules_de_Caudin-IMG_4783-cropped.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Line-crossing_ceremony_aboard_M%C3%A9duse-Jules_de_Caudin-IMG_4783-cropped.JPG/960px-Line-crossing_ceremony_aboard_M%C3%A9duse-Jules_de_Caudin-IMG_4783-cropped.JPG",
+   "video": {
+    "url": "https://www.youtube.com/shorts/wXmOLm9gS3o",
+    "start": 0,
+    "kind": "short",
+    "title": "US Navy Crossing the Line Ritual #wwii #history #navy #ship #neworleans"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Line-crossing_ceremony",
+    "title": "Line-crossing ceremony - Wikipedia"
+   }
   },
   {
    "name": "The Australian Shoey",
@@ -1107,7 +1964,21 @@
     "modern"
    ],
    "wiki": "Drinking from shoes",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Broc_Feeney_celebrating_his_Supercars_title_on_the_podium_with_Kai_Allen_and_Cooper_Murray_-_15.jpg/960px-Broc_Feeney_celebrating_his_Supercars_title_on_the_podium_with_Kai_Allen_and_Cooper_Murray_-_15.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Broc_Feeney_celebrating_his_Supercars_title_on_the_podium_with_Kai_Allen_and_Cooper_Murray_-_15.jpg/960px-Broc_Feeney_celebrating_his_Supercars_title_on_the_podium_with_Kai_Allen_and_Cooper_Murray_-_15.jpg",
+   "geo": [
+    -28.017,
+    153.4
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=sYWr291kqwI",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Daniel Ricciardo: All The Shoeys!"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Drinking_from_shoes",
+    "title": "Drinking from shoes (Shoey) - Wikipedia"
+   }
   },
   {
    "name": "Freedom of the City of London (sheep drive)",
@@ -1125,7 +1996,21 @@
    ],
    "wiki": "Freedom of the City of London",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Southwark_Bridge_%2C_Sheep_Drive_2026_-_geograph.org.uk_-_8415708.jpg/960px-Southwark_Bridge_%2C_Sheep_Drive_2026_-_geograph.org.uk_-_8415708.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Southwark_Bridge_,_Sheep_Drive_2026_-_geograph.org.uk_-_8415708.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Southwark_Bridge_,_Sheep_Drive_2026_-_geograph.org.uk_-_8415708.jpg",
+   "geo": [
+    51.508,
+    -0.088
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/tFLZBUv8-nw",
+    "start": 0,
+    "kind": "short",
+    "title": "Have you seen this ancient tradition of driving sheeps over London Bridge? 你见过伦敦桥上放羊的传统仪式吗？"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Freedom_of_the_City",
+    "title": "Freedom of the City of London - Wikipedia"
+   }
   },
   {
    "name": "Igbo Ozo and chieftaincy title-taking",
@@ -1142,7 +2027,21 @@
     "achievement"
    ],
    "wiki": "Nze na Ozo",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Igbo_ancestral_shrine_Onica_Olona.jpg/960px-Igbo_ancestral_shrine_Onica_Olona.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Igbo_ancestral_shrine_Onica_Olona.jpg/960px-Igbo_ancestral_shrine_Onica_Olona.jpg",
+   "geo": [
+    6.211,
+    7.074
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Nx8Fioc2TAM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Traditional Igbo Nze Na Ozo Inauguration Ceremony"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Nze_na_Ozo",
+    "title": "Nze na Ozo - Wikipedia"
+   }
   },
   {
    "name": "Kanreki (60th birthday in red)",
@@ -1157,7 +2056,21 @@
     "60th",
     "rebirth",
     "colour"
-   ]
+   ],
+   "geo": [
+    35.012,
+    135.768
+   ],
+   "video": {
+    "url": "https://m.youtube.com/watch?v=vqFYb0GtAPg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Kanreki Explained: Why Japan Celebrates Turning 60 in a Red Vest"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sixtieth_birthday_in_the_Sinosphere",
+    "title": "Kanreki - Wikipedia"
+   }
   },
   {
    "name": "Hwangap (60th birthday banquet)",
@@ -1174,7 +2087,21 @@
     "family"
    ],
    "wiki": "Hwangap",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Korea_60th_birthday_table.jpg/960px-Korea_60th_birthday_table.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Korea_60th_birthday_table.jpg/960px-Korea_60th_birthday_table.jpg",
+   "geo": [
+    37.567,
+    126.978
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/Pq61nJCi_g4",
+    "start": 0,
+    "kind": "short",
+    "title": "Why Koreans Throw a Huge Party at 60 🎉 #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hwangap",
+    "title": "Hwangap - Wikipedia"
+   }
   },
   {
    "name": "British Royal 100th Birthday Telegram",
@@ -1191,7 +2118,21 @@
     "letter"
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Queen_Birthday_Card_1.jpg/960px-Queen_Birthday_Card_1.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Queen_Birthday_Card_1.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Queen_Birthday_Card_1.jpg",
+   "geo": [
+    51.501,
+    -0.142
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/Ny2OZWQ8Hck",
+    "start": 0,
+    "kind": "short",
+    "title": "100-Year-Old Says King Charles Has Bad Handwriting"
+   },
+   "article": {
+    "url": "https://www.royal.uk/anniversary-messages",
+    "title": "Get a birthday card from the King - The Royal Family (royal.uk)"
+   }
   },
   {
    "name": "Janku (Chariot of Old Age)",
@@ -1208,7 +2149,22 @@
     "parade"
    ],
    "wiki": "Janku",
-   "noimg": true
+   "geo": [
+    27.717,
+    85.324
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Janku_Festival.jpg/960px-Janku_Festival.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Janku_Festival.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/gqCoWauHc2Q",
+    "start": 0,
+    "kind": "short",
+    "title": "What Is a Janku? Nepal's Beautiful Ritual Honouring Elders 🪔"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Jankwa",
+    "title": "Jankwa (Janku) - Wikipedia"
+   }
   },
   {
    "name": "Sahasra Chandra Darshanam (thousand full moons)",
@@ -1223,7 +2179,21 @@
     "80th",
     "lunar",
     "hindu"
-   ]
+   ],
+   "geo": [
+    13.083,
+    80.271
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/cUJpSYDqwZg",
+    "start": 0,
+    "kind": "short",
+    "title": "The grand ceremony of Father's Sahasra Chandradarshan Sohala Tula #shorts #father"
+   },
+   "article": {
+    "url": "https://medium.com/memoir-blogthon/sahasra-chandra-darshana-a-grand-celebration-of-spiritual-and-longevity-achievement-m-60-60c004b1a8e3",
+    "title": "Sahasra Chandra Darshanam: Celebrating 1,000 Full Moons"
+   }
   },
   {
    "name": "Mừng Thọ (Longevity Celebration)",
@@ -1239,7 +2209,17 @@
     "robes",
     "filial"
    ],
-   "noimg": true
+   "noimg": true,
+   "geo": [
+    21.028,
+    105.854
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ErC374-giK4",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Đại Lễ Mừng Thọ Các Cụ Tuổi 70,75,80,85,90,95 TDP Ngô Sài Năm 2025. video 4K"
+   }
   }
  ],
  "patterns": {

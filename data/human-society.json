@@ -55,7 +55,21 @@
     "punishment"
    ],
    "wiki": "Animal trial",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Trial_of_a_sow_and_pigs_at_Lavegny.png/960px-Trial_of_a_sow_and_pigs_at_Lavegny.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Trial_of_a_sow_and_pigs_at_Lavegny.png/960px-Trial_of_a_sow_and_pigs_at_Lavegny.png",
+   "geo": [
+    46.951,
+    4.299
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/LYA4KGc1cp4",
+    "start": 0,
+    "kind": "short",
+    "title": "When Medieval Courts Put Animals on Trial! 🐷⚖️ #History #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Animal_trial",
+    "title": "Animal trial - Wikipedia"
+   }
   },
   {
    "name": "Inuit song duels",
@@ -72,7 +86,21 @@
     "honour"
    ],
    "wiki": "Inuit music",
-   "noimg": true
+   "noimg": true,
+   "geo": [
+    64.181,
+    -51.722
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=nuoy4dPbaP4",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Song Duel"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Music_of_Greenland",
+    "title": "Inuit drum dancing and song duels - Wikipedia"
+   }
   },
   {
    "name": "Trial by ordeal",
@@ -89,7 +117,17 @@
     "proof"
    ],
    "wiki": "Trial by ordeal",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Water-ordeal.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Water-ordeal.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/UcKB8Wp4UGw",
+    "start": 0,
+    "kind": "short",
+    "title": "How to Beat a Medieval Trial by Ordeal #history #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Trial_by_ordeal",
+    "title": "Trial by ordeal - Wikipedia"
+   }
   },
   {
    "name": "Sassywood poison ordeal",
@@ -105,7 +143,21 @@
     "customary law",
     "witchcraft"
    ],
-   "wiki": "Sassywood"
+   "wiki": "Sassywood",
+   "geo": [
+    6.829,
+    -9.476
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=tPpAZW-EMGc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Live Sassywood in 1958."
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sassywood",
+    "title": "Sassywood - Wikipedia"
+   }
   },
   {
    "name": "Xeer customary law",
@@ -121,7 +173,21 @@
     "clans",
     "customary law"
    ],
-   "wiki": "Xeer"
+   "wiki": "Xeer",
+   "geo": [
+    5.152,
+    46.199
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=3hGuUJGYrf8",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Xeer Ciise: Oral customary laws of Somali-Issa communities in Ethiopia, Djibouti and Somalia"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Xeer",
+    "title": "Xeer - Wikipedia"
+   }
   },
   {
    "name": "Nine familial exterminations",
@@ -138,7 +204,21 @@
     "terror"
    ],
    "wiki": "Nine familial exterminations",
-   "noimg": true
+   "noimg": true,
+   "geo": [
+    32.06,
+    118.797
+   ],
+   "video": {
+    "url": "https://m.youtube.com/shorts/Wg1v0TbBVSQ",
+    "start": 0,
+    "kind": "short",
+    "title": "China's Punishment That Wiped Out Your Whole Family"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Nine_familial_exterminations",
+    "title": "Nine familial exterminations - Wikipedia"
+   }
   },
   {
    "name": "Rai stones of Yap",
@@ -155,7 +235,21 @@
     "trust"
    ],
    "wiki": "Rai stones",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/5/54/Yap_Stone_Money.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/54/Yap_Stone_Money.jpg",
+   "geo": [
+    9.514,
+    138.129
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/un5W7x1w53o",
+    "start": 0,
+    "kind": "short",
+    "title": "Money Made of Stone: The Rai Stones of Yap"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Rai_stones",
+    "title": "Rai stones - Wikipedia"
+   }
   },
   {
    "name": "Kula ring",
@@ -172,7 +266,21 @@
     "alliances"
    ],
    "wiki": "Kula ring",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Trobriand.png"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Trobriand.png",
+   "geo": [
+    -8.533,
+    151.067
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=tC2TDk9GeVI",
+    "start": 0,
+    "kind": "youtube",
+    "title": "ClaP 14 — La KULA, clairement et simplement.    (Anthropologie culturelle)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kula_ring",
+    "title": "Kula ring - Wikipedia"
+   }
   },
   {
    "name": "Potlatch",
@@ -189,7 +297,21 @@
     "banned"
    ],
    "wiki": "Potlatch",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Wawadit%27la%28Mungo_Martin_House%29_a_Kwakwaka%27wakw_big_house.jpg/960px-Wawadit%27la%28Mungo_Martin_House%29_a_Kwakwaka%27wakw_big_house.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Wawadit%27la%28Mungo_Martin_House%29_a_Kwakwaka%27wakw_big_house.jpg/960px-Wawadit%27la%28Mungo_Martin_House%29_a_Kwakwaka%27wakw_big_house.jpg",
+   "geo": [
+    50.586,
+    -126.93
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/kwakiutl",
+    "start": 0,
+    "kind": "short",
+    "title": "Potlatch: When Status Comes From Giving, Not Saving #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Potlatch",
+    "title": "Potlatch - Wikipedia"
+   }
   },
   {
    "name": "Tulip mania",
@@ -206,7 +328,21 @@
     "mania"
    ],
    "wiki": "Tulip mania",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Jan_Brueghel_the_Younger%2C_Satire_on_Tulip_Mania%2C_c._1640.jpg/960px-Jan_Brueghel_the_Younger%2C_Satire_on_Tulip_Mania%2C_c._1640.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Jan_Brueghel_the_Younger%2C_Satire_on_Tulip_Mania%2C_c._1640.jpg/960px-Jan_Brueghel_the_Younger%2C_Satire_on_Tulip_Mania%2C_c._1640.jpg",
+   "geo": [
+    52.387,
+    4.646
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/UDNqtDiGiSI",
+    "start": 0,
+    "kind": "short",
+    "title": "Tulip Mania (1637): One Flower Cost More Than a House - History in 60 Seconds"
+   },
+   "article": {
+    "url": "https://sv.wikipedia.org/wiki/Tulpanmanin",
+    "title": "Tulip mania - Wikipedia"
+   }
   },
   {
    "name": "Cowrie shell currency",
@@ -222,7 +358,17 @@
     "shells",
     "inflation"
    ],
-   "wiki": "Shell money"
+   "wiki": "Shell money",
+   "video": {
+    "url": "https://www.youtube.com/shorts/7AL_cdRL8jI",
+    "start": 0,
+    "kind": "short",
+    "title": "The Cowrie Shell Currency"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Shell_money",
+    "title": "Shell money - Wikipedia"
+   }
   },
   {
    "name": "Hawala informal banking",
@@ -239,7 +385,21 @@
     "trade"
    ],
    "wiki": "Hawala",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Assorted_United_States_coins.jpg/960px-Assorted_United_States_coins.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Assorted_United_States_coins.jpg/960px-Assorted_United_States_coins.jpg",
+   "geo": [
+    25.205,
+    55.271
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/hawalamoney",
+    "start": 0,
+    "kind": "short",
+    "title": "How the Hawala Informal Banking System Works"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hawala",
+    "title": "Hawala - Wikipedia"
+   }
   },
   {
    "name": "Silbo Gomero",
@@ -256,7 +416,21 @@
     "unesco"
    ],
    "wiki": "Silbo Gomero",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/El_Silbo.jpg/960px-El_Silbo.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/El_Silbo.jpg/960px-El_Silbo.jpg",
+   "geo": [
+    28.116,
+    -17.227
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/6HqL5y9ZsgI",
+    "start": 0,
+    "kind": "short",
+    "title": "The Spoken Language Made Entirely of Whistles (Silbo Gomero) #history #linguistics #airlearn #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Silbo_Gomero",
+    "title": "Silbo Gomero - Wikipedia"
+   }
   },
   {
    "name": "Piraha language",
@@ -272,7 +446,23 @@
     "linguistics",
     "disputed"
    ],
-   "wiki": "Pirahã language"
+   "wiki": "Pirahã language",
+   "geo": [
+    -7.0,
+    -61.8
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/A_Pirah%C3%A3_family.jpg/960px-A_Pirah%C3%A3_family.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:A_Pirah%C3%A3_family.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=9tKbVBePxyU",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Inside the Pirahã World: Deciphering the Amazon’s Most Enigmatic Language | SLICE | FULL DOCUMENTARY"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pirah%C3%A3_people",
+    "title": "Pirahã language - Wikipedia"
+   }
   },
   {
    "name": "Martha's Vineyard Sign Language",
@@ -288,7 +478,17 @@
     "deafness",
     "inclusion"
    ],
-   "wiki": "Martha's Vineyard Sign Language"
+   "wiki": "Martha's Vineyard Sign Language",
+   "geo": [
+    41.344,
+    -70.744
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/q71q76mbEoQ",
+    "start": 0,
+    "kind": "short",
+    "title": "The Island Where Everyone Signed 🏝️ #ASL #DeafHistory #Shorts"
+   }
   },
   {
    "name": "Guugu Yimithirr compass speech",
@@ -304,7 +504,23 @@
     "cognition",
     "australia"
    ],
-   "wiki": "Guugu Yimithirr language"
+   "wiki": "Guugu Yimithirr language",
+   "geo": [
+    -15.293,
+    145.109
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Hopevale_Art_Centre_Opening_in_April%2C_2009.jpg/960px-Hopevale_Art_Centre_Opening_in_April%2C_2009.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Hopevale_Art_Centre_Opening_in_April,_2009.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/zmTcQRNaMVA",
+    "start": 0,
+    "kind": "short",
+    "title": "Discover Languages 015 | How Guugu and Yimithirr languages give directions using cardinal directions"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Guugu_Yimithirr_language",
+    "title": "Guugu Yimithirr language - Wikipedia"
+   }
   },
   {
    "name": "Nushu women's script",
@@ -320,7 +536,21 @@
     "secret",
     "literacy"
    ],
-   "wiki": "Nüshu"
+   "wiki": "Nüshu",
+   "geo": [
+    25.272,
+    111.343
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/aKywlIUgUN0",
+    "start": 0,
+    "kind": "short",
+    "title": "China's Secret Language Only Women Were Allowed to Read"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/N%C3%BCshu",
+    "title": "Nüshu - Wikipedia"
+   }
   },
   {
    "name": "Pashtunwali",
@@ -338,7 +568,21 @@
    ],
    "wiki": "Pashtunwali",
    "img": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Afghan_men_of_the_Alizay_Kulay_village_in_Kandahar_Province.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Afghan_men_of_the_Alizay_Kulay_village_in_Kandahar_Province.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Afghan_men_of_the_Alizay_Kulay_village_in_Kandahar_Province.jpg",
+   "geo": [
+    34.015,
+    71.525
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/pashtunwali",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Pashtunwali – The Ancient Code of Honor of the Pashtun People"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pashtunwali",
+    "title": "Pashtunwali - Wikipedia"
+   }
   },
   {
    "name": "Sankin-kotai (alternate attendance)",
@@ -355,7 +599,21 @@
     "shogunate"
    ],
    "wiki": "Sankin-kōtai",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Tokugawa_Seiseiroku_001.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Tokugawa_Seiseiroku_001.jpg",
+   "geo": [
+    35.676,
+    139.65
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/wnYPs9i_eBQ",
+    "start": 0,
+    "kind": "short",
+    "title": "Sankin-kōtai: The Financial Trap That Disarmed the Samurai."
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sankin-k%C5%8Dtai",
+    "title": "Sankin-kōtai - Wikipedia"
+   }
   },
   {
    "name": "Adat Minangkabau",
@@ -372,7 +630,21 @@
     "migration"
    ],
    "wiki": "Minangkabau culture",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Istano_Pagaruyuang.jpg/960px-Istano_Pagaruyuang.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Istano_Pagaruyuang.jpg/960px-Istano_Pagaruyuang.jpg",
+   "geo": [
+    -0.471,
+    100.621
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=S8QSUsdLXDA",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Minangkabau : the world’s largest matrilineal society"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Minangkabau_people",
+    "title": "Minangkabau people - Wikipedia"
+   }
   },
   {
    "name": "Bishnoi 29 rules",
@@ -389,7 +661,21 @@
     "religion"
    ],
    "wiki": "Bishnoi",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Vishnois_At_Khejarli_Environment_Fair.jpg/960px-Vishnois_At_Khejarli_Environment_Fair.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Vishnois_At_Khejarli_Environment_Fair.jpg/960px-Vishnois_At_Khejarli_Environment_Fair.jpg",
+   "geo": [
+    26.143,
+    73.137
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=DvSBqelB-R0",
+    "start": 0,
+    "kind": "youtube",
+    "title": "India's Bishnoi community: The original eco-warriors • FRANCE 24 English"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bishnoi",
+    "title": "Bishnoi - Wikipedia"
+   }
   },
   {
    "name": "Dancing plague of 1518",
@@ -406,7 +692,21 @@
     "stress"
    ],
    "wiki": "Dancing plague of 1518",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Dancingplague2_%28alt%29.jpg/960px-Dancingplague2_%28alt%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Dancingplague2_%28alt%29.jpg/960px-Dancingplague2_%28alt%29.jpg",
+   "geo": [
+    48.573,
+    7.752
+   ],
+   "video": {
+    "url": "https://music.youtube.com/podcast/RiE-F3xmTeY",
+    "start": 0,
+    "kind": "short",
+    "title": "The Dancing Plague of 1518 in Strasbourg #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518",
+    "title": "Dancing plague of 1518 - Wikipedia"
+   }
   },
   {
    "name": "Tanganyika laughter epidemic",
@@ -423,7 +723,21 @@
     "contagion"
    ],
    "wiki": "Tanganyika laughter epidemic",
-   "noimg": true
+   "noimg": true,
+   "geo": [
+    -1.25,
+    31.783
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/I3nXTtspJ5s",
+    "start": 0,
+    "kind": "short",
+    "title": "The Mysterious Laughter Epidemic of 1962! 😳 | #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Tanganyika_laughter_epidemic",
+    "title": "Tanganyika laughter epidemic - Wikipedia"
+   }
   },
   {
    "name": "The Great Stork Derby",
@@ -440,7 +754,21 @@
     "wills"
    ],
    "wiki": "Great Stork Derby",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/9/92/Charles_Vance_Millar.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/92/Charles_Vance_Millar.jpg",
+   "geo": [
+    43.653,
+    -79.383
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/greatstorkderby",
+    "start": 0,
+    "kind": "short",
+    "title": "The Great Stork Derby Toronto 1926 #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Great_Stork_Derby",
+    "title": "Great Stork Derby - Wikipedia"
+   }
   },
   {
    "name": "Toilet paper panic of 1973",
@@ -456,7 +784,21 @@
     "shortage",
     "media"
    ],
-   "noimg": true
+   "noimg": true,
+   "geo": [
+    34.694,
+    135.502
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/_FlF49o7Nb4",
+    "start": 0,
+    "kind": "short",
+    "title": "Johnny Carson and the 1973 Toilet Paper Panic"
+   },
+   "article": {
+    "url": "https://priceonomics.com/the-great-toilet-paper-scare-of-1973/",
+    "title": "The Great Toilet Paper Scare of 1973 - Priceonomics"
+   }
   },
   {
    "name": "1995 Hindu milk miracle",
@@ -473,7 +815,21 @@
     "physics"
    ],
    "wiki": "Ganesha drinking milk miracle",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Ganesh_with_flower.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Ganesh_with_flower.jpg",
+   "geo": [
+    28.614,
+    77.209
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=2MG64rk6qkg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The ‘milk miracle’ that brought India to a standstill - BBC News"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ganesha_drinking_milk_miracle",
+    "title": "Ganesha drinking milk miracle - Wikipedia"
+   }
   },
   {
    "name": "Venetian Doge election",
@@ -490,7 +846,21 @@
     "anti-corruption"
    ],
    "wiki": "Doge of Venice",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Lodovico_Manin.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Lodovico_Manin.jpg",
+   "geo": [
+    45.434,
+    12.34
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/wT5SCY1kIEo",
+    "start": 0,
+    "kind": "short",
+    "title": "Venice Picked Its Leader With 10 Rounds of Elections #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Doge_of_Venice",
+    "title": "Doge of Venice - Wikipedia"
+   }
   },
   {
    "name": "Haudenosaunee Great Law of Peace",
@@ -507,7 +877,21 @@
     "confederacy"
    ],
    "wiki": "Great Law of Peace",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Hiawatha_Belt_vector.svg/960px-Hiawatha_Belt_vector.svg.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Hiawatha_Belt_vector.svg/960px-Hiawatha_Belt_vector.svg.png",
+   "geo": [
+    43.095,
+    -76.212
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/0uJUMi9YK2M",
+    "start": 0,
+    "kind": "short",
+    "title": "How Five Nations Chose Peace | The Great Law of Peace  #NativeAmericanHistory #IndigenousHistory"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Great_Law_of_Peace",
+    "title": "Great Law of Peace - Wikipedia"
+   }
   },
   {
    "name": "Gadaa age-grade democracy",
@@ -524,7 +908,21 @@
     "unesco"
    ],
    "wiki": "Gadaa",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Professor_Asmerom_Legesse_in_Abbaa_Gadaa_cloth.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Professor_Asmerom_Legesse_in_Abbaa_Gadaa_cloth.jpg",
+   "geo": [
+    8.54,
+    39.27
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/HjajrFIuoJs",
+    "start": 0,
+    "kind": "short",
+    "title": "Gadaa — The Oromo Democracy With 8-Year Term Limits 🌳"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Gadaa",
+    "title": "Gadaa - Wikipedia"
+   }
   },
   {
    "name": "Subak water temples",
@@ -541,7 +939,21 @@
     "cooperation"
    ],
    "wiki": "Subak (irrigation)",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Batukaru1.JPG/960px-Batukaru1.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Batukaru1.JPG/960px-Batukaru1.JPG",
+   "geo": [
+    -8.368,
+    115.131
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/fi9PxG-FS-M",
+    "start": 0,
+    "kind": "short",
+    "title": "Who Waters All This? | Bali Rice Terraces, Indonesia #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Subak_(irrigation)",
+    "title": "Subak (irrigation) - Wikipedia"
+   }
   },
   {
    "name": "Zomia stateless highlands",
@@ -558,7 +970,21 @@
     "disputed"
    ],
    "wiki": "Southeast Asian Massif",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/GENERAL-Massif_2May2010.jpg/960px-GENERAL-Massif_2May2010.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/GENERAL-Massif_2May2010.jpg/960px-GENERAL-Massif_2May2010.jpg",
+   "geo": [
+    21.5,
+    100.5
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=aVwrUsib4vU",
+    "start": 0,
+    "kind": "youtube",
+    "title": "James Scott: The Art of Not Being Governed"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Southeast_Asian_Massif",
+    "title": "Southeast Asian Massif (Zomia) - Wikipedia"
+   }
   },
   {
    "name": "Yakuza yubitsume",
@@ -576,7 +1002,21 @@
    ],
    "wiki": "Yubitsume",
    "img": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Yubitsume-hand-nov-2015.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Yubitsume-hand-nov-2015.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Yubitsume-hand-nov-2015.jpg",
+   "geo": [
+    35.676,
+    139.65
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/yubitsume",
+    "start": 0,
+    "kind": "short",
+    "title": "Yakuza Yubitsume: The Finger-Cutting Ritual Explained #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Yubitsume",
+    "title": "Yubitsume - Wikipedia"
+   }
   },
   {
    "name": "Pirate articles",
@@ -593,7 +1033,17 @@
     "insurance"
    ],
    "wiki": "Pirate code",
-   "noimg": true
+   "noimg": true,
+   "video": {
+    "url": "https://www.youtube.com/shorts/IGHhKPCQuMw",
+    "start": 0,
+    "kind": "short",
+    "title": "There Was Never One Pirate Code #Shorts #PirateCode #Pirates #GoldenAgeOfPiracy #MaritimeHistory"
+   },
+   "article": {
+    "url": "https://simple.wikipedia.org/wiki/Pirate_code",
+    "title": "Pirate code - Wikipedia"
+   }
   },
   {
    "name": "Ching Shih's pirate fleet",
@@ -610,7 +1060,21 @@
     "fleet"
    ],
    "wiki": "Zheng Yi Sao",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/1/19/%E9%84%AD%E4%B8%80%E5%AB%82.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/19/%E9%84%AD%E4%B8%80%E5%AB%82.jpg",
+   "geo": [
+    23.129,
+    113.264
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/lvFN4pymgD4",
+    "start": 0,
+    "kind": "short",
+    "title": "The Pirate Queen Zheng Yi Sao"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Zheng_Yi_Sao",
+    "title": "Zheng Yi Sao - Wikipedia"
+   }
   },
   {
    "name": "Thuggee",
@@ -627,7 +1091,21 @@
     "policing"
    ],
    "wiki": "Thuggee",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Thugs_About_To_Strangle_Traveller.jpg/960px-Thugs_About_To_Strangle_Traveller.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Thugs_About_To_Strangle_Traveller.jpg/960px-Thugs_About_To_Strangle_Traveller.jpg",
+   "geo": [
+    23.182,
+    79.986
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/s5iTMc4kuZw",
+    "start": 0,
+    "kind": "short",
+    "title": "The Thuggees of India Life as a Professional Thug."
+   },
+   "article": {
+    "url": "https://sv.wikipedia.org/wiki/Thagger",
+    "title": "Thuggee - Wikipedia"
+   }
   },
   {
    "name": "Ned Kelly's armour",
@@ -644,7 +1122,21 @@
     "bushrangers"
    ],
    "wiki": "Armour of the Kelly gang",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Ned_kelly_armour_library.JPG/960px-Ned_kelly_armour_library.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Ned_kelly_armour_library.JPG/960px-Ned_kelly_armour_library.JPG",
+   "geo": [
+    -36.463,
+    146.224
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/CfZ_ddrp0Xw",
+    "start": 0,
+    "kind": "short",
+    "title": "Ned Kelly’s Armour: A factual story about the bushranger’s homemade armour."
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Armour_of_the_Kelly_gang",
+    "title": "Armour of the Kelly gang - Wikipedia"
+   }
   },
   {
    "name": "Victor Lustig sells the Eiffel Tower",
@@ -661,7 +1153,21 @@
     "bribery"
    ],
    "wiki": "Victor Lustig",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/6/63/Victor_Lustig_%28cropped%29.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/63/Victor_Lustig_%28cropped%29.jpg",
+   "geo": [
+    48.858,
+    2.294
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/85y_Obto8EI",
+    "start": 0,
+    "kind": "short",
+    "title": "He Sold the Eiffel Tower. Twice. 🗼#shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Victor_Lustig",
+    "title": "Victor Lustig - Wikipedia"
+   }
   },
   {
    "name": "1911 Mona Lisa theft",
@@ -678,7 +1184,21 @@
     "heist"
    ],
    "wiki": "Vincenzo Peruggia",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Vincenzo_peruggia.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Vincenzo_peruggia.jpg",
+   "geo": [
+    48.861,
+    2.338
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/9dC3Awkau5w",
+    "start": 0,
+    "kind": "short",
+    "title": "The Theft That Made the Mona Lisa Famous #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Vincenzo_Peruggia",
+    "title": "Vincenzo Peruggia (1911 Mona Lisa theft) - Wikipedia"
+   }
   },
   {
    "name": "D. B. Cooper hijacking",
@@ -695,7 +1215,21 @@
     "ransom"
    ],
    "wiki": "D. B. Cooper",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/9/99/CompositeB-FBI-1973.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/99/CompositeB-FBI-1973.jpg",
+   "geo": [
+    45.95,
+    -122.58
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/3QK1A2OkAcg",
+    "start": 0,
+    "kind": "short",
+    "title": "The 1971 D. B. Cooper Hijacking Mystery #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/D._B._Cooper",
+    "title": "D. B. Cooper - Wikipedia"
+   }
   },
   {
    "name": "Antwerp diamond heist",
@@ -712,7 +1246,21 @@
     "forensics"
    ],
    "wiki": "Antwerp diamond heist",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Antwerpen_Hoveniersstraat.JPG/960px-Antwerpen_Hoveniersstraat.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Antwerpen_Hoveniersstraat.JPG/960px-Antwerpen_Hoveniersstraat.JPG",
+   "geo": [
+    51.215,
+    4.418
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/btTOMYJ4dBQ",
+    "start": 0,
+    "kind": "short",
+    "title": "Antwerp Diamond Heist (2003)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Antwerp_diamond_heist",
+    "title": "Antwerp diamond heist - Wikipedia"
+   }
   },
   {
    "name": "Banco Central Fortaleza tunnel",
@@ -729,7 +1277,21 @@
     "engineering"
    ],
    "wiki": "Banco Central burglary at Fortaleza",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/BCB.png/960px-BCB.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/BCB.png/960px-BCB.png",
+   "geo": [
+    -3.727,
+    -38.527
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/FZ6PRg-orvk",
+    "start": 0,
+    "kind": "short",
+    "title": "The True Story of The 2005 Banco Central Fortaleza 80-meter tunnel heist in Brazil #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Banco_Central_burglary_at_Fortaleza",
+    "title": "Banco Central burglary at Fortaleza - Wikipedia"
+   }
   },
   {
    "name": "Isabella Stewart Gardner Museum theft",
@@ -746,7 +1308,21 @@
     "heist"
    ],
    "wiki": "Isabella Stewart Gardner Museum theft",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Empty_Frames_at_Isabella_Stewart_Gardner_Museum.jpg/960px-Empty_Frames_at_Isabella_Stewart_Gardner_Museum.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Empty_Frames_at_Isabella_Stewart_Gardner_Museum.jpg/960px-Empty_Frames_at_Isabella_Stewart_Gardner_Museum.jpg",
+   "geo": [
+    42.338,
+    -71.099
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/48SkN5aSXLM",
+    "start": 0,
+    "kind": "short",
+    "title": "the isabella stewart gardner museum heist (massachusetts, 1990) #animation"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft",
+    "title": "Isabella Stewart Gardner Museum theft - Wikipedia"
+   }
   },
   {
    "name": "Vory v zakone tattoos",
@@ -763,7 +1339,21 @@
     "gulag"
    ],
    "wiki": "Russian criminal tattoos",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Tattooed_former_Soviet_prisoner.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Tattooed_former_Soviet_prisoner.jpg",
+   "geo": [
+    55.756,
+    37.617
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=OwwObA5PcTg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Secret Code of Russian Prison Tattoos"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Russian_criminal_tattoos",
+    "title": "Russian criminal tattoos - Wikipedia"
+   }
   },
   {
    "name": "Prison commodity currencies",
@@ -779,7 +1369,17 @@
     "economy",
     "barter"
    ],
-   "wiki": "Prison economy"
+   "wiki": "Prison economy",
+   "video": {
+    "url": "https://www.youtube.com/shorts/X-7p0q9KWKQ",
+    "start": 0,
+    "kind": "short",
+    "title": "In US prisons, the money is… ramen 🍜 #shorts"
+   },
+   "article": {
+    "url": "https://www.marketplace.org/story/2016/08/22/why-ramen-noodles-are-replacing-cigarettes-prison-currency-0",
+    "title": "Why Ramen Noodles Replaced Cigarettes as Prison Currency - Marketplace"
+   }
   },
   {
    "name": "San Pedro prison",
@@ -796,7 +1396,21 @@
     "bolivia"
    ],
    "wiki": "San Pedro prison",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/San_Pedro_prison.jpg/960px-San_Pedro_prison.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/San_Pedro_prison.jpg/960px-San_Pedro_prison.jpg",
+   "geo": [
+    -16.504,
+    -68.136
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/NVOd9GUmVyQ",
+    "start": 0,
+    "kind": "short",
+    "title": "San Pedro Prison: #shorts #edit #sheru"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/San_Pedro_prison",
+    "title": "San Pedro prison - Wikipedia"
+   }
   },
   {
    "name": "Mafia omerta",
@@ -812,7 +1426,23 @@
     "mafia",
     "witnesses"
    ],
-   "wiki": "Omertà"
+   "wiki": "Omertà",
+   "geo": [
+    38.116,
+    13.361
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/1f/MaxiprocessoPalermo.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:MaxiprocessoPalermo.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/ZZB4Xf8cY-U",
+    "start": 0,
+    "kind": "short",
+    "title": "🤐 The Mafia’s Deadly Code of Silence 😨 || #history #mafia @HistoryandPhilosophyAI"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Omert%C3%A0",
+    "title": "Omertà - Wikipedia"
+   }
   },
   {
    "name": "Prohibition bootleggers",
@@ -829,7 +1459,21 @@
     "alcohol"
    ],
    "wiki": "Prohibition in the United States",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Detroit_police_inspecting_equipment_found_in_a_clandestine_underground_brewery_during_the_prohibition_era_-_NARA_-_541928.jpg/960px-Detroit_police_inspecting_equipment_found_in_a_clandestine_underground_brewery_during_the_prohibition_era_-_NARA_-_541928.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Detroit_police_inspecting_equipment_found_in_a_clandestine_underground_brewery_during_the_prohibition_era_-_NARA_-_541928.jpg/960px-Detroit_police_inspecting_equipment_found_in_a_clandestine_underground_brewery_during_the_prohibition_era_-_NARA_-_541928.jpg",
+   "geo": [
+    41.878,
+    -87.63
+   ],
+   "video": {
+    "url": "https://m.youtube.com/watch?v=vRPYoXORx3M",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Bootleggers and Rumrunners in the 1920s"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Rum-running",
+    "title": "Rum-running - Wikipedia"
+   }
   },
   {
    "name": "South African Numbers Gangs",
@@ -846,7 +1490,21 @@
     "ranks"
    ],
    "wiki": "Numbers Gang",
-   "noimg": true
+   "noimg": true,
+   "geo": [
+    -26.204,
+    28.047
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ZB9zHYKWCtM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Inside South Africa’s Numbers Gang: 28s, 27s, 26s"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Gangs_in_South_Africa",
+    "title": "The Numbers Gang - Wikipedia"
+   }
   },
   {
    "name": "The Great Train Robbery",
@@ -863,7 +1521,21 @@
     "escape"
    ],
    "wiki": "Great Train Robbery (1963)",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Train_Robbers%27_Bridge.jpg/960px-Train_Robbers%27_Bridge.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Train_Robbers%27_Bridge.jpg/960px-Train_Robbers%27_Bridge.jpg",
+   "geo": [
+    51.879,
+    -0.669
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/ronniebiggs",
+    "start": 0,
+    "kind": "short",
+    "title": "Great Train Robbery 1963 | Ronnie Biggs' Great Escape | #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Great_Train_Robbery_(1963)",
+    "title": "Great Train Robbery (1963) - Wikipedia"
+   }
   }
  ],
  "patterns": {

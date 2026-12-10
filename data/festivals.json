@@ -48,7 +48,22 @@
    "what": "About 20,000 people pelt each other with 120 tonnes of overripe tomatoes for one hour.",
    "origin": "In 1945 young men crashed a parade of giant puppets, a scuffle broke out and they grabbed tomatoes from a stall. They came back next year with their own. Banned in the 1950s, it was won back after a mock tomato funeral in 1957.",
    "wiki": "La Tomatina",
-   "noimg": true
+   "geo": [
+    39.419,
+    -0.79
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/La_Tomatina_Spain.jpg/960px-La_Tomatina_Spain.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:La_Tomatina_Spain.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/BBhBxj27a2M",
+    "start": 0,
+    "kind": "short",
+    "title": "Spain’s La Tomatina: 22,000 People, 150,000 Kg Of Tomatoes In Epic Food Fight | Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/La_Tomatina",
+    "title": "La Tomatina - Wikipedia"
+   }
   },
   {
    "name": "El Colacho (baby jumping)",
@@ -60,7 +75,21 @@
    "what": "A man dressed as the devil leaps over rows of babies laid on mattresses in the street.",
    "origin": "Recorded since 1620: the devil jumping over the babies is said to take their original sin with him and protect them. The Church has asked priests to keep their distance.",
    "wiki": "Baby jumping",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/El_colacho_saltando.jpg/960px-El_colacho_saltando.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/El_colacho_saltando.jpg/960px-El_colacho_saltando.jpg",
+   "geo": [
+    42.345,
+    -4.027
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/rBT4P22K2Jw",
+    "start": 0,
+    "kind": "short",
+    "title": "Spain's Crazy Baby Jumping Festival 😱😱 - El Colacho"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Baby_jumping",
+    "title": "Baby jumping (El Colacho) - Wikipedia"
+   }
   },
   {
    "name": "Las Fallas",
@@ -72,7 +101,21 @@
    "what": "Hundreds of giant satirical sculptures, some taller than houses, are built all year and burned on one night.",
    "origin": "Carpenters burned their winter scraps and candle holders on the day of their patron, St Joseph. The bonfires grew into effigies mocking politicians and celebrities. UNESCO listed.",
    "wiki": "Fallas",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/2/23/Natura_Mare_%282%29.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/23/Natura_Mare_%282%29.jpg",
+   "geo": [
+    39.47,
+    -0.376
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=9J4AvFQwf3w",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Famous Artwork (Worth Millions) destroyed in FIRE 💸🔥 | Fallas Valencia"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Fallas",
+    "title": "Falles (Las Fallas) - Wikipedia"
+   }
   },
   {
    "name": "Els Enfarinats",
@@ -84,7 +127,21 @@
    "what": "Married men stage a mock coup, 'rule' the town for a day and fight a war with flour, eggs and firecrackers.",
    "origin": "Held on the Day of the Holy Innocents (Spain's April Fools) for about 200 years. The fines they impose go to charity.",
    "wiki": "Els Enfarinats",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Enfarinats.JPG/960px-Enfarinats.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Enfarinats.JPG/960px-Enfarinats.JPG",
+   "geo": [
+    38.625,
+    -0.573
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=BVWVEQZjxqg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Spanish town celebrates traditional \"Els Enfarinats\" festival throwing flour and eggs #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Els_Enfarinats",
+    "title": "Els Enfarinats - Wikipedia"
+   }
   },
   {
    "name": "Batalla del Vino",
@@ -96,7 +153,17 @@
    "what": "Thousands in white climb a hill and drench each other with wine from buckets, bottles and water pistols until everyone is purple.",
    "origin": "Haro had to mark its boundary with a neighbouring town every year after a land dispute. The march to the cliffs turned into a wine fight.",
    "wiki": "Haro Wine Festival",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Batalla_del_Vino_-_Haro_-_La_Rioja.jpg/960px-Batalla_del_Vino_-_Haro_-_La_Rioja.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Batalla_del_Vino_-_Haro_-_La_Rioja.jpg/960px-Batalla_del_Vino_-_Haro_-_La_Rioja.jpg",
+   "geo": [
+    42.577,
+    -2.846
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/aiSuv27-OQM",
+    "start": 0,
+    "kind": "short",
+    "title": "Haro Wine Battle: Spain's Wine Fight Festival"
+   }
   },
   {
    "name": "Near-death festival",
@@ -106,7 +173,21 @@
    "month": 7,
    "type": "vow",
    "what": "People who nearly died that year are carried in open coffins by their relatives in a procession to the church.",
-   "origin": "A thank-you to St Martha, patron of resurrection, for surviving illness or accidents."
+   "origin": "A thank-you to St Martha, patron of resurrection, for surviving illness or accidents.",
+   "geo": [
+    42.104,
+    -8.397
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/2Ru6Mr7u5rk",
+    "start": 0,
+    "kind": "short",
+    "title": "Vivos dentro de un ataúd: la promesa de Santa Marta de Ribarteme ⚰️ #Shorts"
+   },
+   "article": {
+    "url": "https://www.spanish-fiestas.com/festivals/near-death-experiences/",
+    "title": "Fiesta de Santa Marta de Ribarteme - Festival of Near-Death Experiences"
+   }
   },
   {
    "name": "Cascamorras",
@@ -118,7 +199,21 @@
    "what": "A clown-like figure is chased and smeared with black oil by crowds from two towns.",
    "origin": "Both towns claimed a statue of the Virgin found in 1490. Guadix sends its envoy to 'steal' it from Baza every year, and fails.",
    "wiki": "Cascamorras",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/e/ee/CASCAMORRAS.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/ee/CASCAMORRAS.jpg",
+   "geo": [
+    37.301,
+    -3.136
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=9j8MviLu40I",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Cascamorras: pintura, tradición y una carrera imposible"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Cascamorras",
+    "title": "Cascamorras - Wikipedia"
+   }
   },
   {
    "name": "Running of the bulls",
@@ -130,7 +225,21 @@
    "what": "Runners sprint in front of six bulls through 850 metres of narrow streets to the bullring.",
    "origin": "It began as the practical job of moving bulls from corrals to the ring. Hemingway's 1926 novel turned it into a global rite of passage.",
    "wiki": "Running of the bulls",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Sanfermines_Vaquillas_Pamplona_08.jpg/960px-Sanfermines_Vaquillas_Pamplona_08.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Sanfermines_Vaquillas_Pamplona_08.jpg/960px-Sanfermines_Vaquillas_Pamplona_08.jpg",
+   "geo": [
+    42.817,
+    -1.644
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/3FRMehoT6Yg",
+    "start": 0,
+    "kind": "short",
+    "title": "Running of the Bulls | San Fermín Festival #bull #running"
+   },
+   "article": {
+    "url": "https://www.britannica.com/story/run-for-your-life-at-the-fiesta-de-san-fermin",
+    "title": "Running of the Bulls - Britannica"
+   }
   },
   {
    "name": "Cooper's Hill cheese rolling",
@@ -142,7 +251,21 @@
    "what": "People hurl themselves down a hill too steep to stand on, chasing a 4 kg wheel of Double Gloucester.",
    "origin": "First written about in 1826 as already old. It may have been tied to grazing rights on the hill. Injuries are part of the legend.",
    "wiki": "Cooper's Hill Cheese-Rolling and Wake",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Cheese_Rolling_2006_-_Dionne_Carter_leading_the_Ladies_downhill_race.jpg/960px-Cheese_Rolling_2006_-_Dionne_Carter_leading_the_Ladies_downhill_race.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Cheese_Rolling_2006_-_Dionne_Carter_leading_the_Ladies_downhill_race.jpg/960px-Cheese_Rolling_2006_-_Dionne_Carter_leading_the_Ladies_downhill_race.jpg",
+   "geo": [
+    51.829,
+    -2.159
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/gTHuPY1UnVw",
+    "start": 0,
+    "kind": "short",
+    "title": "Can I Win The Cheese Roll Again ?"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Cooper%27s_Hill_Cheese-Rolling_and_Wake",
+    "title": "Cooper's Hill Cheese-Rolling and Wake - Wikipedia"
+   }
   },
   {
    "name": "Up Helly Aa",
@@ -154,7 +277,21 @@
    "what": "Around 1,000 men in Viking costume march with torches and set fire to a replica Viking longship.",
    "origin": "Invented in the 1880s to replace a rowdy custom of dragging burning tar barrels through town. The Vikings were a Victorian romantic idea. Women joined the squads in 2023.",
    "wiki": "Up Helly Aa",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/d/df/Guisers_at_Uyeasound_Up_Helly_Aa_-_geograph.org.uk_-_1706010.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/df/Guisers_at_Uyeasound_Up_Helly_Aa_-_geograph.org.uk_-_1706010.jpg",
+   "geo": [
+    60.155,
+    -1.145
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/KS0x_7IC0LE",
+    "start": 0,
+    "kind": "short",
+    "title": "🔥Vikings Take Over Shetland! Up Helly Aa Fire Festival Lights Up the Night | Newsround"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/List_of_Lerwick_Up_Helly_Aa_Guizer_Jarls",
+    "title": "Up Helly Aa - Wikipedia"
+   }
   },
   {
    "name": "Ottery tar barrels",
@@ -166,7 +303,21 @@
    "what": "Locals run through packed streets carrying flaming barrels of tar on their shoulders.",
    "origin": "Centuries old, possibly a way to fumigate houses or mark Bonfire Night. Each pub sponsors a barrel.",
    "wiki": "Ottery St Mary",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Paternoster_Row%2C_Ottery_St_Mary%2C_Devon.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Paternoster_Row%2C_Ottery_St_Mary%2C_Devon.jpg",
+   "geo": [
+    50.752,
+    -3.279
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/tarbarrels",
+    "start": 0,
+    "kind": "short",
+    "title": "Ottery St Mary Flaming Tar Barrels #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ottery_St_Mary",
+    "title": "Ottery St Mary Tar Barrels - Wikipedia"
+   }
   },
   {
    "name": "The Burryman",
@@ -178,7 +329,21 @@
    "what": "A man covered head to toe in sticky burdock burrs walks the town for nine hours, given whisky through a straw.",
    "origin": "Nobody knows why. Theories range from a scapegoat for bad luck to a fishing charm. That mystery is part of its pull.",
    "wiki": "The Burryman",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Burry_Man_South_Queensferry_2013.jpg/960px-Burry_Man_South_Queensferry_2013.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Burry_Man_South_Queensferry_2013.jpg/960px-Burry_Man_South_Queensferry_2013.jpg",
+   "geo": [
+    55.991,
+    -3.397
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/cSmcVX9pkOo",
+    "start": 0,
+    "kind": "short",
+    "title": "South Queensferry’s Burryman: A Living Mystery"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/The_Burryman",
+    "title": "Burryman - Wikipedia"
+   }
   },
   {
    "name": "Haxey Hood",
@@ -190,7 +355,21 @@
    "what": "A giant scrum of hundreds pushes a leather tube across fields to one of four pubs, sometimes for hours.",
    "origin": "Legend says in the 1300s Lady de Mowbray's hood blew away and 13 farm workers chased it. She was so amused she gave land for a yearly re-enactment.",
    "wiki": "Haxey Hood",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/1/17/HaxeyHoodLogo%28AdamWheewall%29.png"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/17/HaxeyHoodLogo%28AdamWheewall%29.png",
+   "geo": [
+    53.489,
+    -0.844
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=P3kDirthDRg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Haxey Hood (2024)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Haxey_Hood",
+    "title": "Haxey Hood - Wikipedia"
+   }
   },
   {
    "name": "Ashbourne Shrovetide football",
@@ -202,7 +381,21 @@
    "what": "The whole town plays one football game over two days. The goals are 5 km apart and there are almost no rules.",
    "origin": "Played since at least 1667. Shops board up their windows. The town is split into Up'ards and Down'ards by the river.",
    "wiki": "Royal Shrovetide Football",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Shrovetide_football_dated_1887.jpg/960px-Shrovetide_football_dated_1887.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Shrovetide_football_dated_1887.jpg/960px-Shrovetide_football_dated_1887.jpg",
+   "geo": [
+    53.017,
+    -1.735
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=H94qmJchA_4",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Ashbourne Shrovetide Football"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Royal_Shrovetide_Football",
+    "title": "Royal Shrovetide Football - Wikipedia"
+   }
   },
   {
    "name": "Gurning championship",
@@ -214,7 +407,21 @@
    "what": "Contestants pull the ugliest possible face through a horse collar.",
    "origin": "Part of a fair chartered in 1267. Champions have had their teeth removed to gurn better.",
    "wiki": "Gurn",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Wonderferret_gurns_%28cropped%29.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Wonderferret_gurns_%28cropped%29.jpg",
+   "geo": [
+    54.483,
+    -3.529
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=paYZJIRcc2g",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Silly event of the week - The World Gurning Championships"
+   },
+   "article": {
+    "url": "https://www.guinnessworldrecords.com/world-records/758640-longest-running-gurning-world-championships",
+    "title": "World Gurning Championship - Guinness World Records"
+   }
   },
   {
    "name": "Bog snorkelling",
@@ -226,7 +433,21 @@
    "what": "Swimmers in snorkels and flippers race two lengths of a muddy peat-bog trench without using normal strokes.",
    "origin": "Dreamed up in the town's pub in the 1980s. The same town invented the Man versus Horse marathon after a pub argument in 1980.",
    "wiki": "Bog snorkelling",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/7/75/RUD_2821_resize.JPG"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/75/RUD_2821_resize.JPG",
+   "geo": [
+    52.104,
+    -3.635
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/J4Gas9NKKQA",
+    "start": 0,
+    "kind": "short",
+    "title": "Bog Snorkelling: Race Through a Swamp… No Swimming Allowed"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bog_snorkelling",
+    "title": "Bog snorkelling - Wikipedia"
+   }
   },
   {
    "name": "Lewes Bonfire Night",
@@ -238,7 +459,21 @@
    "what": "Rival bonfire societies parade with burning crosses and blow up giant effigies of current public figures.",
    "origin": "Marks the 1605 Gunpowder Plot and 17 Protestant martyrs burned in Lewes in the 1550s. The effigies of the year's villains keep it topical.",
    "wiki": "Lewes Bonfire",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Lewes_Bonfire%2C_Martyrs_Crosses_02_detail.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Lewes_Bonfire%2C_Martyrs_Crosses_02_detail.jpg",
+   "geo": [
+    50.874,
+    0.011
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/lewesbonfire",
+    "start": 0,
+    "kind": "short",
+    "title": "Lewes Bonfire Night Procession and Effigies #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Lewes_Bonfire",
+    "title": "Lewes Bonfire - Wikipedia"
+   }
   },
   {
    "name": "Wife carrying",
@@ -249,7 +484,23 @@
    "type": "invented",
    "what": "Men race an obstacle course with a woman on their back. The prize is her weight in beer.",
    "origin": "Started in 1992, based on a legend of a 19th century bandit, Ronkainen, who tested recruits by making them carry heavy sacks, or stolen women.",
-   "wiki": "Wife-carrying"
+   "wiki": "Wife-carrying",
+   "geo": [
+    63.671,
+    27.521
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Awards_ceremony_of_The_Wife_Carrying_World_Championships.jpg/960px-Awards_ceremony_of_The_Wife_Carrying_World_Championships.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Awards_ceremony_of_The_Wife_Carrying_World_Championships.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/NNf2D1XsOKU",
+    "start": 0,
+    "kind": "short",
+    "title": "Wife's carrying competition in Finland..  #viral #wifecarryingcompetition #finland"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Wife-carrying",
+    "title": "Wife-carrying - Wikipedia"
+   }
   },
   {
    "name": "Air guitar world championship",
@@ -262,7 +513,21 @@
    "origin": "Started in 1996 as a joke side event at a music festival. Its motto: wars would end if everyone played air guitar.",
    "wiki": "Air Guitar World Championships",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Air_Guitar_World_Championships_20130823.jpg/960px-Air_Guitar_World_Championships_20130823.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Air_Guitar_World_Championships_20130823.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Air_Guitar_World_Championships_20130823.jpg",
+   "geo": [
+    65.012,
+    25.465
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/06Iz2oDcL2g",
+    "start": 0,
+    "kind": "short",
+    "title": "Make air, not war': Finland's Aapo 'The Angus' Rautio wins Air Guitar world title again"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Air_Guitar_World_Championships",
+    "title": "Air Guitar World Championships - Wikipedia"
+   }
   },
   {
    "name": "Battle of the Oranges",
@@ -274,7 +539,21 @@
    "what": "Teams on foot pelt cart riders with oranges. The streets end knee-deep in pulp.",
    "origin": "Re-enacts a medieval revolt: a miller's daughter beheaded the tyrant who claimed her on her wedding night. Beans were thrown first, oranges took over in the 1800s.",
    "wiki": "Carnival of Ivrea",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Ivrea_carnevale.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Ivrea_carnevale.jpg",
+   "geo": [
+    45.467,
+    7.876
+   ],
+   "video": {
+    "url": "https://m.youtube.com/shorts/j-XxnQ84tjM",
+    "start": 0,
+    "kind": "short",
+    "title": "Ivrea Orange Battle Italy 🇮🇹🍊 #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Carnival_of_Ivrea",
+    "title": "Battle of the Oranges - Wikipedia"
+   }
   },
   {
    "name": "Palio di Siena",
@@ -286,7 +565,21 @@
    "what": "Bareback riders race three laps of the town square in about 90 seconds, for the honour of their neighbourhood.",
    "origin": "Run since the Middle Ages by the 17 contrade (city wards), who plot, bribe and celebrate all year. A horse can win without its rider.",
    "wiki": "Palio di Siena",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Palio_di_Siena_2008_%282%29.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Palio_di_Siena_2008_%282%29.jpg",
+   "geo": [
+    43.318,
+    11.332
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/lpu9Jrke2eY",
+    "start": 0,
+    "kind": "short",
+    "title": "Palio of Siena  (Casato) #paliodisiena"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Palio_di_Siena",
+    "title": "Palio di Siena - Wikipedia"
+   }
   },
   {
    "name": "Calcio Storico",
@@ -298,7 +591,21 @@
    "what": "A brutal mix of football, rugby and wrestling between four quarters of the city, in 16th century costume.",
    "origin": "Most famously played in 1530 in defiance of the army besieging Florence. Revived in 1930.",
    "wiki": "Calcio storico fiorentino",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Giovanni-Stradano-Gioco-del-calcio-in-piazza-Santa-Maria-Novella-1561-62-1024x721.jpg/960px-Giovanni-Stradano-Gioco-del-calcio-in-piazza-Santa-Maria-Novella-1561-62-1024x721.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Giovanni-Stradano-Gioco-del-calcio-in-piazza-Santa-Maria-Novella-1561-62-1024x721.jpg/960px-Giovanni-Stradano-Gioco-del-calcio-in-piazza-Santa-Maria-Novella-1561-62-1024x721.jpg",
+   "geo": [
+    43.769,
+    11.262
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/FnOrCZ6n0JU",
+    "start": 0,
+    "kind": "short",
+    "title": "The Most Brutal Ball Game on Earth"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Calcio_storico_fiorentino",
+    "title": "Calcio storico fiorentino - Wikipedia"
+   }
   },
   {
    "name": "Corsa dei Ceri",
@@ -310,7 +617,21 @@
    "what": "Three teams run up a mountain carrying 4 metre wooden pillars topped with saints, at full speed.",
    "origin": "Honours the town's patron saint, credited with saving Gubbio from attack in the 1100s. One of Italy's oldest folk events.",
    "wiki": "Saint Ubaldo Day",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/2/22/Gubbio_Corsa_Ceri.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/22/Gubbio_Corsa_Ceri.jpg",
+   "geo": [
+    43.352,
+    12.577
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/aqt0Ioopy7k",
+    "start": 0,
+    "kind": "short",
+    "title": "Gubbio: Italy's Candle-Race Hill Town"
+   },
+   "article": {
+    "url": "https://it.wikipedia.org/wiki/Festa_dei_Ceri",
+    "title": "Festa dei Ceri - Wikipedia"
+   }
   },
   {
    "name": "Busójárás",
@@ -322,7 +643,21 @@
    "what": "Men in horned wooden masks and sheepskins roam the town with rattles and cannons to scare winter away.",
    "origin": "Probably older end-of-winter rites. The local legend says the masks were made to frighten off Ottoman invaders. UNESCO listed.",
    "wiki": "Busójárás",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Busojaras-Buso_and_Son.jpg/960px-Busojaras-Buso_and_Son.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Busojaras-Buso_and_Son.jpg/960px-Busojaras-Buso_and_Son.jpg",
+   "geo": [
+    45.993,
+    18.683
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wuFsIqixeqQ",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The CRAZY CARNIVAL of HUNGARY: BUSÓJÁRÁS of Mohács | Hungarian Festival Travel Guide"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bus%C3%B3j%C3%A1r%C3%A1s",
+    "title": "Busójárás - Wikipedia"
+   }
   },
   {
    "name": "Kukeri (Surva)",
@@ -334,7 +669,21 @@
    "what": "Thousands of dancers in huge furry costumes and bells weighing up to 80 kg stomp to chase off evil spirits.",
    "origin": "Pre-Christian rites for fertility and the new year, surviving in Bulgarian villages.",
    "wiki": "Kukeri",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Kukeri_razlog.JPG/960px-Kukeri_razlog.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Kukeri_razlog.JPG/960px-Kukeri_razlog.JPG",
+   "geo": [
+    42.605,
+    23.038
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=WAklgd4aoEE",
+    "start": 0,
+    "kind": "youtube",
+    "title": "🎭🇧🇬 Surva Festival | Spectacular Kukeri Mask Parade in Pernik, Bulgaria | Full Event 4K"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Surva_Festival",
+    "title": "Surva International Festival of the Masquerade Games - Wikipedia"
+   }
   },
   {
    "name": "Krampus runs",
@@ -346,7 +695,21 @@
    "what": "Men in hand-carved demon masks and fur run through towns rattling chains and swatting people.",
    "origin": "Krampus is St Nicholas's dark companion who punishes bad children, an Alpine pre-Christian figure kept alongside the saint.",
    "wiki": "Krampus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Hl._Nikolaus_in_Begleitung_des_Krampus_und_Engeln.jpg/960px-Hl._Nikolaus_in_Begleitung_des_Krampus_und_Engeln.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Hl._Nikolaus_in_Begleitung_des_Krampus_und_Engeln.jpg/960px-Hl._Nikolaus_in_Begleitung_des_Krampus_und_Engeln.jpg",
+   "geo": [
+    47.809,
+    13.055
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/krampusrun",
+    "start": 0,
+    "kind": "short",
+    "title": "Krampuslauf: Traditional Krampus Run in Austria & Bavaria #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Krampus",
+    "title": "Krampus - Wikipedia"
+   }
   },
   {
    "name": "Carnival of Binche",
@@ -358,7 +721,21 @@
    "what": "Hundreds of Gilles in wax masks and ostrich feather hats dance from dawn and throw oranges at the crowd.",
    "origin": "Linked to a 1549 royal feast. Only men born locally can be Gilles. UNESCO listed.",
    "wiki": "Carnival of Binche",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Binche_-_Les_Gilles.jpg/960px-Binche_-_Les_Gilles.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Binche_-_Les_Gilles.jpg/960px-Binche_-_Les_Gilles.jpg",
+   "geo": [
+    50.411,
+    4.165
+   ],
+   "video": {
+    "url": "https://m.youtube.com/shorts/c2rEdTmkzWk",
+    "start": 0,
+    "kind": "short",
+    "title": "🇧🇪 Belgium’s CRAZIEST Carnival Tradition! 🍊🎭 | Gilles of Binche"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Carnival_of_Binche",
+    "title": "Carnival of Binche - Wikipedia"
+   }
   },
   {
    "name": "Kattenstoet (cat parade)",
@@ -370,7 +747,21 @@
    "what": "A parade of giant cats ends with a jester throwing toy cats from the belfry tower to the crowd.",
    "origin": "In the Middle Ages live cats were thrown from the tower, possibly once the stored cloth they guarded against mice was sold. Real cats stopped in 1817.",
    "wiki": "Kattenstoet",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Kattenstoet.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Kattenstoet.jpg",
+   "geo": [
+    50.851,
+    2.885
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/1TZ6DmqElBg",
+    "start": 0,
+    "kind": "short",
+    "title": "BELGIUM’S STRANGEST FESTIVAL: The Cat Parade of Ypres 🐱 | Kattenstoet Explained"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kattenstoet",
+    "title": "Kattenstoet - Wikipedia"
+   }
   },
   {
    "name": "Morgestraich",
@@ -382,7 +773,21 @@
    "what": "At 4 am every light in the city goes out and thousands of masked pipers and drummers march behind glowing painted lanterns.",
    "origin": "The start of Basel's Protestant carnival, which runs after Lent begins. The lanterns carry satire of the year's events.",
    "wiki": "Basel Carnival",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Five_Gugge_at_Fasnacht_Basel_2024_on_Mittlere_Br%C3%BCcke_03.jpg/960px-Five_Gugge_at_Fasnacht_Basel_2024_on_Mittlere_Br%C3%BCcke_03.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Five_Gugge_at_Fasnacht_Basel_2024_on_Mittlere_Br%C3%BCcke_03.jpg/960px-Five_Gugge_at_Fasnacht_Basel_2024_on_Mittlere_Br%C3%BCcke_03.jpg",
+   "geo": [
+    47.559,
+    7.589
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/h5l5TGB2iTI",
+    "start": 0,
+    "kind": "short",
+    "title": "Morgestraich BASEL FASNACHT"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Basel_Carnival",
+    "title": "Carnival of Basel (Morgestraich) - Wikipedia"
+   }
   },
   {
    "name": "Sechseläuten",
@@ -394,7 +799,21 @@
    "what": "A snowman effigy stuffed with fireworks is burned. How long until its head explodes predicts the summer.",
    "origin": "A guild festival marking the end of winter working hours, when the bell rang six o'clock.",
    "wiki": "Sechseläuten",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/2012_Sechsel%C3%A4uten_-_B%C3%B6%C3%B6g_2012-04-16_18-07-52_01.JPG/960px-2012_Sechsel%C3%A4uten_-_B%C3%B6%C3%B6g_2012-04-16_18-07-52_01.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/2012_Sechsel%C3%A4uten_-_B%C3%B6%C3%B6g_2012-04-16_18-07-52_01.JPG/960px-2012_Sechsel%C3%A4uten_-_B%C3%B6%C3%B6g_2012-04-16_18-07-52_01.JPG",
+   "geo": [
+    47.366,
+    8.545
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/hyhMaznPElo",
+    "start": 0,
+    "kind": "short",
+    "title": "Why Zurich Burns a Snowman Every Spring 🇨🇭"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sechsel%C3%A4uten",
+    "title": "Sechseläuten - Wikipedia"
+   }
   },
   {
    "name": "Rouketopolemos (rocket war)",
@@ -406,7 +825,21 @@
    "what": "Two rival churches fire tens of thousands of homemade rockets at each other's bell towers during the Easter service.",
    "origin": "Said to date from Ottoman times, when cannons were banned and rockets were used instead. The goal is to hit the other church's bell.",
    "wiki": "Rouketopolemos",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/%CE%92%CF%81%CE%BF%CE%BD%CF%84%CE%AC%CE%B4%CE%BF%CF%82_%CE%A7%CE%AF%CE%BF%CF%85_-_%CE%9F%CE%B9_%22%CF%81%CE%BF%CF%85%CE%BA%CE%B5%CF%84%CE%B1%CF%84%CE%B6%CE%AE%CE%B4%CE%B5%CF%82%22.jpg/960px-%CE%92%CF%81%CE%BF%CE%BD%CF%84%CE%AC%CE%B4%CE%BF%CF%82_%CE%A7%CE%AF%CE%BF%CF%85_-_%CE%9F%CE%B9_%22%CF%81%CE%BF%CF%85%CE%BA%CE%B5%CF%84%CE%B1%CF%84%CE%B6%CE%AE%CE%B4%CE%B5%CF%82%22.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/%CE%92%CF%81%CE%BF%CE%BD%CF%84%CE%AC%CE%B4%CE%BF%CF%82_%CE%A7%CE%AF%CE%BF%CF%85_-_%CE%9F%CE%B9_%22%CF%81%CE%BF%CF%85%CE%BA%CE%B5%CF%84%CE%B1%CF%84%CE%B6%CE%AE%CE%B4%CE%B5%CF%82%22.jpg/960px-%CE%92%CF%81%CE%BF%CE%BD%CF%84%CE%AC%CE%B4%CE%BF%CF%82_%CE%A7%CE%AF%CE%BF%CF%85_-_%CE%9F%CE%B9_%22%CF%81%CE%BF%CF%85%CE%BA%CE%B5%CF%84%CE%B1%CF%84%CE%B6%CE%AE%CE%B4%CE%B5%CF%82%22.jpg",
+   "geo": [
+    38.408,
+    26.132
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/ervWkshzVv4",
+    "start": 0,
+    "kind": "short",
+    "title": "Rockets light up the sky during traditional Easter “Rocket War” on Chios Island"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Rouketopolemos",
+    "title": "Rouketopolemos - Wikipedia"
+   }
   },
   {
    "name": "Flour war",
@@ -418,7 +851,21 @@
    "what": "The town drowns in coloured flour thrown by thousands; houses are covered in plastic.",
    "origin": "Started in the 1800s, when Greeks used Lent's first day to mock their Ottoman rulers in disguise.",
    "wiki": "Galaxidi",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Galaxidi-2.jpg/960px-Galaxidi-2.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Galaxidi-2.jpg/960px-Galaxidi-2.jpg",
+   "geo": [
+    38.377,
+    22.383
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=WfDcLzwSPts",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Γαλαξίδι αλευρομουτζούρωμα - galaksidi greece flour war 2015 (GoPro 3+ Black 1080p)"
+   },
+   "article": {
+    "url": "https://www.visitgreece.gr/en/experiences/happenings/celebrations-and-customs/flour-war-in-galaxidi",
+    "title": "The Flour War in Galaxidi (Alevromoutzouroma) - Visit Greece"
+   }
   },
   {
    "name": "São João",
@@ -431,7 +878,21 @@
    "origin": "Midsummer rites for St John. People once hit each other with leeks and garlic; plastic hammers took over in the 1960s.",
    "wiki": "Festa de São João do Porto",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Festa_de_Sao_Joao_%28Porto%29.jpg/960px-Festa_de_Sao_Joao_%28Porto%29.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Festa_de_Sao_Joao_(Porto).jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Festa_de_Sao_Joao_(Porto).jpg",
+   "geo": [
+    41.158,
+    -8.629
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/Fo9qCwhg4Gg",
+    "start": 0,
+    "kind": "short",
+    "title": "Hidden Meaning of Portugal’s STRANGEST Festival! Why Do People Hit Each Other With Toy Hammers? 🇵🇹"
+   },
+   "article": {
+    "url": "https://pt.wikipedia.org/wiki/Festa_de_S%C3%A3o_Jo%C3%A3o_do_Porto",
+    "title": "Festa de São João do Porto - Wikipedia"
+   }
   },
   {
    "name": "Festa dos Tabuleiros",
@@ -443,7 +904,21 @@
    "what": "Hundreds of women carry towers of bread on their heads as tall as themselves, topped with a crown or dove.",
    "origin": "A medieval feast of the Holy Spirit, when bread was blessed and shared with the poor.",
    "wiki": "Festa dos Tabuleiros",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/FESTATABULEIROS2.jpg/960px-FESTATABULEIROS2.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/FESTATABULEIROS2.jpg/960px-FESTATABULEIROS2.jpg",
+   "geo": [
+    39.604,
+    -8.415
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=1WnvKGb5eFs",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Festival of the \"Tabuleiros\" (Trays) 2023 in Tomar, Portugal"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Festa_dos_Tabuleiros",
+    "title": "Festa dos Tabuleiros - Wikipedia"
+   }
   },
   {
    "name": "Śmigus-dyngus",
@@ -455,7 +930,21 @@
    "what": "A national water fight: anyone can be soaked with buckets and water pistols.",
    "origin": "Old spring cleansing and courting rites; boys once drenched the girls they liked.",
    "wiki": "Śmigus-dyngus",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Dyngus_postcard.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Dyngus_postcard.jpg",
+   "geo": [
+    52.23,
+    21.012
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/e8Bpou6tWBY",
+    "start": 0,
+    "kind": "short",
+    "title": "Śmigus-Dyngus, Poland's Wettest Love Tradition #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/%C5%9Amigus-dyngus",
+    "title": "Śmigus-dyngus - Wikipedia"
+   }
   },
   {
    "name": "Maslenitsa",
@@ -467,7 +956,21 @@
    "what": "A week of pancakes, sledding and organised fist fights, ending with burning a straw effigy of winter.",
    "origin": "Pre-Christian sun festival absorbed into the Orthodox calendar. Pancakes stand for the returning sun.",
    "wiki": "Maslenitsa",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Maslenitsa_kustodiev.jpg/960px-Maslenitsa_kustodiev.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Maslenitsa_kustodiev.jpg/960px-Maslenitsa_kustodiev.jpg",
+   "geo": [
+    55.756,
+    37.617
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/yyfpE1rl60c",
+    "start": 0,
+    "kind": "short",
+    "title": "Russia Celebrates Maslenitsa Festival | Giant Effigy Burned in Moscow to Mark End of Winter #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Maslenitsa",
+    "title": "Maslenitsa - Wikipedia"
+   }
   },
   {
    "name": "Elfstedentocht",
@@ -479,7 +982,21 @@
    "what": "A 200 km skating race through eleven towns, held only when the canals freeze hard enough.",
    "origin": "First held in 1909. It has happened only 15 times, the last in 1997, so the whole country waits each winter.",
    "wiki": "Elfstedentocht",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Elfstedenrijder_Auke_Hettema_Heliconweg_FEC_Leeuwarden.JPG/960px-Elfstedenrijder_Auke_Hettema_Heliconweg_FEC_Leeuwarden.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Elfstedenrijder_Auke_Hettema_Heliconweg_FEC_Leeuwarden.JPG/960px-Elfstedenrijder_Auke_Hettema_Heliconweg_FEC_Leeuwarden.JPG",
+   "geo": [
+    53.201,
+    5.8
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/NxLpjOEEKtM",
+    "start": 0,
+    "kind": "short",
+    "title": "29 Years, No Race (The Elfstedentocht Ice Race) #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Elfstedentocht",
+    "title": "Elfstedentocht - Wikipedia"
+   }
   },
   {
    "name": "Þorrablót",
@@ -490,7 +1007,23 @@
    "type": "story",
    "what": "Midwinter feasts of fermented shark, sour ram's testicles and sheep's head, washed down with schnapps.",
    "origin": "A pagan midwinter sacrifice revived by 19th century nationalists and turned into a food ritual of the old preserving methods.",
-   "wiki": "Þorrablót"
+   "wiki": "Þorrablót",
+   "geo": [
+    64.147,
+    -21.943
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Thorramatur.jpg/960px-Thorramatur.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Thorramatur.jpg",
+   "video": {
+    "url": "https://music.youtube.com/podcast/HmVaEievw4U",
+    "start": 0,
+    "kind": "short",
+    "title": "Þorrablót Iceland: Fermented Shark (Hákarl) & Traditional Feast #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/%C3%9Eorrabl%C3%B3t",
+    "title": "Þorrablót - Wikipedia"
+   }
   },
   {
    "name": "Surströmming premiere",
@@ -502,7 +1035,21 @@
    "what": "Families open tins of fermented Baltic herring outdoors and eat it with potatoes and flatbread.",
    "origin": "A law in the 1940s set the first sales day to stop unready fish being sold. The date stuck as a party long after the rule went.",
    "wiki": "Surströmming",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Surstr%C3%B6mming.jpg/960px-Surstr%C3%B6mming.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Surstr%C3%B6mming.jpg/960px-Surstr%C3%B6mming.jpg",
+   "geo": [
+    63.021,
+    18.647
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/CSpZpy7uGcw",
+    "start": 0,
+    "kind": "short",
+    "title": "Is This The Strangest Fish Ever? Surströmming 🐟 #food #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Surstr%C3%B6mming",
+    "title": "Surströmming - Wikipedia"
+   }
   },
   {
    "name": "Puck Fair",
@@ -514,7 +1061,21 @@
    "what": "A wild mountain goat is crowned king and kept on a high stand above the town for three days of fair.",
    "origin": "Legend says a goat warned the town of Cromwell's army. It is one of Ireland's oldest fairs.",
    "wiki": "Puck Fair",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Puck_Fair%2C_Killorglin%2C_Co._Kerry.jpg/960px-Puck_Fair%2C_Killorglin%2C_Co._Kerry.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Puck_Fair%2C_Killorglin%2C_Co._Kerry.jpg/960px-Puck_Fair%2C_Killorglin%2C_Co._Kerry.jpg",
+   "geo": [
+    52.106,
+    -9.784
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/nE2vZbbDATE",
+    "start": 0,
+    "kind": "short",
+    "title": "Puck Fair, Killorglin: a wild goat is crowned king on Monday #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Puck_Fair",
+    "title": "Puck Fair - Wikipedia"
+   }
   },
   {
    "name": "Fête des Lumières",
@@ -526,7 +1087,21 @@
    "what": "Four nights of light art on every building, and candles in every window.",
    "origin": "In 1852 a statue of the Virgin was to be inaugurated, but rain stopped the fireworks. People put candles in their windows instead, and did it again every year.",
    "wiki": "Festival of Lights (Lyon)",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/F%C3%AAte_des_Lumi%C3%A8res_%28Lyon%2C_2024%2C_place_Bellecour%29.jpg/960px-F%C3%AAte_des_Lumi%C3%A8res_%28Lyon%2C_2024%2C_place_Bellecour%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/F%C3%AAte_des_Lumi%C3%A8res_%28Lyon%2C_2024%2C_place_Bellecour%29.jpg/960px-F%C3%AAte_des_Lumi%C3%A8res_%28Lyon%2C_2024%2C_place_Bellecour%29.jpg",
+   "geo": [
+    45.764,
+    4.836
+   ],
+   "video": {
+    "url": "https://www.youtube.com/playlist?list=PLK28RvKNAHCI",
+    "start": 0,
+    "kind": "short",
+    "title": "Fête des Lumières: Lyon Festival of Lights #shorts"
+   },
+   "article": {
+    "url": "https://fr.wikipedia.org/wiki/F%C3%AAte_des_Lumi%C3%A8res_(Lyon)",
+    "title": "Festival of Lights (Lyon) - Wikipedia"
+   }
   },
   {
    "name": "Fête du Citron",
@@ -538,7 +1113,21 @@
    "what": "Giant sculptures and parade floats built from tonnes of lemons and oranges.",
    "origin": "Started by a hotelier in the late 1920s and 1930s to attract winter tourists to the Riviera.",
    "wiki": "Fête du Citron",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/F%C3%AAte_du_Citron%C2%AE_Menton.jpg/960px-F%C3%AAte_du_Citron%C2%AE_Menton.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/F%C3%AAte_du_Citron%C2%AE_Menton.jpg/960px-F%C3%AAte_du_Citron%C2%AE_Menton.jpg",
+   "geo": [
+    43.775,
+    7.498
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/mentonlemonfestival",
+    "start": 0,
+    "kind": "short",
+    "title": "Menton Lemon Festival (Fête du Citron) France #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/F%C3%AAte_du_Citron",
+    "title": "Fête du Citron - Wikipedia"
+   }
   },
   {
    "name": "Oktoberfest",
@@ -550,7 +1139,21 @@
    "what": "Six million visitors drink beer in tents the size of hangars.",
    "origin": "It began as a horse race celebrating a royal wedding in 1810. People liked it so much they repeated it.",
    "wiki": "Oktoberfest",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/O%27zapft_is%21_M%C3%BCnchens_5_Jahreszeit_hat_begonnen_-_O%27zapft_is%21_Munich_5_season%2C_the_Oktoberfest_has_begun_%289855483374%29.jpg/960px-O%27zapft_is%21_M%C3%BCnchens_5_Jahreszeit_hat_begonnen_-_O%27zapft_is%21_Munich_5_season%2C_the_Oktoberfest_has_begun_%289855483374%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/O%27zapft_is%21_M%C3%BCnchens_5_Jahreszeit_hat_begonnen_-_O%27zapft_is%21_Munich_5_season%2C_the_Oktoberfest_has_begun_%289855483374%29.jpg/960px-O%27zapft_is%21_M%C3%BCnchens_5_Jahreszeit_hat_begonnen_-_O%27zapft_is%21_Munich_5_season%2C_the_Oktoberfest_has_begun_%289855483374%29.jpg",
+   "geo": [
+    48.132,
+    11.55
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Vi6um5KP0uE",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Oktoberfest 2026 | Opening Day Parade | World’s Largest Beer Festival"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Oktoberfest",
+    "title": "Oktoberfest - Wikipedia"
+   }
   },
   {
    "name": "Kırkpınar oil wrestling",
@@ -562,7 +1165,21 @@
    "what": "Wrestlers in leather trousers, covered in olive oil, grapple on grass. Bouts once had no time limit.",
    "origin": "Said to date from 1346, when 40 soldiers wrestled until two died; a spring rose where they were buried. Often called the world's oldest running sports event.",
    "wiki": "Kırkpınar",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Yagli_gures1.jpg/960px-Yagli_gures1.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Yagli_gures1.jpg/960px-Yagli_gures1.jpg",
+   "geo": [
+    41.688,
+    26.555
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/UPbHznNzapY",
+    "start": 0,
+    "kind": "short",
+    "title": "Kirkpinar: Turkey's historic oil wrestling championship | AFP #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/K%C4%B1rkp%C4%B1nar",
+    "title": "Kırkpınar - Wikipedia"
+   }
   },
   {
    "name": "Oberammergau Passion Play",
@@ -574,7 +1191,21 @@
    "what": "Half the village performs a five-hour play of Christ's death, all summer, for half a million visitors.",
    "origin": "In 1633 the village vowed to perform it every ten years if spared from plague. It has kept the vow ever since.",
    "wiki": "Oberammergau Passion Play",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Oberammergau_Passion_Play.jpg/960px-Oberammergau_Passion_Play.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Oberammergau_Passion_Play.jpg/960px-Oberammergau_Passion_Play.jpg",
+   "geo": [
+    47.597,
+    11.064
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/cLdaofA31Qg",
+    "start": 0,
+    "kind": "short",
+    "title": "Oberammergau’s Passion Play 1934  #history #theology #christianity #passionplay #holocausteducation"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Oberammergau_Passion_Play",
+    "title": "Oberammergau Passion Play - Wikipedia"
+   }
   },
   {
    "name": "Noche de Rábanos",
@@ -586,7 +1217,21 @@
    "what": "Artists carve giant radishes into nativity scenes, saints and dancers for one night only.",
    "origin": "Market vendors started carving radishes to attract Christmas shoppers. The city made it a contest in 1897.",
    "wiki": "Night of the Radishes",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Rabanos2014_068.JPG/960px-Rabanos2014_068.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Rabanos2014_068.JPG/960px-Rabanos2014_068.JPG",
+   "geo": [
+    17.061,
+    -96.725
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/HYi7gV41JiU",
+    "start": 0,
+    "kind": "short",
+    "title": "Mexico's Night of the Radishes 🇲🇽🎄 | The Most Unusual Christmas #NocheDeRabanos #oaxaca #navidad"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Night_of_the_Radishes",
+    "title": "Night of the Radishes (Noche de Rábanos) - Wikipedia"
+   }
   },
   {
    "name": "Tultepec pyrotechnic festival",
@@ -598,7 +1243,21 @@
    "what": "Bulls made of fireworks are carried through crowds, spraying sparks and rockets in every direction.",
    "origin": "Honours St John of God, patron of the town's fireworks makers, who hope for his protection in a dangerous trade.",
    "wiki": "Tultepec",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Mascota_del_fuego.jpg/960px-Mascota_del_fuego.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Mascota_del_fuego.jpg/960px-Mascota_del_fuego.jpg",
+   "geo": [
+    19.685,
+    -99.128
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=mLT16srePp4",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Most INSANE Festival in the WORLD!!! w/@fearlessandfar"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Tultepec",
+    "title": "National Pyrotechnic Festival (Tultepec) - Wikipedia"
+   }
   },
   {
    "name": "Day of the Dead parade",
@@ -610,7 +1269,21 @@
    "what": "A huge parade of skeleton giants and marigolds through the capital.",
    "origin": "The Day of the Dead is ancient, but this parade was invented for the 2015 James Bond film Spectre. Tourists asked for it, so the city created it in 2016.",
    "wiki": "Day of the Dead Parade",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Desfile_de_Dia_de_Muertos_IMG_5501_%2830720593296%29.jpg/960px-Desfile_de_Dia_de_Muertos_IMG_5501_%2830720593296%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Desfile_de_Dia_de_Muertos_IMG_5501_%2830720593296%29.jpg/960px-Desfile_de_Dia_de_Muertos_IMG_5501_%2830720593296%29.jpg",
+   "geo": [
+    19.433,
+    -99.133
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/Nt2ZggScg00",
+    "start": 0,
+    "kind": "short",
+    "title": "Desfile de día de muertos | ¡Así se vivió esta espectacular celebración en CDMX!"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Day_of_the_Dead_Parade",
+    "title": "Day of the Dead Parade (Mexico City) - Wikipedia"
+   }
   },
   {
    "name": "Danza de los Voladores",
@@ -622,7 +1295,21 @@
    "what": "Four men tied by ropes spin upside down from a 30 metre pole while a fifth plays flute on top.",
    "origin": "A Totonac rain ritual: thirteen turns each times four flyers makes 52, the years of the old Mesoamerican calendar cycle.",
    "wiki": "Danza de los Voladores",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Dancing_on_a_pole_Mexico.jpg/960px-Dancing_on_a_pole_Mexico.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Dancing_on_a_pole_Mexico.jpg/960px-Dancing_on_a_pole_Mexico.jpg",
+   "geo": [
+    20.447,
+    -97.322
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/HMz-hSMa9vE",
+    "start": 0,
+    "kind": "short",
+    "title": "Flying Men of Papantla are part of a breathtaking Mexican tradition, Playa del Carmen, México 🇲🇽."
+   },
+   "article": {
+    "url": "https://es.wikipedia.org/wiki/Rito_de_los_voladores",
+    "title": "Danza de los Voladores - Wikipedia"
+   }
   },
   {
    "name": "Giant kites of Sumpango",
@@ -634,7 +1321,21 @@
    "what": "Kites up to 20 metres wide, made of tissue paper, are flown over the cemetery.",
    "origin": "Kites are believed to carry messages to the dead and keep evil spirits away from the graves.",
    "wiki": "Sumpango, Sacatepéquez",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Festival_Sumpango_%2707_041.jpg/960px-Festival_Sumpango_%2707_041.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Festival_Sumpango_%2707_041.jpg/960px-Festival_Sumpango_%2707_041.jpg",
+   "geo": [
+    14.646,
+    -90.734
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/RfYhb9axncI",
+    "start": 0,
+    "kind": "short",
+    "title": "Guatemala's Giant Kite Festival: The World's Most Extraordinary Day of the Dead 🪁"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sumpango,_Sacatep%C3%A9quez",
+    "title": "Sumpango Giant Kite Festival - Wikipedia"
+   }
   },
   {
    "name": "Tinku",
@@ -646,7 +1347,21 @@
    "what": "Men and women from rival communities fight with fists in ritual combat.",
    "origin": "Andean tradition: spilled blood is an offering to Pachamama, Mother Earth, for a good harvest.",
    "wiki": "Tinku",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Bailarinas_de_tinku_2.jpg/960px-Bailarinas_de_tinku_2.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Bailarinas_de_tinku_2.jpg/960px-Bailarinas_de_tinku_2.jpg",
+   "geo": [
+    -18.773,
+    -66.046
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/OMRr2Ixcj_w",
+    "start": 0,
+    "kind": "short",
+    "title": "TINKU DE MACHA: EL RITUAL MÁS SANGRIENTO DEL ALTIPLANO"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Tinku",
+    "title": "Tinku - Wikipedia"
+   }
   },
   {
    "name": "Fiesta de las Ñatitas",
@@ -657,7 +1372,23 @@
    "type": "dead",
    "what": "Human skulls kept at home are crowned with flowers and given cigarettes, coca leaves and music at the cemetery.",
    "origin": "Andean belief that a skull protects its household; families keep them for generations and thank them once a year.",
-   "wiki": "Ñatitas"
+   "wiki": "Ñatitas",
+   "geo": [
+    -16.496,
+    -68.134
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/%C3%91atitas_en_el_Cementerio_General_de_La_Paz.jpg/960px-%C3%91atitas_en_el_Cementerio_General_de_La_Paz.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:%C3%91atitas_en_el_Cementerio_General_de_La_Paz.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/KjQk9V65rjg",
+    "start": 0,
+    "kind": "short",
+    "title": "Why Bolivia’s Ñatitas Festival Honors Human Skulls 💀 #shorts #bolivia #bolivianculture"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/%C3%91atita",
+    "title": "Fiesta de las Ñatitas - Wikipedia"
+   }
   },
   {
    "name": "Takanakuy",
@@ -670,7 +1401,21 @@
    "origin": "In remote Andes towns with little police or courts, a public fight cleared the air before the new year.",
    "wiki": "Takanakuy",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/El_vayle_en_el_tardecer_de_takanakuy%2C.jpg/960px-El_vayle_en_el_tardecer_de_takanakuy%2C.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:El_vayle_en_el_tardecer_de_takanakuy,.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:El_vayle_en_el_tardecer_de_takanakuy,.jpg",
+   "geo": [
+    -14.446,
+    -72.084
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=o2KE596y8vc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Takanakuy: Peru’s Christmas Fighting Festival"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Takanakuy",
+    "title": "Takanakuy - Wikipedia"
+   }
   },
   {
    "name": "Inti Raymi",
@@ -682,7 +1427,21 @@
    "what": "A huge staged Inca sun ceremony at the Sacsayhuamán ruins, with an actor as the Inca emperor.",
    "origin": "The real festival was banned by the Spanish in 1572. A local writer revived it in 1944, rebuilt from colonial chronicles.",
    "wiki": "Inti Raymi",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Inti_Raymi.jpg/960px-Inti_Raymi.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Inti_Raymi.jpg/960px-Inti_Raymi.jpg",
+   "geo": [
+    -13.508,
+    -71.982
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/gulPzPlFZEo",
+    "start": 0,
+    "kind": "short",
+    "title": "Inti Raymi Cusco Peru 2026 ☀️ | Festival of the Sun in the Ancient Inca Capital 🇵🇪 #Shorts #inca"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Inti_Raymi",
+    "title": "Inti Raymi - Wikipedia"
+   }
   },
   {
    "name": "Boi-Bumbá",
@@ -694,7 +1453,21 @@
    "what": "Two teams, red and blue, compete with enormous animatronic shows in a purpose-built arena on an Amazon island.",
    "origin": "Re-tells a folk tale of a slave who killed his master's ox for his pregnant wife's craving; a shaman brings it back to life. The whole town is split in two.",
    "wiki": "Parintins Folklore Festival",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Festival_Folcl%C3%B3rico_de_Parintins.jpg/960px-Festival_Folcl%C3%B3rico_de_Parintins.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Festival_Folcl%C3%B3rico_de_Parintins.jpg/960px-Festival_Folcl%C3%B3rico_de_Parintins.jpg",
+   "geo": [
+    -2.628,
+    -56.736
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/parintinsfestival",
+    "start": 0,
+    "kind": "short",
+    "title": "Boi-Bumbá Parintins Folklore Festival Brazil #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Parintins_Folklore_Festival",
+    "title": "Parintins Folklore Festival - Wikipedia"
+   }
   },
   {
    "name": "Parrandas",
@@ -706,7 +1479,21 @@
    "what": "Two neighbourhoods battle with giant light floats and fireworks all night.",
    "origin": "In 1820 a priest asked children to make noise to wake people for midnight mass. The noise became a rivalry.",
    "wiki": "Parrandas",
-   "noimg": true
+   "noimg": true,
+   "geo": [
+    22.492,
+    -79.546
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/gWZTkWwzpVA",
+    "start": 0,
+    "kind": "short",
+    "title": "PARRANDA DE REMEDIOS 2023 #cuba #parrandas #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Remedios,_Cuba",
+    "title": "Parrandas de Remedios - Wikipedia"
+   }
   },
   {
    "name": "Año Viejo",
@@ -719,7 +1506,21 @@
    "origin": "Burning the old year away dates from colonial times. The dummies mock politicians, footballers and cartoon characters.",
    "wiki": "Burning of the Old Year",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/NYE-burning_viejo_in_Ecuador.jpg/960px-NYE-burning_viejo_in_Ecuador.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:NYE-burning_viejo_in_Ecuador.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:NYE-burning_viejo_in_Ecuador.jpg",
+   "geo": [
+    -0.181,
+    -78.468
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=AzD0cMaU0Jw",
+    "start": 0,
+    "kind": "youtube",
+    "title": "New Year Traditions in Cuenca, Ecuador | Año Viejo"
+   },
+   "article": {
+    "url": "https://www.atlasobscura.com/articles/new-years-effigies-ecuador",
+    "title": "Ecuador's Burning Effigies of Año Viejo - Atlas Obscura"
+   }
   },
   {
    "name": "Groundhog Day",
@@ -732,7 +1533,21 @@
    "origin": "German settlers brought a Candlemas weather legend about badgers. A newspaper editor and his club made it a ceremony in 1887. The 1993 film made it famous.",
    "wiki": "Groundhog Day",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Punxsutawney_Phil_Groundhog_Day_2022_Pennsylvania_%2851858203861%29.jpg/960px-Punxsutawney_Phil_Groundhog_Day_2022_Pennsylvania_%2851858203861%29.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Punxsutawney_Phil_Groundhog_Day_2022_Pennsylvania_(51858203861).jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Punxsutawney_Phil_Groundhog_Day_2022_Pennsylvania_(51858203861).jpg",
+   "geo": [
+    40.944,
+    -78.971
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/1K3XpTwVdUc",
+    "start": 0,
+    "kind": "short",
+    "title": "Gobbler's Knob: The REAL Story Behind Groundhog Day! #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Groundhog_Day",
+    "title": "Groundhog Day - Wikipedia"
+   }
   },
   {
    "name": "Burning Man",
@@ -745,7 +1560,21 @@
    "origin": "In 1986 Larry Harvey and a friend burned a 2.4 metre figure on a San Francisco beach. Strangers joined, and it grew.",
    "wiki": "Burning Man",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Earth_from_Space-_Burning_Man_festival_ESA501496.jpg/960px-Earth_from_Space-_Burning_Man_festival_ESA501496.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Earth_from_Space-_Burning_Man_festival_ESA501496.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Earth_from_Space-_Burning_Man_festival_ESA501496.jpg",
+   "geo": [
+    40.787,
+    -119.206
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/kFnNZd8oHdo",
+    "start": 0,
+    "kind": "short",
+    "title": "Burning Man 2025 @ Black Rock Desert | Art, Dust & Chaos | #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Burning_Man",
+    "title": "Burning Man - Wikipedia"
+   }
   },
   {
    "name": "Nathan's hot dog contest",
@@ -758,7 +1587,21 @@
    "origin": "Its story of a 1916 contest between immigrants was made up by a publicist, who later admitted it. The fake history helped it feel traditional.",
    "wiki": "Nathan's Hot Dog Eating Contest",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Joey_Chestnut_during_the_2025_Nathan%27s_Hot_Dog_Eating_Contest.jpg/960px-Joey_Chestnut_during_the_2025_Nathan%27s_Hot_Dog_Eating_Contest.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Joey_Chestnut_during_the_2025_Nathan%27s_Hot_Dog_Eating_Contest.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Joey_Chestnut_during_the_2025_Nathan%27s_Hot_Dog_Eating_Contest.jpg",
+   "geo": [
+    40.576,
+    -73.982
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/BtN6tqwhbHU",
+    "start": 0,
+    "kind": "short",
+    "title": "Joey Chestnut wins Nathan's hot dog contest - can he set a new record?"
+   },
+   "article": {
+    "url": "https://www.britannica.com/topic/Nathans",
+    "title": "Nathan's Famous Hot Dog Eating Contest - Britannica"
+   }
   },
   {
    "name": "Frozen Dead Guy Days",
@@ -770,7 +1613,21 @@
    "what": "Coffin races, frozen t-shirt contests and polar plunges in honour of a cryogenically frozen grandfather.",
    "origin": "A Norwegian man's body was kept frozen in a shed in Nederland by his family. The town turned the story into a festival in 2002.",
    "wiki": "Frozen Dead Guy Days",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/FDGD_Tuff_Shed.jpg/960px-FDGD_Tuff_Shed.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/FDGD_Tuff_Shed.jpg/960px-FDGD_Tuff_Shed.jpg",
+   "geo": [
+    39.961,
+    -105.511
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=xwt5gXFvEMU",
+    "start": 0,
+    "kind": "youtube",
+    "title": "They Race Coffins: The Coffin Races at Frozen Dead Guy Days"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Frozen_Dead_Guy_Days",
+    "title": "Frozen Dead Guy Days - Wikipedia"
+   }
   },
   {
    "name": "Mike the Headless Chicken",
@@ -781,7 +1638,21 @@
    "type": "invented",
    "what": "Races, games and chicken dishes for a chicken that lived 18 months without a head.",
    "origin": "In 1945 a farmer's botched slaughter left Mike alive and touring as a sideshow. The town launched the festival in 1999.",
-   "wiki": "Mike the Headless Chicken"
+   "wiki": "Mike the Headless Chicken",
+   "geo": [
+    39.159,
+    -108.729
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/uMlnvBd3EQY",
+    "start": 0,
+    "kind": "short",
+    "title": "This chicken lived 18 months without a head #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Mike_the_Headless_Chicken",
+    "title": "Mike the Headless Chicken - Wikipedia"
+   }
   },
   {
    "name": "Bathtub race",
@@ -793,7 +1664,21 @@
    "what": "Motorised bathtubs race across 58 km of open sea.",
    "origin": "Invented in 1967 as a centennial stunt.",
    "wiki": "Bathtub racing",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Bathtub_Race_%283760287506%29.jpg/960px-Bathtub_Race_%283760287506%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Bathtub_Race_%283760287506%29.jpg/960px-Bathtub_Race_%283760287506%29.jpg",
+   "geo": [
+    49.166,
+    -123.94
+   ],
+   "video": {
+    "url": "https://m.youtube.com/shorts/-xCWppJRU3s",
+    "start": 0,
+    "kind": "short",
+    "title": "Racing bathtubs across the sea started in 1967 #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bathtub_racing",
+    "title": "Great International World Championship Bathtub Race - Wikipedia"
+   }
   },
   {
    "name": "Fèt Gede",
@@ -805,7 +1690,21 @@
    "what": "Followers of Vodou honour the Gede spirits of the dead, who are bawdy, joking and dressed in black and purple.",
    "origin": "West African ancestor worship blended with the Catholic Day of the Dead.",
    "wiki": "Gede lwa",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Haitian_vodou_altar_to_Petwo%2C_Rada%2C_and_Gede_spirits%3B_November_5%2C_2010..jpg/960px-Haitian_vodou_altar_to_Petwo%2C_Rada%2C_and_Gede_spirits%3B_November_5%2C_2010..jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Haitian_vodou_altar_to_Petwo%2C_Rada%2C_and_Gede_spirits%3B_November_5%2C_2010..jpg/960px-Haitian_vodou_altar_to_Petwo%2C_Rada%2C_and_Gede_spirits%3B_November_5%2C_2010..jpg",
+   "geo": [
+    18.539,
+    -72.337
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/zdtWZjTUyug",
+    "start": 0,
+    "kind": "short",
+    "title": "Fèt Gede: Haiti's Day of the Dead (It's NOT Halloween)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Gede_lwa",
+    "title": "Gede (Haitian Vodou / Fèt Gede) - Wikipedia"
+   }
   },
   {
    "name": "Hadaka Matsuri",
@@ -818,7 +1717,21 @@
    "origin": "Held for about 500 years. Catching a stick brings a year of luck. Women first joined a similar festival in 2024.",
    "wiki": "Hadaka Matsuri",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Hadaka_Matsuri_%28-Naked_Festival-%29_in_Saidaiji%2C_Japan.jpg/960px-Hadaka_Matsuri_%28-Naked_Festival-%29_in_Saidaiji%2C_Japan.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Hadaka_Matsuri_(-Naked_Festival-)_in_Saidaiji,_Japan.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Hadaka_Matsuri_(-Naked_Festival-)_in_Saidaiji,_Japan.jpg",
+   "geo": [
+    34.652,
+    134.035
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=HNQBtxZlSqw",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Japanese Naked Fighting Man Festival - Saidaiji Eyo Hadaka Matsuri"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hadaka_Matsuri",
+    "title": "Hadaka Matsuri - Wikipedia"
+   }
   },
   {
    "name": "Hōnen Matsuri",
@@ -830,7 +1743,15 @@
    "what": "A 2.5 metre wooden phallus is carried through the streets for a good harvest and fertility.",
    "origin": "An ancient fertility rite at a shrine dedicated to the male principle. A new phallus is carved every year.",
    "wiki": "Hōnensai",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/H%C5%8Dnen_Matsuri_2.JPG/960px-H%C5%8Dnen_Matsuri_2.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/H%C5%8Dnen_Matsuri_2.JPG/960px-H%C5%8Dnen_Matsuri_2.JPG",
+   "geo": [
+    35.316,
+    136.941
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/H%C5%8Dnensai",
+    "title": "Hōnensai - Wikipedia"
+   }
   },
   {
    "name": "Nakizumo (crying sumo)",
@@ -842,7 +1763,21 @@
    "what": "Sumo wrestlers hold babies and try to make them cry. The first to cry wins.",
    "origin": "A crying baby is believed to grow up healthy and scare away demons. Held for about 400 years.",
    "wiki": "Naki Sumo Crying Baby Festival",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Naki_Sumo_Crying_Baby_Festival_Sensoji_Asakusa_2018_1.jpg/960px-Naki_Sumo_Crying_Baby_Festival_Sensoji_Asakusa_2018_1.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Naki_Sumo_Crying_Baby_Festival_Sensoji_Asakusa_2018_1.jpg/960px-Naki_Sumo_Crying_Baby_Festival_Sensoji_Asakusa_2018_1.jpg",
+   "geo": [
+    35.715,
+    139.797
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/6bGlC3ljujc",
+    "start": 0,
+    "kind": "short",
+    "title": "Inside Nakizumo, Japan's 'crying baby sumo' festival. #Shorts #Japan #BBCNews"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Naki_Sumo_Crying_Baby_Festival",
+    "title": "Naki Sumo Crying Baby Festival - Wikipedia"
+   }
   },
   {
    "name": "Onbashira",
@@ -854,7 +1789,21 @@
    "what": "Men ride giant tree trunks down steep slopes and into rivers, then raise them as pillars at the shrine.",
    "origin": "Held for about 1,200 years to renew the shrine's sacred pillars. People have died riding the logs.",
    "wiki": "Onbashira",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Suwa_taisha_harumiya12nt3200.jpg/960px-Suwa_taisha_harumiya12nt3200.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Suwa_taisha_harumiya12nt3200.jpg/960px-Suwa_taisha_harumiya12nt3200.jpg",
+   "geo": [
+    36.0,
+    138.119
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=siEgvT-jyYY",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Riding Giant Logs in Japan's Dangerous 1,200-Year-Old Festival | Short Film Showcase"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Onbashira",
+    "title": "Onbashira - Wikipedia"
+   }
   },
   {
    "name": "Namahage",
@@ -866,7 +1815,15 @@
    "what": "Men dressed as ogres with knives burst into homes, scaring lazy children and asking if anyone has misbehaved.",
    "origin": "They are mountain gods who visit at the new year to cleanse and bless households. UNESCO listed.",
    "wiki": "Namahage",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Namahage.jpg/960px-Namahage.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Namahage.jpg/960px-Namahage.jpg",
+   "geo": [
+    39.886,
+    139.849
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Namahage",
+    "title": "Namahage - Wikipedia"
+   }
   },
   {
    "name": "Danjiri Matsuri",
@@ -878,7 +1835,15 @@
    "what": "Four tonne wooden floats are pulled at a run around tight corners, with a man dancing on the roof.",
    "origin": "Started in 1703 when a lord prayed for a good harvest. The corner turns are the dangerous highlight.",
    "wiki": "Danjiri Matsuri",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/9/96/Danjiri_one.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/96/Danjiri_one.jpg",
+   "geo": [
+    34.461,
+    135.371
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kishiwada_Danjiri_Matsuri",
+    "title": "Kishiwada Danjiri Matsuri - Wikipedia"
+   }
   },
   {
    "name": "Nozawa fire festival",
@@ -890,7 +1855,15 @@
    "what": "Villagers attack a wooden shrine with torches while men aged 25 and 42 defend it, then the shrine is burned.",
    "origin": "25 and 42 are unlucky ages in Japan. Defending the shrine is meant to burn away bad luck.",
    "wiki": "Nozawaonsen",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Nozawa_Onsen_01.jpg/960px-Nozawa_Onsen_01.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Nozawa_Onsen_01.jpg/960px-Nozawa_Onsen_01.jpg",
+   "geo": [
+    36.923,
+    138.442
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Nozawaonsen",
+    "title": "Nozawaonsen - Wikipedia"
+   }
   },
   {
    "name": "Kanto Matsuri",
@@ -902,7 +1875,21 @@
    "what": "Performers balance 12 metre bamboo poles hung with 46 lanterns on their foreheads, hips and shoulders.",
    "origin": "The lantern poles look like ears of rice, a prayer for a good harvest. Dates back to the 1700s.",
    "wiki": "Akita Kantō",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Akita_Kanto.jpg/960px-Akita_Kanto.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Akita_Kanto.jpg/960px-Akita_Kanto.jpg",
+   "geo": [
+    39.72,
+    140.103
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=jtBeUubUa0o",
+    "start": 0,
+    "kind": "youtube",
+    "title": "[ 8K 3D VR180 ] 秋田竿燈まつり 2026 AKITA Kanto Festival"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Akita_Kant%C5%8D",
+    "title": "Akita Kantō - Wikipedia"
+   }
   },
   {
    "name": "Omizutori",
@@ -914,7 +1901,15 @@
    "what": "Monks run huge burning torches along a temple balcony, showering the crowd with embers believed to bring good health.",
    "origin": "Held every year since 752, without a single break, as a rite of repentance for the nation.",
    "wiki": "Omizutori",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Todaiji_Syunie_Nara_JPN_001.JPG/960px-Todaiji_Syunie_Nara_JPN_001.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Todaiji_Syunie_Nara_JPN_001.JPG/960px-Todaiji_Syunie_Nara_JPN_001.JPG",
+   "geo": [
+    34.689,
+    135.844
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Omizutori",
+    "title": "Omizutori - Wikipedia"
+   }
   },
   {
    "name": "Sapporo Snow Festival",
@@ -926,7 +1921,15 @@
    "what": "Hundreds of snow and ice sculptures, some the size of buildings.",
    "origin": "In 1950 high school students built six snow statues in a park. It now draws two million visitors.",
    "wiki": "Sapporo Snow Festival",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/SapporoFestival8.JPG/960px-SapporoFestival8.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/SapporoFestival8.JPG/960px-SapporoFestival8.JPG",
+   "geo": [
+    43.06,
+    141.347
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Sapporo_Snow_Festival",
+    "title": "Sapporo Snow Festival - Wikipedia"
+   }
   },
   {
    "name": "Boryeong Mud Festival",
@@ -938,7 +1941,15 @@
    "what": "Mud wrestling, mud slides and mud baths on the beach.",
    "origin": "Launched in 1998 to market cosmetics made from the area's mineral mud. It became one of Korea's biggest festivals.",
    "wiki": "Boryeong Mud Festival",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mud_Fest_2008_%282679028799%29.jpg/960px-Mud_Fest_2008_%282679028799%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mud_Fest_2008_%282679028799%29.jpg/960px-Mud_Fest_2008_%282679028799%29.jpg",
+   "geo": [
+    36.306,
+    126.516
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Boryeong_Mud_Festival",
+    "title": "Boryeong Mud Festival - Wikipedia"
+   }
   },
   {
    "name": "Hwacheon ice festival",
@@ -951,7 +1962,15 @@
    "origin": "Invented in 2003 to bring winter visitors to a rural county.",
    "wiki": "Hwacheon Sancheoneo Ice Festival",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Hwacheon_Sancheoneo_Ice_Festival_01_%2852620586388%29.jpg/960px-Hwacheon_Sancheoneo_Ice_Festival_01_%2852620586388%29.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Hwacheon_Sancheoneo_Ice_Festival_01_(52620586388).jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Hwacheon_Sancheoneo_Ice_Festival_01_(52620586388).jpg",
+   "geo": [
+    38.106,
+    127.708
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/List_of_South_Korean_festivals#Hwacheon_Sancheoneo_Ice_Festival",
+    "title": "List of South Korean festivals - Wikipedia"
+   }
   },
   {
    "name": "Jindo sea parting",
@@ -962,7 +1981,13 @@
    "type": "story",
    "what": "An exceptionally low tide opens a 2.8 km path through the sea, and thousands walk across.",
    "origin": "A legend of grandmother Ppong, left behind on the island by tigers, whose prayers made the sea split.",
-   "wiki": "Jindo Sea Parting"
+   "wiki": "Jindo Sea Parting",
+   "geo": [
+    34.434,
+    126.351
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Jindo_Miracle_Sea_Road_Festival_099.JPG/960px-Jindo_Miracle_Sea_Road_Festival_099.JPG",
+   "src": "https://commons.wikimedia.org/wiki/File:Jindo_Miracle_Sea_Road_Festival_099.JPG"
   },
   {
    "name": "Pingxi sky lanterns",
@@ -974,7 +1999,15 @@
    "what": "Thousands of paper lanterns with written wishes are released together into the night sky.",
    "origin": "Villagers who fled bandits to the hills used lanterns to signal that the village was safe again.",
    "wiki": "Pingxi Sky Lantern Festival",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/%E5%B9%B3%E6%BA%AA%E5%A4%A9%E7%87%88%E7%AF%801_%E9%84%AD%E6%83%A0%E9%9C%99_%28cropped%29.jpg/960px-%E5%B9%B3%E6%BA%AA%E5%A4%A9%E7%87%88%E7%AF%801_%E9%84%AD%E6%83%A0%E9%9C%99_%28cropped%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/%E5%B9%B3%E6%BA%AA%E5%A4%A9%E7%87%88%E7%AF%801_%E9%84%AD%E6%83%A0%E9%9C%99_%28cropped%29.jpg/960px-%E5%B9%B3%E6%BA%AA%E5%A4%A9%E7%87%88%E7%AF%801_%E9%84%AD%E6%83%A0%E9%9C%99_%28cropped%29.jpg",
+   "geo": [
+    25.026,
+    121.739
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Taiwan_Lantern_Festival",
+    "title": "Taiwan Lantern Festival - Wikipedia"
+   }
   },
   {
    "name": "Yanshui beehive fireworks",
@@ -987,7 +2020,15 @@
    "origin": "In 1885 a cholera epidemic hit the town. People paraded the war god Guan Yu and set off fireworks to chase the disease away.",
    "wiki": "Yanshui Beehive Fireworks Festival",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Yanshui_Beehive_Fireworks_Festival_in_Taiwan.jpg/960px-Yanshui_Beehive_Fireworks_Festival_in_Taiwan.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Yanshui_Beehive_Fireworks_Festival_in_Taiwan.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Yanshui_Beehive_Fireworks_Festival_in_Taiwan.jpg",
+   "geo": [
+    23.32,
+    120.266
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Yanshuei_District",
+    "title": "Yanshuei District - Wikipedia"
+   }
   },
   {
    "name": "Bombing Master Handan",
@@ -999,7 +2040,15 @@
    "what": "A shirtless man playing a god stands on a sedan chair while crowds throw firecrackers at him.",
    "origin": "Handan is a god of wealth who is said to dislike the cold, so people warm him with explosions.",
    "wiki": "Bombing of Master Handan Festival",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Taiwanese_Folk_Activity_-_Handan.jpg/960px-Taiwanese_Folk_Activity_-_Handan.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Taiwanese_Folk_Activity_-_Handan.jpg/960px-Taiwanese_Folk_Activity_-_Handan.jpg",
+   "geo": [
+    22.758,
+    121.144
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bombing_of_Master_Handan_Festival",
+    "title": "Bombing of Master Handan Festival - Wikipedia"
+   }
   },
   {
    "name": "Ghost grappling",
@@ -1009,7 +2058,23 @@
    "month": 9,
    "type": "dead",
    "what": "Teams climb greased poles to a tower of food offerings left for wandering ghosts, and grab the prizes.",
-   "origin": "Banned in 1894 after deaths, revived in 1991 with safety rules."
+   "origin": "Banned in 1894 after deaths, revived in 1991 with safety rules.",
+   "geo": [
+    24.859,
+    121.823
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/%E6%81%86%E6%98%A5%E6%90%B6%E5%AD%A4.jpg/960px-%E6%81%86%E6%98%A5%E6%90%B6%E5%AD%A4.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:%E6%81%86%E6%98%A5%E6%90%B6%E5%AD%A4.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=gjYzVPdq1X8",
+    "start": 0,
+    "kind": "youtube",
+    "title": "頭城搶孤: Toucheng ghost grappling competition: 2023 0917 Changu"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Greasy_pole",
+    "title": "Greasy pole - Wikipedia"
+   }
   },
   {
    "name": "Burning the King Boat",
@@ -1021,7 +2086,15 @@
    "what": "A full-size, hand-built wooden ship is burned on the beach to send plague gods out to sea.",
    "origin": "An old southern Chinese practice to carry epidemics away from the town.",
    "wiki": "Donggang King Boat Festival",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/%E5%8F%B0%E7%81%A3%E6%9D%B1%E6%B8%AF%E9%80%81%E7%8E%8B.jpg/960px-%E5%8F%B0%E7%81%A3%E6%9D%B1%E6%B8%AF%E9%80%81%E7%8E%8B.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/%E5%8F%B0%E7%81%A3%E6%9D%B1%E6%B8%AF%E9%80%81%E7%8E%8B.jpg/960px-%E5%8F%B0%E7%81%A3%E6%9D%B1%E6%B8%AF%E9%80%81%E7%8E%8B.jpg",
+   "geo": [
+    22.466,
+    120.449
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Donggang_King_Boat_Festival",
+    "title": "Donggang King Boat Festival - Wikipedia"
+   }
   },
   {
    "name": "Cheung Chau bun festival",
@@ -1033,7 +2106,15 @@
    "what": "Climbers race up a 14 metre tower of buns at midnight, grabbing as many as they can.",
    "origin": "Started after a plague in the 1700s. A tower collapse in 1978 stopped it; it came back in 2005 with steel towers and harnesses.",
    "wiki": "Cheung Chau Bun Festival",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/CheungChaubun_mountain.jpg/960px-CheungChaubun_mountain.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/CheungChaubun_mountain.jpg/960px-CheungChaubun_mountain.jpg",
+   "geo": [
+    22.208,
+    114.029
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Cheung_Chau_Bun_Festival",
+    "title": "Cheung Chau Bun Festival - Wikipedia"
+   }
   },
   {
    "name": "Dai water splashing",
@@ -1045,7 +2126,21 @@
    "what": "The Dai people's new year: a town-wide water fight, dragon boat races and rockets.",
    "origin": "Shares its roots with Thailand's Songkran: water washes away the old year's bad luck.",
    "wiki": "Water-Sprinkling Festival",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Jinghong%2C_Xishuangbanna%2C_Yunnan%2C_China_-_panoramio_-_18600025200.jpg/960px-Jinghong%2C_Xishuangbanna%2C_Yunnan%2C_China_-_panoramio_-_18600025200.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Jinghong%2C_Xishuangbanna%2C_Yunnan%2C_China_-_panoramio_-_18600025200.jpg/960px-Jinghong%2C_Xishuangbanna%2C_Yunnan%2C_China_-_panoramio_-_18600025200.jpg",
+   "geo": [
+    22.008,
+    100.797
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=jxqksUqXjy8",
+    "start": 0,
+    "kind": "youtube",
+    "title": "#ChinaNow WATCH: Water, wishes and wild fun—let’s join the Water Splashing Festival!"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Water-Sprinkling_Festival",
+    "title": "Water-Sprinkling Festival - Wikipedia"
+   }
   },
   {
    "name": "Songkran",
@@ -1057,7 +2152,21 @@
    "what": "The whole country turns into a water fight with buckets, hoses and water guns.",
    "origin": "Thai New Year. Gently pouring water over elders' hands and Buddha statues washed away bad luck; the street fights grew from that.",
    "wiki": "Songkran (Thailand)",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Songkran_Day_%40_Chiangmai_Wall.jpg/960px-Songkran_Day_%40_Chiangmai_Wall.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Songkran_Day_%40_Chiangmai_Wall.jpg/960px-Songkran_Day_%40_Chiangmai_Wall.jpg",
+   "geo": [
+    13.756,
+    100.502
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=7RbC3BvrH9s",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Songkran in Thailand, traditional Thai New Year festival"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Songkran_(Thailand)",
+    "title": "Songkran (Thailand) - Wikipedia"
+   }
   },
   {
    "name": "Phi Ta Khon",
@@ -1069,7 +2178,15 @@
    "what": "Villagers in ghost masks made from rice steamers and coconut husks dance through town waving wooden phalluses.",
    "origin": "From a Buddhist story: spirits were so happy at a prince's return that they joined his procession.",
    "wiki": "Phi Ta Khon",
-   "img": "https://upload.wikimedia.org/wikipedia/en/5/5c/Ghosts.PeeTaKhon2.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/en/5/5c/Ghosts.PeeTaKhon2.jpg",
+   "geo": [
+    17.28,
+    101.146
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Phi_Ta_Khon",
+    "title": "Phi Ta Khon - Wikipedia"
+   }
   },
   {
    "name": "Monkey Buffet",
@@ -1081,7 +2198,21 @@
    "what": "A banquet of fruit and sweets is laid out for 3,000 monkeys that live among the ruins.",
    "origin": "Invented by a local hotel owner in 1989 to thank the monkeys for bringing tourists.",
    "wiki": "Monkey Buffet Festival",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Lopburi_Prang_Sam_Yot_2.jpg/960px-Lopburi_Prang_Sam_Yot_2.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Lopburi_Prang_Sam_Yot_2.jpg/960px-Lopburi_Prang_Sam_Yot_2.jpg",
+   "geo": [
+    14.803,
+    100.614
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Z2K_GPwigkQ",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Monkey Festival | National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Monkey_Buffet_Festival",
+    "title": "Monkey Buffet Festival - Wikipedia"
+   }
   },
   {
    "name": "Bun Bang Fai rocket festival",
@@ -1093,7 +2224,15 @@
    "what": "Teams launch huge homemade rockets to provoke the rain god; losers are thrown in the mud.",
    "origin": "An old Lao and Isan rite to remind the sky god Phaya Thaen to send the rains before planting.",
    "wiki": "Rocket Festival",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2013_Yasothon_Rocket_Festival_05.jpg/960px-2013_Yasothon_Rocket_Festival_05.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2013_Yasothon_Rocket_Festival_05.jpg/960px-2013_Yasothon_Rocket_Festival_05.jpg",
+   "geo": [
+    15.792,
+    104.145
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Rocket_Festival",
+    "title": "Rocket Festival - Wikipedia"
+   }
   },
   {
    "name": "Phuket Vegetarian Festival",
@@ -1105,7 +2244,15 @@
    "what": "Spirit mediums pierce their cheeks with swords, umbrellas and bicycles while walking in trance.",
    "origin": "In 1825 a Chinese opera troupe fell ill with malaria and recovered after a strict vegetarian diet and rites for the Nine Emperor Gods.",
    "wiki": "Nine Emperor Gods Festival",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Steamed_buns%2C_the_Vegetarian_Festival_in_Phuket_13.JPG/960px-Steamed_buns%2C_the_Vegetarian_Festival_in_Phuket_13.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Steamed_buns%2C_the_Vegetarian_Festival_in_Phuket_13.JPG/960px-Steamed_buns%2C_the_Vegetarian_Festival_in_Phuket_13.JPG",
+   "geo": [
+    7.88,
+    98.392
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Nine_Emperor_Gods_Festival",
+    "title": "Nine Emperor Gods Festival - Wikipedia"
+   }
   },
   {
    "name": "Yi Peng",
@@ -1117,7 +2264,15 @@
    "what": "Thousands of sky lanterns float up together, and krathong floats are set on the river.",
    "origin": "Lanna Buddhist rite of letting go of bad luck. Now mostly at ticketed mass releases.",
    "wiki": "Yi Peng festival",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/LK_03_loy_krathong_yi_peng_san_sai.jpg/960px-LK_03_loy_krathong_yi_peng_san_sai.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/LK_03_loy_krathong_yi_peng_san_sai.jpg/960px-LK_03_loy_krathong_yi_peng_san_sai.jpg",
+   "geo": [
+    18.788,
+    98.985
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Yi_Peng_festival",
+    "title": "Yi Peng festival - Wikipedia"
+   }
   },
   {
    "name": "Taunggyi balloon festival",
@@ -1130,7 +2285,15 @@
    "origin": "A Buddhist festival of lights; the balloons are offerings to a sacred pagoda in the sky.",
    "wiki": "Tazaungdaing festival",
    "img": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Hot_Air_Balloon_shaped_as_Auk-Chin_bird.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Hot_Air_Balloon_shaped_as_Auk-Chin_bird.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Hot_Air_Balloon_shaped_as_Auk-Chin_bird.jpg",
+   "geo": [
+    20.789,
+    97.038
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Taunggyi_Hot_Air_Balloon_Festival",
+    "title": "Taunggyi Hot Air Balloon Festival - Wikipedia"
+   }
   },
   {
    "name": "Pasola",
@@ -1141,7 +2304,17 @@
    "type": "season",
    "what": "Hundreds of horsemen throw wooden spears at each other. Blood spilled is believed to make the land fertile.",
    "origin": "Priests decide the day by the arrival of nyale sea worms on the beach.",
-   "wiki": "Pasola"
+   "wiki": "Pasola",
+   "geo": [
+    -9.733,
+    119.417
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Pasola.jpg/960px-Pasola.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Pasola.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pasola",
+    "title": "Pasola - Wikipedia"
+   }
   },
   {
    "name": "Ma'nene",
@@ -1154,7 +2327,21 @@
    "origin": "Toraja believe the dead stay part of the family; the ritual honours them after the harvest.",
    "wiki": "Ma'nene",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Ma%27Nene_Ritual_in_Toraja.jpg/960px-Ma%27Nene_Ritual_in_Toraja.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Ma%27Nene_Ritual_in_Toraja.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Ma%27Nene_Ritual_in_Toraja.jpg",
+   "geo": [
+    -2.97,
+    119.898
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=MOCbhSsuzXw",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Family Keeps Corpse in House | National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Torajan_people",
+    "title": "Torajan people - Wikipedia"
+   }
   },
   {
    "name": "Ogoh-ogoh",
@@ -1166,7 +2353,15 @@
    "what": "Giant monster effigies are paraded and burned, followed by a day of total silence when the island shuts down.",
    "origin": "Nyepi is old, but the ogoh-ogoh monsters only spread widely in the 1980s. They now feel ancient.",
    "wiki": "Ogoh-ogoh",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Ogoh-ogoh_Kuta_2018.jpg/960px-Ogoh-ogoh_Kuta_2018.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Ogoh-ogoh_Kuta_2018.jpg/960px-Ogoh-ogoh_Kuta_2018.jpg",
+   "geo": [
+    -8.67,
+    115.213
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ogoh-ogoh",
+    "title": "Ogoh-ogoh - Wikipedia"
+   }
   },
   {
    "name": "Kasada",
@@ -1178,7 +2373,21 @@
    "what": "Tenggerese villagers throw offerings into an active volcano crater, while others climb down to catch them.",
    "origin": "Legend of a couple who were granted children only after promising their youngest to the volcano.",
    "wiki": "Yadnya Kasada",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Suasana_Kasada_Di_Gunung_Bromo_Taman_Nasional_Bromo%2C_Tengger_Semeru.jpg/960px-Suasana_Kasada_Di_Gunung_Bromo_Taman_Nasional_Bromo%2C_Tengger_Semeru.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Suasana_Kasada_Di_Gunung_Bromo_Taman_Nasional_Bromo%2C_Tengger_Semeru.jpg/960px-Suasana_Kasada_Di_Gunung_Bromo_Taman_Nasional_Bromo%2C_Tengger_Semeru.jpg",
+   "geo": [
+    -7.942,
+    112.953
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=91Eh6XsSlio",
+    "start": 0,
+    "kind": "youtube",
+    "title": "KASADA, YADNYA YANG BERTAHAN RIBUAN TAHUN............. #kasada #tengger #bromo #hindutengger #hindu"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Yadnya_Kasada",
+    "title": "Yadnya Kasada - Wikipedia"
+   }
   },
   {
    "name": "Perang Pandan",
@@ -1190,7 +2399,15 @@
    "what": "Men duel with bundles of thorny pandan leaves until they bleed, then the wounds are treated with herbs.",
    "origin": "A blood offering to Indra, god of war, in one of Bali's oldest villages.",
    "wiki": "Perang pandan",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Perang_pandan.jpg/960px-Perang_pandan.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Perang_pandan.jpg/960px-Perang_pandan.jpg",
+   "geo": [
+    -8.477,
+    115.566
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Perang_pandan",
+    "title": "Perang pandan - Wikipedia"
+   }
   },
   {
    "name": "Thaipusam",
@@ -1202,7 +2419,15 @@
    "what": "Devotees carry heavy steel frames hooked into their skin up 272 steps to a cave temple.",
    "origin": "A Tamil Hindu festival for Murugan, bigger in Malaysia and Singapore than in India itself.",
    "wiki": "Thaipusam",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Penang_thaipusam_Kavadi_procceession.jpg/960px-Penang_thaipusam_Kavadi_procceession.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Penang_thaipusam_Kavadi_procceession.jpg/960px-Penang_thaipusam_Kavadi_procceession.jpg",
+   "geo": [
+    3.238,
+    101.684
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Thaipusam",
+    "title": "Thaipusam - Wikipedia"
+   }
   },
   {
    "name": "Pahiyas",
@@ -1214,7 +2439,15 @@
    "what": "Houses are covered in colourful rice wafers, fruit and vegetables, which are then eaten.",
    "origin": "A harvest thank-you to San Isidro, patron of farmers.",
    "wiki": "Lucban",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Lucban_Poblacion_Quezon_Avenue_top_view_%28Lucban%2C_Quezon%3B_05-15-2023%29.jpg/960px-Lucban_Poblacion_Quezon_Avenue_top_view_%28Lucban%2C_Quezon%3B_05-15-2023%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Lucban_Poblacion_Quezon_Avenue_top_view_%28Lucban%2C_Quezon%3B_05-15-2023%29.jpg/960px-Lucban_Poblacion_Quezon_Avenue_top_view_%28Lucban%2C_Quezon%3B_05-15-2023%29.jpg",
+   "geo": [
+    14.113,
+    121.557
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Lucban#Pahiyas_festival",
+    "title": "Lucban - Wikipedia"
+   }
   },
   {
    "name": "MassKara",
@@ -1226,7 +2459,15 @@
    "what": "Dancers in smiling masks fill the streets for a month.",
    "origin": "Created in 1980, a year of crisis: sugar prices crashed and a ferry disaster killed hundreds of locals. The smiles were deliberate.",
    "wiki": "MassKara Festival",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/CVP_4421.jpg/960px-CVP_4421.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/CVP_4421.jpg/960px-CVP_4421.jpg",
+   "geo": [
+    10.676,
+    122.951
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/MassKara_Festival",
+    "title": "MassKara Festival - Wikipedia"
+   }
   },
   {
    "name": "Moriones",
@@ -1238,7 +2479,15 @@
    "what": "Men in masks of Roman soldiers roam the island all week, ending in the story of a centurion who converts.",
    "origin": "Re-enacts the legend of Longinus, the soldier who pierced Christ's side and was healed by his blood.",
    "wiki": "Moriones Festival",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Moriones_soldier.jpg/960px-Moriones_soldier.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Moriones_soldier.jpg/960px-Moriones_soldier.jpg",
+   "geo": [
+    13.446,
+    121.84
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Moriones_Festival",
+    "title": "Moriones Festival - Wikipedia"
+   }
   },
   {
    "name": "Chém lợn",
@@ -1250,7 +2499,15 @@
    "what": "A pig was sacrificed with a single sword stroke in front of the village; now done behind screens.",
    "origin": "Honours a general who raised pigs to feed his troops. Public slaughter was restricted after protests.",
    "img": "https://upload.wikimedia.org/wikipedia/commons/6/63/Butchering_a_pig_in_North_Vietnam.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Butchering_a_pig_in_North_Vietnam.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Butchering_a_pig_in_North_Vietnam.jpg",
+   "geo": [
+    21.148,
+    106.058
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pig-chopping_Festival",
+    "title": "Pig-chopping Festival - Wikipedia"
+   }
   },
   {
    "name": "Lathmar Holi",
@@ -1262,7 +2519,21 @@
    "what": "Women beat men with long sticks while the men hide behind shields.",
    "origin": "Re-enacts Krishna teasing Radha and her friends, who chased him out of their village.",
    "wiki": "Lathmar Holi",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Lathmar_Holi_2022_in_Nandgaon%2C_Uttar_Pradesh_%28edited%29.jpg/960px-Lathmar_Holi_2022_in_Nandgaon%2C_Uttar_Pradesh_%28edited%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Lathmar_Holi_2022_in_Nandgaon%2C_Uttar_Pradesh_%28edited%29.jpg/960px-Lathmar_Holi_2022_in_Nandgaon%2C_Uttar_Pradesh_%28edited%29.jpg",
+   "geo": [
+    27.648,
+    77.376
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=e0MuLPL91mo",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Barsana Lathmar Holi 2026 😱 World’s Craziest Holi | Real Crowd & Full Action"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Lathmar_Holi",
+    "title": "Lathmar Holi - Wikipedia"
+   }
   },
   {
    "name": "Gotmar Mela",
@@ -1273,7 +2544,17 @@
    "type": "chaos",
    "what": "Two villages hurl stones at each other across a river to grab a flag from a tree in the middle. Injuries are common.",
    "origin": "Legend of a boy from one village who eloped with a girl from the other; the villagers stoned them as they crossed the river.",
-   "wiki": "Gotmar Mela"
+   "wiki": "Gotmar Mela",
+   "geo": [
+    21.595,
+    78.524
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Gotmar_Fair%2C_Pandhurna_-_panoramio.jpg/960px-Gotmar_Fair%2C_Pandhurna_-_panoramio.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Gotmar_Fair,_Pandhurna_-_panoramio.jpg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Pandhurna",
+    "title": "Pandhurna - Wikipedia"
+   }
   },
   {
    "name": "Kumbh Mela",
@@ -1285,7 +2566,21 @@
    "what": "The largest human gathering on Earth: tens of millions bathe in sacred rivers, led by naked ash-covered ascetics.",
    "origin": "From the myth of gods and demons fighting over a pot of immortal nectar, which spilled drops at four places.",
    "wiki": "Kumbh Mela",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Third_Shahi_Snan_in_Hari_Ki_Pauri.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Third_Shahi_Snan_in_Hari_Ki_Pauri.jpg",
+   "geo": [
+    25.435,
+    81.887
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=BXWrL86phYc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Millions head to India's Kumbh Mela festival, the largest gathering of humanity on Earth | BBC News"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kumbh_Mela",
+    "title": "Kumbh Mela - Wikipedia"
+   }
   },
   {
    "name": "Thrissur Pooram",
@@ -1297,7 +2592,21 @@
    "what": "Rival temples bring 30 decorated elephants each and compete by swapping colourful parasols, then fireworks.",
    "origin": "Started around 1798 by a local ruler, after some temples were shut out of another festival.",
    "wiki": "Thrissur Pooram",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Kudamatom_at_thrissur_pooram_2013_7618.JPG/960px-Kudamatom_at_thrissur_pooram_2013_7618.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Kudamatom_at_thrissur_pooram_2013_7618.JPG/960px-Kudamatom_at_thrissur_pooram_2013_7618.JPG",
+   "geo": [
+    10.524,
+    76.214
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Pje6icTVW9g",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Thrissur Pooram Kerala"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Thrissur_Pooram",
+    "title": "Thrissur Pooram - Wikipedia"
+   }
   },
   {
    "name": "Hornbill Festival",
@@ -1310,7 +2619,15 @@
    "origin": "Created by the state government in 2000 to bring tribes together and attract visitors.",
    "wiki": "Hornbill Festival",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Hornbill_Festival_Nagaland_01.jpg/960px-Hornbill_Festival_Nagaland_01.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Hornbill_Festival_Nagaland_01.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Hornbill_Festival_Nagaland_01.jpg",
+   "geo": [
+    25.617,
+    94.116
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hornbill_Festival",
+    "title": "Hornbill Festival - Wikipedia"
+   }
   },
   {
    "name": "Kambala",
@@ -1322,7 +2639,15 @@
    "what": "Pairs of buffaloes race through muddy paddy fields, driven by a runner holding on behind.",
    "origin": "Farmers' thanks for the harvest, once a display of strong animals.",
    "wiki": "Kambala",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Kadri_Kambala.jpg/960px-Kadri_Kambala.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Kadri_Kambala.jpg/960px-Kadri_Kambala.jpg",
+   "geo": [
+    12.914,
+    74.856
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kambala",
+    "title": "Kambala - Wikipedia"
+   }
   },
   {
    "name": "Gai Jatra",
@@ -1334,7 +2659,21 @@
    "what": "Families who lost someone that year parade with cows, and satire of the powerful is allowed.",
    "origin": "In the 1600s a king created it to show his grieving queen that every family loses someone.",
    "wiki": "Gai Jatra",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/9/92/Gaijatra_01.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/92/Gaijatra_01.jpg",
+   "geo": [
+    27.704,
+    85.307
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=qkNz7sI8n4M",
+    "start": 0,
+    "kind": "youtube",
+    "title": "GAI JATRA 2081 - Sa Paru, KATHMANDU, Festival of NEPAL - Part 2"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Gai_Jatra",
+    "title": "Gai Jatra - Wikipedia"
+   }
   },
   {
    "name": "Kukur Tihar",
@@ -1346,7 +2685,15 @@
    "what": "Every dog in the country gets a flower garland, a red tika and a feast.",
    "origin": "Part of Tihar, honouring dogs as messengers of Yama, god of death.",
    "wiki": "Kukur Tihar",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Labrador_Retriever_con_guirnalda_y_Tilaka.jpg/960px-Labrador_Retriever_con_guirnalda_y_Tilaka.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Labrador_Retriever_con_guirnalda_y_Tilaka.jpg/960px-Labrador_Retriever_con_guirnalda_y_Tilaka.jpg",
+   "geo": [
+    28.209,
+    83.986
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kukur_Tihar",
+    "title": "Kukur Tihar - Wikipedia"
+   }
   },
   {
    "name": "Bisket Jatra",
@@ -1358,7 +2705,21 @@
    "what": "Rival halves of the town fight a tug of war with a giant chariot, then pull down a huge pole.",
    "origin": "Legend of a princess whose husbands kept dying on their wedding night, killed by two snakes.",
    "wiki": "Bisket Jatra",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Bisket_Jatra_VIbes.jpg/960px-Bisket_Jatra_VIbes.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Bisket_Jatra_VIbes.jpg/960px-Bisket_Jatra_VIbes.jpg",
+   "geo": [
+    27.672,
+    85.429
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=x0GVSmgmqss",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Biska Jatra Bhaktapur | Bisket Lingo Dhaleko | Lingo Jatra | Bisket Jatra Khwopa | @thuyavlog"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bisket_Jatra",
+    "title": "Bisket Jatra - Wikipedia"
+   }
   },
   {
    "name": "Chaharshanbe Suri",
@@ -1370,7 +2731,21 @@
    "what": "People jump over bonfires singing 'my yellowness to you, your redness to me'.",
    "origin": "A Zoroastrian fire rite that survived 1,400 years of Islamic rule by becoming a family custom.",
    "wiki": "Chaharshanbe Suri",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Fire-festival-in-Iran.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Fire-festival-in-Iran.jpg",
+   "geo": [
+    35.689,
+    51.389
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=1qmjhIzK-q4",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Chaharshanbe Suri, the fire jumping festival in Iran"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Chaharshanbe_Suri",
+    "title": "Chaharshanbe Suri - Wikipedia"
+   }
   },
   {
    "name": "Buzkashi",
@@ -1383,7 +2758,21 @@
    "origin": "A Central Asian nomad game said to go back to the Mongol era.",
    "wiki": "Buzkashi",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Buzkashi%2C_Afghanistan_traditional_sport.jpg/960px-Buzkashi%2C_Afghanistan_traditional_sport.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Buzkashi,_Afghanistan_traditional_sport.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Buzkashi,_Afghanistan_traditional_sport.jpg",
+   "geo": [
+    36.709,
+    67.11
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=_UB3eA8B4qI",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Buzkashi: The Most Dangerous Sport"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Buzkashi",
+    "title": "Buzkashi - Wikipedia"
+   }
   },
   {
    "name": "Camel wrestling",
@@ -1396,7 +2785,15 @@
    "origin": "Nomads' winter custom, staged during mating season when camels fight anyway.",
    "wiki": "Camel wrestling",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Camel_wrestling_festival.jpg/960px-Camel_wrestling_festival.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Camel_wrestling_festival.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Camel_wrestling_festival.jpg",
+   "geo": [
+    37.951,
+    27.369
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Camel_wrestling",
+    "title": "Camel wrestling - Wikipedia"
+   }
   },
   {
    "name": "Hamar bull jumping",
@@ -1408,7 +2805,15 @@
    "what": "A young man must run naked across the backs of a line of bulls to become an adult.",
    "origin": "A Hamar coming of age rite. Women relatives ask to be whipped to show their support.",
    "wiki": "Hamar people",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Ritual_face_painting_at_a_Hamer_bull_jumping_ceremony_%2811%29_%2829152907641%29.jpg/960px-Ritual_face_painting_at_a_Hamer_bull_jumping_ceremony_%2811%29_%2829152907641%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Ritual_face_painting_at_a_Hamer_bull_jumping_ceremony_%2811%29_%2829152907641%29.jpg/960px-Ritual_face_painting_at_a_Hamer_bull_jumping_ceremony_%2811%29_%2829152907641%29.jpg",
+   "geo": [
+    4.966,
+    36.489
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Hamar_people",
+    "title": "Hamar people - Wikipedia"
+   }
   },
   {
    "name": "Argungu Fishing Festival",
@@ -1420,7 +2825,15 @@
    "what": "Thousands of men jump into a river at once to catch the biggest fish by hand, with gourds and nets.",
    "origin": "Marks a 1934 peace between two rival kingdoms. It paused for years and returned in 2020.",
    "wiki": "Argungu Fishing Festival",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Argungu_fishing_and_cultural_festival_23.jpg/960px-Argungu_fishing_and_cultural_festival_23.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Argungu_fishing_and_cultural_festival_23.jpg/960px-Argungu_fishing_and_cultural_festival_23.jpg",
+   "geo": [
+    12.745,
+    4.525
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Argungu_Fishing_Festival",
+    "title": "Argungu Fishing Festival - Wikipedia"
+   }
   },
   {
    "name": "Crépissage of Djenné",
@@ -1432,7 +2845,15 @@
    "what": "The whole town replasters the world's largest mud building, its great mosque, in one day, racing in teams.",
    "origin": "Rain erodes the mud every year. The repair became a festival of competing neighbourhoods.",
    "wiki": "Great Mosque of Djenné",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Djenne_great_mud_mosque.jpg/960px-Djenne_great_mud_mosque.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Djenne_great_mud_mosque.jpg/960px-Djenne_great_mud_mosque.jpg",
+   "geo": [
+    13.905,
+    -4.555
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Djenn%C3%A9",
+    "title": "Great Mosque of Djenné - Wikipedia"
+   }
   },
   {
    "name": "Gerewol",
@@ -1444,7 +2865,15 @@
    "what": "Wodaabe men in makeup dance for hours, showing the whites of their eyes and teeth; women choose the most beautiful.",
    "origin": "A courtship gathering of nomadic herders, when the clans meet after the rains.",
    "wiki": "Guérewol",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Niger_Foudouk_Geerewol_der_Wodaabe_Sept._05-SD_%28extrait%29.webm/500px-Niger_Foudouk_Geerewol_der_Wodaabe_Sept._05-SD_%28extrait%29.webm.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Niger_Foudouk_Geerewol_der_Wodaabe_Sept._05-SD_%28extrait%29.webm/500px-Niger_Foudouk_Geerewol_der_Wodaabe_Sept._05-SD_%28extrait%29.webm.jpg",
+   "geo": [
+    16.786,
+    6.934
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Wodaabe",
+    "title": "Wodaabe - Wikipedia"
+   }
   },
   {
    "name": "Imilchil marriage festival",
@@ -1456,7 +2885,15 @@
    "what": "Berber tribes gather and young people choose partners, sometimes marrying on the spot.",
    "origin": "Legend of two lovers from feuding tribes whose tears formed two lakes.",
    "wiki": "Imilchil",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/20180922_183434_%D8%A5%D9%85%D9%84%D8%B4%D9%8A%D9%84_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8.jpg/960px-20180922_183434_%D8%A5%D9%85%D9%84%D8%B4%D9%8A%D9%84_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/20180922_183434_%D8%A5%D9%85%D9%84%D8%B4%D9%8A%D9%84_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8.jpg/960px-20180922_183434_%D8%A5%D9%85%D9%84%D8%B4%D9%8A%D9%84_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8.jpg",
+   "geo": [
+    32.154,
+    -5.626
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Imilchil",
+    "title": "Imilchil - Wikipedia"
+   }
   },
   {
    "name": "Sun festival",
@@ -1468,7 +2905,21 @@
    "what": "Sunlight shoots 60 metres into the temple and lights up the statues in its inner room.",
    "origin": "Built that way by Ramesses II over 3,000 years ago. The temple was moved in the 1960s, shifting the dates by a day.",
    "wiki": "Abu Simbel",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Ramsis%2C_Aswan_Governorate%2C_Egypt_-_panoramio.jpg/960px-Ramsis%2C_Aswan_Governorate%2C_Egypt_-_panoramio.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Ramsis%2C_Aswan_Governorate%2C_Egypt_-_panoramio.jpg/960px-Ramsis%2C_Aswan_Governorate%2C_Egypt_-_panoramio.jpg",
+   "geo": [
+    22.337,
+    31.626
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=bErjsgOzJ_g",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Abu Simbel Solar Alignment"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Abu_Simbel",
+    "title": "Abu Simbel - Wikipedia"
+   }
   },
   {
    "name": "Kuomboka",
@@ -1480,7 +2931,21 @@
    "what": "The Lozi king travels by giant royal barge to higher ground as the Zambezi floods, paddled by 100 men.",
    "origin": "A real yearly move away from the floodplain that became a royal ceremony.",
    "wiki": "Kuomboka",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/1/10/Nalikwanda.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/10/Nalikwanda.jpg",
+   "geo": [
+    -15.277,
+    23.127
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=QZdNhbdwI9k",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Kuomboka ceremony 2026 The Litunga King of Barotseland sounded the Maoma royal drums. "
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kuomboka",
+    "title": "Kuomboka - Wikipedia"
+   }
   },
   {
    "name": "Famadihana",
@@ -1493,7 +2958,15 @@
    "origin": "Ancestors are believed to join the dead fully only when their bodies decay; until then, families keep them close.",
    "wiki": "Famadihana",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Famadihana_reburial_razana_ancestor_Madagascar.jpg/960px-Famadihana_reburial_razana_ancestor_Madagascar.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Famadihana_reburial_razana_ancestor_Madagascar.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Famadihana_reburial_razana_ancestor_Madagascar.jpg",
+   "geo": [
+    -18.879,
+    47.508
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Famadihana",
+    "title": "Famadihana - Wikipedia"
+   }
   },
   {
    "name": "Mwaka Kogwa",
@@ -1505,7 +2978,15 @@
    "what": "Men beat each other with banana stalks to settle grudges, then a hut is burned for good luck.",
    "origin": "Persian new year customs carried by traders over centuries.",
    "wiki": "Makunduchi",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Makunduchi_%2CZanzibar.jpg/960px-Makunduchi_%2CZanzibar.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Makunduchi_%2CZanzibar.jpg/960px-Makunduchi_%2CZanzibar.jpg",
+   "geo": [
+    -6.418,
+    39.552
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Makunduchi",
+    "title": "Makunduchi - Wikipedia"
+   }
   },
   {
    "name": "Aboakyer",
@@ -1518,7 +2999,15 @@
    "origin": "The god once demanded a human sacrifice; the people asked to give an animal instead.",
    "wiki": "Aboakyer festival",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Aboakyer_festival_in_Winneba_2.jpg/960px-Aboakyer_festival_in_Winneba_2.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Aboakyer_festival_in_Winneba_2.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Aboakyer_festival_in_Winneba_2.jpg",
+   "geo": [
+    5.351,
+    -0.623
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Aboakyer_festival",
+    "title": "Aboakyer festival - Wikipedia"
+   }
   },
   {
    "name": "Voodoo Day",
@@ -1531,7 +3020,15 @@
    "origin": "Made a national holiday in the 1990s to recognise a religion long suppressed.",
    "wiki": "Vodun Days",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Brothers_in_Ouidah.jpg/960px-Brothers_in_Ouidah.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Brothers_in_Ouidah.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Brothers_in_Ouidah.jpg",
+   "geo": [
+    6.363,
+    2.085
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Vodun_Days",
+    "title": "Vodun Days - Wikipedia"
+   }
   },
   {
    "name": "Nagol land diving",
@@ -1543,7 +3040,21 @@
    "what": "Men dive head first from 30 metre wooden towers with vines tied to their ankles.",
    "origin": "Legend of a woman who escaped her husband by jumping from a tree with vines tied on. Bungee jumping was inspired by it.",
    "wiki": "Land diving",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Landdiving1.jpg/960px-Landdiving1.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Landdiving1.jpg/960px-Landdiving1.jpg",
+   "geo": [
+    -15.925,
+    168.188
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=A88fFm9dbVQ",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Dangerous Rites: Vine Bungee Jumping | National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Land_diving",
+    "title": "Land diving - Wikipedia"
+   }
   },
   {
    "name": "Henley-on-Todd",
@@ -1555,7 +3066,21 @@
    "what": "A boat regatta on a dry riverbed: crews run inside bottomless boats.",
    "origin": "Invented in 1962. It was once cancelled because the river had water in it.",
    "wiki": "Henley-on-Todd Regatta",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Boat_Race_in_the_Desert.jpg/960px-Boat_Race_in_the_Desert.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Boat_Race_in_the_Desert.jpg/960px-Boat_Race_in_the_Desert.jpg",
+   "geo": [
+    -23.698,
+    133.881
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Gyh3-hq-GdA",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Henley on Todd: Australia's craziest regatta"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Henley-on-Todd_Regatta",
+    "title": "Henley-on-Todd Regatta - Wikipedia"
+   }
   },
   {
    "name": "Beer Can Regatta",
@@ -1567,7 +3092,21 @@
    "what": "Boats built from empty beer cans race in the harbour.",
    "origin": "Started in 1974 as a clean-up of cans after a cyclone.",
    "wiki": "Darwin Beer Can Regatta",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Darwin%27s_Beer_Can_Regatta_in_August_1977_02.jpg/960px-Darwin%27s_Beer_Can_Regatta_in_August_1977_02.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Darwin%27s_Beer_Can_Regatta_in_August_1977_02.jpg/960px-Darwin%27s_Beer_Can_Regatta_in_August_1977_02.jpg",
+   "geo": [
+    -12.445,
+    130.831
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=i31INgpLeRM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Darwin's annual Beer Can Regatta | Guardian Australia"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Darwin_Beer_Can_Regatta",
+    "title": "Darwin Beer Can Regatta - Wikipedia"
+   }
   },
   {
    "name": "Parkes Elvis Festival",
@@ -1579,7 +3118,15 @@
    "what": "A country town fills with thousands of Elvis impersonators.",
    "origin": "A local couple started it in 1993 because their restaurant was called Gracelands.",
    "wiki": "Parkes Elvis Festival",
-   "noimg": true
+   "noimg": true,
+   "geo": [
+    -33.137,
+    148.176
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Parkes_Elvis_Festival",
+    "title": "Parkes Elvis Festival - Wikipedia"
+   }
   },
   {
    "name": "Cockroach races",
@@ -1591,7 +3138,15 @@
    "what": "Cockroaches race in a ring at a pub.",
    "origin": "Started in 1982 after a bar argument over whose city had the fastest cockroaches.",
    "wiki": "Cockroach racing",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Cockroach_Racing_at_Lost_Vegas.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Cockroach_Racing_at_Lost_Vegas.jpg",
+   "geo": [
+    -27.47,
+    153.035
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Cockroach_racing",
+    "title": "Cockroach racing - Wikipedia"
+   }
   },
   {
    "name": "Goroka Show",
@@ -1604,7 +3159,15 @@
    "origin": "Started in 1957 by Australian patrol officers. It became a celebration of the tribes' own identities.",
    "wiki": "Goroka Show",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Goroka_Show_2016_Banner_V2.jpg/960px-Goroka_Show_2016_Banner_V2.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Goroka_Show_2016_Banner_V2.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Goroka_Show_2016_Banner_V2.jpg",
+   "geo": [
+    -6.083,
+    145.387
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Goroka_Show",
+    "title": "Goroka Show - Wikipedia"
+   }
   },
   {
    "name": "Tapati Rapa Nui",
@@ -1616,7 +3179,15 @@
    "what": "Young men slide down a volcano on banana tree trunks at up to 80 km/h, and two clans compete to crown their queen.",
    "origin": "Started in 1975 to revive the island's culture and games.",
    "wiki": "Tapati",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/6/62/Murti_of_Tapati.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/62/Murti_of_Tapati.jpg",
+   "geo": [
+    -27.15,
+    -109.433
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Easter_Island",
+    "title": "Easter Island - Wikipedia"
+   }
   },
   {
    "name": "Antarctic Midwinter",
@@ -1628,7 +3199,15 @@
    "what": "On the darkest day, crews at every station hold a formal dinner and swap handmade gifts.",
    "origin": "The polar explorers marked midwinter; the bases kept it.",
    "wiki": "Midwinter Day",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Scott%27s_last_expedition_-_Midwinter_Day%2C_1912_-_the_officers_.jpg/960px-Scott%27s_last_expedition_-_Midwinter_Day%2C_1912_-_the_officers_.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Scott%27s_last_expedition_-_Midwinter_Day%2C_1912_-_the_officers_.jpg/960px-Scott%27s_last_expedition_-_Midwinter_Day%2C_1912_-_the_officers_.jpg",
+   "geo": [
+    -77.842,
+    166.686
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Midwinter_Day",
+    "title": "Midwinter Day - Wikipedia"
+   }
   }
  ],
  "intro": "The odd, local, sometimes dangerous festivals that only one place has: what happens, and how each one started.",

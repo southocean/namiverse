@@ -55,7 +55,21 @@
     "disputed"
    ],
    "wiki": "Furnace Creek, California",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Furnace_Creek_Ranch_Entrance_2.JPG/960px-Furnace_Creek_Ranch_Entrance_2.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Furnace_Creek_Ranch_Entrance_2.JPG/960px-Furnace_Creek_Ranch_Entrance_2.JPG",
+   "geo": [
+    36.458,
+    -116.867
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/6_92rvbwTPM",
+    "start": 0,
+    "kind": "short",
+    "title": "Death Valley: Hottest Place on Earth #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Highest_temperature_recorded_on_Earth",
+    "title": "Furnace Creek, California - Wikipedia"
+   }
   },
   {
    "name": "Dallol, Danakil Depression",
@@ -72,7 +86,21 @@
     "rift"
    ],
    "wiki": "Dallol (ghost town)",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Ruins_of_Dallol%2C_Ethiopia.jpg/960px-Ruins_of_Dallol%2C_Ethiopia.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Ruins_of_Dallol%2C_Ethiopia.jpg/960px-Ruins_of_Dallol%2C_Ethiopia.jpg",
+   "geo": [
+    14.242,
+    40.299
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/12yGi8TTqJM",
+    "start": 0,
+    "kind": "short",
+    "title": "Inside Ethiopia's Danakil Depression: Boiling Acid Pools & 120°F Heat"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Dallol_(hydrothermal_system)",
+    "title": "Dallol (hydrothermal system) - Wikipedia"
+   }
   },
   {
    "name": "Dasht-e Lut surface heat",
@@ -89,7 +117,21 @@
     "desert"
    ],
    "wiki": "Lut Desert",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Dasht-e_Lut_Desert_in_Kerman_Province_02.jpg/960px-Dasht-e_Lut_Desert_in_Kerman_Province_02.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Dasht-e_Lut_Desert_in_Kerman_Province_02.jpg/960px-Dasht-e_Lut_Desert_in_Kerman_Province_02.jpg",
+   "geo": [
+    30.6,
+    59.1
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/4k0xFyRSCxY",
+    "start": 0,
+    "kind": "short",
+    "title": "The Hottest Ground on Earth Is in Iran 🔥 80.8°C (Lut Desert)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Lut_Desert",
+    "title": "Dasht-e Lut - Wikipedia"
+   }
   },
   {
    "name": "Jacobabad and Persian Gulf wet-bulb limits",
@@ -106,7 +148,21 @@
     "lethal"
    ],
    "wiki": "Wet-bulb temperature",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Sling_psychrometer.JPG/960px-Sling_psychrometer.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Sling_psychrometer.JPG/960px-Sling_psychrometer.JPG",
+   "geo": [
+    28.281,
+    68.438
+   ],
+   "video": {
+    "url": "https://m.youtube.com/shorts/ZrFjcAKpKcs",
+    "start": 0,
+    "kind": "short",
+    "title": "Jacobabad: The City That Can Kill You in 1 Hour ☠️🌡️ #shorts"
+   },
+   "article": {
+    "url": "https://news.mit.edu/2015/study-persian-gulf-deadly-heat-1026",
+    "title": "Wet-Bulb Temperature Limits in Jacobabad and the Persian Gulf - MIT"
+   }
   },
   {
    "name": "Turpan Depression",
@@ -123,7 +179,21 @@
     "irrigation"
    ],
    "wiki": "Turpan Depression",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Turpan_Depression%2C_nestled_at_the_foot_of_China%E2%80%99s_Bogda_Mountains.jpg/960px-Turpan_Depression%2C_nestled_at_the_foot_of_China%E2%80%99s_Bogda_Mountains.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Turpan_Depression%2C_nestled_at_the_foot_of_China%E2%80%99s_Bogda_Mountains.jpg/960px-Turpan_Depression%2C_nestled_at_the_foot_of_China%E2%80%99s_Bogda_Mountains.jpg",
+   "geo": [
+    42.783,
+    89.267
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/RwYo9My2ca4",
+    "start": 0,
+    "kind": "short",
+    "title": "疆吐鲁番火焰山地表温度突破80℃新"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Turpan_Depression",
+    "title": "Turpan Depression - Wikipedia"
+   }
   },
   {
    "name": "Marble Bar's 160-day heatwave",
@@ -140,7 +210,21 @@
     "outback"
    ],
    "wiki": "Marble Bar, Western Australia",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/155_Chinaman%27s_Pool%2C_Marble_Bar%2C_July_1976_%2851776233978%29.jpg/960px-155_Chinaman%27s_Pool%2C_Marble_Bar%2C_July_1976_%2851776233978%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/155_Chinaman%27s_Pool%2C_Marble_Bar%2C_July_1976_%2851776233978%29.jpg/960px-155_Chinaman%27s_Pool%2C_Marble_Bar%2C_July_1976_%2851776233978%29.jpg",
+   "geo": [
+    -21.175,
+    119.745
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/WcjnbRZMKlc",
+    "start": 0,
+    "kind": "short",
+    "title": "Australia's Hottest Town Baked for 160 Days?!"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Marble_Bar,_Western_Australia",
+    "title": "Marble Bar, Western Australia - Wikipedia"
+   }
   },
   {
    "name": "Vostok Station and the East Antarctic Plateau",
@@ -157,7 +241,15 @@
     "satellite"
    ],
    "wiki": "Vostok Station",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Vostok_Station_2024.png/960px-Vostok_Station_2024.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Vostok_Station_2024.png/960px-Vostok_Station_2024.png",
+   "geo": [
+    -78.464,
+    106.837
+   ],
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Vostok_Station",
+    "title": "Vostok Station - Wikipedia"
+   }
   },
   {
    "name": "Klinck Station, Greenland Ice Sheet",
@@ -174,7 +266,21 @@
     "arctic"
    ],
    "wiki": "Greenland ice sheet",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Greenland_ice_sheet_AMSL_thickness_map-en.png/960px-Greenland_ice_sheet_AMSL_thickness_map-en.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Greenland_ice_sheet_AMSL_thickness_map-en.png/960px-Greenland_ice_sheet_AMSL_thickness_map-en.png",
+   "geo": [
+    72.3,
+    -40.5
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/bobsBHP9iNA",
+    "start": 0,
+    "kind": "short",
+    "title": "Lowest temperature ever recorded in Greenland #greenland #cold #temperature #world #map #geography"
+   },
+   "article": {
+    "url": "https://wmo.int/news/media-centre/wmo-verifies-696degc-greenland-temperature-northern-hemisphere-record",
+    "title": "WMO Verifies -69.6°C Greenland Temperature as Northern Hemisphere Record"
+   }
   },
   {
    "name": "Ust-Shchuger European cold record",
@@ -190,7 +296,21 @@
     "europe",
     "arctic-air"
    ],
-   "wiki": "Ust-Shchuger"
+   "wiki": "Ust-Shchuger",
+   "geo": [
+    64.267,
+    57.617
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=LGjTR9t9jcE",
+    "start": 0,
+    "kind": "youtube",
+    "title": "-58°C: यूरोप की सबसे सर्द जगह उस्त-शचुगोर | Ust-Shchugor Extreme Cold"
+   },
+   "article": {
+    "url": "https://wmo.int/asu-map?original_nid=21824&map=Temp_012&book=21486",
+    "title": "Europe: Lowest Temperature (-58.1°C at Ust' Shchugor) - WMO"
+   }
   },
   {
    "name": "Mawsynram and Cherrapunji",
@@ -207,7 +327,22 @@
     "orographic"
    ],
    "wiki": "Mawsynram",
-   "noimg": true
+   "geo": [
+    25.298,
+    91.583
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Mawsynram%2C_Meghalaya.jpg/960px-Mawsynram%2C_Meghalaya.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Mawsynram,_Meghalaya.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/rM2Uc6eIBFQ",
+    "start": 0,
+    "kind": "short",
+    "title": "Day 78/100 🌧️ Welcome to the wettest place on Earth -Mawsynram, Meghalaya #cherrapunji #waterfall"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Mawsynram",
+    "title": "Mawsynram - Wikipedia"
+   }
   },
   {
    "name": "Tutunendo and Lloró, Chocó",
@@ -224,7 +359,21 @@
     "year-round"
    ],
    "wiki": "Tutunendo",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Llegando_la_noche_en_Tutunendo_28052019.jpg/960px-Llegando_la_noche_en_Tutunendo_28052019.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Llegando_la_noche_en_Tutunendo_28052019.jpg/960px-Llegando_la_noche_en_Tutunendo_28052019.jpg",
+   "geo": [
+    5.747,
+    -76.533
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/vHRHcDK2fqA",
+    "start": 0,
+    "kind": "short",
+    "title": "PART 18: This Colombian Town Gets Rain 300 Days a Year | Lloró#shorts#viral#fyp#facts#history"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Llor%C3%B3",
+    "title": "Lloró - Wikipedia"
+   }
   },
   {
    "name": "Mount Baker snowfall record",
@@ -241,7 +390,21 @@
     "la-nina"
    ],
    "wiki": "Mt. Baker Ski Area",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/MtBakerSkiAreaLodge.JPG/960px-MtBakerSkiAreaLodge.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/MtBakerSkiAreaLodge.JPG/960px-MtBakerSkiAreaLodge.JPG",
+   "geo": [
+    48.857,
+    -121.665
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/v_0wL5alYAQ",
+    "start": 0,
+    "kind": "short",
+    "title": "1,140 Inches of Snow in One Winter. Mount Baker 1998-99 #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Mt._Baker_Ski_Area",
+    "title": "Mount Baker Ski Area - Wikipedia"
+   }
   },
   {
    "name": "Aomori and Japan's snow country",
@@ -258,7 +421,21 @@
     "city"
    ],
    "wiki": "Aomori",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Aomori_Montage.jpg/960px-Aomori_Montage.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Aomori_Montage.jpg/960px-Aomori_Montage.jpg",
+   "geo": [
+    40.822,
+    140.747
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=oAzLM_rNA8g",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Inside Japan's Snowiest City: Life Buried Under 20 Feet of Snow | 4K Documentary"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Aomori",
+    "title": "Aomori - Wikipedia"
+   }
   },
   {
    "name": "Foc-Foc, Réunion Island",
@@ -275,7 +452,21 @@
     "island"
    ],
    "wiki": "Réunion",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Armoiries_R%C3%A9union.svg/960px-Armoiries_R%C3%A9union.svg.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Armoiries_R%C3%A9union.svg/960px-Armoiries_R%C3%A9union.svg.png",
+   "geo": [
+    -21.229,
+    55.668
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/k9uWYTK6SRA",
+    "start": 0,
+    "kind": "short",
+    "title": "This Is the Most Rain Ever Recorded in One Day"
+   },
+   "article": {
+    "url": "https://wmo.int/asu-map?original_nid=21824&map=Rain_081&book=21486",
+    "title": "World: Greatest 24-Hour Rainfall (Foc-Foc, La Réunion) - WMO"
+   }
   },
   {
    "name": "Mount Waiʻaleʻale, Kauai",
@@ -292,7 +483,21 @@
     "microclimate"
    ],
    "wiki": "Mount Waiʻaleʻale",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Whylake.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Whylake.jpg",
+   "geo": [
+    22.071,
+    -159.498
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/45nWYOdjGGM",
+    "start": 0,
+    "kind": "short",
+    "title": "The Mountain Where Rain Never Stops 🌧️ #waialeale #kauai #hawaii"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Mount_Wai%CA%BBale%CA%BBale",
+    "title": "Mount Waiʻaleʻale - Wikipedia"
+   }
   },
   {
    "name": "Atacama Desert",
@@ -309,7 +514,21 @@
     "mars-analogue"
    ],
    "wiki": "Atacama Desert",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Atacama.png"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Atacama.png",
+   "geo": [
+    -23.863,
+    -69.133
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/vO-ts4N1X40",
+    "start": 0,
+    "kind": "short",
+    "title": "The Driest Place on Earth | Atacama Desert"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Atacama_Desert",
+    "title": "Atacama Desert - Wikipedia"
+   }
   },
   {
    "name": "McMurdo Dry Valleys",
@@ -326,7 +545,21 @@
     "ice-free"
    ],
    "wiki": "McMurdo Dry Valleys",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Mcmurdo_sound_USGS_map.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Mcmurdo_sound_USGS_map.jpg",
+   "geo": [
+    -77.467,
+    162.517
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/K2g6lWeNXlQ",
+    "start": 0,
+    "kind": "short",
+    "title": "The Driest Place on Earth Is in Antarctica?! 😱"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/McMurdo_Dry_Valleys",
+    "title": "McMurdo Dry Valleys - Wikipedia"
+   }
   },
   {
    "name": "Aral Sea desiccation",
@@ -343,7 +576,21 @@
     "lake"
    ],
    "wiki": "Aral Sea",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Aral_Sea_1964_vs._August_25%2C_2026.png/960px-Aral_Sea_1964_vs._August_25%2C_2026.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Aral_Sea_1964_vs._August_25%2C_2026.png/960px-Aral_Sea_1964_vs._August_25%2C_2026.png",
+   "geo": [
+    45.0,
+    59.9
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/cjwlc1BEk9Q",
+    "start": 0,
+    "kind": "short",
+    "title": "Aral Sea Rusted Ship Graveyard: How a Cotton Plan Dried Up a Coast 🌊 #history #shorts #thehistorymi"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Aral_Sea",
+    "title": "Aral Sea - Wikipedia"
+   }
   },
   {
    "name": "Wadi Halfa and the eastern Sahara",
@@ -360,7 +607,21 @@
     "drought"
    ],
    "wiki": "Wadi Halfa",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/WadiHalfa%2Ccenter.jpg/960px-WadiHalfa%2Ccenter.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/WadiHalfa%2Ccenter.jpg/960px-WadiHalfa%2Ccenter.jpg",
+   "geo": [
+    21.799,
+    31.371
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/rxEaWE5gyD8",
+    "start": 0,
+    "kind": "short",
+    "title": "Wadi Halfa: Life's Extreme Battle Against the Desert's Fury #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Wadi_Halfa",
+    "title": "Wadi Halfa - Wikipedia"
+   }
   },
   {
    "name": "Lake Eyre Basin and Coober Pedy",
@@ -377,7 +638,21 @@
     "outback"
    ],
    "wiki": "Kati Thanda–Lake Eyre",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/c/c6/NEO_lake_eyre_big.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/c6/NEO_lake_eyre_big.jpg",
+   "geo": [
+    -28.367,
+    137.367
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/XxqLGQJrX-0",
+    "start": 0,
+    "kind": "short",
+    "title": "This Australian Town Is Built Underground! 😱🇦🇺 #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Coober_Pedy",
+    "title": "Coober Pedy - Wikipedia"
+   }
   },
   {
    "name": "Barrow Island 408 km/h gust",
@@ -394,7 +669,21 @@
     "gust"
    ],
    "wiki": "Cyclone Olivia",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Olivia_Apr_10_1996_1123Z.png"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Olivia_Apr_10_1996_1123Z.png",
+   "geo": [
+    -20.793,
+    115.406
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/v5l6pLPhme4",
+    "start": 0,
+    "kind": "short",
+    "title": "The Strongest Wind Gust Ever Measured: 408 km/h on Barrow Island"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Cyclone_Olivia",
+    "title": "Cyclone Olivia - Wikipedia"
+   }
   },
   {
    "name": "Commonwealth Bay katabatic winds",
@@ -411,7 +700,21 @@
     "record"
    ],
    "wiki": "Commonwealth Bay",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/F._Bickerton_looking_out_over_seas_near_Commonwealth_Bay.jpg/960px-F._Bickerton_looking_out_over_seas_near_Commonwealth_Bay.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/F._Bickerton_looking_out_over_seas_near_Commonwealth_Bay.jpg/960px-F._Bickerton_looking_out_over_seas_near_Commonwealth_Bay.jpg",
+   "geo": [
+    -67.008,
+    142.661
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/34alW096nE0",
+    "start": 0,
+    "kind": "short",
+    "title": "The Windiest Place on Earth Hits 240 KM/H 🤯 #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Commonwealth_Bay",
+    "title": "Commonwealth Bay - Wikipedia"
+   }
   },
   {
    "name": "Mount Washington summit",
@@ -428,7 +731,21 @@
     "storms"
    ],
    "wiki": "Mount Washington",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/White_Mountains_12_30_09_81.jpg/960px-White_Mountains_12_30_09_81.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/White_Mountains_12_30_09_81.jpg/960px-White_Mountains_12_30_09_81.jpg",
+   "geo": [
+    44.271,
+    -71.303
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=2P2oOcNsnnA",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Insane Storm! Cold and Windy! Mount Washington NH,  Feb 3rd 2023"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Mount_Washington",
+    "title": "Mount Washington - Wikipedia"
+   }
   },
   {
    "name": "The Roaring Forties and Furious Fifties",
@@ -445,7 +762,11 @@
     "westerlies"
    ],
    "wiki": "Roaring Forties",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/4/42/FMIB_36792_Coup_de_Vent_d%27Ouest%2C_au_Sud_de_l%27Australie_%284_September_1895%29.jpeg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/42/FMIB_36792_Coup_de_Vent_d%27Ouest%2C_au_Sud_de_l%27Australie_%284_September_1895%29.jpeg",
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Roaring_Forties",
+    "title": "Roaring Forties - Wikipedia"
+   }
   },
   {
    "name": "The Bora of the Adriatic",
@@ -462,7 +783,21 @@
     "ice-spray"
    ],
    "wiki": "Bora (wind)",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Nin_%28bura%29.jpg/960px-Nin_%28bura%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Nin_%28bura%29.jpg/960px-Nin_%28bura%29.jpg",
+   "geo": [
+    44.224,
+    15.531
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=9yn7iQxuty4",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Extreme Bora in Croatia - 250 kmh Wind Gusts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bora_(wind)",
+    "title": "Bora (wind) - Wikipedia"
+   }
   },
   {
    "name": "The 120-day wind of Sistan",
@@ -480,7 +815,21 @@
    ],
    "wiki": "Wind of 120 days",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Dasht-e_Lut_Dust_Storm_Iran_TMO_2010023_lrg.jpg/960px-Dasht-e_Lut_Dust_Storm_Iran_TMO_2010023_lrg.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Dasht-e_Lut_Dust_Storm_Iran_TMO_2010023_lrg.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Dasht-e_Lut_Dust_Storm_Iran_TMO_2010023_lrg.jpg",
+   "geo": [
+    31.031,
+    61.494
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/SRmJ09C0dmQ",
+    "start": 0,
+    "kind": "short",
+    "title": "The Windmills That Never Stopped — 1,000 Years of Storms"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Wind_of_120_days",
+    "title": "Wind of 120 days - Wikipedia"
+   }
   },
   {
    "name": "Spearfish 2-minute temperature jump",
@@ -497,7 +846,21 @@
     "rapid"
    ],
    "wiki": "Spearfish, South Dakota",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Spearfish_historic_commercial_district%2C_Lawrence_County%2C_SD.jpg/960px-Spearfish_historic_commercial_district%2C_Lawrence_County%2C_SD.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Spearfish_historic_commercial_district%2C_Lawrence_County%2C_SD.jpg/960px-Spearfish_historic_commercial_district%2C_Lawrence_County%2C_SD.jpg",
+   "geo": [
+    44.491,
+    -103.859
+   ],
+   "video": {
+    "url": "https://m.youtube.com/shorts/zPYlCKz4An8",
+    "start": 0,
+    "kind": "short",
+    "title": "The Temperature Jumped 49 Degrees in 2 Minutes"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Spearfish,_South_Dakota",
+    "title": "Spearfish, South Dakota - Wikipedia"
+   }
   },
   {
    "name": "Verkhoyansk 105 C annual range",
@@ -514,7 +877,21 @@
     "continental"
    ],
    "wiki": "Verkhoyansk",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Werchojansk_K%C3%A4ltepoldenkmal_II.JPG/960px-Werchojansk_K%C3%A4ltepoldenkmal_II.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Werchojansk_K%C3%A4ltepoldenkmal_II.JPG/960px-Werchojansk_K%C3%A4ltepoldenkmal_II.JPG",
+   "geo": [
+    67.55,
+    133.383
+   ],
+   "video": {
+    "url": "https://www.youtube.com/hashtag/verkhoyansk",
+    "start": 0,
+    "kind": "short",
+    "title": "Verkhoyansk: Earth's Greatest Temperature Range"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Verkhoyansk",
+    "title": "Verkhoyansk - Wikipedia"
+   }
   },
   {
    "name": "Snow in the Sahara at Aïn Séfra",
@@ -532,7 +909,21 @@
    ],
    "wiki": "Aïn Séfra",
    "img": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Snow_In_the_Sahara_%2831418781870%29.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Snow_In_the_Sahara_(31418781870).jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Snow_In_the_Sahara_(31418781870).jpg",
+   "geo": [
+    32.755,
+    -0.58
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/iBj9d0AGKzY",
+    "start": 0,
+    "kind": "short",
+    "title": "The Desert Where It Snows - Ain Sefra"
+   },
+   "article": {
+    "url": "https://www.forbes.com/sites/trevornace/2018/01/08/rare-snowstorm-just-blanketed-parts-of-the-sahara-desert-in-up-to-16-inches-of-snow/",
+    "title": "Snow in the Sahara at Aïn Séfra - Forbes"
+   }
   },
   {
    "name": "Tórshavn's sunless, seasonless climate",
@@ -549,7 +940,21 @@
     "mild"
    ],
    "wiki": "Tórshavn",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Is03002-Torshavn.jpg/960px-Is03002-Torshavn.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Is03002-Torshavn.jpg/960px-Is03002-Torshavn.jpg",
+   "geo": [
+    62.01,
+    -6.774
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=eM-Bxnzi83E",
+    "start": 0,
+    "kind": "youtube",
+    "title": "FAROE ISLANDS in Winter: 5 Hours of Daylight and Storms That Cut Off"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Faroe_Islands",
+    "title": "Tórshavn - Wikipedia"
+   }
   },
   {
    "name": "Svalbard's rapid Arctic warming",
@@ -566,7 +971,21 @@
     "anomaly"
    ],
    "wiki": "Svalbard",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b2/W_W_Svalbard_LandSat7_21.14475E_78.71545N.png"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b2/W_W_Svalbard_LandSat7_21.14475E_78.71545N.png",
+   "geo": [
+    78.223,
+    15.627
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=5zSNSxjCwZ0",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Climate change: The place on Earth heating fastest - BBC News"
+   },
+   "article": {
+    "url": "https://science.nasa.gov/earth/earth-observatory/svalbard-melts-153189/",
+    "title": "Svalbard's Record-Breaking Melt - NASA Earth Observatory"
+   }
   },
   {
    "name": "Vivian record hailstone",
@@ -583,7 +1002,21 @@
     "storm"
    ],
    "wiki": "Vivian, South Dakota",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Downtown_Vivian_South_Dakota_12-01-2010.jpg/960px-Downtown_Vivian_South_Dakota_12-01-2010.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Downtown_Vivian_South_Dakota_12-01-2010.jpg/960px-Downtown_Vivian_South_Dakota_12-01-2010.jpg",
+   "geo": [
+    43.927,
+    -100.292
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=CWb_OpUzC6g",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Incredible video of storm that dropped the WORLD RECORD hailstone"
+   },
+   "article": {
+    "url": "https://www.weather.gov/abr/vivianhailstone",
+    "title": "Vivian, South Dakota Record Hailstone - National Weather Service"
+   }
   },
   {
    "name": "Super Typhoon Tip",
@@ -600,7 +1033,21 @@
     "pacific"
    ],
    "wiki": "Typhoon Tip",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Tip_1979-10-12_0533Z.png/960px-Tip_1979-10-12_0533Z.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Tip_1979-10-12_0533Z.png/960px-Tip_1979-10-12_0533Z.png",
+   "geo": [
+    16.7,
+    137.8
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/tq0IJj7P3eg",
+    "start": 0,
+    "kind": "short",
+    "title": "The BIGGEST Storm in HISTORY 😱 1,380 MILES Wide — Typhoon Tip 1979 🌀"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Typhoon_Tip",
+    "title": "Typhoon Tip - Wikipedia"
+   }
   },
   {
    "name": "Megaflash lightning",
@@ -617,7 +1064,21 @@
     "megaflash"
    ],
    "wiki": "Lightning",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg/960px-Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg/960px-Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg",
+   "geo": [
+    31.2,
+    -92.4
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=XBuDYWwuu80",
+    "start": 0,
+    "kind": "youtube",
+    "title": "WMO certifies megaflash lightning record - July 2025 - English"
+   },
+   "article": {
+    "url": "https://wmo.int/news/media-centre/wmo-certifies-megaflash-lightning-record-usa",
+    "title": "WMO Certifies Two Megaflash Lightning Records"
+   }
   },
   {
    "name": "Bogor, the thunderstorm capital",
@@ -634,7 +1095,21 @@
     "volcano"
    ],
    "wiki": "Bogor",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Istana_presiden_republik_Indonesia_di_Bogor.jpg/960px-Istana_presiden_republik_Indonesia_di_Bogor.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Istana_presiden_republik_Indonesia_di_Bogor.jpg/960px-Istana_presiden_republik_Indonesia_di_Bogor.jpg",
+   "geo": [
+    -6.597,
+    106.806
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/yUn8z3dEzgk",
+    "start": 0,
+    "kind": "short",
+    "title": "Kota di Indonesia Ini Hampir Setiap Hari Ada Petir?! ⚡"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bogor",
+    "title": "Bogor - Wikipedia"
+   }
   }
  ],
  "patterns": {

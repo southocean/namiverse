@@ -16,7 +16,21 @@
     "defense"
    ],
    "wiki": "Mimic octopus",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Mimic_Octopus_2.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Mimic_Octopus_2.jpg",
+   "geo": [
+    1.45,
+    125.217
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/-46w_O6nnaE",
+    "start": 0,
+    "kind": "short",
+    "title": "Mimic Octopus (Thaumoctopus mimicus) Can Imitate Other Animals! 🐙#shorts  #interestingfacts #deepsea"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Mimic_octopus",
+    "title": "Mimic octopus - Wikipedia"
+   }
   },
   {
    "name": "Sabre-toothed blenny",
@@ -31,7 +45,21 @@
     "hunting"
    ],
    "wiki": "False cleanerfish",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/b/bf/NiseKGP.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/bf/NiseKGP.jpg",
+   "geo": [
+    -14.668,
+    145.464
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/q2RQCdv7JUU",
+    "start": 0,
+    "kind": "short",
+    "title": "Saber-toothed blenny: The fake cleaner fish with hidden fangs"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/False_cleanerfish",
+    "title": "False cleanerfish - Wikipedia"
+   }
   },
   {
    "name": "Deep sea anglerfish",
@@ -45,7 +73,17 @@
     "extreme-body"
    ],
    "wiki": "Ceratioidei",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Ceratioidea_from_Northeastern_Brazil.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Ceratioidea_from_Northeastern_Brazil.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/nnAjUlTim8k",
+    "start": 0,
+    "kind": "short",
+    "title": "Watch a deep-sea anglerfish take off"
+   },
+   "article": {
+    "url": "https://sharkresearch.earth.miami.edu/reproduction-in-the-deep-sea/",
+    "title": "Deep-sea anglerfish - University of Miami"
+   }
   },
   {
    "name": "Immortal jellyfish",
@@ -59,7 +97,21 @@
     "regeneration"
    ],
    "wiki": "Turritopsis dohrnii",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/7/74/Turritopsis_dohrnii.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/74/Turritopsis_dohrnii.jpg",
+   "geo": [
+    40.75,
+    14.25
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/P0pOr2FnFdo",
+    "start": 0,
+    "kind": "short",
+    "title": "Meet the World's \"Immortal\" Jellyfish! 🪼| Turritopsis dohrnii #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Turritopsis_dohrnii",
+    "title": "Turritopsis dohrnii - Wikipedia"
+   }
   },
   {
    "name": "Hawaiian bobtail squid",
@@ -74,7 +126,21 @@
     "deception"
    ],
    "wiki": "Euprymna scolopes",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Euprymna_scolopes%2C_South_shore_of_Oahu%2C_Hawaii.tiff/lossy-page1-250px-Euprymna_scolopes%2C_South_shore_of_Oahu%2C_Hawaii.tiff.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Euprymna_scolopes%2C_South_shore_of_Oahu%2C_Hawaii.tiff/lossy-page1-250px-Euprymna_scolopes%2C_South_shore_of_Oahu%2C_Hawaii.tiff.jpg",
+   "geo": [
+    21.45,
+    -157.8
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/TeN2SqzNJbI",
+    "start": 0,
+    "kind": "short",
+    "title": "How a squid uses glowing bacteria to vanish."
+   },
+   "article": {
+    "url": "https://www.calacademy.org/educators/invisible-nature-the-glowing-squid",
+    "title": "Hawaiian Bobtail Squid - California Academy of Sciences"
+   }
   },
   {
    "name": "Pistol shrimp",
@@ -88,7 +154,17 @@
     "extreme-body"
    ],
    "wiki": "Alpheidae",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Alpheus_distinguendus.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Alpheus_distinguendus.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/yvnjsgLavLU",
+    "start": 0,
+    "kind": "short",
+    "title": "The Shrimp That Snaps a Bubble Like a Gunshot #shorts"
+   },
+   "article": {
+    "url": "https://www.mcgill.ca/bioengineering-hyperbook/article/physics-superorganisms-2024/krill",
+    "title": "Pistol Shrimp Cavitation Bubble - McGill University"
+   }
   },
   {
    "name": "Peacock mantis shrimp",
@@ -103,7 +179,21 @@
     "extreme-body"
    ],
    "wiki": "Odontodactylus scyllarus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Odontodactylus_scyllarus_R%C3%A9union.jpg/960px-Odontodactylus_scyllarus_R%C3%A9union.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Odontodactylus_scyllarus_R%C3%A9union.jpg/960px-Odontodactylus_scyllarus_R%C3%A9union.jpg",
+   "geo": [
+    -8.34,
+    115.65
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/pZeXBFAIpsU",
+    "start": 0,
+    "kind": "short",
+    "title": "The Peacock Mantis Shrimp’s Superfast Stun Punch #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Odontodactylus_scyllarus",
+    "title": "Odontodactylus scyllarus - Wikipedia"
+   }
   },
   {
    "name": "Bluestreak cleaner wrasse",
@@ -118,7 +208,21 @@
     "communication"
    ],
    "wiki": "Bluestreak cleaner wrasse",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/L%C3%A1brido_limpiador_com%C3%BAn_%28Labroides_dimidiatus%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-17%2C_DD_90.jpg/960px-L%C3%A1brido_limpiador_com%C3%BAn_%28Labroides_dimidiatus%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-17%2C_DD_90.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/L%C3%A1brido_limpiador_com%C3%BAn_%28Labroides_dimidiatus%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-17%2C_DD_90.jpg/960px-L%C3%A1brido_limpiador_com%C3%BAn_%28Labroides_dimidiatus%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-17%2C_DD_90.jpg",
+   "geo": [
+    -14.668,
+    145.464
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/_U9bVTMGkHU",
+    "start": 0,
+    "kind": "short",
+    "title": "Nature’s Reef Dentist: The Bluestreak Cleaner Wrasse (*Labroides dimidiatus*)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Bluestreak_cleaner_wrasse",
+    "title": "Bluestreak cleaner wrasse - Wikipedia"
+   }
   },
   {
    "name": "Roving coral grouper and giant moray",
@@ -134,7 +238,21 @@
    ],
    "wiki": "Roving coral grouper",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Morena_gigante_%28Gymnothorax_javanicus%29%2C_Ras_Katy%2C_Sharm_el-Sheij%2C_Egipto%2C_2022-03-26%2C_DD_83.jpg/960px-Morena_gigante_%28Gymnothorax_javanicus%29%2C_Ras_Katy%2C_Sharm_el-Sheij%2C_Egipto%2C_2022-03-26%2C_DD_83.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Morena_gigante_(Gymnothorax_javanicus),_Ras_Katy,_Sharm_el-Sheij,_Egipto,_2022-03-26,_DD_83.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Morena_gigante_(Gymnothorax_javanicus),_Ras_Katy,_Sharm_el-Sheij,_Egipto,_2022-03-26,_DD_83.jpg",
+   "geo": [
+    27.733,
+    34.25
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/oMt6t7LLwNM",
+    "start": 0,
+    "kind": "short",
+    "title": "Two Ocean Killers Made a DEADLY Hunting Deal"
+   },
+   "article": {
+    "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0040431",
+    "title": "Interspecific Communicative and Coordinated Hunting between Groupers and Giant Moray Eels in the Red Sea - PLOS Biology"
+   }
   },
   {
    "name": "White-spotted pufferfish",
@@ -149,7 +267,21 @@
    ],
    "wiki": "Torquigener albomaculosus",
    "img": "https://upload.wikimedia.org/wikipedia/commons/9/98/The-white-spotted-pufferfish-Torquigener-albomaculosus-Lateral-view-of-a-male-a-and.png",
-   "src": "https://commons.wikimedia.org/wiki/File:The-white-spotted-pufferfish-Torquigener-albomaculosus-Lateral-view-of-a-male-a-and.png"
+   "src": "https://commons.wikimedia.org/wiki/File:The-white-spotted-pufferfish-Torquigener-albomaculosus-Lateral-view-of-a-male-a-and.png",
+   "geo": [
+    28.25,
+    129.367
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/Z_XLwajmkJs",
+    "start": 0,
+    "kind": "short",
+    "title": "This Tiny Fish Draws Giant Circles in the Sand 🐡🌀 #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Torquigener_albomaculosus",
+    "title": "White-spotted pufferfish - Wikipedia"
+   }
   },
   {
    "name": "Clownfish",
@@ -164,7 +296,21 @@
    ],
    "wiki": "Anemonefish",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Amphiprion_ocellaris_%28Clown_anemonefish%29_in_Heteractis_magnifica_%28Sea_anemone%29.jpg/960px-Amphiprion_ocellaris_%28Clown_anemonefish%29_in_Heteractis_magnifica_%28Sea_anemone%29.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Amphiprion_ocellaris_(Clown_anemonefish)_in_Heteractis_magnifica_(Sea_anemone).jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Amphiprion_ocellaris_(Clown_anemonefish)_in_Heteractis_magnifica_(Sea_anemone).jpg",
+   "geo": [
+    -5.45,
+    150.15
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=97nfh3SV4UI",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Clownfish & Sea Anemone — The Ocean's Best Friendship! #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Clownfish",
+    "title": "Clownfish - Wikipedia"
+   }
   },
   {
    "name": "Seahorse",
@@ -179,7 +325,17 @@
    ],
    "wiki": "Seahorse",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Hippocampus_hippocampus_%28on_Ascophyllum_nodosum%29.jpg/960px-Hippocampus_hippocampus_%28on_Ascophyllum_nodosum%29.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Hippocampus_hippocampus_(on_Ascophyllum_nodosum).jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Hippocampus_hippocampus_(on_Ascophyllum_nodosum).jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/BGj2BJ4RUxc",
+    "start": 0,
+    "kind": "short",
+    "title": "This Male Seahorse Actually Gives Birth! #shorts  #science #education #facts #nature #animals"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Seahorse",
+    "title": "Seahorse - Wikipedia"
+   }
   },
   {
    "name": "Giant cuttlefish",
@@ -195,7 +351,21 @@
    ],
    "wiki": "Australian giant cuttlefish",
    "img": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Sepia_apama_2.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Sepia_apama_2.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Sepia_apama_2.jpg",
+   "geo": [
+    -32.996,
+    137.786
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/XuAGKQWl0jY",
+    "start": 0,
+    "kind": "short",
+    "title": "Underwater footage captures cuttlefish changing colors"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Giant_cuttlefish",
+    "title": "Giant cuttlefish - Wikipedia"
+   }
   },
   {
    "name": "Greater argonaut",
@@ -210,7 +380,17 @@
     "architecture"
    ],
    "wiki": "Argonauta argo",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Argonautidae_-_Argonauta_argo.JPG/960px-Argonautidae_-_Argonauta_argo.JPG"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Argonautidae_-_Argonauta_argo.JPG/960px-Argonautidae_-_Argonauta_argo.JPG",
+   "video": {
+    "url": "https://www.youtube.com/shorts/-zgrDJmwIyA",
+    "start": 0,
+    "kind": "short",
+    "title": "This Octopus Builds Its Own Shell! 🛠️🐙 | Argonauta (Paper Nautilus) #shorts #viral #animals"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Argonauta_argo",
+    "title": "Argonauta argo - Wikipedia"
+   }
   },
   {
    "name": "Bone-eating worm",
@@ -225,7 +405,17 @@
     "sex"
    ],
    "wiki": "Osedax",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/1/12/Osedax_roseus.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/12/Osedax_roseus.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/b4HbPhFDg-A",
+    "start": 0,
+    "kind": "short",
+    "title": "Worms That Eat Whale Bones? 🦴 Osedax, the Zombie Worm #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Osedax",
+    "title": "Osedax - Wikipedia"
+   }
   },
   {
    "name": "Southern resident killer whales",
@@ -240,7 +430,21 @@
     "play"
    ],
    "wiki": "Southern resident orcas",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Post0055_-_Flickr_-_NOAA_Photo_Library.jpg/960px-Post0055_-_Flickr_-_NOAA_Photo_Library.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Post0055_-_Flickr_-_NOAA_Photo_Library.jpg/960px-Post0055_-_Flickr_-_NOAA_Photo_Library.jpg",
+   "geo": [
+    48.533,
+    -123.167
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/VFfDkay7US8",
+    "start": 0,
+    "kind": "short",
+    "title": "Southern Resident Orca Behaviors"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Southern_resident_orcas",
+    "title": "Southern Resident orcas - Wikipedia"
+   }
   },
   {
    "name": "Bottlenose dolphins and pufferfish",
@@ -254,7 +458,21 @@
     "play"
    ],
    "wiki": "Common bottlenose dolphin",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Tursiops_truncatus_01-cropped.jpg/960px-Tursiops_truncatus_01-cropped.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Tursiops_truncatus_01-cropped.jpg/960px-Tursiops_truncatus_01-cropped.jpg",
+   "geo": [
+    -26.842,
+    32.893
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=RDaU_qc8iL0",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Dolphins On Drugs - Pass The Puffer!"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Dolphins_%E2%80%93_Spy_in_the_Pod",
+    "title": "Dolphins - Spy in the Pod - Wikipedia"
+   }
   },
   {
    "name": "Shark Bay sponging dolphins",
@@ -268,7 +486,21 @@
     "parenting"
    ],
    "wiki": "Indo-Pacific bottlenose dolphin",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/8/87/Tursiops_aduncus%2C_Port_River%2C_Adelaide%2C_Australia_-_2003.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/8/87/Tursiops_aduncus%2C_Port_River%2C_Adelaide%2C_Australia_-_2003.jpg",
+   "geo": [
+    -25.783,
+    113.717
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/iR_aiYu1gMc",
+    "start": 0,
+    "kind": "short",
+    "title": "Dolphins That Use Tools: The Sponge Trick #shorts"
+   },
+   "article": {
+    "url": "https://college.georgetown.edu/news-story/bottlenose-dolphins-tools-study/",
+    "title": "Shark Bay Sponging Dolphins - Georgetown University"
+   }
   },
   {
    "name": "Humpback whale",
@@ -283,7 +515,17 @@
     "sacrifice"
    ],
    "wiki": "Humpback whale",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Humpback_whale_breaching_off_Cabo_San_Lucas.jpg/960px-Humpback_whale_breaching_off_Cabo_San_Lucas.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Humpback_whale_breaching_off_Cabo_San_Lucas.jpg/960px-Humpback_whale_breaching_off_Cabo_San_Lucas.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/bTtaHjD9pqA",
+    "start": 0,
+    "kind": "short",
+    "title": "'BREATHTAKING': Humpback whales bubble-net feeding off NY coast #shorts #foxnews #us"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Humpback_whale",
+    "title": "Humpback whale - Wikipedia"
+   }
   },
   {
    "name": "Sea cucumber",
@@ -298,7 +540,17 @@
     "sacrifice"
    ],
    "wiki": "Sea cucumber",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Holothuroidea_orders_collage.png/960px-Holothuroidea_orders_collage.png"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Holothuroidea_orders_collage.png/960px-Holothuroidea_orders_collage.png",
+   "video": {
+    "url": "https://m.youtube.com/shorts/SHD_D8yd2_s",
+    "start": 0,
+    "kind": "short",
+    "title": "The Incredible Defense Mechanism of Sea Cucumbers #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Evisceration_(autotomy)",
+    "title": "Evisceration (autotomy) - Wikipedia"
+   }
   },
   {
    "name": "Sacoglossan sea slug",
@@ -312,7 +564,21 @@
     "extreme-body"
    ],
    "wiki": "Elysia marginata",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Elysia_marginata_%2814217590519%29.jpg/960px-Elysia_marginata_%2814217590519%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Elysia_marginata_%2814217590519%29.jpg/960px-Elysia_marginata_%2814217590519%29.jpg",
+   "geo": [
+    33.683,
+    135.333
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=rZ3kCcKCqCc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "See a detached sea slug head regrow a new body | Science News"
+   },
+   "article": {
+    "url": "https://www.smithsonianmag.com/smart-news/sea-slugs-decapitated-head-crawls-around-regrowing-body-180977205/",
+    "title": "Sea Slugs Can Decapitate Themselves and Regrow New Bodies - Smithsonian Magazine"
+   }
   },
   {
    "name": "Eastern emerald elysia",
@@ -326,7 +592,21 @@
     "extreme-body"
    ],
    "wiki": "Elysia chlorotica",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Elysia-chlorotica-body.jpg/960px-Elysia-chlorotica-body.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Elysia-chlorotica-body.jpg/960px-Elysia-chlorotica-body.jpg",
+   "geo": [
+    41.524,
+    -70.671
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/9VeMUoN-kGM",
+    "start": 0,
+    "kind": "short",
+    "title": "This Sea Slug Steals the Machinery of Photosynthesis"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Elysia_chlorotica",
+    "title": "Elysia chlorotica - Wikipedia"
+   }
   },
   {
    "name": "Blanket octopus",
@@ -341,7 +621,17 @@
     "theft"
    ],
    "wiki": "Common blanket octopus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Tremoctopus_violaceus_Merculiano.jpg/960px-Tremoctopus_violaceus_Merculiano.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Tremoctopus_violaceus_Merculiano.jpg/960px-Tremoctopus_violaceus_Merculiano.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/WrZmmY7wYf8",
+    "start": 0,
+    "kind": "short",
+    "title": "The Living Silk Blanket Underwater! 🌊🐙 Rare Blanket Octopus (Tremoctopus) #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Common_blanket_octopus",
+    "title": "Common blanket octopus - Wikipedia"
+   }
   },
   {
    "name": "Veined octopus",
@@ -354,7 +644,23 @@
     "tools",
     "architecture"
    ],
-   "wiki": "Amphioctopus marginatus"
+   "wiki": "Amphioctopus marginatus",
+   "geo": [
+    1.45,
+    125.217
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Octopus_shell.jpg/960px-Octopus_shell.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Octopus_shell.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/hta5W3Db3M8",
+    "start": 0,
+    "kind": "short",
+    "title": "The Coconut Octopus Carries Its Own Shelter! 🐙 #Shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Amphioctopus_marginatus",
+    "title": "Amphioctopus marginatus - Wikipedia"
+   }
   },
   {
    "name": "Gloomy octopus",
@@ -369,7 +675,21 @@
     "communication"
    ],
    "wiki": "Octopus tetricus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Octopus_tetricus_118664956.jpg/960px-Octopus_tetricus_118664956.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Octopus_tetricus_118664956.jpg/960px-Octopus_tetricus_118664956.jpg",
+   "geo": [
+    -35.067,
+    150.733
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/wtLDnbEK2oc",
+    "start": 0,
+    "kind": "short",
+    "title": "Octlantis, Octopolus, and Octopus “Cities” #animals #ocean #learning #science #australia"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Octopolis_and_Octlantis",
+    "title": "Octopolis and Octlantis - Wikipedia"
+   }
   },
   {
    "name": "Greenland shark",
@@ -384,7 +704,21 @@
    ],
    "wiki": "Greenland shark",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Somniosus_microcephalus_okeanos.jpg/960px-Somniosus_microcephalus_okeanos.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Somniosus_microcephalus_okeanos.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Somniosus_microcephalus_okeanos.jpg",
+   "geo": [
+    64.0,
+    -52.0
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/atWF-lCS4js",
+    "start": 0,
+    "kind": "short",
+    "title": "🦈 400 years?! The Greenland shark is insane. 🤯 #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Greenland_shark",
+    "title": "Greenland shark - Wikipedia"
+   }
   },
   {
    "name": "Sand tiger shark",
@@ -398,7 +732,17 @@
     "parenting"
    ],
    "wiki": "Sand tiger shark",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sand_tiger_shark_%28Carcharias_taurus%29.jpg/960px-Sand_tiger_shark_%28Carcharias_taurus%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sand_tiger_shark_%28Carcharias_taurus%29.jpg/960px-Sand_tiger_shark_%28Carcharias_taurus%29.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Yy1tXOXiRkA",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Sand Tiger Sharks, Carcharias taurus"
+   },
+   "article": {
+    "url": "https://www.smithsonianmag.com/science-nature/baby-sand-tiger-sharks-devour-their-siblings-while-still-in-the-womb-46192985/",
+    "title": "Sand Tiger Shark Intrauterine Cannibalism - Smithsonian Magazine"
+   }
   },
   {
    "name": "Scaly-foot snail",
@@ -412,7 +756,21 @@
     "defense"
    ],
    "wiki": "Scaly-foot gastropod",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/0/08/Chrysomallon_squamiferum_9.png"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/08/Chrysomallon_squamiferum_9.png",
+   "geo": [
+    -25.32,
+    70.04
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/Nny3AjycFiI",
+    "start": 0,
+    "kind": "short",
+    "title": "Volcano Snail- Scaly foot Gastropod #macrowildlife #facts #animals #nature #naturevlog"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Scaly-foot_gastropod",
+    "title": "Scaly-foot gastropod - Wikipedia"
+   }
   },
   {
    "name": "Yeti crab",
@@ -426,7 +784,21 @@
     "extreme-body"
    ],
    "wiki": "Kiwa puravida",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Kiwa_puravida.tif/lossy-page1-960px-Kiwa_puravida.tif.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Kiwa_puravida.tif/lossy-page1-960px-Kiwa_puravida.tif.jpg",
+   "geo": [
+    8.93,
+    -84.312
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/fMeQa4GezqM",
+    "start": 0,
+    "kind": "short",
+    "title": "It Dances for Food EP4"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Kiwa_puravida",
+    "title": "Kiwa puravida - Wikipedia"
+   }
   },
   {
    "name": "Volta's electric eel",
@@ -441,7 +813,21 @@
    ],
    "wiki": "Electrophorus voltai",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Electric-eel.jpg/960px-Electric-eel.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Electric-eel.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Electric-eel.jpg",
+   "geo": [
+    -5.55,
+    -54.25
+   ],
+   "video": {
+    "url": "https://www.youtube.com/playlist?list=PLfvgFjLekaCk",
+    "start": 0,
+    "kind": "short",
+    "title": "Electrophorus voltai: 860-Volt Electric Eel"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Electrophorus_voltai",
+    "title": "Electrophorus voltai - Wikipedia"
+   }
   },
   {
    "name": "Portuguese man o' war",
@@ -455,7 +841,17 @@
     "extreme-body"
    ],
    "wiki": "Portuguese man o' war",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Portuguese_Man-O-War_%28Physalia_physalis%29.jpg/960px-Portuguese_Man-O-War_%28Physalia_physalis%29.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Portuguese_Man-O-War_%28Physalia_physalis%29.jpg/960px-Portuguese_Man-O-War_%28Physalia_physalis%29.jpg",
+   "video": {
+    "url": "https://www.youtube.com/shorts/fLZ6z0-hW-E",
+    "start": 0,
+    "kind": "short",
+    "title": "Portuguese Man O' War | The Deadly Ocean Creature"
+   },
+   "article": {
+    "url": "https://simple.wikipedia.org/wiki/Portuguese_man_o%27_war",
+    "title": "Portuguese man o' war - Wikipedia"
+   }
   },
   {
    "name": "Palolo worm",
@@ -470,7 +866,21 @@
     "regeneration"
    ],
    "wiki": "Palola viridis",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Palolo00.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Palolo00.jpg",
+   "geo": [
+    -13.917,
+    -171.75
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=uNIkQOQbMbQ",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Palolo & Onions By Aunt Tina & Uncle Tapa."
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Palola_viridis",
+    "title": "Palola viridis - Wikipedia"
+   }
   },
   {
    "name": "Caribbean spiny lobster",
@@ -484,7 +894,21 @@
     "cooperation"
    ],
    "wiki": "Panulirus argus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Langosta_com%C3%BAn_del_Caribe_%28Panulirus_argus%29%2C_Cozumel%2C_M%C3%A9xico%2C_2025-12-20%2C_DD_70.jpg/960px-Langosta_com%C3%BAn_del_Caribe_%28Panulirus_argus%29%2C_Cozumel%2C_M%C3%A9xico%2C_2025-12-20%2C_DD_70.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Langosta_com%C3%BAn_del_Caribe_%28Panulirus_argus%29%2C_Cozumel%2C_M%C3%A9xico%2C_2025-12-20%2C_DD_70.jpg/960px-Langosta_com%C3%BAn_del_Caribe_%28Panulirus_argus%29%2C_Cozumel%2C_M%C3%A9xico%2C_2025-12-20%2C_DD_70.jpg",
+   "geo": [
+    25.727,
+    -79.297
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=VM3KKWreTls",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Why Are These Lobsters Doing The Conga?"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Panulirus_argus",
+    "title": "Panulirus argus - Wikipedia"
+   }
   },
   {
    "name": "Shell-brooding cichlid",
@@ -499,7 +923,21 @@
     "deception"
    ],
    "wiki": "Neolamprologus callipterus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Spawning-Coordination-of-Mates-in-a-Shell-Brooding-Cichlid-517849.f1.ogv/250px-Spawning-Coordination-of-Mates-in-a-Shell-Brooding-Cichlid-517849.f1.ogv.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Spawning-Coordination-of-Mates-in-a-Shell-Brooding-Cichlid-517849.f1.ogv/250px-Spawning-Coordination-of-Mates-in-a-Shell-Brooding-Cichlid-517849.f1.ogv.jpg",
+   "geo": [
+    -8.783,
+    31.083
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=bqh3xX2g-ts",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Lamprologus Callipterus"
+   },
+   "article": {
+    "url": "https://fr.wikipedia.org/wiki/Lamprologus_callipterus",
+    "title": "Lamprologus callipterus - Wikipedia"
+   }
   },
   {
    "name": "Cuckoo catfish",
@@ -514,7 +952,21 @@
     "parenting"
    ],
    "wiki": "Synodontis multipunctatus",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Synodontis-multipunctatus.jpg/960px-Synodontis-multipunctatus.jpg"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Synodontis-multipunctatus.jpg/960px-Synodontis-multipunctatus.jpg",
+   "geo": [
+    -6.5,
+    29.5
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/0nLnziyDLm8",
+    "start": 0,
+    "kind": "short",
+    "title": "•  Le piège redoutable du poisson-chat coucou 🐟 #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Synodontis_multipunctatus",
+    "title": "Synodontis multipunctatus - Wikipedia"
+   }
   },
   {
    "name": "Stoplight loosejaw",
@@ -529,7 +981,17 @@
     "hunting"
    ],
    "wiki": "Malacosteus niger",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/1/15/Malacosteus_niger_%28black%29.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/15/Malacosteus_niger_%28black%29.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=lexellMWMIQ",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Stoplight Loosejaw: The Fish That Hunts With Invisible Light"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Stoplight_loosejaw",
+    "title": "Stoplight loosejaw - Wikipedia"
+   }
   },
   {
    "name": "Deep sea octopus",
@@ -544,7 +1006,495 @@
     "death"
    ],
    "wiki": "Graneledone boreopacifica",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Graneledone_boreopacifica_2.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Graneledone_boreopacifica_2.jpg",
+   "geo": [
+    36.7,
+    -122.1
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/WDNPnM2AUs0",
+    "start": 0,
+    "kind": "short",
+    "title": "This Deep-Sea Octopus Mother Waited 4.5 Years 🐙"
+   },
+   "article": {
+    "url": "https://www.mbari.org/news/deep-sea-octopus-broods-eggs-for-over-four-years-longer-than-any-known-animal/",
+    "title": "Deep-Sea Octopus Broods Eggs for Four-and-a-Half Years - MBARI"
+   }
+  },
+  {
+   "name": "Three-spined stickleback",
+   "latin": "Gasterosteus aculeatus",
+   "where": "Fresh and coastal waters of Europe, Asia and North America",
+   "behavior": "Fathers glue a tunnel nest and fan their eggs nonstop to keep them breathing.",
+   "detail": "The male turns bright red on his belly, glues bits of weed into a tunnel using sticky protein from his kidneys, and lures females inside to lay eggs. Once they leave, he guards the clutch and hovers at the entrance fanning his pectoral fins to push fresh, oxygenated water over the eggs. As oxygen needs rise, he fans faster, and if a clutch is too weak or hungry he may eat part of it himself.",
+   "why": "Still water quickly loses oxygen around crowded eggs. Fanning keeps the embryos alive, while selective cannibalism saves the father's energy for the strongest young.",
+   "tags": [
+    "parenting",
+    "architecture",
+    "cannibalism"
+   ],
+   "wiki": "Three-spined stickleback",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Dreistachliger_Stichling_unterwasser.jpg/960px-Dreistachliger_Stichling_unterwasser.jpg",
+   "geo": [
+    52.16,
+    4.497
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wo01591C1sY",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Stickleback Building Nest"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Stickleback",
+    "title": "Three-spined stickleback - Wikipedia"
+   }
+  },
+  {
+   "name": "Antarctic Type B1 killer whales",
+   "latin": "Orcinus orca",
+   "where": "Pack ice of the Antarctic Peninsula",
+   "behavior": "Teams swim in formation to build a wave that washes seals off ice floes.",
+   "detail": "When a pod spots a Weddell seal resting on an ice floe, several whales spy-hop to inspect it, then line up side by side and charge straight toward the ice, diving underneath at the last second. Their synchronised thrust sends a large wave rolling across the floe that sweeps the seal into the sea, where the whales blow bubbles to disorient it. A 2011 study documented 22 coordinated attacks, with pods even breaking large floes into smaller pieces first.",
+   "why": "Weddell seals are out of reach on flat ice, so teamwork turns water itself into a tool. The technique is specialised to this Antarctic ecotype and passed on socially.",
+   "tags": [
+    "cooperation",
+    "hunting",
+    "tools"
+   ],
+   "wiki": "Orca",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Killerwhales_jumping.jpg/960px-Killerwhales_jumping.jpg",
+   "geo": [
+    -64.5,
+    -62.5
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=tlA63Of3yy0",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Type B orcas off the Western Antarctic Peninsula use coordinated wave-washing to knock "
+   },
+   "article": {
+    "url": "https://www.livescience.com/animals/orcas/orcas-off-antarctica-filmed-teaching-calves-to-hunt-in-incredible-new-footage",
+    "title": "Orcas off Antarctica filmed teaching calves to hunt in incredible new footage | Live Science"
+   }
+  },
+  {
+   "name": "Killer whale (prey play and teaching)",
+   "latin": "Orcinus orca",
+   "where": "Crozet Islands, Peninsula Valdes and the Salish Sea",
+   "behavior": "Adults toss, hold under and release prey in what may be teaching or play.",
+   "detail": "At the Crozet Islands and Peninsula Valdes, mothers push calves onto shingle beaches beside sea lion and elephant seal pups, and adults have been filmed tossing weakened seals or letting juveniles practise pushing prey underwater. In the Salish Sea, a 2023 study reviewed 78 cases from 1962 to 2020 where fish-eating southern resident orcas harassed and killed harbour porpoises without eating them. Scientists debate whether these acts are deliberate teaching, hunting practice, social play or displaced parenting.",
+   "why": "Hunting large marine mammals is dangerous and takes years to master. Because animal intent is hard to prove, researchers treat deliberate teaching as strongly supported in beaching pods but still open to debate overall.",
+   "tags": [
+    "play",
+    "hunting",
+    "parenting"
+   ],
+   "wiki": "Orca",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Killerwhales_jumping.jpg/960px-Killerwhales_jumping.jpg",
+   "geo": [
+    -46.417,
+    51.75
+   ],
+   "article": {
+    "url": "https://www.forbes.com/sites/scotttravers/2026/06/02/killer-whales-teach-their-children-to-beach-themselves---a-biologist-explains-why/",
+    "title": "Killer Whales Teach Their Children To Beach Themselves — A Biologist Explains Why | Forbes"
+   }
+  },
+  {
+   "name": "Leafy seadragon",
+   "latin": "Phycodurus eques",
+   "where": "Southern and western coasts of Australia, kelp and seagrass beds",
+   "behavior": "A fish disguised as drifting seaweed, down to frilly fake leaves.",
+   "detail": "Growing up to 35 cm long, the leafy seadragon carries dozens of leafy skin flaps across its head, body and tail that sway with the surge like kelp fronds. The flaps are purely for camouflage; it propels itself slowly with tiny transparent fins on its neck and back. As in seahorses, the female presses up to 250 bright pink eggs onto a spongy patch under the male's tail, which he carries for weeks until they hatch.",
+   "why": "Slow, bony fish cannot outrun predators, so becoming indistinguishable from floating kelp is their best defence. Male brooding protects the eggs in the same disguise.",
+   "tags": [
+    "mimicry",
+    "defense",
+    "parenting"
+   ],
+   "wiki": "Leafy seadragon",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Leafy_Seadragon_on_Kangaroo_Island.jpg/960px-Leafy_Seadragon_on_Kangaroo_Island.jpg",
+   "geo": [
+    -35.523,
+    138.186
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=0BBP5eR46bs",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Leafy Seadragon (Phycodurus eques)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Leafy_seadragon",
+    "title": "Leafy seadragon - Wikipedia"
+   }
+  },
+  {
+   "name": "Burton's mouthbrooder",
+   "latin": "Astatotilapia burtoni",
+   "where": "Lake Tanganyika, East Africa",
+   "behavior": "Mothers raise eggs in their mouths, tricked into fertilisation by fake eggs on the male.",
+   "detail": "As soon as the female lays her eggs, she scoops them into her mouth to keep them safe from predators. The male's anal fin carries bright yellow spots that look like her eggs; when she tries to scoop up those fake eggs, he releases sperm straight into her mouth, fertilising the real clutch inside. She then fasts for about two weeks until the fry swim out, and still lets them dart back inside when danger approaches.",
+   "why": "In crowded rift lakes, unguarded eggs are eaten in seconds. Egg-spots solve the problem of how to fertilise eggs that the mother hides immediately.",
+   "tags": [
+    "parenting",
+    "deception",
+    "mimicry"
+   ],
+   "wiki": "Astatotilapia burtoni",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Astatotilapia_burtoni.png/960px-Astatotilapia_burtoni.png",
+   "geo": [
+    -4.88,
+    29.6
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=qsITD40W7pE",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Astatotilapia burtoni fight"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Astatotilapia_burtoni",
+    "title": "Astatotilapia burtoni - Wikipedia"
+   }
+  },
+  {
+   "name": "Boxer crab",
+   "latin": "Lybia leptochelis",
+   "where": "Red Sea and Indo-Pacific coral reefs",
+   "behavior": "Wields stinging sea anemones like pom-poms and clones a spare by tearing one in half.",
+   "detail": "This tiny reef crab carries a live stinging sea anemone in each delicate claw, waving them at predators and dabbing the seabed to pick up food scraps. A 2017 Israeli study found that if a crab loses one anemone, it tears the remaining one in half with its claws; within days each half heals into a full clone, giving the crab a matched pair again. Crabs with no anemones also wrestle rivals to steal a piece.",
+   "why": "The crab's claws are too thin for fighting, so borrowed stingers replace armour. Cloning an anemone turns one living weapon into two.",
+   "tags": [
+    "tools",
+    "defense",
+    "regeneration"
+   ],
+   "wiki": "Lybia",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/45/Lybia_edmondsoni_2.jpg",
+   "geo": [
+    29.5,
+    34.917
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=B9gatAxdl44&vl=en",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Facts: The Boxer Crab (A Tiny Kleptoparasite)"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Lybia_edmondsoni",
+    "title": "Lybia (Boxer crab) - Wikipedia"
+   }
+  },
+  {
+   "name": "Narwhal",
+   "latin": "Monodon monoceros",
+   "where": "Arctic seas of Canada, Greenland and Russia",
+   "behavior": "Its three-metre spiralled tusk is an inside-out tooth packed with nerves.",
+   "detail": "Almost all male narwhals and some females grow an elongated left upper canine tooth up to 3 metres long. Unlike other teeth, it lacks hard outer enamel and is pierced by up to 10 million microscopic tubules leading to nerves inside; experiments in 2014 showed changes in water salinity on the tusk altered a narwhal's heart rate. Drone footage in 2017 also caught narwhals tapping and stunning Arctic cod with their tusks before eating them.",
+   "why": "The tusk likely serves both as a male status signal and a sensor for sea-ice formation and prey. Its exact mix of uses is still being studied.",
+   "tags": [
+    "senses",
+    "extreme-body",
+    "hunting"
+   ],
+   "wiki": "Narwhal",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg/960px-%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg",
+   "geo": [
+    74.0,
+    -82.0
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/sDWyk3_m-jo",
+    "start": 0,
+    "kind": "short",
+    "title": "Narwhal | The Whale With a 3-Meter Tooth?! | PocketLexicon"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Narwhal",
+    "title": "Narwhal - Wikipedia"
+   }
+  },
+  {
+   "name": "Migaloo (white humpback whale)",
+   "latin": "Megaptera novaeangliae",
+   "where": "East coast of Australia, migration corridor",
+   "behavior": "A famous all-white albino humpback whale given his own legal exclusion zone.",
+   "detail": "First sighted off Byron Bay in June 1991, Migaloo was named from an Aboriginal word meaning 'white fella'. DNA analysis of sloughed skin confirmed he is a male carrying a genetic mutation that causes albinism, making him one of very few documented all-white humpbacks. Queensland law forbids boats from coming within 500 metres of him; his last confirmed sighting was in 2020, though later unconfirmed sightings have been reported.",
+   "why": "Complete albinism is rare in wild whales because lack of pigment raises sunburn and skin-cancer risk and makes calves stand out to orcas. Reaching adulthood made Migaloo an exception.",
+   "tags": [
+    "extreme-body",
+    "navigation"
+   ],
+   "wiki": "Migaloo",
+   "geo": [
+    -28.638,
+    153.638
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/I5SZrB8KM2w",
+    "start": 0,
+    "kind": "short",
+    "title": "White Humpback Whale Migaloo – A Rare Wonder of the Ocean #australia #hope #breakingnews #fyp #ocean"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Migaloo",
+    "title": "Migaloo - Wikipedia"
+   }
+  },
+  {
+   "name": "Wels catfish",
+   "latin": "Silurus glanis",
+   "where": "Tarn River at Albi, southern France",
+   "behavior": "Giant freshwater catfish beach themselves on gravel banks to grab pigeons.",
+   "detail": "Introduced to southwestern France in the 1980s, wels catfish over a metre long were filmed in 2011 and 2012 lunging half out of the Tarn River onto a shallow island to snatch drinking and bathing pigeons. Researchers recorded 54 attacks with a 28 percent success rate, noting the fish seemed to track vibrations made by moving birds before striking. The fish wriggled back into the river with their catch.",
+   "why": "Where fish stocks are lean and city pigeons gather daily at the water's edge, terrestrial birds become a rich new food source. The habit appears to be a local innovation.",
+   "tags": [
+    "hunting",
+    "senses"
+   ],
+   "wiki": "Wels catfish",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Silurus_glanis_02.jpg/960px-Silurus_glanis_02.jpg",
+   "geo": [
+    43.93,
+    2.145
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/oDNCxeK0x64",
+    "start": 0,
+    "kind": "short",
+    "title": "These Catfish Leave The Water To Catch Pigeons 😳"
+   },
+   "article": {
+    "url": "https://www.practicalfishkeeping.co.uk/fishkeeping-news/video-watch-these-catfish-turn-into-freshwater-killer-whales/",
+    "title": "Wels catfish beaching behavior to hunt pigeons | Practical Fishkeeping"
+   }
+  },
+  {
+   "name": "Cape fur seal",
+   "latin": "Arctocephalus pusillus",
+   "where": "Coasts of South Africa and Namibia",
+   "behavior": "Hunts penguins and gannets at sea, shaking them open for their stomach contents.",
+   "detail": "Although fur seals mainly eat fish and squid, certain individuals around South African islands specialise in ambushing African penguins and Cape gannets in the water. They grab a bird, thrash it violently at the surface to rip open its belly, and often eat only the fish inside its stomach and the soft viscera, leaving the carcass behind. On sub-Antarctic Marion Island, Antarctic fur seals have also been filmed killing and occasionally attempting to mate with king penguins, a rare behaviour whose cause is still debated.",
+   "why": "For a few skilled seals, raiding returning seabirds delivers concentrated fish without chasing fast shoals. Even a handful of specialist seals can severely dent a local penguin colony.",
+   "tags": [
+    "hunting",
+    "cruelty"
+   ],
+   "wiki": "Arctocephalus pusillus",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Arctocephalus_pusillus_-_SE_Tasmania.jpg/960px-Arctocephalus_pusillus_-_SE_Tasmania.jpg",
+   "geo": [
+    -21.776,
+    13.953
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=KxZjQC8H-VA",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Cape Fur Seal (Arctocephalus pusillus pusillus) Colony, Pelican Point, Walvis Bay, Namibia."
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Arctocephalus_pusillus",
+    "title": "Brown fur seal (Cape fur seal) - Wikipedia"
+   }
+  },
+  {
+   "name": "Horse leech",
+   "latin": "Haemopis sanguisuga",
+   "where": "Ponds, ditches and damp banks of Europe and Asia",
+   "behavior": "A predatory leech that does not drink blood and swallows whole earthworms.",
+   "detail": "Despite its Latin name meaning bloodsucker, this large black leech has blunt teeth that cannot pierce human or mammal skin. Instead it patrols shallow water and wet soil at night, grabbing earthworms, slugs, tadpoles and insect larvae and sucking them down whole like spaghetti. It can stretch to around 15 cm long.",
+   "why": "Not all leeches are parasites: many lineages evolved as active predators of soft-bodied invertebrates, trading blood meals for whole prey.",
+   "tags": [
+    "hunting",
+    "extreme-body"
+   ],
+   "wiki": "Haemopis sanguisuga",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Haemopis-sanguisuga-pferdeegel.jpg/960px-Haemopis-sanguisuga-pferdeegel.jpg",
+   "geo": [
+    59.858,
+    17.639
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=H2ma6YmmV4k",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Haemopis sanguisuga - Horse Leech hunting & eating Tadpoles"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Haemopis_sanguisuga",
+    "title": "Haemopis sanguisuga - Wikipedia"
+   }
+  },
+  {
+   "name": "Ocean sunfish",
+   "latin": "Mola mola",
+   "where": "Temperate and tropical oceans worldwide",
+   "behavior": "A giant flat fish that produces 300 million eggs and sunbathes for bird cleaners.",
+   "detail": "Weighing up to 2.3 tonnes (with its close relative the bump-head sunfish reaching 2.7 tonnes), the ocean sunfish has no true tail and looks like a swimming head. A single female can carry an estimated 300 million eggs at once, the highest count known in any vertebrate. After diving hundreds of metres into cold water to eat jellyfish, it lies flat on its side at the surface to warm up while gulls and albatrosses peck parasites off its skin.",
+   "why": "Most tiny larvae are eaten at sea, so producing hundreds of millions of eggs is a numbers gamble. Basking recharges body heat and recruits seabirds as a cleaning service.",
+   "tags": [
+    "extreme-body",
+    "cooperation"
+   ],
+   "wiki": "Ocean sunfish",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Mola_mola.jpg/960px-Mola_mola.jpg",
+   "geo": [
+    -8.714,
+    115.458
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=mcRX1_ez-oU",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Giant Bizarre Fish | National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Ocean_sunfish",
+    "title": "Ocean sunfish - Wikipedia"
+   }
+  },
+  {
+   "name": "Frogfish and handfish",
+   "latin": "Antennariidae and Brachionichthyidae",
+   "where": "Tropical reefs worldwide and Tasmanian coastal waters",
+   "behavior": "Anglerfish that walk across the sea floor on hand-like fins.",
+   "detail": "Instead of swimming, frogfish and Tasmania's rare spotted handfish stride over reefs and silt on modified pectoral and pelvic fins that bend like elbows and wrists. Frogfish dangle a worm-shaped lure from a spine on their head and snap open their mouths in about 6 milliseconds, sucking in prey up to their own size. Spotted handfish almost never swim at all, making isolated populations extremely vulnerable to habitat loss.",
+   "why": "Walking keeps an ambush predator close to the seabed without stirring up the water. Staying still until the last split second saves energy and hides it from prey.",
+   "tags": [
+    "hunting",
+    "extreme-body",
+    "deception"
+   ],
+   "wiki": "Frogfish",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Antennarius_striatus_%288492976355%29.jpg/960px-Antennarius_striatus_%288492976355%29.jpg",
+   "geo": [
+    -42.9,
+    147.35
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Kr6pkgxvVS0",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Watch: This Fish 'Walks' on the Seafloor | National Geographic"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Frogfish",
+    "title": "Frogfish - Wikipedia"
+   }
+  },
+  {
+   "name": "Porcelain crab",
+   "latin": "Porcellanidae (family)",
+   "where": "Rocky shores and coral reefs worldwide",
+   "behavior": "Waves feathery fans through the surf to net microscopic plankton.",
+   "detail": "Despite looking like flat crabs, porcelain crabs are closer cousins to squat lobsters and walk on only three visible pairs of legs. Hiding under stones or among sea anemones, they sweep a pair of comb-like mouthparts rhythmically through passing currents, trapping plankton and combing it into their mouths. If grabbed by a predator, they readily snap off their own claws or legs and grow them back over later moults.",
+   "why": "Filter feeding lets them eat without leaving shelter. Shedding limbs easily, called autotomy, gives them their fragile porcelain name and saves their lives.",
+   "tags": [
+    "extreme-body",
+    "defense",
+    "regeneration"
+   ],
+   "wiki": "Porcelain crab",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/South_eastern_Pacific_species_of_Petrolisthes%2C_Allopetrolisthes%2C_and_Liopetrolisthes_%28Porcellanidae%29.jpg/960px-South_eastern_Pacific_species_of_Petrolisthes%2C_Allopetrolisthes%2C_and_Liopetrolisthes_%28Porcellanidae%29.jpg",
+   "geo": [
+    36.622,
+    -121.904
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/n7-Lka05h34",
+    "start": 0,
+    "kind": "short",
+    "title": "Porcelain Crab Filter Feeding Phytoplankton - Neopetrolisthes Maculatus (Reef Tank) #shorts"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Porcelain_crab",
+    "title": "Porcelain crab - Wikipedia"
+   }
+  },
+  {
+   "name": "Marine flatworm",
+   "latin": "Pseudobiceros hancockanus and relatives",
+   "where": "Indo-Pacific coral reefs",
+   "behavior": "Hermaphrodite worms duel with twin penises to avoid becoming the mother.",
+   "detail": "Every flatworm has both male and female organs, including two sharp, needle-like penises. When two worms meet, they rear up and fence for up to an hour, each trying to stab sperm through the other's skin while dodging its partner's thrusts. Once stabbed, sperm migrates through the body to fertilise the eggs.",
+   "why": "Producing and laying eggs costs far more energy than making sperm, so both partners want to father young without carrying them. The duel settles who pays the maternal bill.",
+   "tags": [
+    "sex",
+    "war",
+    "extreme-body"
+   ],
+   "wiki": "Pseudoceros liparus",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Pseudoceros_liparus_-_Blue_Pseudoceros_Flatworm.jpg/960px-Pseudoceros_liparus_-_Blue_Pseudoceros_Flatworm.jpg",
+   "geo": [
+    -23.442,
+    151.915
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/H0DjVVKU3_E",
+    "start": 0,
+    "kind": "short",
+    "title": "Two-pronged penis fencing – yes, you read that correctly"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Penis_fencing",
+    "title": "Penis fencing - Wikipedia"
+   }
+  },
+  {
+   "name": "Green sea turtle",
+   "latin": "Chelonia mydas",
+   "where": "Tropical and subtropical beaches worldwide, notably Raine Island, Australia",
+   "behavior": "The warmth of the nest sand decides whether hatchlings are male or female.",
+   "detail": "Sea turtles have no sex chromosomes: during the middle third of incubation, cooler sand produces males and warmer sand above roughly 29 C produces females. A 2018 study of green turtles nesting at Raine Island on the northern Great Barrier Reef found that over 99 percent of juveniles and 86 percent of adults from that warming rookery were female. Beaches elsewhere are showing similar shifts as sand temperatures rise.",
+   "why": "Temperature-dependent sex determination worked for millions of years under stable climates. Rapid warming now threatens to leave entire populations with too few males to breed.",
+   "tags": [
+    "sex",
+    "parenting"
+   ],
+   "wiki": "Green sea turtle",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg/960px-Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg",
+   "geo": [
+    -11.591,
+    144.035
+   ],
+   "article": {
+    "url": "https://www.smithsonianmag.com/smart-news/drone-footage-shows-thousands-nesting-sea-turtles-180975087/",
+    "title": "Drone Footage Shows Thousands of Nesting Sea Turtles | Smithsonian Magazine"
+   }
+  },
+  {
+   "name": "Red Sea coral-rubbing dolphins",
+   "latin": "Tursiops aduncus",
+   "where": "Northern Red Sea, Egypt",
+   "behavior": "Dolphins queue up to rub their skin on corals with antibiotic mucus.",
+   "detail": "In a 2022 study, researchers watching Indo-Pacific bottlenose dolphins in the northern Red Sea saw them repeatedly queuing to brush specific body parts against gorgonian coral (Rumphella aggregata), leather coral (Sarcophyton) and a sponge (Ircinia). Chemical analysis of the corals found 17 bioactive compounds with antimicrobial and antioxidant effects, released in mucus when the corals are rubbed. Whether the dolphins are deliberately treating skin infections is likely, though not yet conclusively proven.",
+   "why": "Marine mammals have sensitive skin prone to bacterial and fungal lesions. Rubbing selective corals may work as a reef pharmacy, passed on as calves watch adults.",
+   "tags": [
+    "tools",
+    "cooperation",
+    "regeneration"
+   ],
+   "wiki": "Indo-Pacific bottlenose dolphin",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/8/87/Tursiops_aduncus%2C_Port_River%2C_Adelaide%2C_Australia_-_2003.jpg",
+   "geo": [
+    27.4,
+    33.867
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=nJd_aGlMJuI",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Dolphins seen queuing to use coral to treat skin infections in Red Sea"
+   },
+   "article": {
+    "url": "https://gizmodo.com/dolphins-rub-coral-self-medicate-1848948326",
+    "title": "Dolphins Rub Against Coral to Self-Medicate in the Red Sea | Gizmodo"
+   }
   }
  ],
  "patterns": {

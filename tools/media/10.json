@@ -1,0 +1,725 @@
+{
+  "matter.json": {
+    "Piezoelectric quartz": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=wcJXA8IqYl8",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Piezoelectricity - why hitting crystals makes electricity"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Piezoelectricity",
+        "title": "Piezoelectricity - Wikipedia"
+      }
+    },
+    "Sonoluminescence": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=2yHDeKFW8j8",
+        "start": 0,
+        "kind": "youtube",
+        "title": "How to Turn Sound Into Light: Sonoluminescence"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Sonoluminescence",
+        "title": "Sonoluminescence - Wikipedia"
+      }
+    },
+    "Cherenkov radiation": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=mgNwtepP-6M",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Nuclear Reactor Pulse"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Cherenkov_radiation",
+        "title": "Cherenkov radiation - Wikipedia"
+      }
+    },
+    "Thermite": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=CO5OKAo8aIw",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Slow Mo Molten Thermite in Water"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Thermite",
+        "title": "Thermite - Wikipedia"
+      }
+    },
+    "Cold welding in space": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=A8FgA7Narfs",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Cold Welding in Atmosphere (vacuum tests to come)"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Cold_welding",
+        "title": "Cold welding - Wikipedia"
+      }
+    },
+    "Chlorine trifluoride": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=ckSoDW2-wrc",
+        "start": 0,
+        "kind": "youtube",
+        "title": "The 5 Most Dangerous Chemicals on Earth"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Chlorine_trifluoride",
+        "title": "Chlorine trifluoride - Wikipedia"
+      }
+    },
+    "Leidenfrost effect": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=KRUN2vzVpa8",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Slow Motion Hand in Liquid Nitrogen!"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Leidenfrost_effect",
+        "title": "Leidenfrost effect - Wikipedia"
+      }
+    },
+    "Belousov-Zhabotinsky reaction": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=LL3kVtc-4vY",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Recreating one of the weirdest reactions"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Belousov%E2%80%93Zhabotinsky_reaction",
+        "title": "Belousov–Zhabotinsky reaction - Wikipedia"
+      }
+    },
+    "The Pitch drop experiment": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Pitch_drop_experiment",
+        "title": "Pitch drop experiment - Wikipedia"
+      }
+    },
+    "Hottest temperature made on Earth": {
+      "video": null,
+      "article": {
+        "url": "https://www.guinnessworldrecords.com/world-records/highest-artificial-temperature",
+        "title": "Highest artificial temperature - Guinness World Records"
+      }
+    },
+    "Coldest temperature made on Earth": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=v3-W_sdv9Vo",
+        "start": 0,
+        "kind": "youtube",
+        "title": "What We Got Up To At The Bremen Drop Tower"
+      },
+      "article": {
+        "url": "https://www.zarm.uni-bremen.de/en/press/single-view/article/extremely-long-and-incredibly-cold.html",
+        "title": "Extremely long and incredibly cold - ZARM"
+      }
+    },
+    "Neutron star matter (nuclear pasta)": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=OPKCNZomLbs",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Nuclear Pasta: The Strongest Material Ever"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Nuclear_pasta",
+        "title": "Nuclear pasta - Wikipedia"
+      }
+    },
+    "Highest static pressure on Earth": {
+      "video": null,
+      "article": {
+        "url": "https://www.science.org/doi/10.1126/sciadv.1600341",
+        "title": "Terapascal static pressure generation with ultrahigh yield strength nanodiamond"
+      }
+    },
+    "Carbyne (linear acetylenic carbon)": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Linear_acetylenic_carbon",
+        "title": "Linear acetylenic carbon - Wikipedia"
+      }
+    }
+  },
+  "microbes.json": {
+    "Conan the bacterium": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Deinococcus_radiodurans",
+        "title": "Deinococcus radiodurans - Wikipedia"
+      }
+    },
+    "Giant mangrove bacterium": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Thiomargarita_magnifica",
+        "title": "Thiomargarita magnifica - Wikipedia"
+      }
+    },
+    "Male-killing Wolbachia": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Wolbachia",
+        "title": "Wolbachia - Wikipedia"
+      }
+    },
+    "Cable bacteria": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Cable_bacteria",
+        "title": "Cable bacteria - Wikipedia"
+      }
+    },
+    "Deep-seafloor survivors": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Deep_biosphere",
+        "title": "Deep biosphere - Wikipedia"
+      }
+    },
+    "Magnetotactic bacteria": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Magnetotactic_bacteria",
+        "title": "Magnetotactic bacteria - Wikipedia"
+      }
+    },
+    "Squid-lighting bacteria": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Aliivibrio_fischeri",
+        "title": "Aliivibrio fischeri - Wikipedia"
+      }
+    },
+    "Strain 121": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Strain_121",
+        "title": "Strain 121 - Wikipedia"
+      }
+    },
+    "Gold-mine loner": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Desulforudis_audaxviator",
+        "title": "Desulforudis audaxviator - Wikipedia"
+      }
+    },
+    "Permafrost freezer": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Planococcus_(bacterium)",
+        "title": "Planococcus (bacterium) - Wikipedia"
+      }
+    },
+    "Battery-acid archaeon": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Picrophilus",
+        "title": "Picrophilus - Wikipedia"
+      }
+    },
+    "Square archaeon": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Haloquadratum_walsbyi",
+        "title": "Haloquadratum walsbyi - Wikipedia"
+      }
+    },
+    "Ocean oxygen engine": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Prochlorococcus",
+        "title": "Prochlorococcus - Wikipedia"
+      }
+    },
+    "Vampire bacterium": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Bdellovibrio_bacteriovorus",
+        "title": "Bdellovibrio bacteriovorus - Wikipedia"
+      }
+    },
+    "Wolf-pack bacteria": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Myxococcus_xanthus",
+        "title": "Myxococcus xanthus - Wikipedia"
+      }
+    },
+    "Rain-making bacterium": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Pseudomonas_syringae",
+        "title": "Pseudomonas syringae - Wikipedia"
+      }
+    },
+    "Plastic-eating bacterium": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Ideonella_sakaiensis",
+        "title": "Ideonella sakaiensis - Wikipedia"
+      }
+    },
+    "Cleanroom survivor": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Tersicoccus_phoenicis",
+        "title": "Tersicoccus phoenicis - Wikipedia"
+      }
+    },
+    "Botulinum bacterium": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Clostridium_botulinum",
+        "title": "Clostridium botulinum - Wikipedia"
+      }
+    },
+    "Brain-eating amoeba": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=7OPg-ksxZ4Y",
+        "start": 0,
+        "kind": "youtube",
+        "title": "The Most Horrible Parasite: Brain Eating Amoeba"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Naegleria_fowleri",
+        "title": "Naegleria fowleri - Wikipedia"
+      }
+    },
+    "Eyeball microbe": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Erythropsidinium",
+        "title": "Erythropsidinium - Wikipedia"
+      }
+    },
+    "Five-in-one protist": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Mixotricha_paradoxa",
+        "title": "Mixotricha paradoxa - Wikipedia"
+      }
+    },
+    "Mimivirus": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Mimivirus",
+        "title": "Mimivirus - Wikipedia"
+      }
+    },
+    "Permafrost giant": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Alphapithovirus",
+        "title": "Alphapithovirus - Wikipedia"
+      }
+    },
+    "Pandoravirus": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Pandoravirus",
+        "title": "Pandoravirus - Wikipedia"
+      }
+    },
+    "Virus-hunting virophage": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Sputnik_virophage",
+        "title": "Sputnik virophage - Wikipedia"
+      }
+    },
+    "Bacteriophages": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=RbL3BZCGPA4",
+        "start": 0,
+        "kind": "youtube",
+        "title": "How DNA got into the bacteriophage"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Bacteriophage",
+        "title": "Bacteriophage - Wikipedia"
+      }
+    },
+    "Wasp-domesticated viruses": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Polydnaviriformidae",
+        "title": "Polydnaviriformidae - Wikipedia"
+      }
+    },
+    "Rabies virus": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=DCtyQcffO4M",
+        "start": 0,
+        "kind": "youtube",
+        "title": "The Rabies Survivor: Inside Hamid bin Ismail's Miracle Recovery"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Rabies",
+        "title": "Rabies - Wikipedia"
+      }
+    },
+    "Human viral DNA": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=oXfDF5Ew3Gc",
+        "start": 0,
+        "kind": "youtube",
+        "title": "DNA Evidence That Humans & Chimps Share A Common Ancestor: Endogenous Retroviruses"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Endogenous_retrovirus",
+        "title": "Endogenous retrovirus - Wikipedia"
+      }
+    },
+    "Origin of mitochondria": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Symbiogenesis",
+        "title": "Symbiogenesis - Wikipedia"
+      }
+    },
+    "Sea snot": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Marine_mucilage",
+        "title": "Marine mucilage - Wikipedia"
+      }
+    },
+    "Prions": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Prion",
+        "title": "Prion - Wikipedia"
+      }
+    }
+  },
+  "phenomena.json": {
+    "Ball lightning": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Ball_lightning",
+        "title": "Ball lightning - Wikipedia"
+      }
+    },
+    "Red sprites": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Sprite_(lightning)",
+        "title": "Sprite (lightning) - Wikipedia"
+      }
+    },
+    "Brocken spectre": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=T2fFu13BKYQ",
+        "start": 0,
+        "kind": "youtube",
+        "title": "The Brocken Spectre: The Ghost in the Fog"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Brocken_spectre",
+        "title": "Brocken spectre - Wikipedia"
+      }
+    },
+    "Fire rainbow (circumhorizontal arc)": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Circumhorizontal_arc",
+        "title": "Circumhorizontal arc - Wikipedia"
+      }
+    },
+    "Catatumbo lightning": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=seWRO9Gf8mE",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Catatumbo Lightning - The Neverending Storm"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Catatumbo_lightning",
+        "title": "Catatumbo lightning - Wikipedia"
+      }
+    },
+    "Light pillars": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Light_pillar",
+        "title": "Light pillar - Wikipedia"
+      }
+    },
+    "Green flash": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Green_flash",
+        "title": "Green flash - Wikipedia"
+      }
+    },
+    "St Elmo's fire": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=OpuxqBp-CXw",
+        "start": 0,
+        "kind": "youtube",
+        "title": "St. Elmo's fire on cockpit windshield"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/St._Elmo%27s_fire",
+        "title": "St. Elmo's fire - Wikipedia"
+      }
+    },
+    "Earthquake lights": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Earthquake_light",
+        "title": "Earthquake light - Wikipedia"
+      }
+    },
+    "Noctilucent clouds": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Noctilucent_cloud",
+        "title": "Noctilucent cloud - Wikipedia"
+      }
+    },
+    "Hessdalen lights": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Hessdalen_lights",
+        "title": "Hessdalen lights - Wikipedia"
+      }
+    },
+    "STEVE": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=slM_VBTnKn8",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Purple Streak Named 'Steve' Is a Whole New Type of Aurora"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Steve_(atmospheric_phenomenon)",
+        "title": "Steve (atmospheric phenomenon) - Wikipedia"
+      }
+    },
+    "Fata Morgana": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Fata_Morgana_(mirage)",
+        "title": "Fata Morgana (mirage) - Wikipedia"
+      }
+    },
+    "Novaya Zemlya effect": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Novaya_Zemlya_effect",
+        "title": "Novaya Zemlya effect - Wikipedia"
+      }
+    },
+    "Min Min lights": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=Gc3xCrbxCGE",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Min Min lights - ABC Australia"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Min_Min_light",
+        "title": "Min Min light - Wikipedia"
+      }
+    },
+    "Volcanic lightning": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Volcanic_lightning",
+        "title": "Volcanic lightning - Wikipedia"
+      }
+    },
+    "Sun dogs and three suns": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Sun_dog",
+        "title": "Sun dog - Wikipedia"
+      }
+    },
+    "Will-o'-the-wisp": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Will-o%27-the-wisp",
+        "title": "Will-o'-the-wisp - Wikipedia"
+      }
+    },
+    "Raining animals": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Rain_of_animals",
+        "title": "Rain of animals - Wikipedia"
+      }
+    },
+    "Blood rain": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Blood_rain",
+        "title": "Blood rain - Wikipedia"
+      }
+    },
+    "Fire whirls": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Fire_whirl",
+        "title": "Fire whirl - Wikipedia"
+      }
+    },
+    "Morning Glory cloud": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=RzurOLMD1BM",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Sky Surfing the Morning Glory Cloud"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Morning_Glory_cloud",
+        "title": "Morning Glory cloud - Wikipedia"
+      }
+    },
+    "Haboob": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=Vl73rZDtBOM",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Haboob dust storm"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Haboob",
+        "title": "Haboob - Wikipedia"
+      }
+    },
+    "Thundersnow": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Thundersnow",
+        "title": "Thundersnow - Wikipedia"
+      }
+    },
+    "Frost flowers": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Frost_flower_(sea_ice)",
+        "title": "Frost flower (sea ice) - Wikipedia"
+      }
+    },
+    "Needle ice": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Needle_ice",
+        "title": "Needle ice - Wikipedia"
+      }
+    },
+    "Hair ice": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Hair_ice",
+        "title": "Hair ice - Wikipedia"
+      }
+    },
+    "Snow rollers": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Snow_roller",
+        "title": "Snow roller - Wikipedia"
+      }
+    },
+    "Sailing stones": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Sailing_stones",
+        "title": "Sailing stones - Wikipedia"
+      }
+    },
+    "Mud volcanoes": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=Ek1buV2HA68",
+        "start": 0,
+        "kind": "youtube",
+        "title": "World's Only Moving Mud Puddle"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Mud_volcano",
+        "title": "Mud volcano - Wikipedia"
+      }
+    },
+    "Darvaza gas crater": {
+      "video": {
+        "url": "https://www.youtube.com/watch?v=JkWq1xJqUQ4",
+        "start": 0,
+        "kind": "youtube",
+        "title": "Darvaza Gas Crater (The Door to Hell) Turkmenistan"
+      },
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Darvaza_gas_crater",
+        "title": "Darvaza gas crater - Wikipedia"
+      }
+    },
+    "Sinkholes": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Sinkhole",
+        "title": "Sinkhole - Wikipedia"
+      }
+    },
+    "Frost quakes": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Cryoseism",
+        "title": "Cryoseism - Wikipedia"
+      }
+    },
+    "Fairy circles": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Fairy_circle_(arid_grass_formation)",
+        "title": "Fairy circle (arid grass formation) - Wikipedia"
+      }
+    },
+    "Eternal flames": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Yanarta%C5%9F",
+        "title": "Yanartaş - Wikipedia"
+      }
+    },
+    "Siberian blowout craters": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Gas_emission_crater",
+        "title": "Gas emission crater - Wikipedia"
+      }
+    },
+    "Burning coal seams": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Coal-seam_fire",
+        "title": "Coal-seam fire - Wikipedia"
+      }
+    },
+    "Trovants": {
+      "video": null,
+      "article": {
+        "url": "https://www.atlasobscura.com/places/trovants-of-costesti-romania",
+        "title": "Trovants of Costești, Romania - Atlas Obscura"
+      }
+    },
+    "Mima mounds": {
+      "video": null,
+      "article": {
+        "url": "https://en.wikipedia.org/wiki/Mima_mounds",
+        "title": "Mima mounds - Wikipedia"
+      }
+    }
+  }
+}
