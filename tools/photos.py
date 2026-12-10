@@ -13,7 +13,7 @@ Usage: python tools/photos.py [data/file.json ...]   (default: every data file w
 """
 import json, re, sys, glob, urllib.request, urllib.parse, concurrent.futures as cf, time
 
-UA = {'User-Agent': 'HuyenNamUniverse/1.0 (personal reference site; static data build)'}
+UA = {'User-Agent': 'Namiverse/1.0 (personal reference site; static data build)'}
 SKIP = {'next.json', 'animals-patterns.json'}
 
 

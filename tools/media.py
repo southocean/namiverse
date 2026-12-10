@@ -9,7 +9,7 @@ tools/media/*.json shape: {file: {name: {"video": {url, start, kind, title} | nu
 """
 import json, glob, re, urllib.request, urllib.parse, urllib.error, concurrent.futures as cf
 
-UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) HuyenNamUniverse/1.0 link check'}
+UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Namiverse/1.0 link check'}
 YT = re.compile(r'(?:youtube\.com/(?:watch\?.*v=|shorts/|embed/|live/)|youtu\.be/)([\w-]{11})')
 
 

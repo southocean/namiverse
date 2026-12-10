@@ -1,6 +1,6 @@
-# Huyen Nam's Universe
+# Namiverse
 
-A personal encyclopedia of the extremes of all things, collected as the outer edge for a fictional universe. Organised by scope, in three rings:
+Nam's universe, said as one word. A personal encyclopedia of the extremes of all things, collected as the outer edge for a fictional universe. Organised by scope, in three rings:
 
 1. **Human** (innermost): culture at its edges. Festivals, sports & games, rites & celebrations (personal milestones too), death & the dead, food & drink, body & beauty, arts & music, belief & magic, law & society (incl. crime and outlaws), places people live, weapons & war.
 2. **Living** (other living things): **Animals** (flying, land, water, insects, parasites, mass spectacles, patterns) and **Plants & fungi** (plants, fungi & slime moulds, microbes & viruses).
@@ -8,7 +8,7 @@ A personal encyclopedia of the extremes of all things, collected as the outer ed
 
 Plus **What's next**: domains still to collect.
 
-Live site: https://southocean.github.io/huyanam-universe/
+Live site: https://southocean.github.io/namiverse/ (renamed from huyanam-universe on 10 Dec 2026; the old Pages URL no longer resolves)
 
 ## Data (`data/*.json`)
 - Human: `festivals.json`, `human-*.json`. Typed shape: `types` (label, colour, description) and entries with `name, where, region, when, type, what, why|origin, tags`.
