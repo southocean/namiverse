@@ -28,7 +28,11 @@ const tabs = [...tabsEl.querySelectorAll('a')];
 
 const cache = {};
 const load = f => cache[f] ??= fetch('data/' + f + '.json').then(r => r.ok ? r.json() : null).catch(() => null);
-const st = {q:'', f:null, r:null, k:'all'};
+const pref = JSON.parse(localStorage.getItem('hnu-view') || '{}');
+const st = {q:'', f:null, r:null, k: pref.k || 'all', s: pref.s || 'suggested'};
+const savePref = () => localStorage.setItem('hnu-view', JSON.stringify({k: st.k, s: st.s}));
+const subbar = document.getElementById('subbar');
+const intoView = el => el && el.parentElement.scrollWidth > el.parentElement.clientWidth && el.parentElement.scrollTo({left: el.offsetLeft - 16, behavior: 'smooth'});
 
 function patterns(p, title) {
   if (!p) return '';
@@ -48,12 +52,12 @@ const srcLabel = u => { try { const h = new URL(u).hostname.replace(/^www\./, ''
 /* Compact card: photo, name, place and a one-line hook. Click it for the full view. */
 const hookOf = e => e.behavior || ((e.what || e.detail || '').match(/^.*?[.!?](\s|$)/) || [e.what || e.detail || ''])[0].trim();
 const credit = e => e.src ? `<a class="cr" href="${esc(e.src)}" target="_blank" rel="noopener">${esc(srcLabel(e.src))}</a>` : e.wiki ? `<a class="cr" href="https://en.wikipedia.org/wiki/${encodeURIComponent(e.wiki.replace(/ /g,'_'))}" target="_blank" rel="noopener">Wikipedia</a>` : '';
-function card(e, T, file) {
+function card(e, T, file, score) {
   const t = T && T[e.type];
   const id = kid(file, e), on = known.has(id);
   const meta = [e.where, e.when].filter(Boolean).join(' · ');
   const photo = e.img ? `<figure class="ph"><img src="${esc(e.img)}" alt="${esc(e.name)}" loading="lazy" decoding="async" onerror="this.closest('figure').remove()">${e.video ? '<span class="play" aria-hidden="true">▶</span>' : ''}</figure>` : '';
-  return `<article class="card${on ? ' known' : ''}" data-id="${esc(id)}" tabindex="0" role="button" aria-label="Open ${esc(e.name)}">${photo}<div class="cb"><div class="top">${t ? `<span class="tag solid" style="background:${t.c}">${esc(t.l)}</span>` : '<span></span>'}<button class="know" aria-pressed="${on}" aria-label="I know this" title="${on ? 'Known: click to unmark' : 'Mark as known'}">✓</button></div><h3>${esc(e.name)}</h3>${meta ? `<div class="meta">${esc(meta)}</div>` : ''}<p class="hook">${esc(hookOf(e))}</p>${!e.img && e.video ? '<span class="vid">▶ video</span>' : ''}</div></article>`;
+  return `<article class="card${on ? ' known' : ''}" data-id="${esc(id)}" tabindex="0" role="button" aria-label="Open ${esc(e.name)}">${photo}<div class="cb"><div class="top">${t ? `<span class="tag solid" style="background:${t.c}">${esc(t.l)}</span>` : '<span></span>'}${score ? `<span class="score" title="Novelty score of its video, out of 100">${score}</span>` : ''}<button class="know" aria-pressed="${on}" aria-label="I know this" title="${on ? 'Known: click to unmark' : 'Mark as known'}">✓</button></div><h3>${esc(e.name)}</h3>${meta ? `<div class="meta">${esc(meta)}</div>` : ''}<p class="hook">${esc(hookOf(e))}</p>${!e.img && e.video ? '<span class="vid">▶ video</span>' : ''}</div></article>`;
 }
 
 /* Enlarged view: full text, video (YouTube first) and a source to read. */
@@ -71,6 +75,54 @@ const dlg = document.createElement('dialog'); dlg.className = 'item'; document.b
 dlg.addEventListener('click', ev => { if (ev.target === dlg) dlg.close(); });
 let onDlgClose = null;
 dlg.addEventListener('close', () => { dlg.innerHTML = ''; onDlgClose?.(); });
+/* Swipe the open card away to close it: left, right or down, by touch or mouse drag. A short drag springs back.
+   Down only starts when the card is scrolled to its top, so scrolling the text still works. */
+{
+  let g = null, swallow = false;
+  const box = () => dlg.querySelector('.ibox');
+  const start = (x, y, t) => {
+    if (!dlg.open || t.closest('button, a, input, select, iframe, .gmap') || !t.closest('.ibox')) return;
+    g = {x, y, t: performance.now(), ax: null, top: box().scrollTop};
+  };
+  const move = (x, y, ev) => {
+    if (!g) return;
+    const dx = x - g.x, dy = y - g.y, b = box();
+    if (!g.ax && g.top <= 0 && dy > 0 && ev.cancelable) ev.preventDefault();  /* keep a pull-down from becoming a page scroll */
+    if (!g.ax) {
+      if (Math.abs(dx) > 10 && Math.abs(dx) > Math.abs(dy) * 1.2) g.ax = 'x';
+      else if (dy > 10 && dy > Math.abs(dx) && g.top <= 0) g.ax = 'y';
+      else if (Math.abs(dy) > 10) { g = null; return; }
+      else return;
+      b.style.transition = 'none'; b.classList.add('drag');
+    }
+    ev.cancelable && ev.preventDefault();
+    const d = g.ax === 'x' ? dx : Math.max(0, dy);
+    b.style.transform = g.ax === 'x' ? `translateX(${dx}px) rotate(${dx / 24}deg)` : `translateY(${d}px)`;
+    dlg.style.setProperty('--fade', Math.max(0, 1 - Math.abs(d) / 500));
+    g.d = d;
+  };
+  const end = () => {
+    if (!g) return;
+    const b = box(), {ax, d = 0, t} = g; g = null;
+    if (!ax || !b) return;
+    swallow = true; setTimeout(() => swallow = false, 50);
+    const v = Math.abs(d) / (performance.now() - t);
+    b.style.transition = 'transform .24s ease-out, opacity .24s';
+    if (Math.abs(d) > 110 || (v > .5 && Math.abs(d) > 40)) {
+      b.style.transform = ax === 'x' ? `translateX(${Math.sign(d) * 120}vw) rotate(${Math.sign(d) * 18}deg)` : 'translateY(110vh)';
+      b.style.opacity = '0'; dlg.style.setProperty('--fade', 0);
+      setTimeout(() => dlg.close(), 220);
+    } else { b.style.transform = ''; dlg.style.removeProperty('--fade'); setTimeout(() => b.classList.remove('drag'), 240); }
+  };
+  dlg.addEventListener('touchstart', ev => ev.touches.length === 1 && start(ev.touches[0].clientX, ev.touches[0].clientY, ev.target), {passive: true});
+  dlg.addEventListener('touchmove', ev => g && move(ev.touches[0].clientX, ev.touches[0].clientY, ev), {passive: false});
+  dlg.addEventListener('touchend', end); dlg.addEventListener('touchcancel', end);
+  dlg.addEventListener('mousedown', ev => ev.button === 0 && start(ev.clientX, ev.clientY, ev.target));
+  addEventListener('mousemove', ev => g && move(ev.clientX, ev.clientY, ev));
+  addEventListener('mouseup', end);
+  dlg.addEventListener('click', ev => { if (swallow) { ev.stopImmediatePropagation(); ev.preventDefault(); } }, true);
+  dlg.addEventListener('close', () => { dlg.style.removeProperty('--fade'); });
+}
 let view = {list: [], i: 0, onKnow: null};
 function openItem(list, i, onKnow) {
   view = {list, i, onKnow};
@@ -81,7 +133,7 @@ function openItem(list, i, onKnow) {
   const links = [v ? `<a class="chip" href="${esc(v.open)}" target="_blank" rel="noopener">▶ ${v.frame ? 'Open on ' + esc(v.site) : 'Watch on ' + esc(v.site)}${e.video.start ? ` at ${Math.floor(e.video.start/60)}:${String(Math.floor(e.video.start%60)).padStart(2,'0')}` : ''}</a>` : '',
     e.article ? `<a class="chip" href="${esc(e.article.url)}" target="_blank" rel="noopener">Read: ${esc(e.article.title || srcLabel(e.article.url))}</a>` : '',
     e.wiki ? `<a class="chip" href="https://en.wikipedia.org/wiki/${encodeURIComponent(e.wiki.replace(/ /g,'_'))}" target="_blank" rel="noopener">Wikipedia</a>` : ''].join('');
-  dlg.innerHTML = `<div class="ibox"><div class="ibar"><button class="nav" data-go="-1" aria-label="Previous" ${i ? '' : 'disabled'}>‹</button><span>${list.length > 1 ? `${i + 1} / ${list.length}` : ''}</span><button class="nav" data-go="1" aria-label="Next" ${i < list.length - 1 ? '' : 'disabled'}>›</button><button class="know" aria-pressed="${on}" aria-label="I know this" title="${on ? 'Known: click to unmark' : 'Mark as known'}">✓</button><button class="nav x" aria-label="Close">×</button></div>
+  dlg.innerHTML = `<div class="ibox"><div class="ibar"><i class="grab" aria-hidden="true"></i><button class="nav" data-go="-1" aria-label="Previous" ${i ? '' : 'disabled'}>‹</button><span>${list.length > 1 ? `${i + 1} / ${list.length}` : ''}</span><button class="nav" data-go="1" aria-label="Next" ${i < list.length - 1 ? '' : 'disabled'}>›</button><button class="know" aria-pressed="${on}" aria-label="I know this" title="${on ? 'Known: click to unmark' : 'Mark as known'}">✓</button><button class="nav x" aria-label="Close">×</button></div>
   ${media}<div class="ib">${sec ? `<div class="isec">${esc(sec)}</div>` : ''}${t ? `<span class="tag solid" style="background:${t.c}">${esc(t.l)}</span>` : ''}<h2>${esc(e.name)}</h2>${e.latin ? `<div class="lat">${esc(e.latin)}</div>` : ''}<div class="meta">${esc([e.where, e.when].filter(Boolean).join(' · '))}</div>
   ${e.behavior ? `<p class="hook">${esc(e.behavior)}</p>` : ''}${e.detail || e.what ? `<p>${esc(e.detail || e.what)}</p>` : ''}${e.origin ? `<p class="why"><b>How it began:</b> ${esc(e.origin)}</p>` : ''}${e.why ? `<p class="why"><b>${esc(whyLabel)}:</b> ${esc(e.why)}</p>` : ''}${e.cause ? `<p class="why"><b>Cause:</b> ${esc(e.cause)}</p>` : ''}${e.folklore ? `<p class="why"><b>Folklore:</b> ${esc(e.folklore)}</p>` : ''}
   ${(e.tags||[]).length ? `<div>${e.tags.map(x => `<span class="tag">${esc(x)}</span>`).join('')}</div>` : ''}${links ? `<div class="links">${links}</div>` : ''}${v && v.frame && e.img ? '' : ''}</div></div>`;
@@ -100,6 +152,23 @@ dlg.addEventListener('click', ev => {
 });
 dlg.addEventListener('keydown', ev => { if (dlg._wi != null) { if (ev.key === 'ArrowRight') dlg._play(dlg._wi + 1); if (ev.key === 'ArrowLeft' && dlg._wi) dlg._play(dlg._wi - 1); return; } if (ev.key === 'ArrowRight' && view.i < view.list.length - 1) openItem(view.list, view.i + 1, view.onKnow); if (ev.key === 'ArrowLeft' && view.i) openItem(view.list, view.i - 1, view.onKnow); });
 
+/* Show: all, unknown (not yet marked ✓) or known. Sort: the curated order with unknown first, the strangest
+   (novelty score of the item's video in the watch list), newest added (data/added.json, from git history),
+   A to Z, or festivals coming up next by month. */
+const KF = [['all','All'],['todo','Unknown'],['known','Known']];
+const SORTS = [['suggested','Suggested'],['strange','Strangest'],['new','Newest'],['az','A to Z'],['month','Coming up']];
+let scoresMemo;
+const scoresP = () => scoresMemo ??= load('watchlist').then(d => { const m = {}; (d?.videos || []).forEach(v => { if (v.item && !(m[v.item] >= v.score)) m[v.item] = v.score; }); return m; });
+function sortList(L, file, E, {scores, added}) {
+  const pos = new Map(E.map((e, i) => [e, i])), by = f => L.sort((a, b) => f(a, b) || pos.get(a) - pos.get(b));
+  const mo = new Date().getMonth() + 1;
+  if (st.s === 'strange') return by((a, b) => (scores?.[kid(file, b)] ?? -1) - (scores?.[kid(file, a)] ?? -1));
+  if (st.s === 'new') return by((a, b) => (added?.[kid(file, b)] || '9') < (added?.[kid(file, a)] || '9') ? -1 : (added?.[kid(file, b)] || '9') > (added?.[kid(file, a)] || '9') ? 1 : pos.get(b) - pos.get(a));
+  if (st.s === 'az') return by((a, b) => a.name.localeCompare(b.name));
+  if (st.s === 'month') return by((a, b) => (a.month ? (a.month - mo + 12) % 12 : 99) - (b.month ? (b.month - mo + 12) % 12 : 99));
+  return by((a, b) => known.has(kid(file, a)) - known.has(kid(file, b)));
+}
+
 async function collection(scope, sub, head) {
   const [k, label, file, ptitle] = sub;
   const d = await load(file);
@@ -116,31 +185,37 @@ async function collection(scope, sub, head) {
   const intro = k === 'disasters' ? 'Earthquakes, eruptions, impacts and storms that changed history, bent religion and left their mark in myth.' : d.intro;
   const onGlobe = E.filter(e => e.geo).length;
   main.innerHTML = head + `<div class="sthead"><h2 class="st">${esc(title)}</h2>${onGlobe ? `<a class="chip globe-link" href="#globe-${scope.k}-${k}">${GLOBE_ICON} See ${onGlobe} on the globe</a>` : ''}</div><p class="intro">${esc(intro)} ${E.length} entries.</p>
-  ${filt.length > 1 ? chips('fl', filt, v => st.f === v) : ''}
-  <div class="tools"><input id="q" type="search" placeholder="Search ${esc(label.toLowerCase())}…" aria-label="Search" value="${esc(st.q)}">${regions.length > 1 ? `<span class="sub" id="regs" style="margin:0">${['All',...regions].map(r => `<button class="chip" data-v="${esc(r)}" aria-pressed="${(r==='All'&&!st.r)||st.r===r}">${esc(r)}</button>`).join('')}</span>` : ''}<span class="count" id="count"></span></div>
-  <div class="prog"><div class="bar"><i id="pbar"></i></div><span id="ptext"></span><span class="sub" id="kf" style="margin:0">${[['all','All'],['todo','To learn'],['known','Known']].map(([v,l]) => `<button class="chip" data-v="${v}" aria-pressed="${st.k===v}">${l}</button>`).join('')}</span></div>
+  <div class="tools"><input id="q" type="search" placeholder="Search ${esc(label.toLowerCase())}…" aria-label="Search" value="${esc(st.q)}"><span class="count" id="count"></span></div>
+  ${filt.length > 1 ? chips('fl', filt, v => st.f === v).replace('class="sub"', 'class="sub scroll"') : ''}
+  ${regions.length > 1 ? `<div class="sub scroll" id="regs">${['All',...regions].map(r => `<button class="chip" data-v="${esc(r)}" aria-pressed="${(r==='All'&&!st.r)||st.r===r}">${esc(r === 'All' ? 'All regions' : r)}</button>`).join('')}</div>` : ''}
+  <div class="prog"><div class="pk" id="ptext"><div class="bar"><i id="pbar"></i></div></div><div class="sub seg" id="kf" role="group" aria-label="Show">${KF.map(([v,l]) => `<button class="chip" data-v="${v}" aria-pressed="${st.k===v}">${l} <small></small></button>`).join('')}</div>
+  <label class="sort"><span>Sort</span><select id="sort">${SORTS.filter(([v]) => v !== 'month' || E.some(e => e.month)).map(([v,l]) => `<option value="${v}" ${st.s===v?'selected':''}>${l}</option>`).join('')}</select></label></div>
   <div class="grid" id="grid"></div>${k === 'disasters' ? '' : patterns(d.patterns, ptitle || 'Patterns behind ' + d.title.toLowerCase())}`;
   let shown = [];
+  if (st.s === 'month' && !E.some(e => e.month)) st.s = 'suggested';
+  const extra = {scores: await (st.s === 'strange' ? scoresP() : null), added: await (st.s === 'new' ? load('added') : null)};
   const draw = () => {
     const L = E.filter(e => (!st.f || (typed ? e.type === st.f : (e.tags||[]).includes(st.f))) && (!st.r || e.region === st.r) && (st.k === 'all' || (st.k === 'known') === known.has(kid(file, e))) && hit(e));
-    document.getElementById('count').textContent = `${L.length} of ${E.length}`;
-    L.sort((a, b) => known.has(kid(file, a)) - known.has(kid(file, b)));
+    document.getElementById('count').textContent = L.length === E.length ? '' : `${L.length} shown`;
+    sortList(L, file, E, extra);
     shown = L;
-    document.getElementById('grid').innerHTML = L.length ? L.map(e => card(e, typed ? T : null, file)).join('') : '<p class="empty">Nothing matches.</p>';
+    document.getElementById('grid').innerHTML = L.length ? L.map(e => card(e, typed ? T : null, file, st.s === 'strange' && extra.scores?.[kid(file, e)])).join('') : `<p class="empty">${st.k === 'all' ? 'Nothing matches.' : `No ${st.k === 'known' ? 'known' : 'unknown'} items here${st.q || st.f || st.r ? ' with these filters' : ''}.`}</p>`;
     prog();
   };
   let resort;
   const prog = () => {
     const n = E.filter(e => known.has(kid(file, e))).length;
     document.getElementById('pbar').style.width = (100 * n / E.length) + '%';
-    document.getElementById('ptext').textContent = `You know ${n} of ${E.length}`;
+    document.getElementById('ptext').title = `You know ${n} of ${E.length}`;
+    const c = {all: '', todo: E.length - n, known: n};
+    document.querySelectorAll('#kf .chip').forEach(b => b.querySelector('small').textContent = c[b.dataset.v]);
   };
   const mark = (id, on) => {
     const c = [...document.querySelectorAll('.card')].find(c => c.dataset.id === id); if (!c) return;
     const b = c.querySelector('.know');
     c.classList.toggle('known', on); b.setAttribute('aria-pressed', on); b.title = on ? 'Known: click to unmark' : 'Mark as known';
     prog();
-    clearTimeout(resort); resort = setTimeout(() => { if (!dlg.open) draw(); }, 700);  /* known items sink to the bottom */
+    if (st.s === 'suggested' || st.k !== 'all') { clearTimeout(resort); resort = setTimeout(() => { if (!dlg.open) draw(); }, 700); }  /* known items sink, or leave a filtered view */
   };
   onDlgClose = () => { if (document.getElementById('grid')) draw(); };
   const grid = document.getElementById('grid');
@@ -156,7 +231,9 @@ async function collection(scope, sub, head) {
   };
   grid.onkeydown = ev => { if ((ev.key === 'Enter' || ev.key === ' ') && ev.target.classList.contains('card')) { ev.preventDefault(); open(ev.target); } };
   const kf = document.getElementById('kf');
-  kf.onclick = e => { const b = e.target.closest('[data-v]'); if (!b) return; st.k = b.dataset.v; kf.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', c.dataset.v === st.k)); draw(); };
+  kf.onclick = e => { const b = e.target.closest('[data-v]'); if (!b) return; st.k = b.dataset.v; savePref(); kf.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', c.dataset.v === st.k)); draw(); };
+  document.getElementById('sort').onchange = async e => { st.s = e.target.value; savePref();
+    if (st.s === 'strange') extra.scores = await scoresP(); if (st.s === 'new') extra.added = await load('added'); draw(); };
   const fl = document.getElementById('fl');
   if (fl) fl.onclick = e => { const b = e.target.closest('[data-v]'); if (!b) return; st.f = st.f === b.dataset.v ? null : b.dataset.v; fl.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', c.dataset.v === st.f)); draw(); };
   const rg = document.getElementById('regs');
@@ -174,8 +251,9 @@ let focusId = null;
 
 async function scopePage(scope, subKey) {
   const sub = scope.subs.find(s => s[0] === subKey) || scope.subs[0];
-  const head = `<div class="band"><div class="ring">${rings(scope.ring)} Scope ${scope.ring} of 3</div><h2>${esc(scope.h)}</h2><p>${esc(scope.p)}</p></div>
-  <nav class="sub subnav" aria-label="${esc(scope.l)} sections">${scope.subs.map(([k,l]) => `<a class="chip" href="#${scope.k}-${k}" aria-current="${k===sub[0]?'page':'false'}">${esc(l)}</a>`).join('')}</nav>`;
+  const head = `<div class="band"><div class="ring">${rings(scope.ring)} Scope ${scope.ring} of 3</div><h2>${esc(scope.h)}</h2><p>${esc(scope.p)}</p></div>`;
+  subbar.innerHTML = `<nav class="sub subnav wrap" aria-label="${esc(scope.l)} sections">${scope.subs.map(([k,l]) => `<a class="chip" href="#${scope.k}-${k}" aria-current="${k===sub[0]?'page':'false'}">${esc(l)}</a>`).join('')}</nav>`;
+  intoView(subbar.querySelector('[aria-current=page]'));
   if (sub[0] === 'patterns') {
     const p = await load('animals-patterns');
     const files = await Promise.all(ANIMAL_FILES.map(k => load('animals-' + k)));
@@ -232,7 +310,7 @@ async function watch() {
     const bars = PARTS.map(([k, l, h]) => `<div class="wp" title="${esc(h)}"><span>${l}</span><span class="bar"><i style="width:${(v.parts?.[k] || 0) * 4}%"></i></span><b>${v.parts?.[k] ?? '–'}/25</b></div>`).join('');
     const raters = Object.entries(v.raters || {}).map(([r, n]) => `${r === 'codex' ? 'ChatGPT' : r === 'gemini' ? 'Gemini' : r} ${n}`).join(' · ');
     const link = v.item ? `<a class="chip" href="#${esc(v.sec)}" data-focus="${esc(v.item)}">In the universe: ${esc(v.item.split('|')[1])}</a>` : '<span class="chip newc">Not in the universe yet</span>';
-    dlg.innerHTML = `<div class="ibox"><div class="ibar"><button class="nav" data-wgo="-1" aria-label="Previous" ${i ? '' : 'disabled'}>‹</button><span>#${v.rank} · ${i + 1} / ${shown.length}</span><button class="nav" data-wgo="1" aria-label="Next" ${i < shown.length - 1 ? '' : 'disabled'}>›</button><button class="know" data-w aria-pressed="${on}" aria-label="Watched" title="${on ? 'Watched: click to unmark' : 'Mark as watched'}">✓</button><button class="nav x" aria-label="Close">×</button></div>
+    dlg.innerHTML = `<div class="ibox"><div class="ibar"><i class="grab" aria-hidden="true"></i><button class="nav" data-wgo="-1" aria-label="Previous" ${i ? '' : 'disabled'}>‹</button><span>#${v.rank} · ${i + 1} / ${shown.length}</span><button class="nav" data-wgo="1" aria-label="Next" ${i < shown.length - 1 ? '' : 'disabled'}>›</button><button class="know" data-w aria-pressed="${on}" aria-label="Watched" title="${on ? 'Watched: click to unmark' : 'Mark as watched'}">✓</button><button class="nav x" aria-label="Close">×</button></div>
     ${m.frame ? `<div class="vwrap${m.tall ? ' tall' : ''}"><iframe src="${esc(m.frame)}" title="${esc(v.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>` : ''}
     <div class="ib"><div class="isec">${esc(v.topic || '')}</div><h2>${esc(v.subject)}</h2><div class="meta">${esc(v.title)} · ${esc(v.channel || '')}</div><p class="hook">${esc(v.why)}</p>
     <div class="wscore"><div class="wbig"><b>${v.score}</b><small>novelty / 100</small></div><div class="wparts">${bars}${raters ? `<div class="meta">Scored by ${esc(raters)}</div>` : ''}</div></div>
@@ -311,7 +389,7 @@ async function globe(filter) {
   main.innerHTML = `<div class="gbar"><div><h2 class="st">The globe</h2><p class="intro" id="gcount">Loading…</p></div>
   <div class="sub" id="gscopes" style="margin:0">${SCOPES.filter(s => s.subs).map(s => `<button class="chip dot" style="--dc:${s.acc}" data-v="${s.k}" aria-pressed="${!fs || fs === s.k}">${esc(s.l)}</button>`).join('')}</div>
   <select id="gsec" aria-label="Section"><option value="">All sections</option>${SECTIONS.map(x => `<option value="${x.scope.k}-${x.k}" ${fs === x.scope.k && fsub === x.k ? 'selected' : ''}>${esc(x.scope.l)} · ${esc(x.l)}</option>`).join('')}</select>
-  <span class="sub" style="margin:0"><button class="chip" id="gtodo" aria-pressed="false">To learn only</button><button class="chip" id="gstyle">${gstyle === 'sat' ? 'Map view' : 'Satellite view'}</button></span></div>
+  <span class="sub" style="margin:0"><button class="chip" id="gtodo" aria-pressed="false">Unknown only</button><button class="chip" id="gstyle">${gstyle === 'sat' ? 'Map view' : 'Satellite view'}</button></span></div>
   <div id="gmap" class="gmap"></div>`;
   let pins;
   try { [pins] = await Promise.all([allPins(), loadML()]); }
@@ -377,7 +455,9 @@ function route() {
   const scope = SCOPES.find(s => s.k === tk) || SCOPES[0];
   tabs.forEach(a => a.setAttribute('aria-current', a.dataset.tab === scope.k ? 'page' : 'false'));
   document.documentElement.style.setProperty('--acc', scope.acc);
-  st.q = ''; st.f = null; st.r = null; st.k = 'all';
+  st.q = ''; st.f = null; st.r = null;
+  if (!scope.subs) subbar.innerHTML = '';
+  intoView(tabs.find(a => a.dataset.tab === scope.k));
   document.body.classList.toggle('on-globe', scope.k === 'globe');
   onDlgClose = null; dlg._wi = null; dlg.onclick = null;
   if (scope.k === 'next') next(); else if (scope.k === 'watch') watch(); else if (scope.k === 'globe') globe(rest.join('-')); else scopePage(scope, rest.join('-'));
