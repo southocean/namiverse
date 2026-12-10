@@ -5,24 +5,44 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 
 /* Scope rings: Human is the innermost, then other living things, then the inanimate world. */
 const SCOPES = [
-  {k:'human', l:'Human', ring:1, acc:'#e2331b', h:'Human', p:'The innermost ring: what people do to each other, to themselves and for their gods. Culture at its edges.',
+  {k:'human', l:'Human', ring:1, acc:'#c8402f', art:'procession', h:'Human', p:'The innermost ring: what people do to each other, to themselves and for their gods. Culture at its edges.',
    subs:[['festivals','Festivals','festivals','How festivals are born, and why some survive'],['sports','Sports & games','human-sports'],['rites','Rites & celebrations','human-rites'],['death','Death & the dead','human-death'],['food','Food & drink','human-food'],['body','Body & beauty','human-body'],['arts','Arts & music','human-arts'],['belief','Belief & magic','human-belief'],['society','Law & society','human-society'],['places','Places people live','human-places'],['war','Weapons & war','human-war']]},
-  {k:'animals', l:'Animals', ring:2, acc:'#1f9d6b', h:'Animal kingdom', p:'The second ring: other living things that move, hunt and choose. The strangest documented behaviours, and the forces that produce them.',
+  {k:'animals', l:'Animals', ring:2, acc:'#3f7d6b', art:'heron', h:'Animal kingdom', p:'The second ring: other living things that move, hunt and choose. The strangest documented behaviours, and the forces that produce them.',
    subs:[['sky','Flying','animals-sky'],['land','On land','animals-land'],['water','Under water','animals-water'],['insects','Insects & spiders','animals-insects'],['parasites','Parasites','animals-parasites'],['swarms','Mass spectacles','animals-swarms'],['patterns','Patterns across the kingdom',null]]},
-  {k:'plants', l:'Plants & fungi', ring:2, acc:'#6f8a0e', h:'Plants, fungi & microbes', p:'Still the living ring, but life without legs or brains: plants that count and kill, fungi that steer insects, microbes that survive anything.',
+  {k:'plants', l:'Plants & fungi', ring:2, acc:'#76772a', art:'mushrooms', h:'Plants, fungi & microbes', p:'Still the living ring, but life without legs or brains: plants that count and kill, fungi that steer insects, microbes that survive anything.',
    subs:[['plants','Plants','plants'],['fungi','Fungi & slime moulds','fungi'],['microbes','Microbes & viruses','microbes']]},
-  {k:'inanimate', l:'Inanimate', ring:3, acc:'#3d4fe0', h:'The inanimate world', p:'The outer ring: things that do not live. Physics and chemistry at their edges, from lightning and earthquakes to strange matter and the far end of space.',
+  {k:'inanimate', l:'Inanimate', ring:3, acc:'#44619a', art:'lightning', h:'The inanimate world', p:'The outer ring: things that do not live. Physics and chemistry at their edges, from lightning and earthquakes to strange matter and the far end of space.',
    subs:[['phenomena','Natural phenomena','phenomena','From phenomenon to superstition'],['disasters','Disasters','phenomena'],['climate','Weather & climate','climate'],['matter','Matter & materials','matter'],['cosmos','Space & cosmos','cosmos']]},
-  {k:'watch', l:'Watch list', ring:0, acc:'#c2185b'},
-  {k:'globe', l:'Globe', ring:0, acc:'#0e8fb0'},
-  {k:'next', l:"What's next", ring:0, acc:'#d99a00'}
+  {k:'watch', l:'Watch list', ring:0, acc:'#9a4a6a'},
+  {k:'globe', l:'Globe', ring:0, acc:'#2f7f86'},
+  {k:'next', l:"What's next", ring:0, acc:'#a8792a', art:'globe'}
 ];
 const ANIMAL_FILES = ['sky','land','water','insects','parasites'];
-const PTYPES = {sky:{l:'Sky and light',c:'#3d4fe0'}, weather:{l:'Weather',c:'#2a7fb8'}, earth:{l:'Earth',c:'#8a5a2b'}, water:{l:'Water',c:'#138a8a'}, sound:{l:'Sound',c:'#7a4bc2'}, disaster:{l:'Disasters',c:'#c0392b'}};
+const PTYPES = {sky:{l:'Sky and light',c:'#44619a'}, weather:{l:'Weather',c:'#2a7fb8'}, earth:{l:'Earth',c:'#8a5a2b'}, water:{l:'Water',c:'#138a8a'}, sound:{l:'Sound',c:'#7a4bc2'}, disaster:{l:'Disasters',c:'#c0392b'}};
 
 const rings = n => `<svg class="rings" viewBox="0 0 24 24" aria-hidden="true">${[3,2,1].map(i => `<circle cx="12" cy="12" r="${i*3.6}" ${i===n ? (i===1 ? 'fill="currentColor"' : 'fill="none" stroke="currentColor" stroke-width="2.8"') : 'fill="none" stroke="currentColor" stroke-width="1.2" opacity=".5"'}/>`).join('')}</svg>`;
 const PLAY_ICON = '<svg class="rings" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 8l6 4-6 4z" fill="currentColor"/></svg>';
 const GLOBE_ICON = '<svg class="rings" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.2" ry="10"/><path d="M2 12h20M4 7h16M4 17h16"/></svg>';
+const bandArt = s => s.art ? `<img class="band-art" src="art/${s.art}.webp" alt="" onerror="this.remove()">` : '';
+
+/* Light and dark, as in Namurai: auto (follows the system), paper, ink. Saved in hnu-theme. */
+{
+  const THEMES = ['auto', 'paper', 'ink'], LABEL = {auto: 'Theme: auto', paper: 'Theme: paper (light)', ink: 'Theme: ink (dark)'};
+  const ICON = {auto: '<circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor"/>', paper: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>', ink: '<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>'};
+  const btn = document.getElementById('theme');
+  let t = document.documentElement.dataset.theme || 'auto';
+  const show = () => { btn.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${ICON[t]}</svg>`; btn.title = LABEL[t] + ' (click to change)'; btn.setAttribute('aria-label', LABEL[t]); };
+  btn.onclick = () => { t = THEMES[(THEMES.indexOf(t) + 1) % 3]; if (t === 'auto') delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = t; try { localStorage.setItem('hnu-theme', t); } catch (e) {} show(); };
+  show();
+}
+/* Namurai is private and runs on Nam's own computer, so the header names it for everyone
+   but only becomes a link there: on localhost, or on a browser that arrived from Namurai (?from=namurai). */
+{
+  let mine = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+  try { mine ||= localStorage.getItem('hnu-namurai') === '1'; } catch (e) {}
+  const el = document.getElementById('sister');
+  if (mine && el) el.outerHTML = `<a class="sister" id="sister" href="http://localhost:5320/" title="Open Namurai on this computer">${el.innerHTML}</a>`;
+}
 tabsEl.innerHTML = SCOPES.map(s => `<a href="#${s.k}" data-tab="${s.k}">${s.ring ? rings(s.ring) : s.k === 'globe' ? GLOBE_ICON : s.k === 'watch' ? PLAY_ICON : ''}${esc(s.l)}</a>`).join('');
 const tabs = [...tabsEl.querySelectorAll('a')];
 
@@ -271,7 +291,7 @@ let focusId = null;
 
 async function scopePage(scope, subKey) {
   const sub = scope.subs.find(s => s[0] === subKey) || scope.subs[0];
-  const head = `<div class="band"><div class="ring">${rings(scope.ring)} Scope ${scope.ring} of 3</div><h2>${esc(scope.h)}</h2><p>${esc(scope.p)}</p></div>`;
+  const head = `<div class="band">${bandArt(scope)}<div class="ring">${rings(scope.ring)} Scope ${scope.ring} of 3</div><h2>${esc(scope.h)}</h2><p>${esc(scope.p)}</p></div>`;
   subbar.innerHTML = `<nav class="sub subnav wrap" aria-label="${esc(scope.l)} sections">${scope.subs.map(([k,l]) => `<a class="chip" href="#${scope.k}-${k}" aria-current="${k===sub[0]?'page':'false'}">${esc(l)}</a>`).join('')}</nav>`;
   intoView(subbar.querySelector('[aria-current=page]'));
   if (sub[0] === 'patterns') {
@@ -369,7 +389,7 @@ async function watch() {
 async function next() {
   const d = await load('next');
   if (!d) return main.innerHTML = '<p class="empty">Could not load.</p>';
-  main.innerHTML = `<div class="band"><h2>What's next</h2><p>${esc(d.intro)}</p></div>
+  main.innerHTML = `<div class="band">${bandArt(SCOPES.find(s => s.k === 'next'))}<h2>What's next</h2><p>${esc(d.intro)}</p></div>
   <div class="dom">${d.entries.map(e => `<article class="card dcard">${e.scope ? `<span class="tag">${esc(e.scope)}</span>` : ''}<h3>${esc(e.name)}</h3><p class="why">${esc(e.why)}</p><ul>${e.examples.map(x => `<li>${esc(x)}</li>`).join('')}</ul></article>`).join('')}</div>`;
 }
 

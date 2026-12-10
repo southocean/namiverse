@@ -5,26 +5,37 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Namiverse</title>
 <meta name="description" content="A personal encyclopedia of extremes, in three rings: human culture, other living things, and the inanimate world. The outer edge for a fictional universe.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='40' fill='%23e2331b'/><circle cx='50' cy='50' r='18' fill='%23f2b705'/></svg>">
+<link rel="icon" href="art/seal.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
+<script>
+  /* theme before first paint, like Namurai: auto, paper or ink */
+  try { const t = localStorage.getItem('hnu-theme'); if (t === 'paper' || t === 'ink') document.documentElement.dataset.theme = t;
+    if (new URLSearchParams(location.search).get('from') === 'namurai') localStorage.setItem('hnu-namurai', '1'); } catch (e) {}
+</script>
+<link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
 <header class="hd">
-  <div class="wrap">
-    <h1>Namiverse</h1>
-    <p>A personal encyclopedia of the extremes of all things, in three rings: humans at the centre, then everything else that lives, then the inanimate world. Each section holds the outliers, then the patterns behind them, so a fictional universe can go one step further and still feel true.</p>
+  <div class="hd-tools"><button class="theme" id="theme" type="button"></button></div>
+  <div class="wrap hd-in">
+    <div>
+      <div class="brand"><img src="art/seal.svg" alt="" class="seal-lg"><div><h1>Namiverse</h1><p class="lede">Mộng Nam's atlas of the real world at its edges.</p></div></div>
+      <p class="long">A personal encyclopedia of the extremes of all things, in three rings: humans at the centre, then everything else that lives, then the inanimate world. Each section holds the outliers, then the patterns behind them, so a fictional universe can go one step further and still feel true.</p>
+      <span class="sister" id="sister"><img src="art/seal-namurai.svg" alt=""><span>The stories are written in <b>Namurai</b>, Mộng Nam's writing tool.</span></span>
+    </div>
+    <img class="hd-art" src="art/traveller.webp" alt="" onerror="this.remove()">
   </div>
 </header>
 <div class="topbar" id="topbar">
-  <nav class="tabs wrap" id="tabs" aria-label="Scopes"></nav>
+  <div class="wrap tabwrap"><nav class="tabs" id="tabs" aria-label="Scopes"></nav></div>
   <div class="subbar" id="subbar"></div>
 </div>
 <main class="wrap" id="main">
   <p class="loading">Loading the universe…</p>
 </main>
-<footer class="wrap ft">Real-world facts as commonly documented; dates and details vary, and disputed cases are marked in the text. Built as a writer's reference.</footer>
-<script src="app.js?v=9"></script>
+<footer class="wrap ft">Real-world facts as commonly documented; dates and details vary, and disputed cases are marked in the text. Built as a writer's reference for Mộng Nam's stories.</footer>
+<script src="app.js?v=10"></script>
 </body>
 </html>

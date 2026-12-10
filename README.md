@@ -27,3 +27,6 @@ Each card has a ✓ checker ("I know this"), saved in this browser's localStorag
 Layout: the scope tabs and section chips sit in a sticky bar. On phones the chip rows scroll sideways, cards go two to a row, and an opened item is a bottom sheet. In an opened item, swipe left for the next item and right for the previous one, and swipe down to close (touch or mouse drag). Tapping outside, Esc or × also close it; ‹ › and the arrow keys also step through.
 
 Static site: `index.html`, `app.js`, `style.css`. No build step. Old links (`#festivals`, `#phenomena`, `#animals-fungi`) redirect to the new sections.
+
+## Look
+Dressed like Namurai (Mộng Nam's private writing tool): paper and ink themes (theme button top right, saved as `hnu-theme`), Literata headings over Inter, the red seal (`art/seal.svg`, three rings), calm cards. Ink-wash art in `art/*.webp` was cut from `art/src/sheet1.png` (one ChatGPT sheet). The header names Namurai for everyone; it becomes a link to http://localhost:5320 only on localhost or in a browser that arrived via Namurai's link (`?from=namurai` sets `hnu-namurai`).
