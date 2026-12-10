@@ -226,3 +226,28 @@ dialog.item[open]::backdrop{opacity:var(--fade,1)}
   .pat{border-radius:14px;padding:20px 16px}
 }
 @media(max-width:600px) and (hover:none){.ph .cr{font-size:10.5px}}
+
+.dcard{padding:16px 18px;cursor:default;box-shadow:none!important;border-color:var(--line)!important}
+.dcard h3{margin:6px 0 2px}
+@media(hover:hover){.dcard:hover{transform:none}}
+#wsc{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+#wsc .chip{flex:none}
+@media(max-width:600px){.tools input{flex:1 1 100%}.tools .count:empty{display:none}}
+
+.prog #ptext{font-size:13px;color:var(--mute);white-space:nowrap}
+/* tall videos (Shorts, reels) sit beside the text on wide screens, so the title is not below the fold */
+@media(min-width:900px){
+  dialog.item:has(.tallv){max-width:min(980px,94vw)}
+  .ibox.tallv{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start}
+  .ibox.tallv .ibar{grid-column:1/-1}
+  .ibox.tallv .vwrap.tall{height:min(80vh,700px);max-height:none;margin:0;position:sticky;top:61px}
+}
+@media(max-width:600px){
+  .gbar{gap:8px;margin:14px 0 10px}
+  .gbar .intro{font-size:13.5px}
+  #gscopes{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;width:100%}
+  #gscopes .chip{flex:none}
+  .gbar select{flex:1}
+  .gbar .chip{min-height:40px;padding:8px 12px}
+  .gmap{height:calc(100dvh - 130px);min-height:360px;border-radius:14px}
+}

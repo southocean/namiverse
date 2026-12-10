@@ -133,7 +133,7 @@ function openItem(list, i, onKnow) {
   const links = [v ? `<a class="chip" href="${esc(v.open)}" target="_blank" rel="noopener">▶ ${v.frame ? 'Open on ' + esc(v.site) : 'Watch on ' + esc(v.site)}${e.video.start ? ` at ${Math.floor(e.video.start/60)}:${String(Math.floor(e.video.start%60)).padStart(2,'0')}` : ''}</a>` : '',
     e.article ? `<a class="chip" href="${esc(e.article.url)}" target="_blank" rel="noopener">Read: ${esc(e.article.title || srcLabel(e.article.url))}</a>` : '',
     e.wiki ? `<a class="chip" href="https://en.wikipedia.org/wiki/${encodeURIComponent(e.wiki.replace(/ /g,'_'))}" target="_blank" rel="noopener">Wikipedia</a>` : ''].join('');
-  dlg.innerHTML = `<div class="ibox"><div class="ibar"><i class="grab" aria-hidden="true"></i><button class="nav" data-go="-1" aria-label="Previous" ${i ? '' : 'disabled'}>‹</button><span>${list.length > 1 ? `${i + 1} / ${list.length}` : ''}</span><button class="nav" data-go="1" aria-label="Next" ${i < list.length - 1 ? '' : 'disabled'}>›</button><button class="know" aria-pressed="${on}" aria-label="I know this" title="${on ? 'Known: click to unmark' : 'Mark as known'}">✓</button><button class="nav x" aria-label="Close">×</button></div>
+  dlg.innerHTML = `<div class="ibox${v && v.frame && v.tall ? ' tallv' : ''}"><div class="ibar"><i class="grab" aria-hidden="true"></i><button class="nav" data-go="-1" aria-label="Previous" ${i ? '' : 'disabled'}>‹</button><span>${list.length > 1 ? `${i + 1} / ${list.length}` : ''}</span><button class="nav" data-go="1" aria-label="Next" ${i < list.length - 1 ? '' : 'disabled'}>›</button><button class="know" aria-pressed="${on}" aria-label="I know this" title="${on ? 'Known: click to unmark' : 'Mark as known'}">✓</button><button class="nav x" aria-label="Close">×</button></div>
   ${media}<div class="ib">${sec ? `<div class="isec">${esc(sec)}</div>` : ''}${t ? `<span class="tag solid" style="background:${t.c}">${esc(t.l)}</span>` : ''}<h2>${esc(e.name)}</h2>${e.latin ? `<div class="lat">${esc(e.latin)}</div>` : ''}<div class="meta">${esc([e.where, e.when].filter(Boolean).join(' · '))}</div>
   ${e.behavior ? `<p class="hook">${esc(e.behavior)}</p>` : ''}${e.detail || e.what ? `<p>${esc(e.detail || e.what)}</p>` : ''}${e.origin ? `<p class="why"><b>How it began:</b> ${esc(e.origin)}</p>` : ''}${e.why ? `<p class="why"><b>${esc(whyLabel)}:</b> ${esc(e.why)}</p>` : ''}${e.cause ? `<p class="why"><b>Cause:</b> ${esc(e.cause)}</p>` : ''}${e.folklore ? `<p class="why"><b>Folklore:</b> ${esc(e.folklore)}</p>` : ''}
   ${(e.tags||[]).length ? `<div>${e.tags.map(x => `<span class="tag">${esc(x)}</span>`).join('')}</div>` : ''}${links ? `<div class="links">${links}</div>` : ''}${v && v.frame && e.img ? '' : ''}</div></div>`;
@@ -161,11 +161,15 @@ let scoresMemo;
 const scoresP = () => scoresMemo ??= load('watchlist').then(d => { const m = {}; (d?.videos || []).forEach(v => { if (v.item && !(m[v.item] >= v.score)) m[v.item] = v.score; }); return m; });
 function sortList(L, file, E, {scores, added}) {
   const pos = new Map(E.map((e, i) => [e, i])), by = f => L.sort((a, b) => f(a, b) || pos.get(a) - pos.get(b));
-  const mo = new Date().getMonth() + 1;
   if (st.s === 'strange') return by((a, b) => (scores?.[kid(file, b)] ?? -1) - (scores?.[kid(file, a)] ?? -1));
   if (st.s === 'new') return by((a, b) => (added?.[kid(file, b)] || '9') < (added?.[kid(file, a)] || '9') ? -1 : (added?.[kid(file, b)] || '9') > (added?.[kid(file, a)] || '9') ? 1 : pos.get(b) - pos.get(a));
   if (st.s === 'az') return by((a, b) => a.name.localeCompare(b.name));
-  if (st.s === 'month') return by((a, b) => (a.month ? (a.month - mo + 12) % 12 : 99) - (b.month ? (b.month - mo + 12) % 12 : 99));
+  if (st.s === 'month') {  /* days until the next time it happens; the day comes from "when" (e.g. "Around 5 Dec"), else mid-month */
+    const now = new Date(); now.setHours(0, 0, 0, 0);
+    const until = e => { if (!e.month) return 1e4; const d = +((e.when || '').match(/\b(\d{1,2})\s+[A-Z][a-z]{2}/) || [])[1] || 15;
+      let t = new Date(now.getFullYear(), e.month - 1, d); if (t < now) t = new Date(now.getFullYear() + 1, e.month - 1, d); return (t - now) / 864e5; };
+    return by((a, b) => until(a) - until(b));
+  }
   return by((a, b) => known.has(kid(file, a)) - known.has(kid(file, b)));
 }
 
@@ -188,7 +192,7 @@ async function collection(scope, sub, head) {
   <div class="tools"><input id="q" type="search" placeholder="Search ${esc(label.toLowerCase())}…" aria-label="Search" value="${esc(st.q)}"><span class="count" id="count"></span></div>
   ${filt.length > 1 ? chips('fl', filt, v => st.f === v).replace('class="sub"', 'class="sub scroll"') : ''}
   ${regions.length > 1 ? `<div class="sub scroll" id="regs">${['All',...regions].map(r => `<button class="chip" data-v="${esc(r)}" aria-pressed="${(r==='All'&&!st.r)||st.r===r}">${esc(r === 'All' ? 'All regions' : r)}</button>`).join('')}</div>` : ''}
-  <div class="prog"><div class="pk" id="ptext"><div class="bar"><i id="pbar"></i></div></div><div class="sub seg" id="kf" role="group" aria-label="Show">${KF.map(([v,l]) => `<button class="chip" data-v="${v}" aria-pressed="${st.k===v}">${l} <small></small></button>`).join('')}</div>
+  <div class="prog"><div class="pk"><div class="bar"><i id="pbar"></i></div><span id="ptext"></span></div><div class="sub seg" id="kf" role="group" aria-label="Show">${KF.map(([v,l]) => `<button class="chip" data-v="${v}" aria-pressed="${st.k===v}">${l} <small></small></button>`).join('')}</div>
   <label class="sort"><span>Sort</span><select id="sort">${SORTS.filter(([v]) => v !== 'month' || E.some(e => e.month)).map(([v,l]) => `<option value="${v}" ${st.s===v?'selected':''}>${l}</option>`).join('')}</select></label></div>
   <div class="grid" id="grid"></div>${k === 'disasters' ? '' : patterns(d.patterns, ptitle || 'Patterns behind ' + d.title.toLowerCase())}`;
   let shown = [];
@@ -206,7 +210,7 @@ async function collection(scope, sub, head) {
   const prog = () => {
     const n = E.filter(e => known.has(kid(file, e))).length;
     document.getElementById('pbar').style.width = (100 * n / E.length) + '%';
-    document.getElementById('ptext').title = `You know ${n} of ${E.length}`;
+    document.getElementById('ptext').textContent = `${Math.round(100 * n / E.length)}% known`;
     const c = {all: '', todo: E.length - n, known: n};
     document.querySelectorAll('#kf .chip').forEach(b => b.querySelector('small').textContent = c[b.dataset.v]);
   };
@@ -298,7 +302,7 @@ async function watch() {
     const L = V.filter(v => (ws.s === 'all' || v.scope === ws.s) && (!ws.n || !v.item) && (ws.w === 'all' || (ws.w === 'done') === watched.has(vid(v))) && (!ws.q || JSON.stringify(v).toLowerCase().includes(ws.q)));
     L.sort((a, b) => watched.has(vid(a)) - watched.has(vid(b)) || a.rank - b.rank);
     shown = L;
-    document.getElementById('count').textContent = `${L.length} of ${V.length}`;
+    document.getElementById('count').textContent = L.length === V.length ? '' : `${L.length} shown`;
     document.getElementById('wl').innerHTML = L.length ? L.slice(0, ws.more).map(row).join('') : '<p class="empty">Nothing matches.</p>';
     document.getElementById('wmore').innerHTML = L.length > ws.more ? `<button class="chip" id="wm">Show ${Math.min(120, L.length - ws.more)} more</button>` : '';
     prog();
@@ -310,7 +314,7 @@ async function watch() {
     const bars = PARTS.map(([k, l, h]) => `<div class="wp" title="${esc(h)}"><span>${l}</span><span class="bar"><i style="width:${(v.parts?.[k] || 0) * 4}%"></i></span><b>${v.parts?.[k] ?? '–'}/25</b></div>`).join('');
     const raters = Object.entries(v.raters || {}).map(([r, n]) => `${r === 'codex' ? 'ChatGPT' : r === 'gemini' ? 'Gemini' : r} ${n}`).join(' · ');
     const link = v.item ? `<a class="chip" href="#${esc(v.sec)}" data-focus="${esc(v.item)}">In the universe: ${esc(v.item.split('|')[1])}</a>` : '<span class="chip newc">Not in the universe yet</span>';
-    dlg.innerHTML = `<div class="ibox"><div class="ibar"><i class="grab" aria-hidden="true"></i><button class="nav" data-wgo="-1" aria-label="Previous" ${i ? '' : 'disabled'}>‹</button><span>#${v.rank} · ${i + 1} / ${shown.length}</span><button class="nav" data-wgo="1" aria-label="Next" ${i < shown.length - 1 ? '' : 'disabled'}>›</button><button class="know" data-w aria-pressed="${on}" aria-label="Watched" title="${on ? 'Watched: click to unmark' : 'Mark as watched'}">✓</button><button class="nav x" aria-label="Close">×</button></div>
+    dlg.innerHTML = `<div class="ibox${m.frame && m.tall ? ' tallv' : ''}"><div class="ibar"><i class="grab" aria-hidden="true"></i><button class="nav" data-wgo="-1" aria-label="Previous" ${i ? '' : 'disabled'}>‹</button><span>#${v.rank} · ${i + 1} / ${shown.length}</span><button class="nav" data-wgo="1" aria-label="Next" ${i < shown.length - 1 ? '' : 'disabled'}>›</button><button class="know" data-w aria-pressed="${on}" aria-label="Watched" title="${on ? 'Watched: click to unmark' : 'Mark as watched'}">✓</button><button class="nav x" aria-label="Close">×</button></div>
     ${m.frame ? `<div class="vwrap${m.tall ? ' tall' : ''}"><iframe src="${esc(m.frame)}" title="${esc(v.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>` : ''}
     <div class="ib"><div class="isec">${esc(v.topic || '')}</div><h2>${esc(v.subject)}</h2><div class="meta">${esc(v.title)} · ${esc(v.channel || '')}</div><p class="hook">${esc(v.why)}</p>
     <div class="wscore"><div class="wbig"><b>${v.score}</b><small>novelty / 100</small></div><div class="wparts">${bars}${raters ? `<div class="meta">Scored by ${esc(raters)}</div>` : ''}</div></div>
@@ -350,7 +354,7 @@ async function next() {
   const d = await load('next');
   if (!d) return main.innerHTML = '<p class="empty">Could not load.</p>';
   main.innerHTML = `<div class="band"><h2>What's next</h2><p>${esc(d.intro)}</p></div>
-  <div class="dom">${d.entries.map(e => `<article class="card">${e.scope ? `<span class="tag">${esc(e.scope)}</span>` : ''}<h3>${esc(e.name)}</h3><p class="why">${esc(e.why)}</p><ul>${e.examples.map(x => `<li>${esc(x)}</li>`).join('')}</ul></article>`).join('')}</div>`;
+  <div class="dom">${d.entries.map(e => `<article class="card dcard">${e.scope ? `<span class="tag">${esc(e.scope)}</span>` : ''}<h3>${esc(e.name)}</h3><p class="why">${esc(e.why)}</p><ul>${e.examples.map(x => `<li>${esc(x)}</li>`).join('')}</ul></article>`).join('')}</div>`;
 }
 
 
@@ -462,6 +466,11 @@ function route() {
   onDlgClose = null; dlg._wi = null; dlg.onclick = null;
   if (scope.k === 'next') next(); else if (scope.k === 'watch') watch(); else if (scope.k === 'globe') globe(rest.join('-')); else scopePage(scope, rest.join('-'));
 }
-window.addEventListener('hashchange', () => { if (gmap && !location.hash.startsWith('#globe')) { gmap.remove(); gmap = null; } route(); });
+window.addEventListener('hashchange', () => {
+  if (gmap && !location.hash.startsWith('#globe')) { gmap.remove(); gmap = null; }
+  const top = document.querySelector('.hd').offsetHeight;
+  if (!focusId && scrollY > top) scrollTo(0, top);  /* a new page starts at its top, not where the last one was scrolled */
+  route();
+});
 route();
 }

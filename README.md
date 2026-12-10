@@ -22,6 +22,8 @@ Live site: https://southocean.github.io/namiverse/ (renamed from huyanam-univers
 - Watch list (`data/watchlist.json`, tab Watch list): every item's video plus novelty-hunt finds (`tools/hunt/*.json`, AI web search), ranked by novelty score = surprise + extremity + obscurity + rarity (0-25 each) from AI raters (`tools/watch-scores/<rater>-*.json`, averaged). Videos marked New are about things not yet in the universe: the queue for new entries. Built by `tools/watchlist.py` (`batches <rater>` writes unscored videos for a rater). ✓ marks watched (localStorage `hnu-watched`).
 - Every file except `next.json` carries `patterns`: the forces behind the extremes, and how to invent believable ones.
 
-Each card has a ✓ checker ("I know this"), saved in the browser's localStorage. Unknown items are highlighted; known ones dim and sink to the bottom. Each section shows your progress and filters All / To learn / Known.
+Each card has a ✓ checker ("I know this"), saved in this browser's localStorage (`hnu-known`; not synced between devices). Unknown items are highlighted; known ones dim. Each section shows All / Unknown / Known (with counts) and a sort: Suggested (curated order, unknown first), Strangest (the novelty score of the item's video in the watch list), Newest (`data/added.json`, built from git history by `tools/added.py`: run it after adding entries), A to Z, and Coming up (festivals, by days until the next date). The filter and sort are remembered (`hnu-view`).
+
+Layout: the scope tabs and section chips sit in a sticky bar. On phones the chip rows scroll sideways, cards go two to a row, and an opened item is a bottom sheet. Close an opened item by swiping it left, right or down (touch or mouse drag), tapping outside, Esc or ×.
 
 Static site: `index.html`, `app.js`, `style.css`. No build step. Old links (`#festivals`, `#phenomena`, `#animals-fungi`) redirect to the new sections.
