@@ -68,7 +68,7 @@
    "latin": "Spinochordodes tellinii and relatives",
    "where": "Crickets and grasshoppers near streams and ponds",
    "behavior": "Drives a cricket to leap into water and drown.",
-   "detail": "A hairworm grows coiled inside the insect until it is several times longer than its host. Near maturity, the cricket seeks water and jumps in, and the worm wriggles out to find a mate. If a frog or fish eats the infected cricket, the worm can sometimes escape through the predator's mouth or gills.",
+   "detail": "A hairworm grows coiled inside the insect until it is several times longer than its host. Near maturity, the cricket seeks water and jumps in, and the worm wriggles out to find a mate. If a frog or fish eats the infected cricket, the worm can sometimes escape through the predator's mouth or gills. Related hairworms (Chordodes) reach praying mantises through aquatic insects such as mayflies or dragonflies eaten as adults. Japanese studies found infected mantises are drawn to horizontally polarised light, the glint of water, so they walk in and the worm escapes.",
    "why": "Adult hairworms live and breed in water, but larvae grow in land insects. Studies found changes in proteins linked to the host's nervous system, suggesting the worm releases molecules that mimic the cricket's own.",
    "tags": [
     "mind-control",
@@ -102,7 +102,7 @@
    "latin": "Glyptapanteles sp.",
    "where": "Geometrid caterpillars in Brazil",
    "behavior": "Its larvae leave, and the half-eaten caterpillar stands guard over them.",
-   "detail": "Dozens of wasp larvae feed inside a caterpillar, then chew out and spin cocoons beside it. The caterpillar does not leave; it stops eating, arches over the cocoons and violently swings its head at approaching predators. In experiments, guarded broods lost about half as many pupae, and the caterpillar dies soon after the adults emerge.",
+   "detail": "Dozens of wasp larvae feed inside a caterpillar, then chew out and spin cocoons beside it. The caterpillar does not leave; it stops eating, arches over the cocoons and violently swings its head at approaching predators. In experiments, guarded broods lost about half as many pupae, and the caterpillar dies soon after the adults emerge. A classic European garden relative, Cotesia glomerata, parasitises cabbage white caterpillars (Pieris brassicae), finding them by following smells that chewed cabbage leaves release. Its larvae emerge through the skin and spin clusters of yellow cocoons beside the dying caterpillar. The host often spins silk over the cocoons, stays on them and thrashes or spits at intruders, though this guarding is less dramatic and less consistent than in Glyptapanteles, and many dying caterpillars simply stay still.",
    "why": "One or two larvae stay behind inside the caterpillar and appear to drive its behaviour, sacrificing themselves for their siblings. The host becomes a living bodyguard instead of a corpse.",
    "tags": [
     "mind-control",
@@ -528,6 +528,76 @@
    ],
    "wiki": "Plasmodium falciparum",
    "img": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Plasmodium_falciparum_01.png"
+  },
+  {
+   "name": "Meningeal brain worm",
+   "latin": "Parelaphostrongylus tenuis",
+   "where": "White-tailed deer, snails and slugs in eastern and central North America",
+   "behavior": "Harmless in deer, it wanders into moose brains and causes fatal 'moose sickness'.",
+   "detail": "Adult worms live in the membranes around the brain of white-tailed deer with little or no harm. Their larvae leave in droppings, enter land snails and slugs, and deer swallow them while browsing. When moose, elk or caribou eat the same molluscs, the worm loses its way and burrows into brain and spinal tissue, causing circling, head-tilt, blindness and usually death.",
+   "why": "White-tailed deer and the worm evolved together, so it stays safely outside the deer's brain tissue. Moose and caribou are dead-end hosts that only met it where deer moved north, and the lost parasite wrecks their nervous system.",
+   "tags": [
+    "death",
+    "body-snatching"
+   ],
+   "wiki": "Parelaphostrongylus tenuis",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Moose%2C_Madison_River%2C_Yellowstone_National_Park%2C_Wyoming_%2850429758591%29.jpg/960px-Moose%2C_Madison_River%2C_Yellowstone_National_Park%2C_Wyoming_%2850429758591%29.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Moose,_Madison_River,_Yellowstone_National_Park,_Wyoming_(50429758591).jpg"
+  },
+  {
+   "name": "Wingless bat flies",
+   "latin": "Nycteribiidae",
+   "where": "Bat fur worldwide, mainly in the Old World tropics",
+   "behavior": "Spider-like flies that nourish one larva on internal 'milk' glands.",
+   "detail": "These wingless, spider-like flies, most of them eyeless, spend their lives clinging to bat fur and drinking blood. A female raises one larva at a time inside her body, feeding it on internal 'milk' glands, and leaves the bat only to glue the mature larva to the roost wall as a pupa. Some bat flies carry their own ectoparasites: tiny fungi of the order Laboulbeniales growing on their bodies.",
+   "why": "In dense fur and dark roosts, wings snag and eyes are useless, so evolution stripped both away. Nurturing a single larva inside the body keeps it safe until it is almost adult.",
+   "tags": [
+    "extreme-body"
+   ],
+   "wiki": "Nycteribiidae",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Nycteribiidae_%28parasite_fly_living_on_bats%29_%285021769088%29.jpg/960px-Nycteribiidae_%28parasite_fly_living_on_bats%29_%285021769088%29.jpg"
+  },
+  {
+   "name": "Varroa mite",
+   "latin": "Varroa destructor",
+   "where": "Honeybee hives worldwide, reaching Australia in 2022",
+   "behavior": "Feeds on bee fat bodies and spreads viruses that collapse colonies.",
+   "detail": "Originally a parasite of Asian honeybees, the mite jumped to Western honeybees in the 20th century and spread across the globe, reaching Newcastle, Australia, in June 2022. Mites feed on the fat body tissue of both bee brood and adults rather than just blood, weakening bees and spreading deformed wing virus. Together with the viruses it carries, it is a key cause of honeybee colony collapse.",
+   "why": "Asian honeybees evolved grooming and brood-removal defences that keep mite numbers low. Western honeybees lacked those defences, leaving managed hives open to rapid spread.",
+   "tags": [
+    "death",
+    "theft"
+   ],
+   "wiki": "Varroa destructor",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Varroa_recto_verso_vertical.jpg/960px-Varroa_recto_verso_vertical.jpg"
+  },
+  {
+   "name": "Whale lice",
+   "latin": "Cyamidae",
+   "where": "Skin of whales in oceans worldwide",
+   "behavior": "Amphipods that live their whole lives on whales and whiten right whales' heads.",
+   "detail": "Despite the name, whale lice are crustaceans (amphipods), not insects, and they have no free-swimming stage. They cling to skin folds and rough patches with hooked legs, eating sloughed skin, and females release young straight onto the host so they spread only by whale-to-whale contact. Most whale species carry their own specialist species of louse, and dense pale clusters whiten the callosities on right whales' heads.",
+   "why": "In the open ocean, letting go of a moving whale means certain death. Giving up swimming tied each louse species so tightly to its host that scientists use their DNA to trace whale history.",
+   "tags": [
+    "extreme-body"
+   ],
+   "wiki": "Whale louse",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Cyamus_boopis_%28dorsal%29.jpg/960px-Cyamus_boopis_%28dorsal%29.jpg"
+  },
+  {
+   "name": "Python roundworm in a human brain",
+   "latin": "Ophidascaris robertsi",
+   "where": "Carpet pythons in Australia; one recorded human case in Canberra",
+   "behavior": "A live 8 cm snake roundworm was pulled from a woman's brain.",
+   "detail": "In a case reported in 2023, a 64-year-old woman from southeastern New South Wales fell ill in January 2021 with gut, lung and later memory symptoms. During brain surgery in Canberra in June 2022, doctors removed a live 8 cm roundworm, the first known human case of this carpet python parasite. Doctors think she probably picked up eggs on wild warrigal greens foraged near python habitat, though the exact route remains unconfirmed.",
+   "why": "Normally, small mammals eat eggs from python droppings and larvae migrate through their tissues until another python eats them. In an accidental human host, the larva cannot finish its cycle and wanders into the wrong organs.",
+   "tags": [
+    "extreme-body",
+    "body-snatching"
+   ],
+   "wiki": "Ophidascaris robertsi",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Australian-Carpet-Python.jpg/960px-Australian-Carpet-Python.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Australian-Carpet-Python.jpg"
   }
  ],
  "patterns": {

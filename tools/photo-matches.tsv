@@ -22,7 +22,7 @@ animals-insects.json	Dung beetle	South Africa	Scarabaeus satyrus	commons
 animals-insects.json	Australian jewel beetle	Western Australia	Julodimorpha bakewelli	y
 animals-insects.json	Femme fatale firefly	North America	Photuris	commons
 animals-insects.json	Redback spider	Australia	Redback spider	commons
-animals-insects.json	Peacock spider	Australia	Maratus volans	commons
+animals-insects.json	Peacock spider	Australia	Maratus volans	
 animals-insects.json	Bolas spider	Americas	Bolas spider	commons
 animals-insects.json	Diving bell spider	Ponds and slow streams of Europe and Asia	Diving bell spider	y
 animals-insects.json	Portia jumping spider	Africa, Asia and Australia	Portia fimbriata	commons
@@ -30,7 +30,7 @@ animals-insects.json	Desert spider	Middle East and Mediterranean	Stegodyphus lin
 animals-insects.json	Trashline orb weaver	Worldwide, notably Asia and the Amazon	Cyclosa	y
 animals-insects.json	Ant-corpse assassin bug	East Africa	Acanthaspis petax	y
 animals-insects.json	European beewolf	Europe and Africa	European beewolf	y
-animals-insects.json	Fig wasp	Tropics and subtropics, inside figs	Fig wasp	commons
+animals-insects.json	Fig wasp	Tropics and subtropics, inside figs	Fig wasp	
 animals-insects.json	Alcon blue butterfly	Europe and Asia, wet meadows	Phengaris alcon	y
 animals-insects.json	Korean water strider	Ponds of East Asia	Gerris gracilicornis	commons
 animals-insects.json	Moorland hawker	Northern Europe and Asia	Common hawker	y
@@ -71,7 +71,7 @@ animals-land.json	Red-necked wallaby	Tasmania, farmland	Red-necked wallaby	commo
 animals-land.json	Brown rat	Worldwide, around people	Brown rat	y
 animals-land.json	Banded mongoose	East and Central Africa, savanna	Banded mongoose	y
 animals-land.json	Greater white-toothed shrew	Europe and North Africa, gardens and fields	Greater white-toothed shrew	y
-animals-land.json	Pen-tailed treeshrew	Malaysia and Indonesia, rainforest	Pen-tailed treeshrew	commons
+animals-land.json	Pen-tailed treeshrew	Malaysia and Indonesia, rainforest	Pen-tailed treeshrew	
 animals-land.json	Common shrew	Europe and northern Asia, grassland and woods	Common shrew	y
 animals-parasites.json	Green-banded broodsac	Amber snails in Europe and North America, then songbirds	Leucochloridium paradoxum	y
 animals-parasites.json	Toxoplasma	Almost any warm-blooded animal; breeds only in cats	Toxoplasma gondii	y
@@ -81,7 +81,7 @@ animals-parasites.json	Hairworm	Crickets and grasshoppers near streams and ponds
 animals-parasites.json	Emerald jewel wasp	Cockroaches in tropical Asia, Africa and the Pacific	Emerald cockroach wasp	commons
 animals-parasites.json	Bodyguard caterpillar wasp	Geometrid caterpillars in Brazil	Glyptapanteles	y
 animals-parasites.json	Ladybird zombie wasp	Ladybirds worldwide	Dinocampus	y
-animals-parasites.json	Spider-web hijacking wasp	Orb-weaving spiders (Leucauge argyra) in Costa Rica	Hymenoepimecis argyraphaga	commons
+animals-parasites.json	Spider-web hijacking wasp	Orb-weaving spiders (Leucauge argyra) in Costa Rica	Hymenoepimecis argyraphaga	
 animals-parasites.json	Tongue-eating louse	Snappers and other fish off the Pacific coast of the Americas	Cymothoa exigua	y
 animals-parasites.json	Crab castrator barnacle	Shore crabs in Europe; invasive elsewhere	Sacculina carcini	y
 animals-parasites.json	Common cuckoo	Reed warblers, meadow pipits and other small birds across Eurasia	Common cuckoo	y
@@ -96,18 +96,23 @@ animals-parasites.json	Guinea worm	Humans and dogs, via water fleas in drinking 
 animals-parasites.json	African eye worm	Humans in the rainforests of Central and West Africa, via deer flies	Loa loa	y
 animals-parasites.json	Human botfly	Mammals including humans in Central and South America	Dermatobia hominis	y
 animals-parasites.json	Blood fluke	Freshwater snails, then human blood vessels in the tropics	Schistosoma	y
-animals-parasites.json	Wandering brain tapeworm	Frogs, snakes and mammals; rare human infections	Spirometra erinaceieuropaei	commons
+animals-parasites.json	Wandering brain tapeworm	Frogs, snakes and mammals; rare human infections	Spirometra erinaceieuropaei	
 animals-parasites.json	Salmon jellyfish parasite	Salmon muscle and freshwater worms in the Pacific Northwest	Henneguya zschokkei	y
 animals-parasites.json	Extra-leg frog fluke	Snails, then frogs and salamanders, then herons, in North America	Ribeiroia ondatrae	commons
 animals-parasites.json	Ant-decapitating fly	Fire ants in South America; released as biocontrol in the US	Pseudacteon	y
 animals-parasites.json	Twisted-wing parasite	Paper wasps (Polistes) in Europe	Xenos vesparum	y
-animals-parasites.json	Tree-top disease virus	Spongy moth (gypsy moth) caterpillars	Lymantria dispar multicapsid nuclear polyhedrosis virus	commons
+animals-parasites.json	Tree-top disease virus	Spongy moth (gypsy moth) caterpillars	Lymantria dispar multicapsid nuclear polyhedrosis virus	
 animals-parasites.json	Duck spiny-headed worm	Freshwater shrimp (Gammarus) in Canada, then ducks and muskrats	Polymorphus paradoxus	
 animals-parasites.json	Wolbachia	Inside the cells of a large share of insect species, plus mites, spiders and worms	Wolbachia	y
 animals-parasites.json	Russian-doll fish fluke	Skin and gills of salmon and other fish	Gyrodactylus	y
 animals-parasites.json	Deep-sea anglerfish	The dark deep ocean worldwide	Ceratioidei	y
 animals-parasites.json	Cuckoo catfish	Mouthbrooding cichlids in Lake Tanganyika	Synodontis multipunctatus	y
 animals-parasites.json	Malaria parasite	Humans and Anopheles mosquitoes, tropics	Plasmodium falciparum	y
+animals-parasites.json	Meningeal brain worm	White-tailed deer, snails and slugs in eastern and central North America	Parelaphostrongylus tenuis	
+animals-parasites.json	Wingless bat flies	Bat fur worldwide, mainly in the Old World tropics	Nycteribiidae	y
+animals-parasites.json	Varroa mite	Honeybee hives worldwide, reaching Australia in 2022	Varroa destructor	y
+animals-parasites.json	Whale lice	Skin of whales in oceans worldwide	Whale louse	y
+animals-parasites.json	Python roundworm in a human brain	Carpet pythons in Australia; one recorded human case in Canberra	Pythonidae	y
 animals-sky.json	Great bowerbird	Northern Australia, dry woodland	Great bowerbird	y
 animals-sky.json	Superb lyrebird	Southeastern Australia, wet forest	Superb lyrebird	y
 animals-sky.json	Fork-tailed drongo	Kalahari, southern Africa	Fork-tailed drongo	y
@@ -145,13 +150,13 @@ animals-sky.json	Burrowing owl	Americas, grassland	Burrowing owl	y
 animals-sky.json	Brown-headed cowbird	North America	Brown-headed cowbird	y
 animals-sky.json	Nazca booby	Galapagos and eastern Pacific	Nazca booby	y
 animals-sky.json	Hooded pitohui	New Guinea, forest	Hooded pitohui	y
-animals-swarms.json	Synchronous fireflies	Elkmont, Great Smoky Mountains, USA; mangrove rivers of Malaysia and Thailand	Photinus carolinus	commons
+animals-swarms.json	Synchronous fireflies	Elkmont, Great Smoky Mountains, USA; mangrove rivers of Malaysia and Thailand	Photinus carolinus	
 animals-swarms.json	Red crab migration	Christmas Island, Indian Ocean	Christmas Island red crab	commons
 animals-swarms.json	Starling murmurations	Winter roosts across Europe: Rome, Gretna Green, Danish marshes (sort sol, the black sun)	Black sun (bird phenomenon)	commons
 animals-swarms.json	Periodical cicadas	Eastern United States	Periodical cicadas	y
 animals-swarms.json	Monarch overwintering	Fir forests of Michoacán and the State of Mexico, Mexico	Monarch Butterfly Biosphere Reserve	y
 animals-swarms.json	Spider ballooning (angel hair)	Worldwide; dramatic events in Wagga Wagga and Goulburn Valley, Australia, after floods	Ballooning (spider)	y
-animals-swarms.json	Jatinga bird phenomenon	Jatinga village, Dima Hasao, Assam, India	Jatinga	commons
+animals-swarms.json	Jatinga bird phenomenon	Jatinga village, Dima Hasao, Assam, India	Jatinga	
 animals-swarms.json	The sardine run	Wild Coast and KwaZulu-Natal, South Africa, May to July	Sardine run	y
 animals-swarms.json	Radar-sized mayfly hatches	Upper Mississippi River and Lake Erie, USA, June and July	Mayfly	y
 animals-swarms.json	Desert locust plagues	East Africa, the Middle East and South Asia	Desert locust	y
@@ -213,7 +218,7 @@ climate.json	Marble Bar's 160-day heatwave	Pilbara, Western Australia	Marble Bar
 climate.json	Vostok Station and the East Antarctic Plateau	East Antarctica	Vostok Station	y
 climate.json	Klinck Station, Greenland Ice Sheet	Central Greenland	Greenland ice sheet	y
 climate.json	Ust-Shchuger European cold record	Komi Republic, Russia	Ust-Shchuger	
-climate.json	Mawsynram and Cherrapunji	Meghalaya, India	Mawsynram	commons
+climate.json	Mawsynram and Cherrapunji	Meghalaya, India	Mawsynram	
 climate.json	Tutunendo and Lloró, Chocó	Chocó Department, Colombia	Tutunendo	y
 climate.json	Mount Baker snowfall record	Washington State, USA	Mt. Baker Ski Area	y
 climate.json	Aomori and Japan's snow country	Honshu, Japan	Aomori	y
@@ -274,7 +279,7 @@ cosmos.json	The Wow! signal	Big Ear radio telescope, Ohio (from Sagittarius)	Wow
 cosmos.json	Fast radio bursts (FRBs)	Distant galaxies across the sky	Fast radio burst	y
 cosmos.json	The Cosmic Cold Spot	Constellation Eridanus, 6 to 10 billion light-years	CMB cold spot	y
 cosmos.json	Planet Nine: the suspected hidden world	Outer Solar System, 300 to 600 times Earth's distance from the Sun	Planet Nine	y
-festivals.json	La Tomatina	Buñol, Spain	La Tomatina	commons
+festivals.json	La Tomatina	Buñol, Spain	La Tomatina	
 festivals.json	El Colacho (baby jumping)	Castrillo de Murcia, Spain	Baby jumping	y
 festivals.json	Las Fallas	Valencia, Spain	Fallas	y
 festivals.json	Els Enfarinats	Ibi, Spain	Els Enfarinats	y
@@ -329,7 +334,7 @@ festivals.json	Fiesta de las Ñatitas	La Paz, Bolivia	Ñatitas
 festivals.json	Takanakuy	Chumbivilcas, Peru	Takanakuy	commons
 festivals.json	Inti Raymi	Cusco, Peru	Inti Raymi	y
 festivals.json	Boi-Bumbá	Parintins, Brazil	Parintins Folklore Festival	y
-festivals.json	Parrandas	Remedios, Cuba	Parrandas	commons
+festivals.json	Parrandas	Remedios, Cuba	Parrandas	
 festivals.json	Año Viejo	Ecuador	Burning of the Old Year	commons
 festivals.json	Groundhog Day	Punxsutawney, USA	Groundhog Day	commons
 festivals.json	Burning Man	Nevada, USA	Burning Man	commons
@@ -401,7 +406,7 @@ festivals.json	Voodoo Day	Ouidah, Benin	Vodun Days	commons
 festivals.json	Nagol land diving	Pentecost Island, Vanuatu	Land diving	y
 festivals.json	Henley-on-Todd	Alice Springs, Australia	Henley-on-Todd Regatta	y
 festivals.json	Beer Can Regatta	Darwin, Australia	Darwin Beer Can Regatta	y
-festivals.json	Parkes Elvis Festival	Parkes, Australia	Parkes Elvis Festival	commons
+festivals.json	Parkes Elvis Festival	Parkes, Australia	Parkes Elvis Festival	
 festivals.json	Cockroach races	Brisbane, Australia	Cockroach racing	y
 festivals.json	Goroka Show	Goroka, Papua New Guinea	Goroka Show	commons
 festivals.json	Tapati Rapa Nui	Easter Island, Chile	Tapati	y
@@ -420,7 +425,7 @@ fungi.json	Shaggy ink cap	Lawns and roadsides in the Northern Hemisphere	Coprinu
 fungi.json	Leafcutter ant fungus	Underground gardens of Atta and Acromyrmex ants, the Americas	Leucocoprinus gongylophorus	y
 fungi.json	Termite mushroom	Termite mounds in West and Central Africa	Termitomyces titanicus	y
 fungi.json	Ambrosia beetle gardens	Tunnels in trees worldwide	Ambrosia beetle	commons
-fungi.json	Many-headed slime mould	Damp forest floors and logs worldwide	Physarum polycephalum	commons
+fungi.json	Many-headed slime mould	Damp forest floors and logs worldwide	Physarum polycephalum	
 fungi.json	Social amoeba	Forest soil worldwide	Dictyostelium discoideum	commons
 fungi.json	Wood wide web	Roots of most land plants worldwide	Mycorrhizal network	commons
 fungi.json	Radiation-loving black fungi	Inside the Chernobyl reactor ruins; tested on the ISS	Radiotrophic fungus	y
@@ -445,7 +450,7 @@ human-arts.json	Tuvan throat singing (Khoomei)	Tuva, Russia and western Mongolia
 human-arts.json	Ise Grand Shrine (Shikinen Sengu)	Mie Prefecture, Japan	Ise Shrine	y
 human-arts.json	Noh theatre	Japan	Noh	y
 human-arts.json	Butoh	Tokyo, Japan	Butoh	y
-human-arts.json	Naxi ancient music (Dongjing)	Lijiang, Yunnan, China	Dongjing	commons
+human-arts.json	Naxi ancient music (Dongjing)	Lijiang, Yunnan, China	Dongjing	
 human-arts.json	Inuit katajjaq (throat singing)	Nunavut and Nunavik, Canada	Inuit throat singing	y
 human-arts.json	Henry Darger's Realms of the Unreal	Chicago, USA	Henry Darger	
 human-arts.json	Watts Towers	Los Angeles, USA	Watts Towers	y
@@ -486,7 +491,7 @@ human-belief.json	Raelism	France, Canada and worldwide	Raëlism	y
 human-belief.json	Tetraphobia	China, Japan, Korea and Taiwan	Tetraphobia	y
 human-belief.json	South Korean fan death	South Korea	Fan death	y
 human-belief.json	Kuchisake-onna panic	Japan	Kuchisake-onna	y
-human-belief.json	Koro (genital retraction panic)	Southeast Asia, southern China and West Africa	Koro (disease)	commons
+human-belief.json	Koro (genital retraction panic)	Southeast Asia, southern China and West Africa	Koro (disease)	
 human-belief.json	Evil eye (Nazar)	Mediterranean, Middle East and South Asia	Evil eye	y
 human-belief.json	Triskaidekaphobia	Europe and the Americas	Triskaidekaphobia	y
 human-belief.json	Mount Kailash kora	Ngari Prefecture, Tibet	Mount Kailash	y
@@ -496,10 +501,10 @@ human-belief.json	Sabarimala austerity pilgrimage	Kerala, India	Sabarimala Templ
 human-belief.json	Gambaga witch camps	Northern Ghana	Gambaga Witch camp	y
 human-belief.json	Akodessewa Fetish Market	Lome, Togo	Akodessawa Fetish Market	y
 human-belief.json	Zangbeto nightwatchmen	Benin, Togo and south-west Nigeria	Zangbeto	y
-human-belief.json	Sanguma sorcery hunts	Papua New Guinea		commons
+human-belief.json	Sanguma sorcery hunts	Papua New Guinea		
 human-belief.json	Kurdaitcha bone pointing	Central Australia	Kurdaitcha	y
 human-belief.json	Icelandic Galdrastafir	Iceland	Icelandic magical staves	commons
-human-belief.json	Dayan witch-hunting	Rural eastern and central India		commons
+human-belief.json	Dayan witch-hunting	Rural eastern and central India		
 human-belief.json	Santa Muerte devotion	Mexico and USA	Santa Muerte	commons
 human-belief.json	Aghori ascetics	Varanasi and northern India	Aghori	commons
 human-belief.json	Romanian strigoi exhumations	Southern Romania	Strigoi	
@@ -511,7 +516,7 @@ human-body.json	Artificial cranial shaping	Peru, Mesoamerica, DR Congo and other
 human-body.json	Māori tā moko	Aotearoa / New Zealand (Māori)	Tā moko	y
 human-body.json	Balinese tooth filing (Metatah)	Bali, Indonesia (Balinese Hindus)		
 human-body.json	Apatani nose plugs (Yaping Hullo)	Ziro Valley, Arunachal Pradesh, India (Apatani)	Apatani people	y
-human-body.json	Leblouh (force-feeding)	Mauritania (Moorish communities)	Leblouh	commons
+human-body.json	Leblouh (force-feeding)	Mauritania (Moorish communities)	Leblouh	
 human-body.json	Ohaguro (teeth blackening)	Japan	Ohaguro	y
 human-body.json	Yaeba (double tooth)	Japan	Yaeba	y
 human-body.json	Venetian ceruse (lead makeup)	Italy, England and France	Venetian ceruse	y
@@ -519,21 +524,21 @@ human-body.json	Qajar unibrow and moustache ideal	Iran (Qajar dynasty)
 human-body.json	Himba otjize paste	Kunene region, Namibia (Himba)	Otjize	y
 human-body.json	Mentawai teeth sharpening	Mentawai Islands, Indonesia (Mentawai)	Human tooth sharpening	y
 human-body.json	Tight-laced corsets	Europe and North America	Tightlacing	y
-human-body.json	Venetian chopines	Venice, Italy	Chopine	commons
+human-body.json	Venetian chopines	Venice, Italy	Chopine	
 human-body.json	Steel-cage crinolines	Britain, France and the USA	Crinoline	
 human-body.json	Miao silver regalia	Guizhou province, China (Miao)	Miao people	commons
 human-body.json	Mexican pointy boots (Botas picudas)	Matehuala, San Luis Potosí, Mexico	Mexican pointy boots	y
 human-body.json	Huli wigmen	Hela Province, Papua New Guinea (Huli)	Huli people	y
 human-body.json	La SAPE (Sapeurs)	Brazzaville, Republic of the Congo, and Kinshasa, DR Congo	La Sape	y
 human-body.json	Rarámuri (Tarahumara) ultrarunners	Copper Canyon, Chihuahua, Mexico (Rarámuri)	Rarámuri	y
-human-body.json	Wim Hof cold endurance	Netherlands (practised worldwide)	Wim Hof	commons
+human-body.json	Wim Hof cold endurance	Netherlands (practised worldwide)	Wim Hof	
 human-body.json	Competitive freediving breath-hold	Worldwide	Freediving	y
 human-body.json	Amar Bharati's raised arm	India (Hindu sadhu)	Amar Bharati	y
 human-body.json	Pillar saints (Stylites)	Syria and the Byzantine Levant	Stylite	y
 human-body.json	Bajau sea nomads' enlarged spleens	Sulawesi, Indonesia, and the Sulu Sea (Bajau)	Sama-Bajau	
 human-body.json	Sherpa and Tibetan altitude genes	Himalayas and Tibetan Plateau, Nepal and China	Sherpa people	y
 human-body.json	Andean high-altitude lungs and blood	Altiplano, Peru and Bolivia (Quechua and Aymara)	High-altitude adaptation in humans	
-human-body.json	Jeju Haenyeo cold-water divers	Jeju Island, South Korea (Haenyeo)	Haenyeo	commons
+human-body.json	Jeju Haenyeo cold-water divers	Jeju Island, South Korea (Haenyeo)	Haenyeo	
 human-body.json	Inuit cold-and-fat metabolism	Greenland and Arctic Canada (Inuit)	Inuit	y
 human-body.json	Moken underwater vision	Mergui Archipelago, Myanmar and Thailand (Moken)	Moken	y
 human-death.json	Tibetan sky burial (Jhator)	Tibet and Qinghai, Tibetan Buddhists	Sky burial	y
@@ -548,7 +553,7 @@ human-death.json	Capuchin Catacombs of Palermo	Palermo, Sicily, Italy, Capuchin 
 human-death.json	Victorian post-mortem photography	Britain, Europe and North America	Post-mortem photography	y
 human-death.json	Chinchorro artificial mummies	Atacama Desert, Chile and Peru, Chinchorro people	Chinchorro mummies	y
 human-death.json	Sedlec Ossuary (Bone Church)	Kutná Hora, Czechia	Sedlec Ossuary	y
-human-death.json	Dani finger amputation (Ikipalin)	Baliem Valley, Papua, Indonesia, Dani people	Dani people	commons
+human-death.json	Dani finger amputation (Ikipalin)	Baliem Valley, Papua, Indonesia, Dani people	Dani people	
 human-death.json	Luo Tero Buru cattle drive	Western Kenya, Luo people	Luo people	y
 human-death.json	Professional mourners	Egypt, India, China and Britain	Professional mourning	y
 human-death.json	Taiwanese funeral strippers (Electric Flower Cars)	Rural Taiwan	Funeral stripper	y
@@ -582,12 +587,12 @@ human-food.json	Koi pla	Isan, northeastern Thailand and Laos	Koi (dish)	y
 human-food.json	Unripe ackee	Jamaica	Ackee	y
 human-food.json	Bitter cassava	Amazonia and the Caribbean, Indigenous peoples	Cassava	y
 human-food.json	Giant African bullfrog (Omufuma)	Northern Namibia, Oshiwambo	African bullfrog	y
-human-food.json	Extreme chilli eating contests	Nagaland, USA, UK and worldwide		commons
+human-food.json	Extreme chilli eating contests	Nagaland, USA, UK and worldwide		
 human-food.json	The Hindu cow taboo	India and Nepal	Cattle in religion and mythology	y
 human-food.json	Kosher and halal pork taboos	Worldwide (originating in West Asia)	Religious restrictions on the consumption of pork	y
 human-food.json	Jain root-vegetable taboo	India	Jain vegetarianism	y
 human-food.json	Durian bans	Singapore, Malaysia and Thailand	Durian	y
-human-food.json	Māori tapu food rules	Aotearoa New Zealand, Māori	Tapu (Polynesian culture)	commons
+human-food.json	Māori tapu food rules	Aotearoa New Zealand, Māori	Tapu (Polynesian culture)	
 human-food.json	Fore mortuary cannibalism and kuru	Eastern Highlands, Papua New Guinea	Kuru (disease)	y
 human-food.json	Ortolan bunting	Southwestern France	Ortolan bunting	y
 human-food.json	Japanese tea ceremony (Chanoyu)	Japan	Japanese tea ceremony	y
@@ -602,7 +607,7 @@ human-food.json	Beluga caviar	Caspian Sea, Iran and Azerbaijan	Beluga caviar	y
 human-food.json	Geophagy (eating clay)	Sub-Saharan Africa and worldwide	Geophagia	
 human-food.json	Maasai blood and milk	Kenya and Tanzania, Maasai	Maasai people	y
 human-food.json	Kungu (lake fly cakes)	Lake Victoria and Lake Malawi, East Africa	Kunga cake	y
-human-food.json	Tongzi dan (virgin boy eggs)	Dongyang, Zhejiang, China	Virgin boy egg	commons
+human-food.json	Tongzi dan (virgin boy eggs)	Dongyang, Zhejiang, China	Virgin boy egg	
 human-food.json	Balut	Philippines, Vietnam and Cambodia	Balut (food)	y
 human-food.json	Snake wine (Rượu rắn)	Vietnam and southern China	Snake wine	y
 human-food.json	Palolo worm feast	Samoa, Fiji and Vanuatu	Palola viridis	y
@@ -626,7 +631,7 @@ human-places.json	Venice	Veneto, Italy	Venice	y
 human-places.json	Tristan da Cunha	South Atlantic Ocean, British Overseas Territory	Tristan da Cunha	y
 human-places.json	North Sentinel Island	Andaman Islands, India, Sentinelese people	North Sentinel Island	commons
 human-places.json	Korowai treehouses	South Papua, Indonesia, Korowai people	Korowai people	commons
-human-places.json	Palmerston Island	Cook Islands	Palmerston Island	commons
+human-places.json	Palmerston Island	Cook Islands	Palmerston Island	
 human-places.json	Aogashima	Izu Islands, Japan	Aogashima	y
 human-places.json	Supai	Arizona, USA, Havasupai Tribe	Supai, Arizona	y
 human-places.json	Kowloon Walled City	Hong Kong	Kowloon Walled City	y
@@ -643,10 +648,10 @@ human-places.json	Freetown Christiania	Copenhagen, Denmark	Freetown Christiania	
 human-places.json	Hashima Island (Gunkanjima)	Nagasaki, Japan	Hashima Island	y
 human-places.json	Neft Dashlari (Oil Rocks)	Caspian Sea, Azerbaijan	Neft Daşları	y
 human-rites.json	Nyabutan (feet off the ground)	Bali, Indonesia (Balinese)	Balinese Hinduism	commons
-human-rites.json	Couvade (male sympathetic labour)	Amazon Basin and northern Spain (various peoples)	Couvade	commons
+human-rites.json	Couvade (male sympathetic labour)	Amazon Basin and northern Spain (various peoples)	Couvade	
 human-rites.json	Protective ugly names (Nergui)	Mongolia (Mongols)	Mongolian names	
 human-rites.json	Shrine baby tossing	Maharashtra and Karnataka, India (local Hindu and Muslim families)	Baba Umer Dargah	
-human-rites.json	Atiq (reincarnation naming)	Arctic Canada and Greenland (Inuit)	Inuit religion	commons
+human-rites.json	Atiq (reincarnation naming)	Arctic Canada and Greenland (Inuit)	Inuit religion	
 human-rites.json	Maasai spitting blessing	Kenya and Tanzania (Maasai)	Maasai people	y
 human-rites.json	Sambia flute initiation	Eastern Highlands, Papua New Guinea (Sambia)	Simbari people	
 human-rites.json	Mepandes (tooth filing)	Bali, Indonesia (Balinese)	Human tooth sharpening	y
@@ -669,7 +674,7 @@ human-rites.json	Minghun (Chinese ghost marriage)	Northern China and Taiwan (Han
 human-rites.json	Kujia (Tujia weeping marriage)	Hunan and Hubei, China (Tujia)	Tujia people	y
 human-rites.json	Moorish divorce celebration	Mauritania (Bidhan / Moorish society)	Women in Mauritania	y
 human-rites.json	Blackening the bride and groom	Northeast Scotland and Orkney (Scots)	Blackening (Scottish wedding custom)	
-human-rites.json	Kumbh Vivah (marrying a tree or pot)	Northern and central India (Hindu communities)	Tree marriage	commons
+human-rites.json	Kumbh Vivah (marrying a tree or pot)	Northern and central India (Hindu communities)	Tree marriage	
 human-rites.json	Tiwi prenatal betrothal	Tiwi Islands, Northern Territory, Australia (Tiwi)	Tiwi people	y
 human-rites.json	Tisese (Mosuo walking marriage)	Lugu Lake, Yunnan and Sichuan, China (Mosuo)	Mosuo	y
 human-rites.json	Nyinba fraternal polyandry	Humla, northwestern Nepal (Nyinba)	Polyandry	
@@ -677,14 +682,14 @@ human-rites.json	Partible paternity	Amazonia and Venezuela (Barí, Aché and Kul
 human-rites.json	Nuer woman-to-woman marriage	South Sudan (Nuer)	Nuer people	y
 human-rites.json	Burrnesha (Albanian sworn virgins)	Northern Albania, Kosovo and Montenegro (Gheg Albanians)	Balkan sworn virgins	y
 human-rites.json	Trobriand maternal-uncle kinship	Trobriand Islands, Papua New Guinea (Trobrianders)	Trobriand people	
-human-rites.json	Mukoyōshi (adult son-in-law adoption)	Japan (Japanese)	Japanese adult adoption	commons
+human-rites.json	Mukoyōshi (adult son-in-law adoption)	Japan (Japanese)	Japanese adult adoption	
 human-rites.json	Doljabi (first-birthday object grab)	South Korea (Koreans)	Doljanchi	y
 human-rites.json	Bairi Yan (hundred-day banquet)	China and Taiwan (Han Chinese)	Red egg and ginger party	
-human-rites.json	Kpodziemo (Ga outdooring)	Accra, Ghana (Ga people)	Outdooring	commons
+human-rites.json	Kpodziemo (Ga outdooring)	Accra, Ghana (Ga people)	Outdooring	
 human-rites.json	Mundan (first head-shaving)	India (Hindu communities)	Head shaving in Hinduism	y
 human-rites.json	Rutuchikuy (Andean first haircut)	Peru and Bolivia (Quechua and Aymara)		
 human-rites.json	Hawaiian Baby Lūʻau	Hawaii, USA (Native Hawaiians and locals)	Lūʻau	y
-human-rites.json	Danish cinnamon and pepper dousing	Denmark (Danes)		commons
+human-rites.json	Danish cinnamon and pepper dousing	Denmark (Danes)		
 human-rites.json	Sockenkranz and Domtreppenfegen	Northern Germany (Germans)		
 human-rites.json	Abraham and Sarah at 50	Netherlands (Dutch)		commons
 human-rites.json	Quinceañera	Mexico and Latin America (Latino communities)	Quinceañera	commons
@@ -697,9 +702,9 @@ human-rites.json	Gaokao exam send-offs	China (Chinese high-school students)	Gaok
 human-rites.json	Ula lole (graduation lolly and cash leis)	Samoa, Tonga and New Zealand (Pacific Islander communities)	Lei (garland)	y
 human-rites.json	La Recibida (graduation egg-and-flour ambush)	Argentina (Argentine university graduates)		
 human-rites.json	Nigerian money spraying	Nigeria (Yoruba, Igbo and other Nigerian communities)		commons
-human-rites.json	Indian Big Fat Wedding and Baraat	India (Indian communities)	Baraat	commons
+human-rites.json	Indian Big Fat Wedding and Baraat	India (Indian communities)	Baraat	
 human-rites.json	Mexican Tornaboda and La Víbora de la Mar	Mexico (Mexicans)		
-human-rites.json	Indonesian mass Resepsi	Java and Sumatra, Indonesia (Javanese, Sundanese and Minangkabau)		commons
+human-rites.json	Indonesian mass Resepsi	Java and Sumatra, Indonesia (Javanese, Sundanese and Minangkabau)		
 human-rites.json	Moroccan seven-outfit Amariya wedding	Morocco (Moroccans)		commons
 human-rites.json	Golden and Diamond Wedding Anniversaries	Europe and worldwide (global custom)	Wedding anniversary	y
 human-rites.json	Auf der Walz (journeyman's three-year road trip)	Germany, Austria and Switzerland (traditional craft guilds)	Wandering journeyman	y
@@ -711,15 +716,15 @@ human-rites.json	Igbo Ozo and chieftaincy title-taking	Southeastern Nigeria (Igb
 human-rites.json	Kanreki (60th birthday in red)	Japan (Japanese)		
 human-rites.json	Hwangap (60th birthday banquet)	South Korea (Koreans)	Hwangap	y
 human-rites.json	British Royal 100th Birthday Telegram	United Kingdom and Commonwealth realms (British and Commonwealth citizens)		commons
-human-rites.json	Janku (Chariot of Old Age)	Kathmandu Valley, Nepal (Newar people)	Janku	commons
+human-rites.json	Janku (Chariot of Old Age)	Kathmandu Valley, Nepal (Newar people)	Janku	
 human-rites.json	Sahasra Chandra Darshanam (thousand full moons)	Southern India (Tamil, Telugu and Kannada Hindu communities)		
-human-rites.json	Mừng Thọ (Longevity Celebration)	Vietnam (Vietnamese)		commons
+human-rites.json	Mừng Thọ (Longevity Celebration)	Vietnam (Vietnamese)		
 human-society.json	Medieval animal trials	France, Switzerland and neighbouring regions	Animal trial	y
-human-society.json	Inuit song duels	Greenland and Arctic Canada, Inuit	Inuit music	commons
+human-society.json	Inuit song duels	Greenland and Arctic Canada, Inuit	Inuit music	
 human-society.json	Trial by ordeal	Medieval Europe, West Africa and South Asia	Trial by ordeal	y
 human-society.json	Sassywood poison ordeal	Liberia and Sierra Leone, Kpelle and Grebo	Sassywood	
 human-society.json	Xeer customary law	Somalia and Somaliland, Somali clans	Xeer	
-human-society.json	Nine familial exterminations	Imperial China	Nine familial exterminations	commons
+human-society.json	Nine familial exterminations	Imperial China	Nine familial exterminations	
 human-society.json	Rai stones of Yap	Yap, Federated States of Micronesia	Rai stones	y
 human-society.json	Kula ring	Massim archipelago, Papua New Guinea	Kula ring	y
 human-society.json	Potlatch	Pacific Northwest, Canada and USA, Kwakiutl, Haida and Tlingit	Potlatch	y
@@ -736,9 +741,9 @@ human-society.json	Sankin-kotai (alternate attendance)	Japan	Sankin-kōtai	y
 human-society.json	Adat Minangkabau	West Sumatra, Indonesia, Minangkabau people	Minangkabau culture	y
 human-society.json	Bishnoi 29 rules	Rajasthan, India, Bishnoi community	Bishnoi	y
 human-society.json	Dancing plague of 1518	Strasbourg, Holy Roman Empire	Dancing plague of 1518	y
-human-society.json	Tanganyika laughter epidemic	Kashasha, Tanganyika (now Tanzania)	Tanganyika laughter epidemic	commons
+human-society.json	Tanganyika laughter epidemic	Kashasha, Tanganyika (now Tanzania)	Tanganyika laughter epidemic	
 human-society.json	The Great Stork Derby	Toronto, Canada	Great Stork Derby	y
-human-society.json	Toilet paper panic of 1973	Japan and USA		commons
+human-society.json	Toilet paper panic of 1973	Japan and USA		
 human-society.json	1995 Hindu milk miracle	India and diaspora communities	Ganesha drinking milk miracle	y
 human-society.json	Venetian Doge election	Republic of Venice, Italy	Doge of Venice	y
 human-society.json	Haudenosaunee Great Law of Peace	Upstate New York and Ontario, Haudenosaunee Confederacy	Great Law of Peace	y
@@ -746,7 +751,7 @@ human-society.json	Gadaa age-grade democracy	Oromia, Ethiopia, Oromo people	Gada
 human-society.json	Subak water temples	Bali, Indonesia	Subak (irrigation)	y
 human-society.json	Zomia stateless highlands	Uplands of Myanmar, Thailand, Laos, Vietnam and Southwest China	Southeast Asian Massif	y
 human-society.json	Yakuza yubitsume	Japan	Yubitsume	commons
-human-society.json	Pirate articles	Caribbean, Atlantic and Indian Ocean	Pirate code	commons
+human-society.json	Pirate articles	Caribbean, Atlantic and Indian Ocean	Pirate code	
 human-society.json	Ching Shih's pirate fleet	South China Sea, Guangdong, China	Zheng Yi Sao	y
 human-society.json	Thuggee	Northern and central India	Thuggee	y
 human-society.json	Ned Kelly's armour	Glenrowan, Victoria, Australia	Armour of the Kelly gang	y
@@ -761,10 +766,10 @@ human-society.json	Prison commodity currencies	United States, United Kingdom and
 human-society.json	San Pedro prison	La Paz, Bolivia	San Pedro prison	y
 human-society.json	Mafia omerta	Sicily and southern Italy	Omertà	
 human-society.json	Prohibition bootleggers	United States, Canada and Caribbean	Prohibition in the United States	y
-human-society.json	South African Numbers Gangs	South Africa	Numbers Gang	commons
+human-society.json	South African Numbers Gangs	South Africa	Numbers Gang	
 human-society.json	The Great Train Robbery	Bridego Railway Bridge, Buckinghamshire, England	Great Train Robbery (1963)	y
 human-sports.json	Lethwei	Myanmar, Burmese and Karen fighters	Lethwei	y
-human-sports.json	Isle of Man TT	Isle of Man, British Crown Dependency	Isle of Man TT	commons
+human-sports.json	Isle of Man TT	Isle of Man, British Crown Dependency	Isle of Man TT	
 human-sports.json	Dambe	Northern Nigeria, Hausa fighters	Dambe	y
 human-sports.json	Bo-taoshi	Yokosuka, Japan, National Defense Academy cadets	Bo-taoshi	y
 human-sports.json	Competitive woodchopping	Australia and New Zealand	Woodchopping	y
@@ -791,11 +796,11 @@ human-sports.json	Go (Weiqi / Baduk)	China, Korea and Japan; worldwide	Go (game)
 human-sports.json	Pachisi	India	Pachisi	commons
 human-sports.json	Oware	West Africa, Ashanti and wider diaspora	Oware	y
 human-sports.json	World Memory Championships	London and worldwide	World Memory Championships	commons
-human-sports.json	Two-up	Australia	Two-up	commons
+human-sports.json	Two-up	Australia	Two-up	
 human-sports.json	World Series of Poker	Las Vegas, Nevada, USA	World Series of Poker	commons
 human-sports.json	Barkley Marathons	Frozen Head State Park, Tennessee, USA	Barkley Marathons	commons
 human-sports.json	Rarámuri Rarajípari (ball-kicking race)	Sierra Tarahumara, Chihuahua, Mexico; Rarámuri people	Rarámuri	y
-human-sports.json	Kabaddi	India, Bangladesh and South Asia	Kabaddi	commons
+human-sports.json	Kabaddi	India, Bangladesh and South Asia	Kabaddi	
 human-sports.json	Sepak takraw	Malaysia, Thailand and Southeast Asia	Sepak takraw	y
 human-sports.json	Sumo	Japan	Sumo	y
 human-war.json	Anglo-Zanzibar War	Zanzibar, Tanzania	Anglo-Zanzibar War	y
@@ -807,7 +812,7 @@ human-war.json	Aztec Flower Wars	Central Mexico, Aztec Triple Alliance and Tlaxc
 human-war.json	The Pig War	San Juan Island, USA and British North America	Pig War (1859)	commons
 human-war.json	Bat bombs (Project X-Ray)	United States	Bat bomb	y
 human-war.json	Project Pigeon	United States	Project Pigeon	commons
-human-war.json	Project Habakkuk	Canada and United Kingdom	Project Habakkuk	commons
+human-war.json	Project Habakkuk	Canada and United Kingdom	Project Habakkuk	
 human-war.json	Ghost Army	United States (deployed in Western Europe)	Ghost Army	y
 human-war.json	Hiroo Onoda	Lubang Island, Philippines (Imperial Japanese Army)	Hiroo Onoda	y
 human-war.json	Hwacha	Joseon Korea	Hwacha	y
@@ -818,13 +823,13 @@ human-war.json	Cu Chi tunnels	Cu Chi district, near Saigon, Vietnam	Củ Chi tun
 human-war.json	Sumpit (Borneo blowpipe)	Dayak peoples, Borneo	Sumpitan	
 human-war.json	Stakes of the Bach Dang River	Bach Dang River, northern Vietnam	Battle of Bạch Đằng (1288)	y
 human-war.json	Urumi whip sword	Kerala, southern India	Urumi	y
-human-war.json	Gurkhas and the kukri	Nepal (serving Nepal, Britain and India)	Gurkha	commons
+human-war.json	Gurkhas and the kukri	Nepal (serving Nepal, Britain and India)	Gurkha	
 human-war.json	Indian war elephants	India (and exported across Eurasia)	War elephant	y
 human-war.json	The Hashashin	Alamut, Persia (now Iran) and Syria	Order of Assassins	y
 human-war.json	Dardanelles Gun	Ottoman Empire, now Turkey	Dardanelles Gun	y
 human-war.json	The Great Emu War	Campion, Western Australia	Emu War	y
-human-war.json	Gilbertese shark-tooth weapons	Kiribati (formerly Gilbert Islands)	Tebutje	commons
-human-war.json	Battle of Gate Pa	Tauranga, New Zealand	Battle of Gate Pā	commons
+human-war.json	Gilbertese shark-tooth weapons	Kiribati (formerly Gilbert Islands)	Tebutje	
+human-war.json	Battle of Gate Pa	Tauranga, New Zealand	Battle of Gate Pā	
 human-war.json	Three Hundred and Thirty-Five Years' War	Netherlands and Isles of Scilly, United Kingdom	Three Hundred and Thirty Five Years' War	y
 human-war.json	Christmas Truce of 1914	Western Front, Belgium and France	Christmas truce	y
 human-war.json	Greek fire	Constantinople, Byzantine Empire	Greek fire	y
@@ -866,7 +871,7 @@ matter.json	The Pitch drop experiment	Brisbane, Australia	Pitch drop experiment	
 matter.json	Hottest temperature made on Earth	Geneva, Switzerland	Quark–gluon plasma	y
 matter.json	Coldest temperature made on Earth	Bremen, Germany	Fallturm Bremen	commons
 matter.json	Neutron star matter (nuclear pasta)	Collapsed stars across the Milky Way	Nuclear pasta	y
-matter.json	Highest static pressure on Earth	Bayreuth, Germany	Diamond anvil cell	commons
+matter.json	Highest static pressure on Earth	Bayreuth, Germany	Diamond anvil cell	
 matter.json	Carbyne (linear acetylenic carbon)	Vienna, Austria	Linear acetylenic carbon	y
 microbes.json	Conan the bacterium	Soil, dust and dry surfaces worldwide	Deinococcus radiodurans	y
 microbes.json	Giant mangrove bacterium	Mangrove swamps of Guadeloupe, Caribbean	Thiomargarita magnifica	y
@@ -875,7 +880,7 @@ microbes.json	Cable bacteria	Marine and freshwater mud worldwide	Cable bacteria	
 microbes.json	Deep-seafloor survivors	Sediment up to 2.5 kilometres beneath the ocean floor	Deep biosphere	y
 microbes.json	Magnetotactic bacteria	Muddy ponds, estuaries and oceans worldwide	Magnetotactic bacteria	commons
 microbes.json	Squid-lighting bacteria	Oceans worldwide, notably inside Hawaiian bobtail squid	Aliivibrio fischeri	y
-microbes.json	Strain 121	Hydrothermal vents 2.4 kilometres deep on the Juan de Fuca Ridge, Pacific Ocean	Strain 121	commons
+microbes.json	Strain 121	Hydrothermal vents 2.4 kilometres deep on the Juan de Fuca Ridge, Pacific Ocean	Strain 121	
 microbes.json	Gold-mine loner	Fracture water 2.8 kilometres down in the Mponeng gold mine, South Africa	Desulforudis audaxviator	y
 microbes.json	Permafrost freezer	Permafrost on Ellesmere Island, Canadian High Arctic	Planococcus halocryophilus	
 microbes.json	Battery-acid archaeon	Hot acidic sulphur springs in Hokkaido, Japan	Picrophilus	y
@@ -884,14 +889,14 @@ microbes.json	Ocean oxygen engine	Sunlit tropical and subtropical oceans worldwi
 microbes.json	Vampire bacterium	Soil, rivers and oceans worldwide	Bdellovibrio	y
 microbes.json	Wolf-pack bacteria	Topsoil worldwide	Myxococcus xanthus	y
 microbes.json	Rain-making bacterium	Plant leaves, soil and clouds worldwide	Pseudomonas syringae	y
-microbes.json	Plastic-eating bacterium	First found at a bottle recycling plant in Sakai, Japan	Pseudideonella sakaiensis	commons
+microbes.json	Plastic-eating bacterium	First found at a bottle recycling plant in Sakai, Japan	Pseudideonella sakaiensis	
 microbes.json	Cleanroom survivor	Spacecraft assembly cleanrooms in Florida and French Guiana	Tersicoccus phoenicis	y
 microbes.json	Botulinum bacterium	Soil and marine sediments worldwide	Clostridium botulinum	y
 microbes.json	Brain-eating amoeba	Warm freshwater lakes, rivers and hot springs worldwide	Naegleria fowleri	
 microbes.json	Eyeball microbe	Open ocean waters worldwide	Erythropsidinium	commons
 microbes.json	Five-in-one protist	Inside the gut of the Australian giant northern termite	Mixotricha	y
 microbes.json	Mimivirus	Freshwater and cooling towers worldwide; first found in Bradford, England	Mimivirus	commons
-microbes.json	Permafrost giant	Siberian permafrost in Chukotka, Russia	Pithovirus	commons
+microbes.json	Permafrost giant	Siberian permafrost in Chukotka, Russia	Pithovirus	
 microbes.json	Pandoravirus	Coastal sediment in Chile and a pond in Melbourne, Australia	Pandoravirus	y
 microbes.json	Virus-hunting virophage	Water-cooling tower in Paris, France, and similar waters worldwide	Sputnik virophage	y
 microbes.json	Bacteriophages	Everywhere bacteria live, from oceans to human guts	Bacteriophage	y
@@ -900,7 +905,7 @@ microbes.json	Rabies virus	Mammals on every continent except Antarctica	Rabies v
 microbes.json	Human viral DNA	Inside the chromosomes of every human and mammal	Endogenous retrovirus	y
 microbes.json	Origin of mitochondria	Inside almost every complex cell on Earth	Mitochondrion	commons
 microbes.json	Sea snot	Warm coastal seas, notably the Sea of Marmara and Adriatic Sea	Marine mucilage	commons
-microbes.json	Prions	Brains of infected mammals, including sheep, deer, cattle and humans	Prion	commons
+microbes.json	Prions	Brains of infected mammals, including sheep, deer, cattle and humans	Prion	
 phenomena.json	Ball lightning	Worldwide, usually during thunderstorms; thousands of eyewitness reports, very few recordings	Ball lightning	commons
 phenomena.json	Red sprites	High above large thunderstorms worldwide, 50 to 90 km up	Sprite (lightning)	commons
 phenomena.json	Brocken spectre	Mountain ridges above fog; named after the Brocken peak in Germany's Harz mountains	Brocken spectre	commons
@@ -915,13 +920,13 @@ phenomena.json	Hessdalen lights	The Hessdalen valley, central Norway	Hessdalen l
 phenomena.json	STEVE	Under the northern lights in Canada, Scandinavia and other high latitudes	STEVE	y
 phenomena.json	Fata Morgana	Strait of Messina, polar seas, large lakes and deserts	Fata Morgana (mirage)	y
 phenomena.json	Novaya Zemlya effect	Polar regions, first recorded on the Arctic island of Novaya Zemlya	Novaya Zemlya effect	y
-phenomena.json	Min Min lights	Outback Queensland, Australia, around the town of Boulia	Min Min light	commons
+phenomena.json	Min Min lights	Outback Queensland, Australia, around the town of Boulia	Min Min light	
 phenomena.json	Volcanic lightning	Ash clouds of large eruptions, such as Eyjafjallajökull (2010) and Hunga Tonga (2022)	Volcanic lightning	y
 phenomena.json	Sun dogs and three suns	Cold, clear days worldwide	Sun dog	commons
-phenomena.json	Will-o'-the-wisp	Marshes, bogs and graveyards, mainly reported in Europe before the 20th century	Will-o'-the-wisp	commons
+phenomena.json	Will-o'-the-wisp	Marshes, bogs and graveyards, mainly reported in Europe before the 20th century	Will-o'-the-wisp	
 phenomena.json	Raining animals	Worldwide; regular reports from Yoro, Honduras, and the Australian outback town of Lajamanu	Rain of animals	
 phenomena.json	Blood rain	Kerala, India (2001), southern Europe, and anywhere downwind of deserts	Blood rain	
-phenomena.json	Fire whirls	Large wildfires and city fires	Fire whirl	commons
+phenomena.json	Fire whirls	Large wildfires and city fires	Fire whirl	
 phenomena.json	Morning Glory cloud	Gulf of Carpentaria, northern Australia, around Burketown, mostly September to November	Morning Glory cloud	y
 phenomena.json	Haboob	Sudan, the Sahara, the Arabian Peninsula and Arizona	Haboob	y
 phenomena.json	Thundersnow	Rare winter storms, often near large lakes or coasts	Thundersnow	y
@@ -933,7 +938,7 @@ phenomena.json	Sailing stones	Racetrack Playa, Death Valley, California	Sailing 
 phenomena.json	Mud volcanoes	Azerbaijan (nearly half the world's total), Trinidad, Indonesia	Mud volcano	y
 phenomena.json	Darvaza gas crater	Karakum Desert, Turkmenistan	Darvaza gas crater	y
 phenomena.json	Sinkholes	Limestone and gypsum regions worldwide; Guatemala City (2007 and 2010); Mexico's Yucatán	Sinkhole	y
-phenomena.json	Frost quakes	Canada, the northern United States, Finland and other cold regions	Cryoseism	commons
+phenomena.json	Frost quakes	Canada, the northern United States, Finland and other cold regions	Cryoseism	
 phenomena.json	Fairy circles	The Namib desert in Namibia and the Pilbara in Western Australia	Fairy circle (arid grass formation)	y
 phenomena.json	Eternal flames	Yanartaş (Chimaera) in Turkey; Eternal Flame Falls in New York; Baba Gurgur in Iraq; Jwalamukhi in India	Yanartaş	y
 phenomena.json	Siberian blowout craters	Yamal and Gydan peninsulas, Arctic Siberia		
@@ -953,10 +958,10 @@ phenomena.json	The Boiling River	Shanay-Timpishka, Peruvian Amazon	Shanay-timpis
 phenomena.json	Blood Falls	Taylor Glacier, McMurdo Dry Valleys, Antarctica	Blood Falls	y
 phenomena.json	Underwater brine pools	The deep Gulf of Mexico, the Red Sea and the Mediterranean	Brine pool	y
 phenomena.json	Skyquakes (mistpouffers)	Ganges delta (Barisal guns), Seneca Lake in New York (Seneca guns), the North Sea coasts of Belgium and the Netherlands (mistpouffers)	Skyquake	
-phenomena.json	The Hum	Bristol, England (1970s), Taos, New Mexico (1990s), Windsor, Ontario, and many other towns	The Hum	commons
+phenomena.json	The Hum	Bristol, England (1970s), Taos, New Mexico (1990s), Windsor, Ontario, and many other towns	The Hum	
 phenomena.json	The Bloop	Recorded in the remote South Pacific in 1997	Bloop	y
 phenomena.json	Booming dunes	Mingsha Shan near Dunhuang in China, the Eureka Dunes in California, the Sahara and Arabian deserts	Singing sand	y
-phenomena.json	Ringing rocks	Ringing Rocks Park, Upper Black Eddy, Pennsylvania, and similar boulder fields in Montana	Ringing rocks	commons
+phenomena.json	Ringing rocks	Ringing Rocks Park, Upper Black Eddy, Pennsylvania, and similar boulder fields in Montana	Ringing rocks	
 phenomena.json	Tunguska event	Podkamennaya Tunguska River, Siberia, 30 June 1908	Tunguska event	y
 phenomena.json	The Year Without a Summer	Northern hemisphere, 1816, after the eruption of Mount Tambora in Indonesia in 1815	Year Without a Summer	y
 phenomena.json	Carrington event	Worldwide, 1 to 2 September 1859	Carrington Event	y
@@ -972,7 +977,7 @@ phenomena.json	Lituya Bay megatsunami	Lituya Bay, Alaska, USA, 9 July 1958	1958 
 phenomena.json	1931 China floods	Yangtze, Yellow and Huai river basins, China, July to November 1931	1931 China floods	y
 phenomena.json	Tri-State Tornado	Missouri, Illinois and Indiana, USA, 18 March 1925	1925 Tri-State tornado	y
 phenomena.json	Bhola cyclone	East Pakistan (now Bangladesh) and West Bengal, India, 12 November 1970	1970 Bhola cyclone	y
-phenomena.json	Mount Pelée eruption	Saint-Pierre, Martinique, 8 May 1902	1902 eruption of Mount Pelée	commons
+phenomena.json	Mount Pelée eruption	Saint-Pierre, Martinique, 8 May 1902	1902 eruption of Mount Pelée	
 phenomena.json	Eruption of Mount Vesuvius	Bay of Naples, Italy, AD 79	Eruption of Mount Vesuvius in 79 AD	
 phenomena.json	Laki eruption and the Haze Famine	Skaftárfell, Iceland, June 1783 to February 1784	Laki	y
 phenomena.json	Valdivia earthquake	Southern Chile, 22 May 1960	1960 Valdivia earthquake	commons
@@ -984,7 +989,7 @@ phenomena.json	Huascarán avalanche	Yungay and Ranrahirca, Ancash, Peru, 31 May 
 phenomena.json	Missoula floods	Eastern Washington and the Columbia River Gorge, USA, about 15,000 to 13,000 years ago	Missoula floods	commons
 phenomena.json	Chicxulub impact	Yucatán Peninsula, Mexico, about 66 million years ago	Chicxulub crater	y
 phenomena.json	Thera eruption	Santorini, Aegean Sea, Greece, around 1600 BC	Minoan eruption	commons
-phenomena.json	Glacial lake outburst floods	Andes of Peru and the Himalayas of Nepal, Bhutan and India	Glacial lake outburst flood	commons
+phenomena.json	Glacial lake outburst floods	Andes of Peru and the Himalayas of Nepal, Bhutan and India	Glacial lake outburst flood	
 phenomena.json	Mount Nyiragongo lava drain	Goma, Democratic Republic of the Congo, 10 January 1977 and 17 January 2002	Mount Nyiragongo	y
 phenomena.json	Cyclone Mahina	Bathurst Bay, Queensland, Australia, 4 March 1899	Cyclone Mahina	y
 plants.json	Venus flytrap	Nutrient-poor coastal bogs of North and South Carolina, USA	Venus flytrap	y
