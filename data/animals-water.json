@@ -1495,6 +1495,207 @@
     "url": "https://gizmodo.com/dolphins-rub-coral-self-medicate-1848948326",
     "title": "Dolphins Rub Against Coral to Self-Medicate in the Red Sea | Gizmodo"
    }
+  },
+  {
+   "name": "Whalefish",
+   "latin": "Cetomimidae",
+   "where": "Deep oceans worldwide",
+   "behavior": "Three deep-sea fish once classified in separate families turned out to be the larvae, males, and females of the same fish.",
+   "detail": "Larval tapetails have long, ribbonlike tails and feed on crustaceans near the surface. When males mature, their jaws fuse shut, their stomachs vanish, and their livers swell to fill their bodies with stored energy. Adult females grow into large, gaping-mouthed predators in the midnight zone.",
+   "why": "Extreme metamorphosis lets each life stage exploit a different ocean depth, turning adult males into short-lived, fuel-packed swimming sperm banks.",
+   "tags": [
+    "metamorphosis",
+    "deep-sea",
+    "fish",
+    "sexual-dimorphism"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=oNexk5QHG3M",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Why Are There No Male Whalefish?"
+   },
+   "wiki": "Whalefish"
+  },
+  {
+   "name": "Green bomber worm",
+   "latin": "Swima bombiviridis",
+   "where": "Deep Pacific Ocean off California and Mexico",
+   "behavior": "This swimming deep-sea worm drops detachable, glowing green organs to distract predators.",
+   "detail": "Living between 1,800 and 3,700 meters down, the worm carries up to eight fluid-filled spheres near its head. When threatened, it releases one or more spheres, which flare with bright green bioluminescence for several seconds before fading. The organs are modified gills that the worm can regenerate.",
+   "why": "In the pitch-black deep sea, a sudden glowing decoy draws a predator's strike away from the worm's body while it swims to safety.",
+   "tags": [
+    "bioluminescence",
+    "deep-sea",
+    "decoy",
+    "worm"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=fUqYPnqq4QA",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Weird and Wonderful: Green bomber worms drop bioluminescent \"bombs\""
+   },
+   "wiki": "Swima bombiviridis",
+   "geo": [
+    36.8,
+    -122.0
+   ]
+  },
+  {
+   "name": "Harp sponge",
+   "latin": "Chondrocladia lyra",
+   "where": "Deep Pacific Ocean off California",
+   "behavior": "Instead of filtering water, this deep-sea sponge snares small crustaceans on rows of hooked spines shaped like harp strings.",
+   "detail": "Found more than 3,300 meters deep, the sponge grows horizontal branches with vertical, barb-covered vanes that catch passing copepods and amphipods. Once prey is hooked, the sponge wraps it in a thin membrane and slowly digests it. Swollen balls at the tips of the vanes release sperm packets into the current.",
+   "why": "Food particles are scarce on the abyssal seafloor, so catching whole animals gives the sponge more energy than standard filter feeding.",
+   "tags": [
+    "carnivorous",
+    "deep-sea",
+    "sponge",
+    "predation"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=VC3tAtXdaik",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The harp sponge: an extraordinary new species of carnivorous sponge"
+   },
+   "wiki": "Chondrocladia lyra",
+   "geo": [
+    36.8,
+    -122.5
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Esponja-harpa.jpg"
+  },
+  {
+   "name": "Tentacled snake",
+   "latin": "Erpeton tentaculatum",
+   "where": "Southeast Asia",
+   "behavior": "This aquatic snake fakes an attack on one side of a fish to trick it into swimming straight into its waiting jaws.",
+   "detail": "The snake waits motionless in a J-shape, using two fleshy tentacles on its snout to sense water vibrations from passing fish. When a fish swims between its body and head, the snake twitches its neck to create a pressure wave. That wave triggers the fish's automatic escape reflex, bending it directly toward the snake's open mouth.",
+   "why": "Exploiting a hardwired reflex lets the snake predict where a fast-moving fish will go before the fish can react.",
+   "tags": [
+    "deception",
+    "hunting",
+    "snake",
+    "reflex"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=urBp2X5mBmQ",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Tentacled snake in action"
+   },
+   "wiki": "Tentacled snake",
+   "geo": [
+    13.756,
+    100.502
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Tentacled_Snake_1.jpg/960px-Tentacled_Snake_1.jpg"
+  },
+  {
+   "name": "Bigfin squid",
+   "latin": "Magnapinna sp.",
+   "where": "Deep oceans worldwide",
+   "behavior": "This ghostly deep-sea squid holds its arms bent at sharp right angles, dangling threadlike filaments up to several meters long.",
+   "detail": "Rarely filmed and never captured as an adult, bigfin squids live between 1,000 and 6,000 meters down. Their eight arms and two tentacles are nearly identical and covered in microscopic suckers, trailing straight down like puppet strings. Scientists think they drift above the seafloor, snagging small prey that bumps into the sticky filaments.",
+   "why": "Trailing long, passive fishing lines lets the squid gather food in the sparse deep sea while burning almost no energy.",
+   "tags": [
+    "deep-sea",
+    "squid",
+    "anatomy",
+    "mysterious"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=cEw74DoCv6Q",
+    "start": 0,
+    "kind": "youtube",
+    "title": "MBARI researchers film chance encounter with a rare deep-sea bigfin squid"
+   },
+   "wiki": "Bigfin squid",
+   "geo": [
+    35.72,
+    -122.72
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/14/LongArmSquid.jpg"
+  },
+  {
+   "name": "Pigbutt worm",
+   "latin": "Chaetopterus pugaporcinus",
+   "where": "Monterey Canyon and deep Pacific waters off California",
+   "behavior": "This deep-sea worm floats in midwater like a tiny balloon and looks strikingly like a pig's rear.",
+   "detail": "About the size of a hazelnut, it lives around 900 to 1,200 meters deep where most related worms stay buried on the seafloor. It inflates its middle segments to drift in open water and deploys a cloud of mucus around its mouth to trap sinking organic debris. Scientists have never found one with developed reproductive organs, so it may be a giant larval stage.",
+   "why": "Floating in the water column lets it intercept falling marine snow without competing with bottom-dwelling scavengers. Its round, buoyant body saves energy in a food-poor habitat.",
+   "tags": [
+    "deep-sea",
+    "midwater",
+    "mucus-feeding",
+    "worm"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=P2bOd75wdOA",
+    "start": 0,
+    "kind": "youtube",
+    "title": "This curious critter is a worm like no other: The pigbutt worm"
+   },
+   "wiki": "Chaetopterus pugaporcinus",
+   "geo": [
+    36.79,
+    -122.02
+   ]
+  },
+  {
+   "name": "Surinam toad",
+   "latin": "Pipa pipa",
+   "where": "Amazon and Orinoco basins in South America",
+   "behavior": "Females carry their developing young inside honeycomb-like pockets of skin on their own backs.",
+   "detail": "During aquatic mating flips, fertilized eggs land on the female's back and sink into her swollen, spongy skin. Over three to four months, the embryos grow through the tadpole stage inside sealed skin chambers. Fully formed miniature toads eventually push their way out through the mother's back and swim away.",
+   "why": "Brooding eggs inside living skin shields them from fish and other aquatic predators during their most vulnerable stage. The mother later sheds the stretched outer layer of skin.",
+   "tags": [
+    "amphibian",
+    "parenting",
+    "skin-brooding",
+    "freshwater"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=SgROaJY6Xnk",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Baby Toads Born from Mom's Back | World's Weirdest"
+   },
+   "wiki": "Common Surinam toad",
+   "geo": [
+    3.92,
+    -56.03
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Pipa_pipa01.jpg"
+  },
+  {
+   "name": "Gulper eel",
+   "latin": "Eurypharynx pelecanoides",
+   "where": "Deep temperate and tropical oceans worldwide",
+   "behavior": "This pencil-thin deep-sea eel inflates its hinged jaws into a massive balloon to engulf prey.",
+   "detail": "Living between 500 and 3,000 meters deep, the gulper eel has a loosely hinged mouth far larger than the rest of its body. When hunting, it expands its throat pouch like a pelican's bill to scoop up water and crustaceans in one gulp. Its whip-like tail ends in a glowing organ thought to lure prey in the dark.",
+   "why": "Food is scarce in the deep ocean, so an expandable mouth lets the eel take advantage of almost any meal it encounters, even prey wider than its own body.",
+   "tags": [
+    "deep-sea",
+    "eel",
+    "anatomy",
+    "bioluminescence"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=iT_EMKl2A3Y",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Gulper Eel Balloons Its Massive Jaws | Nautilus Live"
+   },
+   "wiki": "Pelican eel",
+   "geo": [
+    25.0,
+    -170.0
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Eurypharynx_pelecanoides.jpg/960px-Eurypharynx_pelecanoides.jpg"
   }
  ],
  "patterns": {

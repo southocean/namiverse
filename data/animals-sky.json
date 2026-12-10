@@ -1112,6 +1112,136 @@
     "url": "https://en.wikipedia.org/wiki/Northern_carmine_bee-eater",
     "title": "Northern carmine bee-eater - Wikipedia"
    }
+  },
+  {
+   "name": "Palm cockatoo",
+   "latin": "Probosciger aterrimus",
+   "where": "New Guinea and Cape York Peninsula, Australia",
+   "behavior": "Males snap off branches, shape them into drumsticks, and beat regular, individual rhythms against hollow trees during courtship.",
+   "detail": "On Cape York Peninsula, male palm cockatoos select sturdy twigs or seed pods, trim them with their massive beaks, and grip them with their left feet to drum on resonant tree trunks. Each male has his own signature beat that is as steady as human drumming. It is the only documented case of a non-human animal making and playing a musical instrument.",
+   "why": "Drumming advertises a male's strength and demonstrates that the hollow tree is sturdy enough to serve as a safe nest.",
+   "tags": [
+    "tool-use",
+    "music",
+    "courtship",
+    "parrot"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=2_wh3liNT_o",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Palm cockatoos beat drum like Ringo Starr"
+   },
+   "wiki": "Palm cockatoo",
+   "geo": [
+    -12.5,
+    142.5
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Palm_Cockatoo_0A2A7769.jpg/960px-Palm_Cockatoo_0A2A7769.jpg"
+  },
+  {
+   "name": "Greater noctule bat",
+   "latin": "Nyctalus lasiopterus",
+   "where": "Europe, North Africa, and West Asia",
+   "behavior": "Europe's largest bat hunts migrating songbirds high in the night sky, catching and eating them in midair.",
+   "detail": "During spring and autumn migrations, greater noctules climb more than a kilometer into the air to intercept robins and warblers flying in the dark. Using low-frequency echolocation that birds cannot hear, the bats dive on their prey, bite off the wings, and chew the rest while still airborne. Outside migration seasons, they switch back to eating large insects.",
+   "why": "Night-migrating birds offer a rich, seasonal supply of calories with almost no aerial competitors.",
+   "tags": [
+    "predation",
+    "bat",
+    "aerial-hunting",
+    "migration"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=z4zrFJg9Sq4",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Murciélago nóctulo caza aves en vuelo, confirma estudio"
+   },
+   "wiki": "Greater noctule bat",
+   "geo": [
+    37.0,
+    -6.5
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/c9/GreaterNoctule.JPG"
+  },
+  {
+   "name": "White bellbird",
+   "latin": "Procnias albus",
+   "where": "Northern South America",
+   "behavior": "Males produce the loudest bird call ever recorded, blasting roughly 125 decibels directly into a nearby female's face.",
+   "detail": "Recorded in Brazil, the male's metallic two-note call is louder than a chainsaw or pile driver. Strangely, he delivers his loudest note only after a female perches right beside him, swiveling his head to aim the sound straight at her. Scientists think his thick abdominal muscles and unusually wide gape help generate the extreme volume.",
+   "why": "Females likely use the punishingly loud call to judge a male's physical fitness, even at the risk of hearing damage.",
+   "tags": [
+    "acoustics",
+    "courtship",
+    "bird",
+    "extremes"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=nREYBx4eZf8",
+    "start": 0,
+    "kind": "youtube",
+    "title": "White bellbirds produce loudest bird call ever recorded"
+   },
+   "wiki": "White bellbird",
+   "geo": [
+    -3.1,
+    -60.0
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/White_Bellbird-Araponga-da-amaz%C3%B4nia-Campanero_blanco_%28Procnias_albus%29_male.jpg/960px-White_Bellbird-Araponga-da-amaz%C3%B4nia-Campanero_blanco_%28Procnias_albus%29_male.jpg"
+  },
+  {
+   "name": "Black heron",
+   "latin": "Egretta ardesiaca",
+   "where": "Sub-Saharan Africa and Madagascar",
+   "behavior": "It folds both wings forward over its head like an umbrella to create a patch of shade while fishing.",
+   "detail": "Standing in shallow water, the black heron wraps its dark wings into a tight canopy that blocks out sunlight for a few seconds at a time. It peers into the darkened circle beneath its feathers, strikes at fish, then folds its wings and walks a few steps to repeat the trick.",
+   "why": "Scientists think the shade cuts surface glare so the heron can see underwater more clearly, and it may also lure small fish seeking shelter under a dark overhang.",
+   "tags": [
+    "bird",
+    "hunting",
+    "canopy-feeding",
+    "africa"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/pdbpI_CNs4Y",
+    "start": 0,
+    "kind": "short",
+    "title": "black heron throws shade to catch prey ☂️ #Shorts"
+   },
+   "wiki": "Black heron",
+   "geo": [
+    -19.28,
+    22.9
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Black_heron%2C_Egretta_ardesiaca%2C_at_Marievale_Nature_Reserve%2C_Gauteng%2C_South_Africa._%2825201552667%29.jpg/960px-Black_heron%2C_Egretta_ardesiaca%2C_at_Marievale_Nature_Reserve%2C_Gauteng%2C_South_Africa._%2825201552667%29.jpg"
+  },
+  {
+   "name": "Sulphur-crested cockatoo",
+   "latin": "Cacatua galerita",
+   "where": "Eastern and northern Australia, notably Sydney suburbs",
+   "behavior": "Wild cockatoos invented a way to open heavy garbage-bin lids and taught the skill across dozens of suburbs.",
+   "detail": "Starting in just three Sydney suburbs before 2018, cockatoos figured out how to grip a wheelie-bin lid, walk along the rim, and flip it back to reach food scraps. Researchers tracked the behavior as it spread by social learning to more than 40 suburbs, with different neighborhoods developing distinct local techniques. Residents responded with bricks and locks, triggering a back-and-forth innovation race.",
+   "why": "Urban bins offer calorie-rich food with little effort once cracked. Social learning lets long-lived, intelligent birds exploit new human environments faster than genetic evolution ever could.",
+   "tags": [
+    "bird",
+    "social-learning",
+    "urban-wildlife",
+    "culture"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=hLhCq3dIjLc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Australia's Got \"Trash Can Parrots\""
+   },
+   "wiki": "Sulphur-crested cockatoo",
+   "geo": [
+    -33.87,
+    151.21
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Cacatua_galerita_Tas_2.jpg"
   }
  ],
  "patterns": {

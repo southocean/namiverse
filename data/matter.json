@@ -903,6 +903,227 @@
     "url": "https://en.wikipedia.org/wiki/Linear_acetylenic_carbon",
     "title": "Linear acetylenic carbon - Wikipedia"
    }
+  },
+  {
+   "name": "Gold-Colored Metallic Water",
+   "where": "Institute of Organic Chemistry and Biochemistry, Prague",
+   "region": "Czech Republic",
+   "when": "2021",
+   "type": "states",
+   "what": "Pure water is normally an electrical insulator, and turning it metallic was long thought to require crushing pressures found only inside giant planets. In 2021, researchers turned a thin film of water into a shiny, gold-colored metal for a few seconds at ordinary lab pressures.",
+   "why": "They exposed a droplet of liquid sodium-potassium alloy to water vapor inside a vacuum chamber. Free electrons flooded from the alkali metal into the thin water layer, creating a conducting metallic band before the explosive chemical reaction could take over.",
+   "tags": [
+    "water",
+    "metal",
+    "electrons",
+    "chemistry"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=0Nnowb_1isc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Metallic water prepared for first time under terrestrial conditions"
+   },
+   "geo": [
+    50.075,
+    14.438
+   ],
+   "wiki": "Gold",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Gold-crystals.jpg/960px-Gold-crystals.jpg"
+  },
+  {
+   "name": "A Boy and His Atom",
+   "where": "IBM Research Almaden, San Jose, California",
+   "region": "North America",
+   "when": "2013",
+   "type": "records",
+   "what": "IBM physicists created the world's smallest stop-motion movie by arranging individual carbon monoxide molecules on a copper surface into 242 frames. Each frame measures just 45 by 25 nanometers, showing a stick-figure boy bouncing a single-molecule ball.",
+   "why": "Using a two-ton scanning tunneling microscope cooled to minus 268 degrees Celsius, researchers used a needle tip just one nanometer above the surface to physically attract and drag molecules into place.",
+   "tags": [
+    "nanotechnology",
+    "molecules",
+    "microscopy",
+    "record"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=oSCX78-8-q0",
+    "start": 0,
+    "kind": "youtube",
+    "title": "A Boy And His Atom: The World's Smallest Movie"
+   },
+   "wiki": "A Boy and His Atom",
+   "geo": [
+    37.212,
+    -121.797
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/A_Boy_and_His_Atom_Movie_Stills_%288675821573%29.jpg/960px-A_Boy_and_His_Atom_Movie_Stills_%288675821573%29.jpg"
+  },
+  {
+   "name": "Ulexite (TV Rock)",
+   "where": "Evaporite basins in California, Nevada, and Chile",
+   "region": "Global",
+   "when": "Described in 1849",
+   "type": "materials",
+   "what": "Polished slabs of the borate mineral ulexite act as natural fiber-optic cables. When placed over printed text, the mineral projects a crisp, bright image of the words directly onto its upper surface as if they were printed on top.",
+   "why": "Ulexite grows as tightly packed, parallel hair-like crystal fibers. Light entering the bottom of each fiber bounces along its interior by total internal reflection, preserving the exact image at the top face.",
+   "tags": [
+    "mineral",
+    "optics",
+    "fiber optics",
+    "crystal"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=UKQ2mkLWfjw",
+    "start": 0,
+    "kind": "youtube",
+    "title": "How Ulexite Works: Nature's Own Fiber-Optic Marvel"
+   },
+   "wiki": "Ulexite",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Ulexite-Calcite-40062.jpg"
+  },
+  {
+   "name": "Hackmanite tenebrescence",
+   "where": "Ilimaussaq complex, Greenland (type locality)",
+   "region": "Also found in Afghanistan, Myanmar, and Canada",
+   "when": "First described in 1901",
+   "type": "materials",
+   "what": "Hackmanite is a rare variety of the mineral sodalite that visibly changes color when exposed to ultraviolet light. Freshly mined or shaded stones look pale gray or white, but sunlight or a UV lamp turns them deep purple or pink. Once returned to normal light or darkness, the crystal fades back to pale, and the cycle can repeat indefinitely.",
+   "why": "Trace sulfur impurities inside the crystal lattice trap electrons displaced by ultraviolet radiation, creating color centers that absorb visible light. Lower-energy visible light or heat releases those trapped electrons, resetting the stone to its original hue.",
+   "tags": [
+    "mineralogy",
+    "tenebrescence",
+    "photochromism",
+    "crystal"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=XsXj3hQMKGw",
+    "start": 0,
+    "kind": "youtube",
+    "title": "This stone loses its colour in the dark"
+   },
+   "wiki": "Sodalite",
+   "geo": [
+    60.95,
+    -45.95
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Sodalith_-_Rohstein.jpg/960px-Sodalith_-_Rohstein.jpg"
+  },
+  {
+   "name": "Walking oil droplets",
+   "where": "Fluid dynamics labs (first shown in Paris, studied widely at MIT)",
+   "region": "Global laboratory phenomenon",
+   "when": "Discovered in 2005",
+   "type": "reactions",
+   "what": "When a tiny droplet of silicone oil is dropped onto a vertically vibrating bath of the same oil, it can bounce endlessly instead of merging. Under the right vibration frequency, the droplet begins gliding across the surface, steered by the ripples from its own past bounces. Remarkably, these macroscopic droplets mimic quantum behaviors such as quantized orbits and tunneling.",
+   "why": "A thin cushion of air prevents the bouncing droplet from coalescing with the bath. Each bounce launches standing waves on the liquid surface, and landing on the sloped side of those waves kicks the droplet forward in a pilot-wave system.",
+   "tags": [
+    "fluid dynamics",
+    "pilot wave",
+    "quantum analogs",
+    "physics"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=nmC0ygr08tE",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The pilot-wave dynamics of walking droplets"
+   },
+   "wiki": "Hydrodynamic quantum analogs",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Superwalking_droplet.webm.480p.vp9_%281%29.webm/500px-Superwalking_droplet.webm.480p.vp9_%281%29.webm.jpg"
+  },
+  {
+   "name": "The Kaye effect",
+   "where": "Fluid mechanics laboratories (and everyday showers)",
+   "region": "Global phenomenon",
+   "when": "First reported in 1963",
+   "type": "reactions",
+   "what": "When a thin stream of shampoo or liquid soap is poured onto a puddle of the same liquid, the stream can suddenly leap back upward in a separate arching jet. The leaping stream lasts only a fraction of a second before collapsing, then repeats unpredictably. High-speed video reveals the falling thread skidding cleanly off a tiny dimple in the pool.",
+   "why": "Shampoo is a shear-thinning fluid, meaning it becomes much less viscous when moving rapidly. The falling stream creates a slippery, low-viscosity lubrication layer where it hits the heap, letting it bounce upward like a ski jumper.",
+   "tags": [
+    "non-Newtonian fluid",
+    "fluid dynamics",
+    "shampoo",
+    "viscosity"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=i0dsDUwQqJc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Kaye Effect, The Physics behind Bouncing Liquids!"
+   },
+   "wiki": "Kaye effect",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/The_Kaye-Effect.jpg/960px-The_Kaye-Effect.jpg"
+  },
+  {
+   "name": "Navajun pyrite cubes",
+   "where": "Navajun, La Rioja, Spain",
+   "region": "Northern Spain",
+   "when": "Mined commercially since the 1960s",
+   "type": "materials",
+   "what": "In a single marl deposit in northern Spain, iron pyrite grows naturally into razor-sharp, mirror-smooth metallic cubes that look machine-milled. Many cubes grow interlocked with neighbors, leaving crisp right-angled sockets when separated. They require no cutting or polishing to display near-perfect geometry.",
+   "why": "Iron and sulfur atoms in pyrite arrange themselves in a cubic crystal lattice. At Navajun, soft, clay-rich marl sediment gave crystals uniform room to grow slowly from all sides without obstruction.",
+   "tags": [
+    "mineralogy",
+    "crystals",
+    "pyrite",
+    "natural geometry"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=UhOccnYJXRc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Nature’s Puzzle! 🧩"
+   },
+   "wiki": "Pyrite",
+   "geo": [
+    41.964,
+    -2.099
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Pyrite_-_Huanzala_mine%2C_Huallanca%2C_Bolognesi%2C_Ancash%2C_Peru.jpg/960px-Pyrite_-_Huanzala_mine%2C_Huallanca%2C_Bolognesi%2C_Ancash%2C_Peru.jpg"
+  },
+  {
+   "name": "Quantum locking (superconducting flux pinning)",
+   "where": "Physics laboratories worldwide",
+   "region": "Global laboratory phenomenon",
+   "when": "Explained in the 1950s; demonstrated with high-temperature superconductors since the late 1980s",
+   "type": "states",
+   "what": "A thin superconducting disk cooled with liquid nitrogen can lock itself in midair at any angle above or even upside down beneath a magnetic track. Unlike ordinary magnets that repel and flip over, a locked disk resists being pushed closer or pulled away. Give it a nudge, and it glides smoothly around a circular track while suspended in space.",
+   "why": "In Type-II superconductors, magnetic fields penetrate the material only in tiny, quantized tubes called flux vortices. Microscopic defects in the crystal pin those tubes in place, locking the disk's three-dimensional position relative to the magnetic field.",
+   "tags": [
+    "superconductivity",
+    "levitation",
+    "magnetism",
+    "quantum physics"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Ws6AAhTw7RA",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Quantum Levitation"
+   },
+   "wiki": "Flux pinning"
+  },
+  {
+   "name": "Methane hydrate (fire ice)",
+   "where": "Deep-sea ocean floors and Arctic permafrost",
+   "region": "Global continental margins",
+   "when": "First discovered in nature in the 1960s",
+   "type": "materials",
+   "what": "Methane hydrate looks like ordinary snowy ice, yet it bursts into bright orange flames when touched with a match. It forms naturally in vast deposits along cold, high-pressure ocean floors and beneath Arctic permafrost. Scientists estimate that Earth's hydrate deposits lock away a huge share of the planet's organic carbon.",
+   "why": "Under low temperatures and high pressure, water molecules freeze into microscopic crystal cages that trap individual methane gas molecules inside. When warmed or brought to surface pressure, the ice melts and releases concentrated flammable gas.",
+   "tags": [
+    "clathrate",
+    "deep sea",
+    "methane",
+    "flammable ice"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=r8A8BwEdOTE",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Gulf of Mexico: Methane Hydrate and Bubbles"
+   },
+   "wiki": "Methane clathrate"
   }
  ],
  "patterns": {

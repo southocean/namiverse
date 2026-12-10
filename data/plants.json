@@ -1301,6 +1301,110 @@
     "url": "https://en.wikipedia.org/wiki/Actaea_pachypoda",
     "title": "Actaea pachypoda - Wikipedia"
    }
+  },
+  {
+   "name": "Cuban echo-reflecting vine",
+   "latin": "Marcgravia evenia",
+   "where": "Cuba",
+   "behavior": "This rainforest vine grows a dish-shaped leaf that bounces bat echolocation calls back as a clear acoustic beacon.",
+   "detail": "Directly above its ring of nectar-rich flowers, the vine produces one or two concave, upright leaves. Unlike normal flat leaves, this dish reflects sound waves strongly from many angles. In experiments, nectar-feeding bats located a feeder with a dish leaf in about half the time it took without one.",
+   "why": "Standing out acoustically in a cluttered forest helps the vine attract fast-flying bat pollinators before its flowers wither.",
+   "tags": [
+    "pollination",
+    "echolocation",
+    "bats",
+    "acoustics"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=m4mI2D3lJnk",
+    "start": 0,
+    "kind": "youtube",
+    "title": "This Plant Attracts Bats With a Satellite Dish"
+   },
+   "wiki": "Marcgravia evenia",
+   "geo": [
+    21.522,
+    -77.781
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Marcgravia_evenia_-_Roberto_Jovel_-_468734958.jpeg/960px-Marcgravia_evenia_-_Roberto_Jovel_-_468734958.jpeg"
+  },
+  {
+   "name": "Western underground orchid",
+   "latin": "Rhizanthella gardneri",
+   "where": "Western Australia",
+   "behavior": "This leafless orchid spends its entire life, including flowering and setting seed, buried beneath the soil.",
+   "detail": "Lacking chlorophyll, the orchid cannot photosynthesize and instead siphons nutrients from a fungus connected to the roots of broom honey-myrtle shrubs. Its fleshy flower heads open just under the leaf litter, where tiny termites and gnats reportedly crawl in to pollinate them. Marsupials that dig up the sweet-smelling fruits may help disperse the seeds.",
+   "why": "Living underground protects the plant from Western Australia's harsh heat, drought, and frequent bushfires.",
+   "tags": [
+    "underground",
+    "orchid",
+    "mycoheterotroph",
+    "endemic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=RXYPPTU-WrA",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Orchids that flower underground?! Flora Obscura with Chris Thorogood"
+   },
+   "wiki": "Rhizanthella gardneri",
+   "geo": [
+    -31.95,
+    115.86
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/49/Rhizanthella_gardneri_%E2%80%94_Fred_Hort.jpg"
+  },
+  {
+   "name": "Redstem filaree",
+   "latin": "Erodium cicutarium",
+   "where": "Native to the Mediterranean, now widespread across temperate regions",
+   "behavior": "Its seeds carry corkscrew tails that drill themselves into the ground using changes in air humidity.",
+   "detail": "When the fruit dries, it splits into five seed-bearing units, each attached to a long, twisted awn. As humidity rises and falls between day and night, the awn coils and uncoils like a spring. Bristles along the seed act like ratchets so the twisting motion drives the seed downward into soil crevices.",
+   "why": "Burying itself protects the seed from seed-eating ants and rodents while placing it near underground moisture. The plant achieves active movement without muscles or living tissue.",
+   "tags": [
+    "seed-dispersal",
+    "self-drilling",
+    "hygroscopic",
+    "plant-movement"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=578lKODmavM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Redstem Filaree (Erodium cicutarium) seed drilling into Soil"
+   },
+   "wiki": "Erodium cicutarium",
+   "geo": [
+    37.98,
+    23.73
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Erodium_cicutarium_whole_plant.jpg/960px-Erodium_cicutarium_whole_plant.jpg"
+  },
+  {
+   "name": "Catasetum orchid",
+   "latin": "Catasetum",
+   "where": "Tropical Central and South America",
+   "behavior": "Male flowers fire a sticky pollen packet at visiting bees with enough force to knock them off the blossom.",
+   "detail": "Male orchid bees visit the flowers to collect fragrant oils used in courtship. Inside the male flower, two hair-trigger antennae sit under tension. When a bee brushes one, the orchid violently catapults a weighted pollen sac onto the bee's back in a fraction of a second.",
+   "why": "The shock makes the bee avoid male flowers afterward and visit female flowers instead, which lack the trigger. This guarantees cross-pollination rather than wasted pollen.",
+   "tags": [
+    "orchid",
+    "pollination",
+    "ballistic",
+    "coevolution"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=uMIYD7Q7Tic",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Exploding Orchid Pollen 🌸"
+   },
+   "wiki": "Catasetum",
+   "geo": [
+    -3.12,
+    -60.02
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Catasetum-saccatum.jpg"
   }
  ],
  "patterns": {

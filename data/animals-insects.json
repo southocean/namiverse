@@ -1165,6 +1165,301 @@
     "url": "https://en.wikipedia.org/wiki/Red_harvester_ant",
     "title": "Red harvester ant - Wikipedia"
    }
+  },
+  {
+   "name": "Oahu bone-collector caterpillar",
+   "latin": "Hyposmocoma sp.",
+   "where": "Oahu, Hawaii",
+   "behavior": "This carnivorous caterpillar sneaks into spiderwebs to scavenge prey and glues dead insect parts onto its silk case.",
+   "detail": "Found only in a tiny mountain range on Oahu, the larva builds a portable silk shelter covered in ant heads, fly wings, and beetle legs. It enters active spiderwebs to eat trapped insects and even cannibalizes its own kind. Researchers described it in 2025 as an extremely rare case of a carnivorous caterpillar using corpse camouflage.",
+   "why": "Wearing the remains of spider prey likely masks the caterpillar's scent and appearance, keeping the host spider from eating it.",
+   "tags": [
+    "camouflage",
+    "carnivorous",
+    "caterpillar",
+    "spiders",
+    "endemic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Jzm2lSpKzOY",
+    "start": 0,
+    "kind": "youtube",
+    "title": "'Bone collector' caterpillar wears dead insect body parts as disguise🐛🕷️"
+   },
+   "wiki": "Hyposmocoma",
+   "geo": [
+    21.439,
+    -158.0
+   ]
+  },
+  {
+   "name": "Gall-repairing soldier aphid",
+   "latin": "Nipponaphis monzeni",
+   "where": "Japan",
+   "behavior": "Soldier aphids bleed a fast-clotting white fluid into holes in their plant gall, sealing the breach with their own bodies.",
+   "detail": "These aphids live inside hollow galls on winter hazel trees. When caterpillars chew through the gall wall, wingless soldiers rush to the opening and erupt with a lipid-rich secretion that hardens like a scab. Many soldiers get trapped in the hardening patch or die outside the sealed wall.",
+   "why": "Because colony members are clonal sisters, sacrificing sterile soldiers protects the reproductive aphids inside from predators and drying out.",
+   "tags": [
+    "altruism",
+    "colony-defense",
+    "aphids",
+    "suicidal-defense"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=dtl9CpEqPkg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "外敵が巣に穴→自爆で修復　アブラムシ幼虫の行動発見"
+   },
+   "wiki": "Nipponaphis monzeni",
+   "geo": [
+    35.676,
+    139.65
+   ]
+  },
+  {
+   "name": "Florida carpenter ant",
+   "latin": "Camponotus floridanus",
+   "where": "Southeastern United States",
+   "behavior": "Workers perform selective surgical amputations on injured nestmates, chewing off legs only when the wound is high enough for amputation to save them.",
+   "detail": "When a nestmate suffers a thigh injury, workers spend about 40 minutes biting off the damaged leg, boosting survival from around 40 percent to over 90 percent. For lower-leg wounds, they skip amputation and clean the injury with their mouthparts instead. Scientists think the slower blood flow in the thigh gives ants time to stop infection from spreading, while lower-leg infections spread too fast.",
+   "why": "Selective triage saves valuable workers from fatal bacterial infections without wasting effort on amputations that will not help.",
+   "tags": [
+    "surgery",
+    "ants",
+    "wound-care",
+    "social-insects"
+   ],
+   "video": {
+    "url": "https://abcnews.com/International/ants-perform-leg-amputations-needed-study/story?id=111638736",
+    "start": 0,
+    "kind": "youtube",
+    "title": "These ants can perform leg amputations and know when it's needed, study says"
+   },
+   "wiki": "Camponotus floridanus",
+   "geo": [
+    27.665,
+    -81.516
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Camponotus_floridanus_casent0103673_profile_1.jpg/960px-Camponotus_floridanus_casent0103673_profile_1.jpg"
+  },
+  {
+   "name": "Globular springtail",
+   "latin": "Dicyrtomina minuta",
+   "where": "Temperate regions worldwide",
+   "behavior": "This tiny soil arthropod launches itself into the fastest backflip on Earth, spinning up to 368 times per second.",
+   "detail": "Measuring about a millimeter wide, the springtail does not jump with its legs. Instead, it releases a spring-loaded forked tail tucked under its belly, slapping the ground to rocket backward at over 60 times its own height. High-speed cameras showed it can also use a sticky tube on its abdomen to anchor its landing.",
+   "why": "An explosive, unpredictable backflip lets the wingless animal vanish instantly when a predator lunges.",
+   "tags": [
+    "biomechanics",
+    "escape",
+    "speed",
+    "springtail"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=BUlT4b6BCdw",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Springtails do the fastest backflip on earth!"
+   },
+   "wiki": "Dicyrtomina minuta",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Dicyrtomina_minuta_1.jpg/960px-Dicyrtomina_minuta_1.jpg"
+  },
+  {
+   "name": "Vegetarian jumping spider",
+   "latin": "Bagheera kiplingi",
+   "where": "Mexico and Central America",
+   "behavior": "Unlike almost all other spiders, this jumping spider gets most of its diet from plants by stealing nutritious tips from ant-guarded acacia trees.",
+   "detail": "Acacia trees grow protein-rich leaf tips called Beltian bodies to feed stinging ants that defend the tree. In Mexico, this spider relies on those plant tips for roughly 90 percent of its food. It uses sharp vision and quick leaps to dodge patrolling ants, and sometimes builds its nest on the tips of older leaves where ants rarely patrol.",
+   "why": "Exploiting a year-round, nutrient-dense plant food lets the spider thrive without having to hunt scarce insect prey.",
+   "tags": [
+    "herbivore",
+    "spider",
+    "kleptoparasitism",
+    "ants"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ygn8V5mHUBk",
+    "start": 0,
+    "kind": "youtube",
+    "title": "How One Spider Became (Mostly) Vegetarian"
+   },
+   "wiki": "Bagheera kiplingi",
+   "geo": [
+    19.433,
+    -99.133
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Bagheera_kiplingi_%28cropped%29.jpg"
+  },
+  {
+   "name": "Ogre-faced spider",
+   "latin": "Deinopis spinosa",
+   "where": "Southeastern United States and Central America",
+   "behavior": "This nocturnal spider holds a stretchy silk net between its front legs and lunges backward or downward to snare passing insects.",
+   "detail": "Instead of waiting in a fixed web, the spider hangs upside down gripping a postage-stamp-sized net of woolly silk. It detects walking prey with two huge, forward-facing eyes, and senses flying insects through vibration-sensitive hairs on its legs. Its eyes are so light-sensitive that the spider destroys its own light-sensing membranes every dawn and rebuilds them each night.",
+   "why": "Casting a handheld net combines the reach of a web with the surprise of an ambush predator in total darkness.",
+   "tags": [
+    "hunting",
+    "spider",
+    "vision",
+    "net-casting"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=RmP2Wth3OTA",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Ogre-faced, net-casting spiders catch prey in dark of night"
+   },
+   "wiki": "Deinopis",
+   "geo": [
+    27.665,
+    -81.516
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Web-casting_Spider_-_Deinopis_longipes%2C_Caves_Branch_Jungle_Lodge%2C_Armenia%2C_Belize.jpg/960px-Web-casting_Spider_-_Deinopis_longipes%2C_Caves_Branch_Jungle_Lodge%2C_Armenia%2C_Belize.jpg"
+  },
+  {
+   "name": "Sonar-jamming tiger moth",
+   "latin": "Bertholdia trigona",
+   "where": "Southwestern United States and Central America",
+   "behavior": "This moth fires up to 4,500 ultrasonic clicks per second to jam the echolocation of hunting bats.",
+   "detail": "When a bat closes in, the moth vibrates thin membranes on its thorax to produce a rapid burst of ultrasound. The clicks overlap with the bat's returning echoes, scrambling its mental picture of where the moth is. In lab trials, bats caught muted moths easily but missed clicking moths most of the time.",
+   "why": "Active sonar jamming turns a bat's sharpest hunting tool into noise, giving the moth a split second to escape.",
+   "tags": [
+    "acoustics",
+    "sonar-jamming",
+    "moth",
+    "bats"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=vrZ2hNZsCuE",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Tiger Moth Jams Bat Sonar"
+   },
+   "wiki": "Bertholdia trigona",
+   "geo": [
+    31.9,
+    -109.2
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Bertholdiatrigona.jpg/960px-Bertholdiatrigona.jpg"
+  },
+  {
+   "name": "Burying beetle",
+   "latin": "Nicrophorus",
+   "where": "Temperate regions of the Northern Hemisphere",
+   "behavior": "A mated pair buries a dead mouse, strips its fur, embalms it, and feeds the flesh to their begging larvae.",
+   "detail": "Within hours of finding a small carcass, two beetles dig underneath it to sink it underground out of sight of flies and scavengers. They pluck off the fur or feathers, roll the meat into a ball, and coat it with antimicrobial secretions that slow decay. When the larvae hatch, both parents regurgitate digested meat into their mouths.",
+   "why": "Burying and preserving the carcass turns a fleeting, heavily contested food source into a safe underground nursery. Biparental care dramatically boosts larval survival.",
+   "tags": [
+    "beetle",
+    "parenting",
+    "carrion",
+    "antimicrobial"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=5i_rRofGdWA",
+    "start": 0,
+    "kind": "youtube",
+    "title": "This Mite-y Beetle Buries the Dead to Start a Family | Deep Look"
+   },
+   "wiki": "Burying beetle",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Nicrophorus_americanus%2C_American_Burying_Beetle_%28female%29_%E2%80%94_walking.jpg/960px-Nicrophorus_americanus%2C_American_Burying_Beetle_%28female%29_%E2%80%94_walking.jpg"
+  },
+  {
+   "name": "Tear-drinking butterflies",
+   "latin": "Dryas iulia",
+   "where": "Western Amazon basin, South America",
+   "behavior": "Groups of butterflies gather on the heads of river turtles to drink tears straight from their eyes.",
+   "detail": "Along sun-baked riverbanks in Peru and Ecuador, julia butterflies and other species land around the eyes of yellow-spotted river turtles. They uncoil their proboscises to sip salty tears, sometimes fluttering in front of the turtles' faces until the reptiles blink. The turtles rarely snap at them, though the butterflies can block their vision.",
+   "why": "The western Amazon is far from the ocean and severely low in sodium, a mineral butterflies need for reproduction and flight. Animal tears are one of the few concentrated salt sources available.",
+   "tags": [
+    "butterfly",
+    "lachryphagy",
+    "amazon",
+    "sodium"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=_LLLEQ1TMXo",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Did You Know Butterflies Drink Turtle Tears? | National Geographic"
+   },
+   "wiki": "Dryas iulia",
+   "geo": [
+    -12.59,
+    -69.19
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Julia-heliconian-butterfly.jpg/960px-Julia-heliconian-butterfly.jpg"
+  },
+  {
+   "name": "Red imported fire ant",
+   "latin": "Solenopsis invicta",
+   "where": "Native to South America, invasive in North America, Australia, and Asia",
+   "behavior": "During floods, thousands of fire ants lock together into a waterproof living raft that can float for weeks.",
+   "detail": "When floodwaters rise into their nest, workers grab one another with jaws and claws to weave a buoyant mat carrying the queen and brood. Tiny hairs on their bodies trap a thin layer of air, keeping even the submerged bottom ants alive. The raft self-heals if disturbed and flows like a living material until it hits dry land.",
+   "why": "Fire ants evolved in South American floodplains where seasonal inundation would wipe out an ordinary underground colony. Collective rafting turns a lethal flood into a dispersal opportunity.",
+   "tags": [
+    "ant",
+    "collective-behavior",
+    "flood-raft",
+    "superorganism"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=N_WlgFudDNg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Fire Ants Build a Living Raft | A Perfect Planet | BBC Earth"
+   },
+   "wiki": "Red imported fire ant",
+   "geo": [
+    -16.0,
+    -57.0
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Fire_ants_01.jpg/960px-Fire_ants_01.jpg"
+  },
+  {
+   "name": "Oak gall wasps",
+   "latin": "Cynipidae",
+   "where": "Oak forests across the Northern Hemisphere",
+   "behavior": "These tiny wasps chemically reprogram oak trees to grow custom-built nurseries around their larvae.",
+   "detail": "When a female wasp lays an egg in an oak leaf, bud, or twig, secretions from the egg and larva hijack the tree's growth genes. The oak builds an elaborate structure, called a gall, that looks nothing like normal plant tissue: some resemble apples, stars, or fuzzy marbles. Inside, the tree grows a nutritious lining for the larva while shielding it with tough walls or sticky spines.",
+   "why": "Forcing the host plant to build both shelter and food protects the helpless larva from weather, birds, and many parasitoid wasps.",
+   "tags": [
+    "wasp",
+    "gall",
+    "plant-manipulation",
+    "oak"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=lOgP5NzcTuA",
+    "start": 0,
+    "kind": "youtube",
+    "title": "What Gall! The Crazy Cribs of Parasitic Wasps | Deep Look"
+   },
+   "wiki": "Gall wasp",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Gall_Wasp_-_Cynipidae_family%2C_Leesylvania_State_Park%2C_Woodbridge%2C_Virginia.jpg/960px-Gall_Wasp_-_Cynipidae_family%2C_Leesylvania_State_Park%2C_Woodbridge%2C_Virginia.jpg"
+  },
+  {
+   "name": "Antlion larva",
+   "latin": "Myrmeleontidae",
+   "where": "Dry, sandy regions worldwide",
+   "behavior": "It digs a steep funnel in loose sand and pelts escaping ants with sand grains to trigger miniature landslides.",
+   "detail": "The squat larva walks backward in shrinking spirals to excavate a smooth conical pit angled right at the sand's slip point. Buried at the bottom with only its hollow jaws exposed, it waits for an ant to tumble in. If the prey tries to climb out, the antlion flicks sand upward with its flat head, knocking the ant back into its jaws.",
+   "why": "Engineering a gravity trap lets a slow-moving larva catch fast, aggressive ants without chasing them across open ground.",
+   "tags": [
+    "insect",
+    "trap-building",
+    "sand",
+    "ambush-predator"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=QSYpWaFsIRY",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Antlion Cone Death Trap | The Hunt | BBC Earth"
+   },
+   "wiki": "Antlion",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Distoleon_tetragrammicus01.jpg/960px-Distoleon_tetragrammicus01.jpg"
   }
  ],
  "patterns": {

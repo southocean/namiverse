@@ -1126,6 +1126,110 @@
     "url": "https://en.wikipedia.org/wiki/Sumo",
     "title": "Sumo - Wikipedia"
    }
+  },
+  {
+   "name": "World Nettle Eating Championship",
+   "where": "Marshwood, Dorset, England",
+   "region": "Europe",
+   "when": "Every June",
+   "type": "absurd",
+   "what": "Competitors sit for one hour stripping and eating raw stinging-nettle leaves from 60-centimetre stalks. Judges measure the bare stalks at the end, and winners regularly consume more than 20 metres of nettles despite swollen, blackened tongues.",
+   "why": "The contest reportedly began in 1986 after two local farmers argued over who had the longest stinging nettles in their fields, turning the boast into a pub dare.",
+   "tags": [
+    "eating-contest",
+    "nettles",
+    "england",
+    "absurd"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=rc6pFA9gHD8",
+    "start": 0,
+    "kind": "youtube",
+    "title": "World Nettle Eating Championship sees plucky contestants eat painful plants"
+   },
+   "wiki": "World Nettle Eating Championship",
+   "geo": [
+    50.793,
+    -2.851
+   ]
+  },
+  {
+   "name": "World Worm Charming Championships",
+   "where": "Willaston, Cheshire, England",
+   "region": "Europe",
+   "when": "Every June",
+   "type": "absurd",
+   "what": "Competitors have 30 minutes to coax as many earthworms as possible out of a three-metre-square patch of soil using only vibrations. Digging, water, and stimulants are banned, so players bang garden forks, play instruments, or tap the turf to mimic rain or predators.",
+   "why": "The championship began in 1980 at a village school fete after a local resident's son discovered he could bring worms to the surface by twanging a pitchfork.",
+   "tags": [
+    "worms",
+    "england",
+    "absurd",
+    "competition"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=X9gbqbyCiOg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The World Worm Charming Championships in Willaston 🪱"
+   },
+   "wiki": "Worm charming",
+   "geo": [
+    53.066,
+    -2.489
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Florida_worm_charming_example.webm/250px-Florida_worm_charming_example.webm.jpg"
+  },
+  {
+   "name": "SpoGomi World Cup",
+   "where": "Tokyo, Japan",
+   "region": "East Asia",
+   "when": "Biennial since 2023",
+   "type": "absurd",
+   "what": "National teams of three race through city streets collecting and sorting litter against a strict clock, earning higher point values for cigarette butts and plastics. Running is banned, and teams must weigh and categorize every scrap at the finish.",
+   "why": "Founded in Japan in 2008 by Kenichi Mamitsuka, the sport combines the words for sport and garbage to turn urban cleanup into a competitive international event.",
+   "tags": [
+    "litter",
+    "japan",
+    "world cup"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Et4fBbbvwU4",
+    "start": 0,
+    "kind": "youtube",
+    "title": "First litter-picking ‘World Cup’ held in Tokyo"
+   },
+   "wiki": "SpoGomi",
+   "geo": [
+    35.676,
+    139.65
+   ]
+  },
+  {
+   "name": "Finnish Hobbyhorse Championships",
+   "where": "Seinäjoki, Finland",
+   "region": "Europe",
+   "when": "Annual since 2012",
+   "type": "absurd",
+   "what": "Hundreds of competitors, mostly teenage girls, perform strict dressage routines and leap over show-jumping fences exceeding a meter high while riding handmade stuffed horse heads on wooden sticks. Judges score posture, rhythm, and faults just like equestrian events.",
+   "why": "The subculture grew in Finland as an affordable, athletic alternative to horse riding, drawing thousands of spectators and spawning international imitators.",
+   "tags": [
+    "hobbyhorse",
+    "finland",
+    "equestrian"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=GcTYV7GxDfg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Hobbyhorse enthusiasts trot to Finland for championships | AFP"
+   },
+   "wiki": "Hobby horsing",
+   "geo": [
+    62.79,
+    22.84
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Esteit%C3%A4keppihevosella2020.jpg/960px-Esteit%C3%A4keppihevosella2020.jpg"
   }
  ],
  "patterns": {

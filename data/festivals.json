@@ -187,7 +187,8 @@
    "article": {
     "url": "https://www.spanish-fiestas.com/festivals/near-death-experiences/",
     "title": "Fiesta de Santa Marta de Ribarteme - Festival of Near-Death Experiences"
-   }
+   },
+   "wiki": "Near-death experience"
   },
   {
    "name": "Cascamorras",
@@ -3208,6 +3209,203 @@
     "url": "https://en.wikipedia.org/wiki/Midwinter_Day",
     "title": "Midwinter Day - Wikipedia"
    }
+  },
+  {
+   "name": "Jarramplas",
+   "where": "Piornal, Extremadura, Spain",
+   "region": "Europe",
+   "when": "January 19 to 20",
+   "month": 1,
+   "type": "chaos",
+   "what": "A local volunteer dressed in a horned mask and colourful ribbons walks through town beating a drum while crowds hurl tens of tonnes of turnips at him. He wears hidden fiberglass armour beneath his suit to survive the barrage.",
+   "origin": "Local tradition links the figure to a cattle thief driven out of town by angry neighbours, though historians also see echoes of older winter purification rites.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=n_BIPF6a6Os",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Piornal castigó a Jarramplas con 30 toneladas de nabos | | Muévete"
+   },
+   "wiki": "Jarramplas",
+   "geo": [
+    40.118,
+    -5.849
+   ]
+  },
+  {
+   "name": "Akutai Matsuri (Cursing Festival)",
+   "where": "Kasama, Ibaraki, Japan",
+   "region": "Asia",
+   "when": "Third Sunday of December",
+   "month": 12,
+   "type": "chaos",
+   "what": "Thirteen priests dressed as white-robed tengu goblins hike silently up Mount Atago while spectators shout insults and curses at them. Anyone who manages to snatch an offering from the procession is said to gain good fortune.",
+   "origin": "The rite reportedly began in the Edo period as a sanctioned outlet for villagers to vent grievances and drive away bad luck before the new year.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=86IyvQ9k6ns",
+    "start": 0,
+    "kind": "youtube",
+    "title": "参拝者が罵声…でも参道は笑顔　茨城・笠間の「悪態まつり」"
+   },
+   "geo": [
+    36.286,
+    140.29
+   ],
+   "wiki": "The Curse (American TV series)",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/14/The_Curse_logo.png"
+  },
+  {
+   "name": "Bolas de Fuego (Balls of Fire)",
+   "where": "Nejapa, El Salvador",
+   "region": "Central America",
+   "when": "August 31",
+   "month": 8,
+   "type": "vow",
+   "what": "Two teams of young men hurl rag balls soaked in kerosene and set alight at one another through the town's main street. Players wear heavy gloves and wet clothing to dodge and catch the burning projectiles.",
+   "origin": "The event commemorates the 1658 eruption of the San Salvador volcano, which forced residents to flee flowing lava, and is also linked to a legend of Saint Jerome battling the devil with fire.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=iksoqmAPaMo",
+    "start": 0,
+    "kind": "youtube",
+    "title": "'Fireball Festival' in El Salvador commemorates historic volcano eruption | AFP"
+   },
+   "wiki": "Nejapa",
+   "geo": [
+    13.815,
+    -89.231
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/El-salvador-nejapa-01.jpg/960px-El-salvador-nejapa-01.jpg"
+  },
+  {
+   "name": "Feast of the Snake Catchers (Festa dei Serpari)",
+   "where": "Cocullo, Abruzzo, Italy",
+   "region": "Europe",
+   "when": "May 1",
+   "month": 5,
+   "type": "story",
+   "what": "Local snake catchers drape dozens of live, non-venomous snakes over a wooden statue of Saint Dominic before carrying it through the mountain village. Spectators watch closely because the way the snakes wrap around the statue is read as an omen for the coming year.",
+   "origin": "The festival honours Saint Dominic of Sora, who is credited with protecting villagers from snakebites, and may preserve an older pre-Christian rite to the snake goddess Angitia.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=AwsCkYL9VH0",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Cocullo, in 15 mila per il rito dei Serpari"
+   },
+   "wiki": "Cocullo",
+   "geo": [
+    42.034,
+    13.776
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Cocullo_05.jpg/960px-Cocullo_05.jpg"
+  },
+  {
+   "name": "Scoppio del Carro",
+   "where": "Florence, Italy",
+   "region": "Europe",
+   "when": "Easter Sunday",
+   "month": 4,
+   "type": "story",
+   "what": "A mechanical dove carrying a lit fuse rockets along a wire from the high altar of Florence Cathedral out to a 30-foot wooden cart packed with fireworks. If the dove ignites the cart smoothly and returns to the altar, locals take it as a sign of a good year ahead.",
+   "origin": "The rite traces back to the First Crusade, when Florentine knight Pazzino de' Pazzi reportedly brought back flint chips from Jerusalem to light the city's Easter fire.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=9gC5_pUb11A",
+    "start": 0,
+    "kind": "youtube",
+    "title": "🕊️⚜️ Scoppio del Carro 2026 Pasqua Firenze, 5 aprile 2026"
+   },
+   "wiki": "Scoppio del carro",
+   "geo": [
+    43.773,
+    11.256
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/67/Scoppio_del_carro.jpg"
+  },
+  {
+   "name": "Mari Lwyd",
+   "where": "South Wales, United Kingdom",
+   "region": "Europe",
+   "when": "Midwinter, December to January",
+   "month": 12,
+   "type": "season",
+   "what": "A party carries a decorated horse skull mounted on a pole under a white sheet from door to door, snapping its jaws at onlookers. Outside each house or pub, the group trades improvised rhyming insults with the people inside until the hosts run out of verses and let them in for food and drink.",
+   "origin": "Documented since at least 1800 in southern Wales, the custom is a local form of midwinter wassailing that historians link to older European hobbyhorse traditions.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=_xQcLCw2Dbo",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Mari Lwyd: Wales’ Most Unusual Tradition"
+   },
+   "wiki": "Mari Lwyd",
+   "geo": [
+    51.642,
+    -2.677
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/36/Chepstow-mari-lwyd.jpg"
+  },
+  {
+   "name": "Igbo-Ora Twins Festival",
+   "where": "Igbo-Ora, Oyo State, Nigeria",
+   "region": "Africa",
+   "when": "Every October",
+   "month": 10,
+   "type": "invented",
+   "what": "Hundreds of twins, triplets, and quadruplets gather in matching outfits to parade, dance, and celebrate in a town that calls itself the twin capital of the world. Nearly every family in Igbo-Ora reportedly has at least one set of twins.",
+   "origin": "Local organizers launched the festival to celebrate the town's unusually high twin birth rate, which residents often credit to yam and okra diets while scientists point to genetics.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=PjLOIrA28Tk",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Nigerian town celebrates \"Twins festival\""
+   },
+   "wiki": "Igbo-Ora",
+   "geo": [
+    7.434,
+    3.288
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Twins_mother_statue.jpg/960px-Twins_mother_statue.jpg"
+  },
+  {
+   "name": "The Gävle Goat",
+   "where": "Gävle, Sweden",
+   "region": "Europe",
+   "when": "Every December",
+   "month": 12,
+   "type": "chaos",
+   "what": "Each December, the Swedish city of Gävle builds a 13-meter straw Yule goat in its main square, and vandals repeatedly try to burn it down before New Year's Day. Despite cameras, fences, and round-the-clock guards, the goat has been destroyed more than three dozen times since 1966.",
+   "origin": "Advertising consultant Stig Gavlén designed the giant goat in 1966 to attract holiday shoppers, and an arsonist burned it on New Year's Eve that very first year.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=-zjJpFYtx9s",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Arson as a Christmas Tradition: The Gävle Goat"
+   },
+   "wiki": "Gävle goat",
+   "geo": [
+    60.675,
+    17.141
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Yule_goat_Gefle_Sweden_2009_crop.jpg"
+  },
+  {
+   "name": "Touloulou Masked Balls",
+   "where": "Cayenne, French Guiana",
+   "region": "South America",
+   "when": "Saturday nights during Carnival, January to March",
+   "month": 2,
+   "type": "chaos",
+   "what": "At all-night carnival balls, women dress as Touloulous in layered gowns, gloves, hoods, wigs, and masks so that not a single inch of skin shows, even disguising their voices and eye color. They choose male dance partners from the floor, and by custom the men are not allowed to refuse.",
+   "origin": "The tradition grew out of French Guiana's carnival dancehalls in the 19th and 20th centuries, inverting everyday social rules through total anonymity.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=fXA7kuxwiPU",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Les Touloulous au bal paré masqué"
+   },
+   "wiki": "Touloulou",
+   "geo": [
+    4.922,
+    -52.313
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Touloulous.jpg/960px-Touloulous.jpg"
   }
  ],
  "intro": "The odd, local, sometimes dangerous festivals that only one place has: what happens, and how each one started.",

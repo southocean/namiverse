@@ -1233,6 +1233,134 @@
     "url": "https://simple.wikipedia.org/wiki/Strawberry_poison-dart_frog",
     "title": "Strawberry poison-dart frog - Wikipedia"
    }
+  },
+  {
+   "name": "Fleischmann's glass frog",
+   "latin": "Hyalinobatrachium fleischmanni",
+   "where": "Central America and northern South America",
+   "behavior": "While sleeping on leaves, this frog packs nearly 90 percent of its red blood cells into its liver to turn itself transparent.",
+   "detail": "Red blood normally ruins transparency by absorbing light, making animals visible against green leaves. When this glass frog rests during the day, it withdraws almost all of its red blood cells from circulation and stores them inside a mirror-coated liver without forming deadly clots. When it wakes up at night, the cells flow back into its veins within minutes.",
+   "why": "Hiding its red blood triples the frog's transparency, helping it blend into leaves and avoid daytime predators.",
+   "tags": [
+    "camouflage",
+    "transparency",
+    "frog",
+    "blood"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/shorts/fQ55whR27NQ",
+    "start": 0,
+    "kind": "short",
+    "title": "Glass frogs hide their blood in a mirror-coated liver. #shorts #science #SciShow"
+   },
+   "wiki": "Fleischmann's glass frog",
+   "geo": [
+    9.749,
+    -83.753
+   ]
+  },
+  {
+   "name": "Velvet worm",
+   "latin": "Onychophora",
+   "where": "Tropical and Southern Hemisphere forests",
+   "behavior": "This ancient, caterpillar-like predator entangles prey by firing two oscillating jets of liquid that harden into a sticky mesh.",
+   "detail": "Velvet worms belong to their own ancient phylum and walk on stubby, fluid-filled legs. When hunting insects, they squirt protein-rich slime from two nozzles beside their mouths, which whip back and forth automatically from fluid pressure alone. The crisscrossing threads rapidly gel in air, gluing the prey in place while the worm injects digestive saliva.",
+   "why": "A ranged slime net lets a slow-moving, nearly blind predator capture fast insects from several centimeters away.",
+   "tags": [
+    "hunting",
+    "slime",
+    "biomechanics",
+    "ancient-phylum"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ergxhnOmFUE",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Secrets of Velvet Worm Slime | ScienceTake | The New York Times"
+   },
+   "wiki": "Onychophora",
+   "geo": [
+    -33.8,
+    151.2
+   ]
+  },
+  {
+   "name": "Red-eyed treefrog",
+   "latin": "Agalychnis callidryas",
+   "where": "Central America and northern South America",
+   "behavior": "Unborn embryos detect the vibrations of an attacking snake and hatch within seconds to escape.",
+   "detail": "Females lay clutches of eggs on leaves overhanging forest ponds. If a cat-eyed snake bites the jelly mass, the embryos distinguish the predator's rhythm from harmless rain or wind. They release enzymes to dissolve their egg capsules and wriggle free in seconds, dropping into the water below days ahead of schedule.",
+   "why": "Hatching early leaves the tadpoles smaller and more vulnerable to aquatic predators, but staying on the leaf means certain death. Rapid vibration sensing lets them trade one risk for a survivable one.",
+   "tags": [
+    "amphibian",
+    "escape",
+    "embryos",
+    "vibrations"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=RroNMAvfLKc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Red-eyed tree frog embryos hatch to escape snake"
+   },
+   "wiki": "Agalychnis callidryas",
+   "geo": [
+    9.15,
+    -79.85
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Red-eyed_Tree_Frog_%28Agalychnis_callidryas%29_1.png/960px-Red-eyed_Tree_Frog_%28Agalychnis_callidryas%29_1.png"
+  },
+  {
+   "name": "Namib golden mole",
+   "latin": "Eremitalpa granti namibensis",
+   "where": "Namib Desert, Namibia",
+   "behavior": "This blind mammal swims through loose desert sand and hunts by listening to vibrations from the surface.",
+   "detail": "With no functional eyes and a leathery nose pad, it pushes through shifting dunes without leaving permanent tunnels behind. At night, it periodically dips its head into the sand to detect tiny seismic waves made by termites, beetles, and lizards moving above. Enlarged middle-ear bones act like built-in seismographs.",
+   "why": "Sand-swimming lets the mole escape extreme desert heat and surface predators while still locating sparse prey across barren dunes.",
+   "tags": [
+    "desert",
+    "sand-swimming",
+    "seismic-sensing",
+    "blind"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=yXSmo24ut-8",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Blind Assassin Of The Desert | Planet Earth II"
+   },
+   "wiki": "Grant's golden mole",
+   "geo": [
+    -24.73,
+    15.29
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Grant%27s_golden_mole_%28Eremitalpa_granti%29_1.jpg/960px-Grant%27s_golden_mole_%28Eremitalpa_granti%29_1.jpg"
+  },
+  {
+   "name": "Grasshopper mouse",
+   "latin": "Onychomys",
+   "where": "Deserts and grasslands of western North America",
+   "behavior": "This carnivorous mouse hunts venomous bark scorpions, shrugs off their stings, and howls at the sky.",
+   "detail": "Unlike most rodents, grasshopper mice are fierce predators that stalk insects, lizards, and scorpions. They carry a mutation in a sodium channel that blocks pain signals when Arizona bark scorpion venom hits their nerves, turning the toxin into an analgesic. Before or after a kill, the mouse stands on its hind legs and lets out a high-pitched howl.",
+   "why": "Immunity to scorpion pain unlocks an abundant desert food source that most other small mammals cannot touch. The howling likely marks territory in sparse desert habitats.",
+   "tags": [
+    "mammal",
+    "venom-resistant",
+    "predator",
+    "desert"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=10zv0SXylRQ",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Did you know grasshopper mice have special venom-blocking proteins? 🐭 #AmericasNationalParks"
+   },
+   "wiki": "Grasshopper mouse",
+   "geo": [
+    32.29,
+    -111.17
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Grasshopper_mouse_HD.16.jpg/960px-Grasshopper_mouse_HD.16.jpg"
   }
  ],
  "patterns": {

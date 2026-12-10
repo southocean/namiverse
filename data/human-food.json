@@ -1117,6 +1117,84 @@
     "url": "https://en.wikipedia.org/wiki/Palola_viridis",
     "title": "Palola viridis - Wikipedia"
    }
+  },
+  {
+   "name": "Mimolette Cheese Mites",
+   "where": "Lille, France",
+   "region": "Europe",
+   "when": "Year-round",
+   "type": "ferment",
+   "what": "Traditional French mimolette is aged for up to two years with thousands of microscopic live cheese mites crawling across its surface. The mites chew tiny craters into the orange rind, aerating the cheese and giving it a distinct nutty flavor.",
+   "why": "The cheese originated in the 17th century as a French alternative to Dutch Edam, and cheesemakers found that mite-pitted rinds improved aging.",
+   "tags": [
+    "cheese",
+    "mites",
+    "france"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=fUeBejowIPk",
+    "start": 0,
+    "kind": "youtube",
+    "title": "This CHEESE is MITE-Y high in PROTEIN!"
+   },
+   "wiki": "Mimolette",
+   "geo": [
+    50.629,
+    3.057
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/A_Mimolette_on_the_desk.jpg/960px-A_Mimolette_on_the_desk.jpg"
+  },
+  {
+   "name": "Fried Tarantulas of Skuon",
+   "where": "Skuon, Kampong Cham Province, Cambodia",
+   "region": "Southeast Asia",
+   "when": "Year-round",
+   "type": "danger",
+   "what": "Roadside vendors in the Cambodian town of Skuon pile trays high with palm-sized zebra tarantulas deep-fried in garlic, salt, and sugar. Diners eat the crispy legs and abdomen whole as a popular snack.",
+   "why": "Locals reportedly began eating the burrowing spiders during the severe food shortages of the Khmer Rouge era in the 1970s, and the dish later became a regional specialty.",
+   "tags": [
+    "spiders",
+    "street food",
+    "cambodia"
+   ],
+   "video": {
+    "url": "https://www.euronews.com/video/2017/06/23/incy-wincy-cambodian-spider",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Incy wincy fried Cambodian spider yum yum!"
+   },
+   "wiki": "Fried spider",
+   "geo": [
+    12.056,
+    104.955
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Skun_spiders_closeup.jpg"
+  },
+  {
+   "name": "Huitlacoche",
+   "where": "Central Mexico",
+   "region": "North America",
+   "when": "Rainy season, summer to autumn",
+   "type": "unlikely",
+   "what": "A parasitic fungus infects growing ears of corn and swells the kernels into bulbous, soot-gray galls that farmers in the United States pay to eradicate. In Mexico, those same infected ears are harvested as a prized delicacy with an earthy, mushroom-like flavor.",
+   "why": "Indigenous Mesoamerican cooks turned an unavoidable crop blight into a staple filling for quesadillas and tamales long before Spanish arrival.",
+   "tags": [
+    "fungus",
+    "corn",
+    "mexico"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Ka6d7BxpMUE",
+    "start": 0,
+    "kind": "youtube",
+    "title": "WHAT IS HUITLACOCHE? | #SHORTS"
+   },
+   "wiki": "Corn smut",
+   "geo": [
+    19.433,
+    -99.133
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Ustilago_maydis_J1b.jpg/960px-Ustilago_maydis_J1b.jpg"
   }
  ],
  "patterns": {

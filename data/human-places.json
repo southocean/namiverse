@@ -1158,6 +1158,139 @@
     "url": "https://en.wikipedia.org/wiki/Neft_Da%C5%9Flar%C4%B1",
     "title": "Neft Daşları - Wikipedia"
    }
+  },
+  {
+   "name": "The Fuggerei",
+   "where": "Augsburg, Bavaria, Germany",
+   "region": "Europe",
+   "when": "Founded 1521",
+   "type": "odd",
+   "what": "Residents of this walled housing complex pay an annual base rent of 0.88 euros, the modern equivalent of one Rhenish guilder, a rate unchanged for five centuries. In return, tenants must be Catholic residents of Augsburg in financial need and say three daily prayers for the founder's family.",
+   "why": "Wealthy merchant Jakob Fugger founded the estate as social housing for impoverished citizens, funded by a charitable trust that still operates today.",
+   "tags": [
+    "housing",
+    "rent",
+    "germany",
+    "historic",
+    "charity"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=JMIKLi1k3LI",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Inside the Fuggerei: The world’s oldest social housing | Living Differently"
+   },
+   "wiki": "Fuggerei",
+   "geo": [
+    48.369,
+    10.904
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/GER_Augsburg%2C_Fuggerei_0028.jpg/960px-GER_Augsburg%2C_Fuggerei_0028.jpg"
+  },
+  {
+   "name": "Republic of Kugelmugel",
+   "where": "Vienna, Austria",
+   "region": "Europe",
+   "when": "Declared 1976",
+   "type": "odd",
+   "what": "Artist Edwin Lipburger built a spherical house and declared it an independent micronation after a dispute with Austrian authorities over building permits. Following his brief imprisonment, officials moved the ball-shaped house to Vienna's Prater park, where it sits behind its own fence as a tiny republic.",
+   "why": "Lipburger used the micronation claim as a protest against bureaucracy and taxation, issuing his own stamps and passports for hundreds of non-resident citizens.",
+   "tags": [
+    "micronation",
+    "architecture",
+    "vienna",
+    "protest"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=4fWdkc-ClWM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Die Republik Kugelmugel im Wiener Prater - Eine Reportage"
+   },
+   "wiki": "Kugelmugel",
+   "geo": [
+    48.217,
+    16.396
+   ]
+  },
+  {
+   "name": "Shani Shingnapur (The Doorless Village)",
+   "where": "Shani Shingnapur, Maharashtra, India",
+   "region": "Asia",
+   "when": "Traditional, ongoing",
+   "type": "odd",
+   "what": "For generations, homes, shops, and even a commercial bank branch in this Indian village were built with open frames and no front doors or locks. Residents keep valuables inside unlocked rooms and rely on curtains for privacy.",
+   "why": "Villagers believe the Hindu deity Shani guards the settlement and will punish anyone who steals, though some residents have begun installing doors in recent years.",
+   "tags": [
+    "doorless",
+    "village",
+    "belief",
+    "india"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=WgHY7KCiVKo",
+    "start": 0,
+    "kind": "youtube",
+    "title": "This Town Has No Doors, No Locks and No Crime"
+   },
+   "wiki": "Shani Shingnapur",
+   "geo": [
+    19.387,
+    74.836
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Shani_Shignapur_renowned_for_its_Shani_temple.jpg/960px-Shani_Shignapur_renowned_for_its_Shani_temple.jpg"
+  },
+  {
+   "name": "Baarle-Hertog and Baarle-Nassau",
+   "where": "Baarle, Belgium and Netherlands",
+   "region": "Europe",
+   "when": "Since medieval times",
+   "type": "odd",
+   "what": "A tangle of 22 Belgian exclaves and 8 Dutch counter-exclaves cuts straight through streets, shops, and living rooms in one town. Painted crosses mark the border on sidewalks, and whichever country holds a building's front door determines its legal nationality and tax rules.",
+   "why": "The patchwork borders are left over from medieval land swaps between local lords that were never simplified when Belgium and the Netherlands became modern states.",
+   "tags": [
+    "borders",
+    "exclaves",
+    "belgium",
+    "netherlands"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=S62s4kNEgrc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Baarle: Living in Two Countries in the Same Town"
+   },
+   "wiki": "Baarle-Hertog",
+   "geo": [
+    51.444,
+    4.932
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Gemeentehuis_Baarle-Hertog.jpg/960px-Gemeentehuis_Baarle-Hertog.jpg"
+  },
+  {
+   "name": "Nagoro Scarecrow Village",
+   "where": "Nagoro, Tokushima Prefecture, Japan",
+   "region": "East Asia",
+   "when": "Since 2002",
+   "type": "odd",
+   "what": "In this shrinking mountain village on Shikoku island, hundreds of life-size cloth dolls outnumber the few dozen living residents. The dolls sit at bus stops, tend fields, and fill the desks of the closed elementary school.",
+   "why": "Local artist Tsukimi Ayano began sewing dolls to replace neighbors who had died or moved away, turning depopulation into a haunting public installation.",
+   "tags": [
+    "depopulation",
+    "dolls",
+    "japan"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=72u_T1xkKrM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Valley of dolls: scarecrows outnumber people in Japan village | AFP"
+   },
+   "wiki": "Nagoro",
+   "geo": [
+    33.855,
+    134.018
+   ]
   }
  ],
  "patterns": {

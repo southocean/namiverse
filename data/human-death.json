@@ -1070,6 +1070,81 @@
     "url": "https://en.wikipedia.org/wiki/Water_cremation",
     "title": "Water cremation (Alkaline hydrolysis) - Wikipedia"
    }
+  },
+  {
+   "name": "Postmortem Tattoo Preservation",
+   "where": "United States",
+   "region": "North America",
+   "when": "Since 2015",
+   "type": "modern",
+   "what": "Specialist embalmers excise tattooed skin from a deceased person within days of death, preserve it with chemical treatments, and frame it like artwork for the family. The finished pieces are mounted behind UV-protective glass so the ink does not fade.",
+   "why": "Advocates treat tattoos as personal art and heirlooms that families can keep instead of burying or cremating.",
+   "tags": [
+    "tattoos",
+    "memorial",
+    "embalming",
+    "modern-death"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=DC15Gcasq-A",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Save My Ink Forever Tattoo Preservation"
+   },
+   "wiki": "Autopsy",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg/960px-Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg"
+  },
+  {
+   "name": "Ruriden LED Buddha Mausoleum",
+   "where": "Shinjuku, Tokyo, Japan",
+   "region": "Asia",
+   "when": "Opened 2006",
+   "type": "modern",
+   "what": "Inside Koukokuji Temple, 2,046 crystal Buddha statues line a darkened hall and glow in shifting LED colours. When a visitor swipes a smart card, the specific statue holding their relative's ashes lights up in a distinct hue.",
+   "why": "Built to solve Tokyo's severe shortage of burial space, the automated columbarium offers an affordable urban alternative to traditional family graves.",
+   "tags": [
+    "mausoleum",
+    "led",
+    "tokyo",
+    "columbarium",
+    "modern-death"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=y9m1jlYl1qs",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Mausoleum uses LED Buddhas to remember loved ones"
+   },
+   "geo": [
+    35.703,
+    139.735
+   ]
+  },
+  {
+   "name": "South Korean Memorial Beads",
+   "where": "South Korea",
+   "region": "East Asia",
+   "when": "Since the 2000s",
+   "type": "modern",
+   "what": "Specialist companies melt cremated human remains at ultra-high temperatures and cool them into smooth, colorful glass-like beads. Families display the beads in bowls or glass jars on shelves at home rather than burying an urn.",
+   "why": "Severe shortages of burial land and a rapid shift toward cremation pushed South Korean families to adopt compact, portable memorials.",
+   "tags": [
+    "cremation",
+    "beads",
+    "south korea"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Q_LDgBwuOSg",
+    "start": 71,
+    "kind": "youtube",
+    "title": "No Urn, No Grave — Turning Human Ashes Into Gems"
+   },
+   "geo": [
+    37.566,
+    126.978
+   ],
+   "wiki": "India–South Korea relations",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/e4/India_South_Korea_Locator.png"
   }
  ],
  "patterns": {

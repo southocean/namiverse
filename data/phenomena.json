@@ -632,7 +632,8 @@
    "article": {
     "url": "https://en.wikipedia.org/wiki/Gas_emission_crater",
     "title": "Gas emission crater - Wikipedia"
-   }
+   },
+   "wiki": "Gas emission crater"
   },
   {
    "name": "Burning coal seams",
@@ -1806,6 +1807,366 @@
     "url": "https://en.wikipedia.org/wiki/Cyclone_Mahina",
     "title": "Cyclone Mahina - Wikipedia"
    }
+  },
+  {
+   "name": "Dickson Fjord's Nine-Day Seiche",
+   "type": "water",
+   "where": "Dickson Fjord, eastern Greenland",
+   "what": "In September 2023, a massive rockslide triggered a 200-meter tsunami in a remote Greenland fjord, trapping a standing wave that sloshed back and forth for nine straight days. The rhythmic sloshing vibrated Earth's crust with a single monotonic seismic frequency detected worldwide.",
+   "cause": "A warming glacier thinned until it could no longer support a 1.2-kilometer mountain peak, dropping 25 million cubic meters of rock and ice into a narrow, bent fjord that trapped the wave's energy.",
+   "folklore": "Seismologists worldwide initially logged the mysterious nine-day hum as an Unidentified Seismic Object before tracing it to the empty fjord.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=9pAZEg30qPY",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Greenland tsunami shook earth for nine days | BBC News"
+   },
+   "wiki": "Dickson Fjord",
+   "geo": [
+    72.83,
+    -27.13
+   ]
+  },
+  {
+   "name": "The 1972 Great Daylight Fireball",
+   "type": "sky",
+   "where": "Utah to Alberta, North America",
+   "what": "On August 10, 1972, a bus-sized asteroid dipped to about 57 kilometers above Earth, blazed across the bright afternoon sky for over a minute, and skipped back out into space. It was captured on 8mm film by tourists in Grand Teton National Park.",
+   "cause": "The meteoroid entered Earth's upper atmosphere at a shallow grazing angle of roughly 15 kilometers per second, allowing it to shed part of its mass to friction without burning up or hitting the ground.",
+   "folklore": "Witnesses across the western United States and Canada reported sonic booms and a glowing trail visible in full daylight, prompting thousands of UFO and plane-crash reports.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=4WlCfuPrszU",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Great Daylight 1972 Fireball"
+   },
+   "wiki": "1972 Great Daylight Fireball",
+   "geo": [
+    43.79,
+    -110.68
+   ]
+  },
+  {
+   "name": "Ol Doinyo Lengai's Black Carbonatite Lava",
+   "type": "earth",
+   "where": "Arusha Region, northern Tanzania",
+   "what": "Ol Doinyo Lengai is the only active volcano on Earth that erupts natrocarbonatite lava, which is nearly as runny as water and erupts at just 500 to 600 degrees Celsius. In daylight the fresh lava looks like shiny black motor oil, then reacts with air moisture and turns chalky white within days.",
+   "cause": "Unlike normal silicate magma, its lava is rich in sodium and potassium carbonates, which melt at much lower temperatures and flow with very low viscosity.",
+   "folklore": "The Maasai call the volcano the Mountain of God and consider it the home of their deity Engai.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=EydM2XfBtnA",
+    "start": 0,
+    "kind": "youtube",
+    "title": "“Coldest” Lava in the World 🌋 Ol Doinyo Lengai, Tanzania"
+   },
+   "wiki": "Ol Doinyo Lengai",
+   "geo": [
+    -2.764,
+    35.914
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Lengai_from_Natron.jpg/960px-Lengai_from_Natron.jpg"
+  },
+  {
+   "name": "Oklo Natural Nuclear Fission Reactors",
+   "type": "earth",
+   "where": "Oklo, Haut-Ogooue Province, Gabon",
+   "what": "About two billion years ago, rich uranium deposits in Gabon sustained natural nuclear fission chain reactions for hundreds of thousands of years. It is the only confirmed site on Earth where nature built its own working nuclear reactors.",
+   "cause": "Two billion years ago, natural uranium contained a much higher proportion of fissile uranium-235, similar to modern enriched fuel. Groundwater acted as a neutron moderator, pulsing the reactors on and off every few hours as water boiled away and seeped back in.",
+   "folklore": "When French technicians first found depleted uranium from Oklo in 1972, officials briefly feared someone had secretly stolen weapons-grade material.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=yS53AA_WaUk",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Earth's Two-Billion-Year-Old Nuclear Reactor"
+   },
+   "wiki": "Natural nuclear fission reactor",
+   "geo": [
+    -1.394,
+    13.161
+   ]
+  },
+  {
+   "name": "Lake Peigneur Salt-Mine Drainage Disaster",
+   "type": "disaster",
+   "where": "Iberia Parish, Louisiana, USA",
+   "what": "In November 1980, an oil rig accidentally punctured the ceiling of a salt mine beneath shallow freshwater Lake Peigneur, turning the entire lake into a giant whirlpool drain. The vortex swallowed barges, trees, and the drill rig, reversed the flow of a connecting canal to create a 50-meter waterfall, and permanently transformed the lake into a deep saltwater basin.",
+   "cause": "Freshwater pouring through the 36-centimeter drill hole dissolved the mine's salt pillars rapidly, widening the breach until billions of liters of water rushed underground.",
+   "folklore": "Miraculously, all 55 miners underground and everyone on the lake escaped alive, though locals watched 11 barges vanish into the mud and pop back up days later.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=dHol4ICeDoo",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Lake Peigneur (disappearing lake) History Channel footage"
+   },
+   "wiki": "Lake Peigneur",
+   "geo": [
+    29.976,
+    -91.976
+   ]
+  },
+  {
+   "name": "Movile Cave's Sealed Toxic Ecosystem",
+   "type": "earth",
+   "where": "Near Mangalia, Constanta County, Romania",
+   "what": "Hidden more than 20 meters underground, Movile Cave was cut off from sunlight and surface water for roughly 5.5 million years. Despite air laced with hydrogen sulfide, methane, and less than half the normal oxygen, its warm sulfurous lake supports over 50 species, including dozens of blind, translucent creatures found nowhere else on Earth.",
+   "cause": "Instead of photosynthesis, floating mats of chemosynthetic bacteria harvest chemical energy from hydrogen sulfide and methane rising from geothermal water, forming the base of a self-contained food web.",
+   "folklore": "Discovered in 1986 by workers testing ground for a power plant, the cave is often compared by astrobiologists to potential ecosystems on Mars or Europa.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=xrzExz9ZqSI",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Weird Places: Movile Cave"
+   },
+   "wiki": "Movile Cave",
+   "geo": [
+    43.826,
+    28.561
+   ]
+  },
+  {
+   "name": "The Siberian Traps Eruptions",
+   "type": "disaster",
+   "where": "Siberia, Russia",
+   "what": "About 252 million years ago, fissures across Siberia poured out up to four million cubic kilometers of basalt lava, burying an area roughly the size of Western Europe. The eruptions coincided with the Permian-Triassic extinction, which wiped out roughly 80 to 90 percent of marine species and most land vertebrates.",
+   "cause": "A massive mantle plume rose beneath Siberia, sending magma through thick coal, limestone, and salt beds and releasing vast quantities of carbon dioxide, methane, and toxic gases that overheated the planet and acidified the oceans.",
+   "folklore": "Geologists call the resulting die-off the Great Dying, the closest complex life on Earth has ever come to total extinction.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=xXMoBnuFZ5k",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Siberian Traps: A 250 Million Year Old Crime Scene"
+   },
+   "wiki": "Siberian Traps",
+   "geo": [
+    69.0,
+    93.0
+   ]
+  },
+  {
+   "name": "Naica Cave of the Crystals",
+   "type": "earth",
+   "where": "Naica, Chihuahua, Mexico",
+   "what": "Lying 300 meters beneath a working mine in Mexico, this horseshoe-shaped chamber holds the largest natural crystals ever found, with milky selenite gypsum beams reaching up to 12 meters long and weighing 55 tons. Unprotected humans can survive only about 10 minutes inside because temperatures hit 58 degrees Celsius with over 90 percent humidity.",
+   "cause": "For roughly half a million years, mineral-rich water heated by a magma chamber below stayed just below 58 degrees Celsius, allowing anhydrite to dissolve slowly into giant gypsum crystals until miners pumped the cave dry in 2000.",
+   "folklore": "After mining ceased in 2015, the pumps were turned off and the chamber re-flooded, sealing the giant crystal cathedral underwater once again.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wgUFb_l4DLE",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Deadly Crystal Cave | National Geographic"
+   },
+   "wiki": "Cave of the Crystals",
+   "geo": [
+    27.851,
+    -105.496
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Cristales_cueva_de_Naica.JPG/960px-Cristales_cueva_de_Naica.JPG"
+  },
+  {
+   "name": "Son Doong's underground forest",
+   "type": "earth",
+   "where": "Quang Binh Province, Vietnam",
+   "what": "Deep inside Hang Son Doong, the world's largest known cave passage by volume, lush tropical jungles grow beneath the earth. Two massive collapsed ceiling sections, called dolines, let sunlight pour onto the cave floor hundreds of meters below the surface. Trees over 30 meters tall, ferns, monkeys, and birds thrive inside this subterranean ecosystem.",
+   "cause": "River erosion hollowed out the limestone cavern over millions of years until sections of the roof thinned and caved in. Sunlight and rain entering the openings allowed seeds to take root in the nutrient-rich guano and sediment below.",
+   "folklore": "Local farmer Ho Khanh discovered the cave entrance in 1991, but roaring winds and rushing underground water frightened people away until explorers mapped it in 2009.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=La9jF5xNlco",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Hang Son Doong — The World’s Largest Cave"
+   },
+   "wiki": "Hang Sơn Đoòng",
+   "geo": [
+    17.457,
+    106.287
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Son_Doong_Cave_5.jpg/960px-Son_Doong_Cave_5.jpg"
+  },
+  {
+   "name": "Hunga Tonga's globe-circling pressure wave",
+   "type": "disaster",
+   "where": "Hunga Tonga-Hunga Ha'apai, Tonga",
+   "what": "On January 15, 2022, an underwater volcanic eruption in Tonga unleashed the largest atmospheric explosion recorded by modern instruments. It generated a fast-moving pressure wave that circled Earth at least four times and sent ripples all the way into space. Satellites watched the wave converge on the exact opposite side of the planet over Algeria before bouncing back.",
+   "cause": "Superheated magma interacted violently with shallow seawater, flashing vast amounts of water into steam in an instant. The resulting shock pushed a massive atmospheric Lamb wave outward near the speed of sound.",
+   "folklore": "People as far away as Alaska and New Zealand heard sonic booms thousands of kilometers from the blast, mistaking the eruption for nearby thunder or explosions.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=d2ib8EZrnxk",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Tonga volcano shockwave seen from space"
+   },
+   "wiki": "2022 Hunga Tonga–Hunga Haʻapai eruption and tsunami",
+   "geo": [
+    -20.536,
+    -175.382
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Tonga_Volcano_Eruption_2022-01-15_0320Z_to_0610Z_Himawari-8_visible.gif"
+  },
+  {
+   "name": "Mount Etna volcanic vortex rings",
+   "type": "earth",
+   "where": "Mount Etna, Sicily, Italy",
+   "what": "Mount Etna occasionally blows huge, near-perfect white smoke rings that drift hundreds of meters into the sky. Some rings measure tens of meters across and stay intact for several minutes. During active periods, the volcano has released hundreds or even thousands of rings in a single day.",
+   "cause": "Pulses of steam and volcanic gas shoot rapidly upward through a narrow, circular vent. Friction along the vent walls slows the outer edge of the gas pulse, curling it into a spinning, self-sustaining toroidal vortex.",
+   "folklore": "Locals call Etna the Lady of the Rings, and observers often compare the drifting white halos to giant puffs from a cosmic smoker.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=pQ7WyXyXbiM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Rare volcanic vortex rings puff out of Mount Etna | REUTERS"
+   },
+   "wiki": "Volcanic vortex ring",
+   "geo": [
+    37.751,
+    14.993
+   ]
+  },
+  {
+   "name": "Spotted Lake",
+   "type": "water",
+   "where": "Osoyoos, British Columbia, Canada",
+   "what": "Each summer, most of the water in Spotted Lake evaporates, leaving behind hundreds of small, separated pools set inside white mineral crusts. The pools glow in striking shades of yellow, green, and blue depending on their chemical makeup. From above, the lake looks like a giant polka-dot mosaic.",
+   "cause": "The lake has no outlet, so runoff from surrounding hills has concentrated extreme levels of magnesium sulfate, calcium, and sodium sulfates over millennia. As summer heat dries the basin, different salts crystallize into walkways around brine pools tinted by their dominant minerals.",
+   "folklore": "Known as Kliluk to the Okanagan (Syilx) people, the lake is a sacred healing site where each individual pool was traditionally believed to treat a different ailment.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=5ZOjCdKgvEc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Aerial View for Spotted Lake Osoyoos, BC Canada June 10,2024"
+   },
+   "wiki": "Spotted Lake",
+   "geo": [
+    49.078,
+    -119.567
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Spotted_Lake.jpg/960px-Spotted_Lake.jpg"
+  },
+  {
+   "name": "Kawah Ijen's blue sulfur flames",
+   "type": "earth",
+   "where": "East Java, Indonesia",
+   "what": "At night, electric-blue flames up to five meters high flicker across the crater floor of the Kawah Ijen volcano. Streams of burning liquid sulfur trickle down the rock slopes, creating the illusion of neon-blue lava. By daylight, the flames vanish from view, leaving only yellow sulfur deposits and choking white smoke.",
+   "cause": "High-pressure sulfuric gases escape from volcanic vents at temperatures up to 600 degrees Celsius and ignite on contact with oxygen in the air. Some of the gas condenses into molten sulfur, which continues to burn bright blue as it flows downhill.",
+   "folklore": "Often nicknamed blue lava by travelers, the eerie glow lights the path for local miners who descend into the crater at night to harvest solid sulfur.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=5-urfpOddlk",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Volcano That Burns Blue"
+   },
+   "wiki": "Ijen",
+   "geo": [
+    -8.058,
+    114.242
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Sulfur_mining_in_Kawah_Ijen_-_Indonesia_-_20110608.jpg/960px-Sulfur_mining_in_Kawah_Ijen_-_Indonesia_-_20110608.jpg"
+  },
+  {
+   "name": "Richat Structure",
+   "type": "earth",
+   "where": "Adrar Plateau, Mauritania",
+   "what": "Carved into the western Sahara Desert is a giant bullseye of concentric stone rings roughly 40 kilometers across. Too huge to grasp from the ground, the formation stands out clearly from orbit and has served as a visual landmark for astronauts since the earliest spaceflights.",
+   "cause": "Once mistaken for a meteorite impact crater, geologists now think it is a deeply eroded geological dome. Molten rock pushed sedimentary layers upward roughly 100 million years ago, and wind and water later wore away softer rocks faster than harder quartzite rings.",
+   "folklore": "Called the Eye of the Sahara, its ringed geometry has inspired popular fringe theories claiming it is the lost city of Atlantis, though no archaeological evidence supports that idea.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=AiAFrpyoAM4",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Weird Places: Mauritania's Eye of the Sahara"
+   },
+   "wiki": "Richat Structure",
+   "geo": [
+    21.124,
+    -11.402
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Richat_Structure_ISS030-E-12516.jpg/960px-Richat_Structure_ISS030-E-12516.jpg"
+  },
+  {
+   "name": "Lake Kaindy's drowned spruce forest",
+   "type": "water",
+   "where": "Tian Shan Mountains, Kazakhstan",
+   "what": "Pale, stripped trunks of dead Tian Shan spruce trees rise straight out of the bright turquoise water of Lake Kaindy like masts of sunken ships. Beneath the clear surface, the submerged lower halves of the trees still hold their branches and needles, preserved for over a century. The result looks like an upside-down underwater forest.",
+   "cause": "In 1911, a powerful earthquake triggered a limestone landslide that dammed a mountain gorge, filling the wooded valley with icy rainwater. Near-freezing water temperatures slowed bacterial decay, keeping the submerged foliage intact while wind and sun bleached the exposed tops.",
+   "folklore": "Divers and travelers call it the sunken forest, and its ghostly silhouettes in mountain mist have made it a local symbol of how sudden disasters can create eerie beauty.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=vJ8t4-23GyU",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Lake Kaindy’s Sunken Forest | Breathtaking Drone Footage from Kazakhstan #shorts #viralshorts"
+   },
+   "wiki": "Lake Kaindy",
+   "geo": [
+    42.984,
+    78.466
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Kaindy_lake_south-east_Kazakhstan.jpg/960px-Kaindy_lake_south-east_Kazakhstan.jpg"
+  },
+  {
+   "name": "Pele's hair",
+   "type": "earth",
+   "where": "Kilauea, Hawaii, and other basaltic volcanoes",
+   "what": "During vigorous lava fountains, volcanoes can spin molten rock into golden, hair-thin strands of natural glass. Individual fibers measure less than half a millimeter thick yet can stretch up to two meters long. Wind carries the brittle threads for kilometers, tangling them in tufts on the ground where they can easily splinter into skin and eyes.",
+   "cause": "High-velocity volcanic gases or strong winds stretch tiny droplets of low-viscosity basaltic lava into fine filaments. Because the threads are so thin, they cool and solidify into volcanic glass almost instantaneously in midair.",
+   "folklore": "Named after Pele, the Hawaiian goddess of fire and volcanoes, the shimmering strands are traditionally viewed as hairs blown from her head during an eruption.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Fxj02QtvNxk",
+    "start": 0,
+    "kind": "youtube",
+    "title": "When a Volcano Creates Golden Lava; The Highly Unusual Pele's Hair"
+   },
+   "wiki": "Pele's hair",
+   "geo": [
+    19.407,
+    -155.283
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Pele%27s_hair_of_Hawaii.JPG/960px-Pele%27s_hair_of_Hawaii.JPG"
+  },
+  {
+   "name": "Fallstreak holes (hole punch clouds)",
+   "type": "weather",
+   "where": "Mid-latitude skies worldwide",
+   "what": "A fallstreak hole is a sharp-edged circular or oval gap punched cleanly out of a flat layer of clouds, often spanning kilometers across. Inside the opening, wispy trails of ice crystals dangle downward like jellyfish tentacles. The abrupt geometry makes the sky look as though something huge tore straight through it.",
+   "cause": "Thin mid-level clouds often contain supercooled water droplets that remain liquid well below freezing. When an aircraft climbs or descends through the layer, air cooling behind its wings or propellers freezes droplets into ice crystals, triggering a chain reaction that causes surrounding droplets to evaporate and fall out.",
+   "folklore": "Because of their sudden appearance and clean circular borders, fallstreak holes are frequently reported as UFOs or portals in the sky.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=fR2HQ64g-28",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Fallstreak holes: Strange cloud formation spotted across BC bewilders residents"
+   },
+   "wiki": "Fallstreak hole",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/HolePunchCloud.jpg/960px-HolePunchCloud.jpg"
+  },
+  {
+   "name": "Singing lake ice",
+   "type": "sound",
+   "where": "Frozen lakes in northern latitudes, including Sweden, Canada, and Alaska",
+   "what": "Skating across or tossing a stone onto thin, snow-free lake ice can unleash loud, cascading sci-fi tones that sound like laser blasters or whale songs. Each impact or crack sends a sharp, high-pitched chirp that slides rapidly down to a low hum. On calm winter days, the whole lake can echo with eerie electronic music.",
+   "cause": "Ice sheets exhibit acoustic dispersion, meaning high-frequency vibrations travel through the ice much faster than low-frequency ones. When a crack or impact sends waves across the sheet, the high pitches reach a listener's ears first, followed milliseconds later by the lower pitches, creating a descending sweep.",
+   "folklore": "Nordic wild-ice skaters treat the pitch of the singing ice as a practical safety cue, since thinner ice produces higher, brighter tones than thick ice.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=chxn2szgEAg",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Did you know that ice can sing? - Ice sounds - Singing ice"
+   },
+   "wiki": "Singing Bones"
+  },
+  {
+   "name": "Fulgurites (petrified lightning)",
+   "type": "earth",
+   "where": "Sandy beaches, deserts, and mountain peaks worldwide",
+   "what": "When lightning strikes dry sand or soil, it can fuse the ground along its underground path into hollow, branching tubes of natural glass. Most fulgurites are only centimeters long, though rare excavated specimens have stretched more than four meters. Their exteriors are rough and sand-crusted, while their hollow interiors are smooth, glassy, and sometimes iridescent.",
+   "cause": "A lightning bolt heats sand to over 1,800 degrees Celsius in a fraction of a second, instantly melting silica grains. Vaporized moisture blows out a hollow center before the molten glass quenches into a fragile cast of the electrical discharge.",
+   "folklore": "Often called fossilized lightning, fulgurites were collected for centuries as lucky charms and were once believed in parts of Europe to guard homes against future storms.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=sTxN6dFli0c",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Can Lightning Turn Sand into Glass?"
+   },
+   "wiki": "Fulgurite",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Fulgsdcr.jpg"
   }
  ],
  "patterns": {

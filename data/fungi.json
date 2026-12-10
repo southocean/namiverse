@@ -731,6 +731,53 @@
     "url": "https://en.wikipedia.org/wiki/Mycena_chlorophos",
     "title": "Mycena chlorophos - Wikipedia"
    }
+  },
+  {
+   "name": "Bird's nest fungi",
+   "latin": "Nidulariaceae",
+   "where": "Temperate and tropical forests worldwide",
+   "behavior": "Their tiny cups use falling raindrops as catapults to launch spore packets more than a meter away.",
+   "detail": "Each fruiting body looks like a miniature bird's nest holding several smooth, egg-like spore packets called peridioles. The cup's angled walls focus the energy of a single raindrop to eject the packets into the air. In many species, each packet trails a sticky cord that wraps around nearby plant stems on impact.",
+   "why": "Flinging spores onto foliage increases the chance that grazing herbivores will eat them and carry the fungus to fresh dung or decaying wood.",
+   "tags": [
+    "fungus",
+    "spore-dispersal",
+    "splash-cup",
+    "rain-powered"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=_EBipTLgPUw",
+    "start": 0,
+    "kind": "youtube",
+    "title": "This Mushroom Can Fly | Deep Look"
+   },
+   "wiki": "Nidulariaceae",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/64/Bird%27s_nest_fungi_-_context.jpg"
+  },
+  {
+   "name": "Bleeding tooth fungus",
+   "latin": "Hydnellum peckii",
+   "where": "Conifer forests of North America and Europe",
+   "behavior": "Young caps of this pale mushroom ooze thick, bright red droplets that look like fresh blood.",
+   "detail": "Found growing on mossy forest floors, young fruiting bodies exude scarlet sap through pores on their white, velvety surface in a process called guttation. The red fluid contains atromentin, a pigment with anticoagulant properties similar to heparin. As the fungus ages, it stops bleeding and turns a dull, woody brown.",
+   "why": "Scientists are still unsure of the exact purpose of the droplets, though they may release excess water during rapid growth or deter insects and grazers with their bitter taste.",
+   "tags": [
+    "fungus",
+    "guttation",
+    "anticoagulant",
+    "forest"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=gprFxckjlLk",
+    "start": 0,
+    "kind": "youtube",
+    "title": "BLEEDING FUNGUS|DEVIL'S TOOTH|HYDNELLUM PECKII|"
+   },
+   "wiki": "Hydnellum peckii",
+   "geo": [
+    45.52,
+    -122.68
+   ]
   }
  ],
  "patterns": {

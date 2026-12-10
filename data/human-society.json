@@ -1536,6 +1536,83 @@
     "url": "https://en.wikipedia.org/wiki/Great_Train_Robbery_(1963)",
     "title": "Great Train Robbery (1963) - Wikipedia"
    }
+  },
+  {
+   "name": "Great Canadian Maple Syrup Heist",
+   "where": "Saint-Louis-de-Blandford, Quebec, Canada",
+   "region": "North America",
+   "when": "2011 to 2012",
+   "type": "crime",
+   "what": "Thieves siphoned nearly 3,000 tonnes of maple syrup from Quebec's strategic reserve over several months, refilling the empty barrels with water so inspectors would not notice. The stolen syrup was worth about 18.7 million Canadian dollars.",
+   "why": "Quebec's producer federation operates a cartel-like reserve to stabilize global syrup prices, creating a high-value commodity stockpile in a lightly guarded warehouse.",
+   "tags": [
+    "heist",
+    "maple syrup",
+    "canada"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=TdYMJCrfPpM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Great Canadian Maple Syrup Heist"
+   },
+   "wiki": "Great Canadian Maple Syrup Heist",
+   "geo": [
+    46.25,
+    -72.017
+   ]
+  },
+  {
+   "name": "La Paz Traffic Zebras",
+   "where": "La Paz, Bolivia",
+   "region": "South America",
+   "when": "Since 2001",
+   "type": "rules",
+   "what": "Hundreds of young people in full-body zebra costumes dance at busy intersections, bow to polite drivers, and playfully shame motorists who block crosswalks. They also hug pedestrians and lie across hoods when cars refuse to stop.",
+   "why": "City officials launched the program to fix chaotic traffic habits through humor and social pressure while giving paid work to at-risk youth.",
+   "tags": [
+    "traffic",
+    "costumes",
+    "bolivia"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=deXXNokJEAM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Traffic calming zebras cross paths with La Paz drivers"
+   },
+   "wiki": "La Paz traffic zebras",
+   "geo": [
+    -16.49,
+    -68.119
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Zebras_of_La_Paz.jpg/960px-Zebras_of_La_Paz.jpg"
+  },
+  {
+   "name": "Bastøy Island Prison",
+   "where": "Bastøy, Vestfold, Norway",
+   "region": "Europe",
+   "when": "Since 1982",
+   "type": "law",
+   "what": "Inmates on this Norwegian island live in shared wooden cottages, cook their own meals, farm livestock, and ride bicycles to work with no perimeter fence or armed guards. They earn daily wages and spend free time fishing or skiing.",
+   "why": "Norway runs the minimum-security facility around normal daily responsibility to prepare prisoners for release, achieving a much lower reoffending rate than conventional prisons.",
+   "tags": [
+    "prison",
+    "norway",
+    "rehabilitation"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=bfWgEP-tgdQ",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Bad Boys' Island - BASTØY"
+   },
+   "wiki": "Bastøy Prison",
+   "geo": [
+    59.379,
+    10.526
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Bast%C3%B8y_Prison.jpg/960px-Bast%C3%B8y_Prison.jpg"
   }
  ],
  "patterns": {

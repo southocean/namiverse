@@ -1,0 +1,898 @@
+{
+ "category": "records",
+ "title": "Records and human obsessions",
+ "intro": "How far one person, or a tiny group, has pushed the body, the mind, or a single strange goal. These are documented extremes where human willpower, luck, or fixation rewrote what seemed possible.",
+ "types": {
+  "body": {
+   "l": "Bodies at the limit",
+   "c": "#c42b1c",
+   "d": "Physical feats that moved the known human limit: falls, fasts, dives, climbs and runs nobody thought survivable or possible."
+  },
+  "mind": {
+   "l": "Minds at the limit",
+   "c": "#1e4db7",
+   "d": "Memory, calculation, languages and skill pushed to numbers that look like misprints."
+  },
+  "project": {
+   "l": "One life, one project",
+   "c": "#177a52",
+   "d": "One person building or doing one enormous thing over years or decades, often alone and against ridicule."
+  },
+  "obsession": {
+   "l": "Strange obsessions",
+   "c": "#8f2d87",
+   "d": "Collecting, eating, counting and repeating past all reason: the absurd and the sublime."
+  },
+  "survival": {
+   "l": "Survived the impossible",
+   "c": "#b85d0b",
+   "d": "People who lived through what should have killed them, sometimes more than once."
+  },
+  "vow": {
+   "l": "Vows and austerities",
+   "c": "#6b5b2a",
+   "d": "Self-imposed discipline held for years: silence, solitude, hunger, stillness."
+  }
+ },
+ "entries": [
+  {
+   "name": "Alex Honnold's free solo of El Capitan",
+   "where": "Yosemite National Park, United States",
+   "region": "Americas",
+   "when": "2017",
+   "type": "body",
+   "what": "Alex Honnold climbed the 900-meter vertical granite face of El Capitan without a rope, harness, or safety gear in 3 hours and 56 minutes. One slip on holds as thin as a coin edge would have been fatal.",
+   "why": "He spent years rehearsing every handhold on a rope to turn an impossible climb into calm, repeatable muscle memory.",
+   "tags": [
+    "climbing",
+    "risk",
+    "focus"
+   ],
+   "wiki": "Alex Honnold",
+   "geo": [
+    37.734,
+    -119.638
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Alex_Honnold_in_2023_in_Antarctica_%28cropped%29.jpg/960px-Alex_Honnold_in_2023_in_Antarctica_%28cropped%29.jpg"
+  },
+  {
+   "name": "Philippe Petit's Twin Towers high-wire walk",
+   "where": "New York City, United States",
+   "region": "Americas",
+   "when": "1974",
+   "type": "body",
+   "what": "Philippe Petit walked back and forth eight times on a steel cable strung 417 meters above the street between the roofs of the World Trade Center. He spent 45 minutes on the wire, lying down and kneeling while police waited on both roofs.",
+   "why": "He treated the illegal crossing as a six-year artistic heist, sneaking in with disguises and a bow and arrow to rig the line.",
+   "tags": [
+    "high-wire",
+    "heist",
+    "heights"
+   ],
+   "wiki": "Philippe Petit",
+   "geo": [
+    40.712,
+    -74.013
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/PhilippePetitAAFeb09.jpg/960px-PhilippePetitAAFeb09.jpg"
+  },
+  {
+   "name": "Angus Barbieri's 382-day fast",
+   "where": "Dundee, Scotland",
+   "region": "Europe",
+   "when": "1965 to 1966",
+   "type": "body",
+   "what": "Angus Barbieri ate no solid food for 382 consecutive days under medical supervision, surviving on tea, coffee, sparkling water, and vitamin supplements. His weight dropped from 207 kilograms to 82 kilograms.",
+   "why": "What began as a short fast to lose weight continued because he felt well and wanted to reach his target weight.",
+   "tags": [
+    "fasting",
+    "metabolism",
+    "medicine"
+   ],
+   "wiki": "Angus Barbieri's fast",
+   "geo": [
+    56.462,
+    -2.971
+   ]
+  },
+  {
+   "name": "Cliff Young's 875-kilometer run in gumboots",
+   "where": "Sydney to Melbourne, Australia",
+   "region": "Oceania",
+   "when": "1983",
+   "type": "body",
+   "what": "At age 61, potato farmer Cliff Young won the inaugural 875-kilometer Sydney to Melbourne ultramarathon in 5 days, 15 hours, and 4 minutes, beating professional runners by nearly 10 hours. He ran in a slow, energy-saving shuffle and barely slept.",
+   "why": "He trained by rounding up sheep on foot for days at a time and reportedly did not know competitors were supposed to stop and sleep each night.",
+   "tags": [
+    "ultramarathon",
+    "sleep deprivation",
+    "endurance"
+   ],
+   "wiki": "Cliff Young (athlete)",
+   "geo": [
+    -35.281,
+    149.13
+   ]
+  },
+  {
+   "name": "Yiannis Kouros's 24-hour run",
+   "where": "Adelaide, Australia",
+   "region": "Oceania",
+   "when": "1997",
+   "type": "body",
+   "what": "Greek-Australian runner Yiannis Kouros ran 303.506 kilometers in 24 hours on a track, a distance equal to more than seven marathons back to back. His record stood unbroken for 24 years.",
+   "why": "He believed that ultrarunning was primarily a mental contest where the mind could override physical exhaustion.",
+   "tags": [
+    "running",
+    "endurance",
+    "record"
+   ],
+   "wiki": "Yiannis Kouros",
+   "geo": [
+    -34.928,
+    138.601
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/af/Yiannis_Kouros_2008_Keszthely_Hungary_2008.jpg"
+  },
+  {
+   "name": "Martin Strel's Amazon River swim",
+   "where": "Atalaya, Peru to Belém, Brazil",
+   "region": "Americas",
+   "when": "2007",
+   "type": "body",
+   "what": "Slovenian swimmer Martin Strel swam 5,268 kilometers down the Amazon River in 66 days, averaging roughly 80 kilometers a day. He endured piranhas, whirlpools, sunburn, and severe blood pressure spikes.",
+   "why": "He staged marathon river swims around the world to draw attention to clean water and deforestation.",
+   "tags": [
+    "swimming",
+    "river",
+    "endurance"
+   ],
+   "wiki": "Martin Strel",
+   "geo": [
+    -3.119,
+    -60.022
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/75/Martin_Strel-Big_River_man%2C_World-Renowned_Marathon_Swimmer.jpg"
+  },
+  {
+   "name": "Reinhold Messner's solo Everest ascent without oxygen",
+   "where": "Mount Everest, Tibet",
+   "region": "South & West Asia",
+   "when": "1980",
+   "type": "body",
+   "what": "Reinhold Messner climbed Mount Everest completely alone and without bottled oxygen during the monsoon season, taking three days from base camp to the 8,848-meter summit. He had no support team on the mountain and fell into a crevasse on the way up.",
+   "why": "He wanted to prove that the highest peak on Earth could be climbed by fair means, without siege tactics or artificial oxygen.",
+   "tags": [
+    "mountaineering",
+    "altitude",
+    "solo"
+   ],
+   "wiki": "Reinhold Messner",
+   "geo": [
+    27.988,
+    86.925
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/2024-02-26-Reinhold_Messner-Hart_aber_fair-2539.jpg/960px-2024-02-26-Reinhold_Messner-Hart_aber_fair-2539.jpg"
+  },
+  {
+   "name": "Akira Haraguchi's pi recitation",
+   "where": "Kisarazu, Japan",
+   "region": "East Asia",
+   "when": "2006",
+   "type": "mind",
+   "what": "Retired engineer Akira Haraguchi recited the digits of pi to 100,000 decimal places from memory over 16 hours and 30 minutes. He took only five-minute breaks every two hours to eat rice balls.",
+   "why": "He converted digits into Japanese syllables and wove them into stories, viewing the recitation as a spiritual practice of eternal truth.",
+   "tags": [
+    "memory",
+    "pi",
+    "mnemonics"
+   ],
+   "wiki": "Akira Haraguchi",
+   "geo": [
+    35.376,
+    139.917
+   ]
+  },
+  {
+   "name": "Shakuntala Devi's 13-digit multiplication",
+   "where": "London, United Kingdom",
+   "region": "Europe",
+   "when": "1980",
+   "type": "mind",
+   "what": "Indian mental calculator Shakuntala Devi multiplied two randomly chosen 13-digit numbers in her head in 28 seconds at Imperial College London. The 28 seconds included the time it took her to speak the 26-digit answer aloud.",
+   "why": "Discovered as a child prodigy in Bangalore, she spent her life demonstrating human calculation as a form of art and wonder.",
+   "tags": [
+    "calculation",
+    "prodigy",
+    "mathematics"
+   ],
+   "wiki": "Shakuntala Devi",
+   "geo": [
+    51.499,
+    -0.175
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/19681016%E7%8B%84%E5%A8%81.jpg/960px-19681016%E7%8B%84%E5%A8%81.jpg"
+  },
+  {
+   "name": "Cardinal Giuseppe Mezzofanti's hyperpolyglotism",
+   "where": "Bologna and Rome, Italy",
+   "region": "Europe",
+   "when": "1774 to 1849",
+   "type": "mind",
+   "what": "Italian cardinal Giuseppe Mezzofanti reportedly spoke 30 to 38 languages fluently and understood dozens more, including regional dialects, without ever leaving Italy. Foreign visitors tested him in their native tongues and could not detect an accent.",
+   "why": "He learned languages by hearing confessions from wounded soldiers, travelers, and missionaries passing through Bologna and Rome.",
+   "tags": [
+    "languages",
+    "polyglot",
+    "memory"
+   ],
+   "wiki": "Giuseppe Gasparo Mezzofanti",
+   "geo": [
+    44.495,
+    11.343
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Giuseppe-Caspar-Mezzofanti.jpg"
+  },
+  {
+   "name": "Stephen Wiltshire's memory panoramas",
+   "where": "London, United Kingdom",
+   "region": "Europe",
+   "when": "2005 to present",
+   "type": "mind",
+   "what": "Architectural artist Stephen Wiltshire draws entire city skylines from memory after a single 20-minute helicopter ride. His multi-meter panoramas of Tokyo, Rome, and New York reproduce street grids and building window counts with uncanny accuracy.",
+   "why": "Diagnosed with autism as a child, he found in drawing a direct language for ordering the visual world.",
+   "tags": [
+    "drawing",
+    "savant",
+    "visual memory"
+   ],
+   "wiki": "Stephen Wiltshire",
+   "geo": [
+    51.507,
+    -0.128
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Stephen_Wiltshire_holding_MBE.jpg"
+  },
+  {
+   "name": "Timur Gareyev's 48-board blindfold chess",
+   "where": "Las Vegas, United States",
+   "region": "Americas",
+   "when": "2016",
+   "type": "mind",
+   "what": "Uzbek-American grandmaster Timur Gareyev played 48 simultaneous chess games while blindfolded, winning 35, drawing 7, and losing 6 over nearly 20 hours. He rode a stationary exercise bike for most of the match.",
+   "why": "He used memory palaces and physical movement to keep dozens of shifting board positions separate in his mind.",
+   "tags": [
+    "chess",
+    "blindfold",
+    "memory"
+   ],
+   "wiki": "Timur Gareyev",
+   "geo": [
+    36.17,
+    -115.14
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/99/TimurGareyev_%28cropped%29.jpg"
+  },
+  {
+   "name": "Kim Peek's eidetic reading",
+   "where": "Salt Lake City, United States",
+   "region": "Americas",
+   "when": "1951 to 2009",
+   "type": "mind",
+   "what": "Kim Peek could read two pages of a book at the same time, scanning the left page with his left eye and the right page with his right eye in about ten seconds. He memorized over 9,000 books, plus postal codes, highway maps, and calendar dates.",
+   "why": "Born without a corpus callosum connecting his brain hemispheres, he spent hours each day in libraries absorbing facts for the sheer joy of sharing them.",
+   "tags": [
+    "reading",
+    "memory",
+    "savant"
+   ],
+   "wiki": "Kim Peek",
+   "geo": [
+    40.761,
+    -111.891
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Kim_Peek_on_Jan_16%2C_2007.png/960px-Kim_Peek_on_Jan_16%2C_2007.png"
+  },
+  {
+   "name": "Srinivasa Ramanujan's notebooks",
+   "where": "Kumbakonam, India",
+   "region": "South & West Asia",
+   "when": "1903 to 1920",
+   "type": "mind",
+   "what": "With almost no formal training in pure mathematics, Srinivasa Ramanujan independently compiled nearly 3,900 equations and identities, many of them entirely original. Mathematicians spent decades proving results he had written down without proofs.",
+   "why": "He lived in poverty filling slates and notebooks with formulas, crediting his family goddess Namagiri Thayar with revealing equations to him in visions.",
+   "tags": [
+    "mathematics",
+    "prodigy",
+    "notebooks"
+   ],
+   "wiki": "Srinivasa Ramanujan",
+   "geo": [
+    10.96,
+    79.385
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Srinivasa_Ramanujan-Add._MS_a94_version2_%28cropped%29.jpg/960px-Srinivasa_Ramanujan-Add._MS_a94_version2_%28cropped%29.jpg"
+  },
+  {
+   "name": "Dashrath Manjhi's mountain road",
+   "where": "Gehlaur, India",
+   "region": "South & West Asia",
+   "when": "1960 to 1982",
+   "type": "project",
+   "what": "Using only a hammer and chisel, laborer Dashrath Manjhi carved a 110-meter-long, 9-meter-wide path straight through a rocky ridge over 22 years. His trench cut the travel distance between his village and the nearest town from 55 kilometers to 15 kilometers.",
+   "why": "He began digging after his wife died from a fall on the ridge because the long detour around the hill kept her from reaching a hospital in time.",
+   "tags": [
+    "carving",
+    "grief",
+    "infrastructure"
+   ],
+   "wiki": "Dashrath Manjhi",
+   "geo": [
+    24.876,
+    85.243
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/8/83/Dashrath_Manjhi_2016_stamp_of_India.jpg"
+  },
+  {
+   "name": "Jadav Payeng's handmade forest",
+   "where": "Majuli, India",
+   "region": "South & West Asia",
+   "when": "1979 to present",
+   "type": "project",
+   "what": "Starting on a barren sandbar in the Brahmaputra River, Jadav Payeng planted seeds and saplings every day until he created a 550-hectare forest larger than Central Park. The Molai Forest now shelters Bengal tigers, elephants, rhinos, and deer.",
+   "why": "As a teenager he found hundreds of snakes dead from heat on the treeless sandbar and vowed to give the island shade.",
+   "tags": [
+    "forestry",
+    "ecology",
+    "patience"
+   ],
+   "wiki": "Jadav Payeng",
+   "geo": [
+    26.867,
+    94.167
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Jadav_Payeng_Forest_Man_Of_India.jpg"
+  },
+  {
+   "name": "Justo Gallego's solo cathedral",
+   "where": "Mejorada del Campo, Spain",
+   "region": "Europe",
+   "when": "1961 to 2021",
+   "type": "project",
+   "what": "Former monk Justo Gallego spent 60 years building a 40-meter-tall cathedral largely by himself, with no architectural training, blueprints, or building permit. He used rejected factory bricks, oil drums as column molds, and donated scrap.",
+   "why": "After tuberculosis forced him out of a Trappist monastery, he promised to build a church on his family land if he survived.",
+   "tags": [
+    "architecture",
+    "outsider art",
+    "devotion"
+   ],
+   "wiki": "Justo Gallego Martínez",
+   "geo": [
+    40.394,
+    -3.489
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Justo-gallego-martinez.jpg"
+  },
+  {
+   "name": "Edward Leedskalnin's Coral Castle",
+   "where": "Homestead, United States",
+   "region": "Americas",
+   "when": "1923 to 1951",
+   "type": "project",
+   "what": "Latvian immigrant Edward Leedskalnin, who weighed just 45 kilograms, quarried, carved, and stacked over 1,000 tons of oolite limestone into a walled sculpture garden alone. His largest monolith weighs 27 tons, and a 9-ton stone gate pivoted at the push of a finger.",
+   "why": "He built the monument after his 16-year-old fiancée broke off their engagement in Latvia, working mostly at night with pulleys and levers.",
+   "tags": [
+    "stonework",
+    "mystery",
+    "heartbreak"
+   ],
+   "wiki": "Coral Castle",
+   "geo": [
+    25.501,
+    -80.444
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Coral_Castle_1.jpg/960px-Coral_Castle_1.jpg"
+  },
+  {
+   "name": "Nek Chand's Rock Garden of Chandigarh",
+   "where": "Chandigarh, India",
+   "region": "South & West Asia",
+   "when": "1957 to 2015",
+   "type": "project",
+   "what": "Road inspector Nek Chand secretly cleared a patch of forest and spent 18 years building a hidden kingdom of thousands of sculptures made from broken toilets, bangles, electrical sockets, and slag. When officials discovered it in 1975, it grew into a 16-hectare public park.",
+   "why": "He collected demolition waste by bicycle after work to recreate the lost villages of his childhood following the Partition of India.",
+   "tags": [
+    "sculpture",
+    "recycling",
+    "secret"
+   ],
+   "wiki": "Rock Garden of Chandigarh",
+   "geo": [
+    30.753,
+    76.81
+   ]
+  },
+  {
+   "name": "William Minor's Oxford English Dictionary slips",
+   "where": "Crowthorne, United Kingdom",
+   "region": "Europe",
+   "when": "1879 to 1902",
+   "type": "project",
+   "what": "From his locked room inside Broadmoor Criminal Lunatic Asylum, American surgeon William Chester Minor mailed over 10,000 historical word quotations to the editors of the first Oxford English Dictionary. He became one of the project's most prolific volunteers.",
+   "why": "Committed after a paranoid delusion led him to kill a stranger in London, he used his vast personal library to find order and penance.",
+   "tags": [
+    "lexicography",
+    "asylum",
+    "books"
+   ],
+   "wiki": "William Chester Minor",
+   "geo": [
+    51.367,
+    -0.779
+   ]
+  },
+  {
+   "name": "Yacouba Sawadogo's desert forest",
+   "where": "Gourga, Burkina Faso",
+   "region": "Africa",
+   "when": "1980s to 2023",
+   "type": "project",
+   "what": "Farmer Yacouba Sawadogo transformed 40 hectares of hard-baked Sahel desert into a thriving forest of over 60 tree species by reviving and refining traditional zai planting pits. His method trapped scarce rainwater and drew termites that aerated the dead soil.",
+   "why": "When severe drought drove his neighbors away, he stayed behind and endured ridicule and arson to prove the land could be healed.",
+   "tags": [
+    "desert",
+    "agriculture",
+    "ecology"
+   ],
+   "wiki": "Yacouba Sawadogo",
+   "geo": [
+    13.56,
+    -2.41
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Yacouba_Sawadogo.jpg"
+  },
+  {
+   "name": "Michel Lotito (Monsieur Mangetout)",
+   "where": "Grenoble, France",
+   "region": "Europe",
+   "when": "1959 to 1997",
+   "type": "obsession",
+   "what": "French entertainer Michel Lotito ate an estimated nine tons of metal and glass over his lifetime, including 18 bicycles, 15 shopping carts, a coffin, and a Cessna 150 light aircraft. He sawed the plane into tiny pieces and consumed it over two years.",
+   "why": "He had pica and an unusually thick stomach lining, turning a medical quirk into a career of eating indigestible objects with mineral oil and water.",
+   "tags": [
+    "eating",
+    "pica",
+    "metal"
+   ],
+   "wiki": "Michel Lotito",
+   "geo": [
+    45.188,
+    5.724
+   ]
+  },
+  {
+   "name": "Roman Opalka's painted numbers",
+   "where": "Warsaw, Poland and Bazérac, France",
+   "region": "Europe",
+   "when": "1965 to 2011",
+   "type": "obsession",
+   "what": "For 46 years, painter Roman Opalka painted consecutive numbers in white from 1 to 5,607,249 across 233 canvases of the exact same size. With each new canvas he added 1 percent more white to the background until he was painting white numbers on white.",
+   "why": "He wanted to make the passage of time and his own aging visible, recording his voice speaking each number and photographing his face after every session.",
+   "tags": [
+    "counting",
+    "conceptual art",
+    "time"
+   ],
+   "wiki": "Roman Opałka",
+   "geo": [
+    52.23,
+    21.012
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/8/83/Roman_Opalka_%281995%29.png"
+  },
+  {
+   "name": "On Kawara's Date Paintings",
+   "where": "New York City, United States",
+   "region": "Americas",
+   "when": "1966 to 2013",
+   "type": "obsession",
+   "what": "Japanese conceptual artist On Kawara painted the current date in crisp white lettering on a dark monochrome canvas nearly 3,000 times across 48 years. If a painting was not finished before midnight on that day, he destroyed it.",
+   "why": "He treated each canvas as a quiet proof of being alive on a specific day, storing each finished work in a handmade box lined with that day's local newspaper.",
+   "tags": [
+    "time",
+    "conceptual art",
+    "discipline"
+   ],
+   "wiki": "On Kawara",
+   "geo": [
+    40.713,
+    -74.006
+   ]
+  },
+  {
+   "name": "Robert Shields's 37.5-million-word diary",
+   "where": "Dayton, United States",
+   "region": "Americas",
+   "when": "1972 to 1997",
+   "type": "obsession",
+   "what": "Former minister and teacher Robert Shields typed a record of his life in five-minute intervals for 25 years, producing 37.5 million words that filled 94 cardboard boxes. He slept no more than two hours at a time so he could log his dreams and bodily functions.",
+   "why": "He believed that recording every trivial detail of a single ordinary human life would create an invaluable archive for future historians.",
+   "tags": [
+    "diary",
+    "recording",
+    "compulsion"
+   ],
+   "wiki": "Robert Shields (diarist)",
+   "geo": [
+    46.324,
+    -117.972
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/36/Robert_Shields_1942_yearbook_photo.png"
+  },
+  {
+   "name": "Tarrare's insatiable appetite",
+   "where": "Lyon and Paris, France",
+   "region": "Europe",
+   "when": "1772 to 1798",
+   "type": "obsession",
+   "what": "French showman and military courier Tarrare reportedly ate a quarter of a bullock in a single day, along with corks, stones, baskets of apples, and live animals. Despite his constant eating, he remained thin and emitted a foul stench.",
+   "why": "Driven by an unexplained medical hunger, he was even recruited by the French army to swallow secret documents in a wooden box and pass them behind enemy lines.",
+   "tags": [
+    "appetite",
+    "medical mystery",
+    "espionage"
+   ],
+   "wiki": "Tarrare",
+   "geo": [
+    45.764,
+    4.836
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/M%C3%A9moire_sur_la_polyphagie_I.jpg/960px-M%C3%A9moire_sur_la_polyphagie_I.jpg"
+  },
+  {
+   "name": "Shridhar Chillal's 9-meter fingernails",
+   "where": "Pune, India",
+   "region": "South & West Asia",
+   "when": "1952 to 2018",
+   "type": "obsession",
+   "what": "Shridhar Chillal did not cut the fingernails on his left hand for 66 years, growing them to a combined length of 909.6 centimeters. The weight permanently damaged the nerves in his hand and forced him to wake every half hour to move his arm safely.",
+   "why": "At age 14 a teacher scolded him for accidentally breaking the teacher's long nail, prompting him to take up the challenge himself.",
+   "tags": [
+    "body",
+    "record",
+    "fixation"
+   ],
+   "wiki": "Shridhar Chillal",
+   "geo": [
+    18.52,
+    73.857
+   ]
+  },
+  {
+   "name": "Tran Van Hay's 6.8-meter hair",
+   "where": "Kien Giang, Vietnam",
+   "region": "Southeast Asia",
+   "when": "1950s to 2010",
+   "type": "obsession",
+   "what": "Vietnamese herbalist Tran Van Hay reportedly went more than 50 years without cutting his hair, growing a thick, coiled rope 6.8 meters long and weighing 10.5 kilograms. He wore it wound into a heavy scarf on his head and could no longer ride a motorbike taxi.",
+   "why": "He became severely ill after a haircut in his twenties and concluded that cutting his hair again would endanger his life.",
+   "tags": [
+    "hair",
+    "superstition",
+    "record"
+   ],
+   "wiki": "Trần Văn Hay",
+   "geo": [
+    10.012,
+    105.081
+   ]
+  },
+  {
+   "name": "Roy Sullivan's seven lightning strikes",
+   "where": "Shenandoah National Park, United States",
+   "region": "Americas",
+   "when": "1942 to 1977",
+   "type": "survival",
+   "what": "Park ranger Roy Sullivan survived seven separate documented lightning strikes over 35 years, losing a toenail, eyebrows, and hair, and catching fire multiple times. He began carrying a can of water in his truck to put himself out.",
+   "why": "Working outdoors in a lightning-prone mountain park exposed him repeatedly, though the odds of seven direct strikes remained astronomical.",
+   "tags": [
+    "lightning",
+    "luck",
+    "park ranger"
+   ],
+   "wiki": "Roy Sullivan",
+   "geo": [
+    38.527,
+    -78.435
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Ranger_Roy_Sullivan%2C_Lightning_Struck_%2851861133692%29.jpg/960px-Ranger_Roy_Sullivan%2C_Lightning_Struck_%2851861133692%29.jpg"
+  },
+  {
+   "name": "Vesna Vulović's 10,160-meter fall",
+   "where": "Srbská Kamenice, Czechoslovakia",
+   "region": "Europe",
+   "when": "1972",
+   "type": "survival",
+   "what": "Serbian flight attendant Vesna Vulović survived the highest fall without a parachute on record, plunging 10,160 meters after an explosion broke apart JAT Flight 367. She suffered a fractured skull, broken legs, and crushed vertebrae, yet walked again.",
+   "why": "Pinned by a food cart inside the fuselage tail section, she landed on a heavily wooded, snow-covered slope that cushioned the impact.",
+   "tags": [
+    "aviation",
+    "fall",
+    "miracle"
+   ],
+   "wiki": "Vesna Vulović",
+   "geo": [
+    50.824,
+    14.352
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Vesna_Vulovic.webp/960px-Vesna_Vulovic.webp"
+  },
+  {
+   "name": "Tsutomu Yamaguchi's double atomic bombing",
+   "where": "Hiroshima and Nagasaki, Japan",
+   "region": "East Asia",
+   "when": "1945",
+   "type": "survival",
+   "what": "Marine engineer Tsutomu Yamaguchi survived the atomic bombing of Hiroshima on a business trip, then rode a train home to Nagasaki and survived the second atomic bomb three days later. He lived to the age of 93.",
+   "why": "He was reporting the destruction of Hiroshima to his incredulous boss in Nagasaki at the exact moment the second flash filled the room.",
+   "tags": [
+    "nuclear",
+    "history",
+    "luck"
+   ],
+   "wiki": "Tsutomu Yamaguchi",
+   "geo": [
+    32.75,
+    129.878
+   ]
+  },
+  {
+   "name": "Juliane Koepcke's Amazon jungle walk",
+   "where": "Ucayali, Peru",
+   "region": "Americas",
+   "when": "1971",
+   "type": "survival",
+   "what": "At age 17, Juliane Koepcke fell 3,000 meters still strapped to her airplane seat after lightning tore apart LANSA Flight 508 over the Peruvian rainforest. With a broken collarbone and maggot-infested wounds, she walked 11 days down streams until lumbermen found her.",
+   "why": "Raised by zoologist parents in the jungle, she remembered her father's rule that following running water always leads to people.",
+   "tags": [
+    "rainforest",
+    "aviation",
+    "resourcefulness"
+   ],
+   "wiki": "Juliane Koepcke",
+   "geo": [
+    -9.35,
+    -74.95
+   ]
+  },
+  {
+   "name": "Phineas Gage's tamping iron",
+   "where": "Cavendish, United States",
+   "region": "Americas",
+   "when": "1848",
+   "type": "survival",
+   "what": "An accidental blasting explosion drove a 1.1-meter iron rod completely through railroad foreman Phineas Gage's left cheek and out the top of his skull. He remained conscious, spoke to doctors within minutes, and lived for another 12 years.",
+   "why": "The rod passed cleanly through his left frontal lobe without severing major blood vessels, leaving a landmark case in brain science.",
+   "tags": [
+    "neuroscience",
+    "accident",
+    "medicine"
+   ],
+   "wiki": "Phineas Gage",
+   "geo": [
+    43.382,
+    -72.608
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Phineas_Gage_Cased_Daguerreotype_WilgusPhoto2008-12-19_EnhancedRetouched_Color.jpg"
+  },
+  {
+   "name": "José Salvador Alvarenga's 438 days adrift",
+   "where": "Ebon Atoll, Marshall Islands",
+   "region": "Oceania",
+   "when": "2012 to 2014",
+   "type": "survival",
+   "what": "Salvadoran fisherman José Salvador Alvarenga drifted roughly 10,800 kilometers across the Pacific Ocean in a 7-meter fiberglass boat for 438 days after a storm disabled his engine off Mexico. He survived on raw fish, turtles, seabirds, and rainwater.",
+   "why": "He kept his sanity by hunting with his bare hands, talking to the sky, and refusing to give up after his crewmate died four months in.",
+   "tags": [
+    "ocean",
+    "castaway",
+    "endurance"
+   ],
+   "wiki": "José Salvador Alvarenga",
+   "geo": [
+    4.633,
+    168.717
+   ]
+  },
+  {
+   "name": "John Francis's 17-year vow of silence",
+   "where": "Marin County, United States",
+   "region": "Americas",
+   "when": "1973 to 1990",
+   "type": "vow",
+   "what": "After witnessing an oil spill in San Francisco Bay, John Francis gave up motorized vehicles for 22 years and stopped speaking for 17 years. During his silence he walked across the United States, played the banjo, and earned a PhD in environmental studies.",
+   "why": "He realized that arguing with people about his choice to walk was pointless, so he chose silence to force himself to listen.",
+   "tags": [
+    "silence",
+    "walking",
+    "environmentalism"
+   ],
+   "wiki": "John Francis (environmentalist)",
+   "geo": [
+    37.974,
+    -122.531
+   ]
+  },
+  {
+   "name": "Diogenes of Sinope's barrel life",
+   "where": "Athens, Greece",
+   "region": "Europe",
+   "when": "c. 404 to 323 BCE",
+   "type": "vow",
+   "what": "Philosopher Diogenes lived in a large ceramic jar in the Athenian marketplace, owning only a cloak, a staff, and a bread pouch. He reportedly smashed his wooden cup after seeing a boy drink water from cupped hands.",
+   "why": "He practiced radical self-sufficiency to mock social conventions, wealth, and political power in full public view.",
+   "tags": [
+    "philosophy",
+    "poverty",
+    "cynicism"
+   ],
+   "wiki": "Diogenes",
+   "geo": [
+    37.975,
+    23.723
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Diogenes_Mosaic_R%C3%B6misch-Germanisches_Museum.jpg/960px-Diogenes_Mosaic_R%C3%B6misch-Germanisches_Museum.jpg"
+  },
+  {
+   "name": "Christopher Thomas Knight (The North Pond Hermit)",
+   "where": "Rome, Maine, United States",
+   "region": "Americas",
+   "when": "1986 to 2013",
+   "type": "vow",
+   "what": "Christopher Thomas Knight walked into the Maine woods at age 20 and lived completely alone in a hidden tent for 27 years, surviving sub-zero winters without ever lighting a fire. In nearly three decades he spoke only one word to another human being.",
+   "why": "He felt an overwhelming need for solitude and survived by committing over 1,000 meticulous, non-violent burglaries of nearby vacation cabins.",
+   "tags": [
+    "hermit",
+    "solitude",
+    "winter"
+   ],
+   "wiki": "Christopher Thomas Knight",
+   "geo": [
+    44.582,
+    -69.856
+   ]
+  },
+  {
+   "name": "Irom Sharmila's 16-year hunger strike",
+   "where": "Imphal, India",
+   "region": "South & West Asia",
+   "when": "2000 to 2016",
+   "type": "vow",
+   "what": "Civil rights activist Irom Chanu Sharmila refused all food and water voluntarily for 16 years, making it the longest documented hunger strike in history. Arrested for attempted suicide, she was kept alive in hospital custody through forced nasal tube feeding.",
+   "why": "She began fasting after soldiers killed ten civilians at a bus stop in Manipur, demanding the repeal of the Armed Forces Special Powers Act.",
+   "tags": [
+    "protest",
+    "fasting",
+    "activism"
+   ],
+   "wiki": "Irom Sharmila Chanu",
+   "geo": [
+    24.817,
+    93.937
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Irom_sharmila_at_calicut.jpg/960px-Irom_sharmila_at_calicut.jpg"
+  },
+  {
+   "name": "Meher Baba's 44-year silence",
+   "where": "Ahmednagar, India",
+   "region": "South & West Asia",
+   "when": "1925 to 1969",
+   "type": "vow",
+   "what": "Spiritual teacher Meher Baba observed complete silence for 44 years until his death, never speaking a single word aloud. He communicated with followers by pointing rapidly to letters on an alphabet board and later through a system of hand gestures.",
+   "why": "He taught that his silence was not a spiritual exercise but a way to deliver a message beyond the limits of spoken words.",
+   "tags": [
+    "silence",
+    "spirituality",
+    "communication"
+   ],
+   "wiki": "Meher Baba",
+   "geo": [
+    19.095,
+    74.748
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/04/Meher_Baba_1945.jpg"
+  },
+  {
+   "name": "Julian of Norwich's anchorhold",
+   "where": "Norwich, England",
+   "region": "Europe",
+   "when": "c. 1390s to 1416",
+   "type": "vow",
+   "what": "Medieval mystic Julian of Norwich voluntarily had herself bricked into a small cell attached to St. Julian's Church after a rite resembling a funeral service. She remained enclosed for decades, speaking to visitors only through a curtained window.",
+   "why": "Following a near-fatal illness and a series of religious visions, she chose permanent enclosure to contemplate and write the earliest surviving book in English by a woman.",
+   "tags": [
+    "enclosure",
+    "mysticism",
+    "medieval"
+   ],
+   "wiki": "Julian of Norwich",
+   "geo": [
+    52.625,
+    1.3
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/12/Statue_of_Dame_Julian_crop.jpg"
+  }
+ ],
+ "patterns": {
+  "intro": "Extreme records and lifelong obsessions rarely come from a desire for fame. For a fiction writer, the most believable extremes grow out of a specific trigger, a rigid rule, and a quiet daily habit.",
+  "sections": [
+   {
+    "h": "What triggers a lifelong extreme",
+    "items": [
+     {
+      "b": "A single irreversible wound:",
+      "t": "Grief, heartbreak, or a brush with death often locks a person onto one track for decades. Dashrath Manjhi's ridge and Edward Leedskalnin's stone garden both began as answers to loss."
+     },
+     {
+      "b": "A tiny slight that refuses to fade:",
+      "t": "Some of the strangest fixations start with a minor scolding or a casual bet. Shridhar Chillal grew his nails for 66 years because a schoolteacher yelled at him once."
+     },
+     {
+      "b": "A body or mind wired differently:",
+      "t": "Physical anomalies, savant traits, or unusual pain tolerance turn impossible tasks into natural outlets. Michel Lotito's stomach lining and Kim Peek's split brain made their feats possible before willpower even entered."
+     }
+    ]
+   },
+   {
+    "h": "How obsessions sustain themselves",
+    "items": [
+     {
+      "b": "One simple, unbreakable rule:",
+      "t": "The grandest projects rely on a rule a child could state in one sentence. Finish the date before midnight, never use a motor, or plant one sapling a day."
+     },
+     {
+      "b": "Compounding tiny units:",
+      "t": "Humans cannot fathom 5 million numbers or a 550-hectare forest all at once. They reach the extreme by repeating a ten-minute action ten thousand times."
+     },
+     {
+      "b": "Indifference to an audience:",
+      "t": "The most haunting projects happen in secret or despite mockery. Nek Chand hid his sculpture kingdom for 18 years, and Christopher Knight lived 27 years hoping no one would ever find him."
+     }
+    ]
+   },
+   {
+    "h": "The hidden cost of the limit",
+    "items": [
+     {
+      "b": "The body keeps the receipt:",
+      "t": "Every extreme reshapes the person who performs it. Chillal lost the use of his left hand, and Robert Shields gave up uninterrupted sleep for a quarter century."
+     },
+     {
+      "b": "The world shrinks to fit the goal:",
+      "t": "When one task consumes a life, ordinary milestones disappear. The obsessed person stops noticing seasons, fashions, or politics except as obstacles to the work."
+     },
+     {
+      "b": "Survival is often ugly and mundane:",
+      "t": "People who survive the impossible rarely feel heroic in the moment. They rely on boring habits, like following a stream, carrying a water can, or eating raw fish to pass the time."
+     }
+    ]
+   },
+   {
+    "h": "How to invent believable extremes for fiction",
+    "items": [
+     {
+      "b": "Anchor the impossible in a mundane tool:",
+      "t": "A man carving a mountain with a hammer is more gripping than a man using magic. Give your character an ordinary object, like a typewriter, a bicycle, or a bucket of scrap."
+     },
+     {
+      "b": "Pair a sublime goal with a petty habit:",
+      "t": "Real extremists are rarely solemn saints. Give a vow-keeper a strange quirk, like playing the banjo during a 17-year silence or riding an exercise bike during blindfold chess."
+     },
+     {
+      "b": "Give the feat a precise, verifiable number:",
+      "t": "Vague legends feel fake, while specific counts feel true. State the exact weight of the hair, the exact number of boxes, or the exact minute the rule resets."
+     }
+    ]
+   }
+  ]
+ }
+}

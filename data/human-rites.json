@@ -978,7 +978,8 @@
    "article": {
     "url": "https://en.wikipedia.org/wiki/Nyinba",
     "title": "Fraternal polyandry in Nepal - Wikipedia"
-   }
+   },
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Draupadi_and_Pandavas.jpg"
   },
   {
    "name": "Partible paternity",
@@ -1284,7 +1285,9 @@
    "article": {
     "url": "https://www.scribd.com/document/953646221/RITE-OF-THE-CUTTING-OF-THE-FIRST-HAIR-IN-THE-ANDES-pdf",
     "title": "Rutuchikuy: Traditional Andean First Haircut Ceremony"
-   }
+   },
+   "wiki": "Inca Empire",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Tawa_chakana.svg/960px-Tawa_chakana.svg.png"
   },
   {
    "name": "Hawaiian Baby Lūʻau",
@@ -1678,7 +1681,9 @@
    "article": {
     "url": "https://globalpressjournal.com/americas/argentina/argentine-student-messy-celebration/index.html",
     "title": "Argentina's Messy Graduation Egg and Flour Tradition - Global Press Journal"
-   }
+   },
+   "wiki": "Victoria Kjær Theilvig",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/26/Victoria_Kj%C3%A6r_Theilvig_in_2025.jpg"
   },
   {
    "name": "Nigerian money spraying",
@@ -2070,7 +2075,9 @@
    "article": {
     "url": "https://en.wikipedia.org/wiki/Sixtieth_birthday_in_the_Sinosphere",
     "title": "Kanreki - Wikipedia"
-   }
+   },
+   "wiki": "Orders, decorations, and medals of Thailand",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Emblem_of_Thailand.svg/960px-Emblem_of_Thailand.svg.png"
   },
   {
    "name": "Hwangap (60th birthday banquet)",
@@ -2193,7 +2200,9 @@
    "article": {
     "url": "https://medium.com/memoir-blogthon/sahasra-chandra-darshana-a-grand-celebration-of-spiritual-and-longevity-achievement-m-60-60c004b1a8e3",
     "title": "Sahasra Chandra Darshanam: Celebrating 1,000 Full Moons"
-   }
+   },
+   "wiki": "Venkateswara Temple, Tirumala",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Tirumala_090615.jpg/960px-Tirumala_090615.jpg"
   },
   {
    "name": "Mừng Thọ (Longevity Celebration)",
@@ -2220,6 +2229,32 @@
     "kind": "youtube",
     "title": "Đại Lễ Mừng Thọ Các Cụ Tuổi 70,75,80,85,90,95 TDP Ngô Sài Năm 2025. video 4K"
    }
+  },
+  {
+   "name": "Dunmow Flitch Trials",
+   "where": "Great Dunmow, Essex, England",
+   "region": "Europe",
+   "when": "Every four years",
+   "type": "marriage",
+   "what": "Married couples appear before a mock court of a judge, barristers, and a jury of six bachelors and six maidens to prove they have not wished themselves unmarried for a year and a day. Winners are paraded through town and awarded a flitch, or side, of bacon.",
+   "why": "Dating back to at least the 14th century and mentioned by Chaucer, the custom began at Little Dunmow Priory to reward rare examples of marital harmony.",
+   "tags": [
+    "marriage",
+    "mock-trial",
+    "bacon",
+    "england"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=so9yVcV_hw4",
+    "start": 0,
+    "kind": "youtube",
+    "title": "The Dunmow Flitch Trial (1930)"
+   },
+   "wiki": "Dunmow flitch trials",
+   "geo": [
+    51.872,
+    0.362
+   ]
   }
  ],
  "patterns": {

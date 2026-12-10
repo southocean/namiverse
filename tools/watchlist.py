@@ -22,14 +22,14 @@ from media import get, YT
 
 SEC = {'festivals': 'human-festivals', 'human-sports': 'human-sports', 'human-rites': 'human-rites', 'human-death': 'human-death',
        'human-food': 'human-food', 'human-body': 'human-body', 'human-arts': 'human-arts', 'human-belief': 'human-belief',
-       'human-society': 'human-society', 'human-places': 'human-places', 'human-war': 'human-war',
+       'human-society': 'human-society', 'human-places': 'human-places', 'human-war': 'human-war', 'human-records': 'human-records',
        'animals-sky': 'animals-sky', 'animals-land': 'animals-land', 'animals-water': 'animals-water',
        'animals-insects': 'animals-insects', 'animals-parasites': 'animals-parasites', 'animals-swarms': 'animals-swarms',
        'plants': 'plants-plants', 'fungi': 'plants-fungi', 'microbes': 'plants-microbes', 'phenomena': 'inanimate-phenomena',
        'climate': 'inanimate-climate', 'matter': 'inanimate-matter', 'cosmos': 'inanimate-cosmos'}
 LABEL = {'festivals': 'Festivals', 'human-sports': 'Sports & games', 'human-rites': 'Rites & celebrations', 'human-death': 'Death & the dead',
          'human-food': 'Food & drink', 'human-body': 'Body & beauty', 'human-arts': 'Arts & music', 'human-belief': 'Belief & magic',
-         'human-society': 'Law & society', 'human-places': 'Places people live', 'human-war': 'Weapons & war',
+         'human-society': 'Law & society', 'human-places': 'Places people live', 'human-war': 'Weapons & war', 'human-records': 'Records & obsessions',
          'animals-sky': 'Flying animals', 'animals-land': 'Animals on land', 'animals-water': 'Under water', 'animals-insects': 'Insects & spiders',
          'animals-parasites': 'Parasites', 'animals-swarms': 'Mass spectacles', 'plants': 'Plants', 'fungi': 'Fungi', 'microbes': 'Microbes',
          'phenomena': 'Natural phenomena', 'climate': 'Weather & climate', 'matter': 'Matter & materials', 'cosmos': 'Space & cosmos'}

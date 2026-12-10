@@ -1046,6 +1046,84 @@
     "url": "https://en.wikipedia.org/wiki/Kuman_thong",
     "title": "Kuman thong - Wikipedia"
    }
+  },
+  {
+   "name": "Hitori-zumo (One-Man Sumo)",
+   "where": "Omishima Island, Ehime, Japan",
+   "region": "Asia",
+   "when": "May and September",
+   "type": "spirits",
+   "what": "A lone sumo wrestler steps into a ring at Oyamazumi Shrine and grapples with an invisible rice spirit in a best-of-three match. He throws himself to the ground and pantomimes locks and pushes while a referee calls the bouts. The spirit usually wins two rounds to one.",
+   "why": "The match is performed as a Shinto harvest omen to entertain the rice deity and predict the year's crop. A victory for the spirit is read as a sign of a good harvest.",
+   "tags": [
+    "shinto",
+    "sumo",
+    "spirits",
+    "harvest",
+    "japan"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ylm-xSO4Ipc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "大山祇神社 豊穣祈願 お田植祭 一人角力と早乙女田植え 2026.6.24放送"
+   },
+   "wiki": "Hitori-zumo",
+   "geo": [
+    34.248,
+    133.006
+   ]
+  },
+  {
+   "name": "Kapsiki Crab Divination",
+   "where": "Rhumsiki, Far North Region, Cameroon",
+   "region": "Africa",
+   "when": "Ongoing",
+   "type": "magic",
+   "what": "A diviner places a live freshwater crab inside a clay pot filled with sand, sticks, stones, and calabash pieces representing people and life events. After the pot is covered and reopened, the diviner reads the crab's rearranged pattern to answer a client's question.",
+   "why": "Kapsiki communities consult crab diviners for guidance on illness, marriage, and misfortune, viewing the animal's movements as a channel for hidden truth.",
+   "tags": [
+    "divination",
+    "crab",
+    "cameroon",
+    "kapsiki"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=sl3U73uV2w4",
+    "start": 0,
+    "kind": "youtube",
+    "title": "This CRAB Told My FORTUNE (It's Not Good!) 😱😱"
+   },
+   "wiki": "Rhumsiki",
+   "geo": [
+    10.483,
+    13.567
+   ]
+  },
+  {
+   "name": "Maximón Devotion",
+   "where": "Santiago Atitlán, Guatemala",
+   "region": "Central America",
+   "when": "Year-round, peaking in Holy Week",
+   "type": "spirits",
+   "what": "Devotees visit a wooden effigy dressed in layers of scarves and a hat to pour liquor into its mouth and place lit cigarettes between its lips while asking for favors ranging from health to revenge. Each year, a different local brotherhood household hosts the figure.",
+   "why": "Maximón blends pre-Columbian Maya trickster and protector traditions with Catholic figures introduced during the Spanish conquest.",
+   "tags": [
+    "folk saint",
+    "syncretism",
+    "guatemala"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=5nhuio5bgew",
+    "start": 0,
+    "kind": "youtube",
+    "title": "La historia del santo que fuma y bebe: Maximón (Santiago Atitlán, Guatemala)"
+   },
+   "wiki": "Maximón",
+   "geo": [
+    14.638,
+    -91.229
+   ]
   }
  ],
  "patterns": {

@@ -711,6 +711,76 @@
     "url": "https://en.wikipedia.org/wiki/Prion",
     "title": "Prion - Wikipedia"
    }
+  },
+  {
+   "name": "Swan-necked ciliate",
+   "latin": "Lacrymaria olor",
+   "where": "Freshwater ponds worldwide",
+   "behavior": "This single-celled predator unfolds a hunting neck up to 30 times its resting body length in seconds.",
+   "detail": "Despite having no muscles or nervous system, the cell rapidly extends and retracts a slender proboscis to sweep through water for prey. Scientists discovered its membrane is pleated like curved origami, allowing it to unfurl without tearing. It can repeat this extension thousands of times over its lifetime.",
+   "why": "Extending a long neck lets the cell search a wide volume of water for smaller microbes while keeping its main body anchored.",
+   "tags": [
+    "predation",
+    "ciliate",
+    "origami",
+    "single-celled"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=rWtMIQguUOo",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Lacrymaria: Vicious Long-Necked Predators"
+   },
+   "wiki": "Lacrymaria olor",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Lacrymaria_olor_-_160x_%2813465052303%29.jpg/960px-Lacrymaria_olor_-_160x_%2813465052303%29.jpg"
+  },
+  {
+   "name": "Walking ciliate",
+   "latin": "Euplotes",
+   "where": "Freshwater and marine habitats worldwide",
+   "behavior": "A single cell with no brain or nervous system walks across surfaces on leg-like bundles of cilia.",
+   "detail": "Euplotes has fused groups of cilia called cirri on its underside that move in a coordinated, stepping gait. Researchers found that internal fibers of microtubules connect the bases of these legs, acting like a mechanical computer. Tension in the fibers sequences the steps so the cell can walk, turn, and climb over obstacles.",
+   "why": "Walking lets the microbe graze on biofilms and hunt smaller organisms along submerged surfaces where swimming is less efficient.",
+   "tags": [
+    "single-celled",
+    "ciliate",
+    "walking",
+    "biomechanics"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=1fD52v2lCZ8",
+    "start": 0,
+    "kind": "youtube",
+    "title": "These Walking Ciliates Are Frustrating"
+   },
+   "wiki": "Euplotes",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/66/Euplotes_patella_-_160x_%2813215439193%29.jpg"
+  },
+  {
+   "name": "Watermelon snow",
+   "latin": "Chlamydomonas nivalis",
+   "where": "Alpine and polar snowfields worldwide, including California's Sierra Nevada",
+   "behavior": "Cold-loving algae bloom inside melting snow and stain whole mountainsides pink or blood red.",
+   "detail": "During summer thaws, dormant algal cells wake up, swim toward the surface, and produce a bright red carotenoid pigment that acts as sunscreen against harsh mountain UV light. Compressing the snow makes the color deepen, and some hikers report a faint watermelon scent. Because the dark red patches absorb more sunlight than white snow, heavy blooms can measurably speed up glacier melt.",
+   "why": "The red pigment shields the algae's chlorophyll from intense ultraviolet radiation while absorbing enough heat to keep a thin film of liquid water around the cells.",
+   "tags": [
+    "algae",
+    "extremophile",
+    "snow",
+    "glacier-melt"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=fT5kDAKCYWM",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Don't eat the watermelon snow! #shorts #throwbackthursday #science #SciShow"
+   },
+   "wiki": "Watermelon snow",
+   "geo": [
+    37.86,
+    -119.54
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/170828-FS-Inyo-PRW-001-MountRitter_%2836217539154%29.jpg/960px-170828-FS-Inyo-PRW-001-MountRitter_%2836217539154%29.jpg"
   }
  ],
  "patterns": {

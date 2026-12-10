@@ -1117,6 +1117,85 @@
     "url": "https://en.wikipedia.org/wiki/Anti-tank_dog",
     "title": "Anti-tank dog - Wikipedia"
    }
+  },
+  {
+   "name": "Battle of Castle Itter",
+   "where": "Itter, Tyrol, Austria",
+   "region": "Europe",
+   "when": "May 5, 1945",
+   "type": "wars",
+   "what": "Five days after Hitler's death, American soldiers, defecting German Wehrmacht troops, an Austrian resistance fighter, and French VIP prisoners fought side by side to defend a medieval castle from a Waffen-SS assault. A French tennis star even slipped out to summon reinforcements.",
+   "why": "German officers at the castle decided to surrender to the Allies rather than let SS units execute the high-profile French prisoners held inside.",
+   "tags": [
+    "ww2",
+    "castle",
+    "alliance",
+    "austria"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=jZCZF-HxeUk",
+    "start": 2398,
+    "kind": "youtube",
+    "title": "Battle of Castle Itter: When German And American Soldiers Fought Side-by-Side"
+   },
+   "wiki": "Battle of Castle Itter",
+   "geo": [
+    47.471,
+    12.141
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Itter_-_Schloss_%28b%29.JPG/960px-Itter_-_Schloss_%28b%29.JPG"
+  },
+  {
+   "name": "Hans Island Whisky War",
+   "where": "Hans Island, Nares Strait",
+   "region": "North America",
+   "when": "1973 to 2022",
+   "type": "wars",
+   "what": "For nearly fifty years, Canada and Denmark waged a bloodless territorial dispute over a barren Arctic rock by taking turns landing on it, swapping flags, and leaving behind bottles of Canadian whisky or Danish schnapps.",
+   "why": "Both nations claimed the uninhabited island between Greenland and Ellesmere Island, turning periodic military visits into a polite ritual until they split the island down the middle in 2022.",
+   "tags": [
+    "border dispute",
+    "arctic",
+    "alcohol"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=GBsOblFbi1U",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Canada, Denmark end 'whisky war' over uninhabited Arctic island"
+   },
+   "wiki": "Whisky War",
+   "geo": [
+    80.827,
+    -66.46
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Hans_Island%2C_2003-08-01%2C_UTC_2301%2C_HDMS_Triton%2C_Commanding_Officer%2C_Cdr._s.g._Per_Starklint.jpg/960px-Hans_Island%2C_2003-08-01%2C_UTC_2301%2C_HDMS_Triton%2C_Commanding_Officer%2C_Cdr._s.g._Per_Starklint.jpg"
+  },
+  {
+   "name": "First World War Dazzle Camouflage",
+   "where": "North Atlantic and British shipyards",
+   "region": "Europe",
+   "when": "1917 to 1918",
+   "type": "deception",
+   "what": "Thousands of Allied warships and merchant vessels were painted in jarring, high-contrast stripes, zigzags, and bold geometric blocks. Rather than hiding the ship, the loud patterns broke up its silhouette so submarine officers could not judge its speed, size, or direction through a periscope.",
+   "why": "British marine artist Norman Wilkinson proposed the scheme in 1917 to counter German U-boat attacks when conventional sea-gray paint failed to conceal ships on the open ocean.",
+   "tags": [
+    "camouflage",
+    "naval warfare",
+    "wwi"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=YlfSN6wcDVk",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Navy Art Reflects: Dazzle Camouflage"
+   },
+   "wiki": "Dazzle camouflage",
+   "geo": [
+    51.507,
+    -0.128
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/USS_West_Mahomet_%28ID-3681%29_cropped.jpg/960px-USS_West_Mahomet_%28ID-3681%29_cropped.jpg"
   }
  ],
  "patterns": {

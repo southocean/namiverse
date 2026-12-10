@@ -6,7 +6,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 /* Scope rings: Human is the innermost, then other living things, then the inanimate world. */
 const SCOPES = [
   {k:'human', l:'Human', ring:1, acc:'#c8402f', art:'procession', h:'Human', p:'The innermost ring: what people do to each other, to themselves and for their gods. Culture at its edges.',
-   subs:[['festivals','Festivals','festivals','How festivals are born, and why some survive'],['sports','Sports & games','human-sports'],['rites','Rites & celebrations','human-rites'],['death','Death & the dead','human-death'],['food','Food & drink','human-food'],['body','Body & beauty','human-body'],['arts','Arts & music','human-arts'],['belief','Belief & magic','human-belief'],['society','Law & society','human-society'],['places','Places people live','human-places'],['war','Weapons & war','human-war']]},
+   subs:[['festivals','Festivals','festivals','How festivals are born, and why some survive'],['sports','Sports & games','human-sports'],['rites','Rites & celebrations','human-rites'],['death','Death & the dead','human-death'],['food','Food & drink','human-food'],['body','Body & beauty','human-body'],['arts','Arts & music','human-arts'],['belief','Belief & magic','human-belief'],['society','Law & society','human-society'],['places','Places people live','human-places'],['war','Weapons & war','human-war'],['records','Records & obsessions','human-records','What produces extreme records and obsessions']]},
   {k:'animals', l:'Animals', ring:2, acc:'#3f7d6b', art:'heron', h:'Animal kingdom', p:'The second ring: other living things that move, hunt and choose. The strangest documented behaviours, and the forces that produce them.',
    subs:[['sky','Flying','animals-sky'],['land','On land','animals-land'],['water','Under water','animals-water'],['insects','Insects & spiders','animals-insects'],['parasites','Parasites','animals-parasites'],['swarms','Mass spectacles','animals-swarms'],['patterns','Patterns across the kingdom',null]]},
   {k:'plants', l:'Plants & fungi', ring:2, acc:'#76772a', art:'mushrooms', h:'Plants, fungi & microbes', p:'Still the living ring, but life without legs or brains: plants that count and kill, fungi that steer insects, microbes that survive anything.',
@@ -69,6 +69,11 @@ const kid = (file, e) => file + '|' + e.name;
 
 const srcLabel = u => { try { const h = new URL(u).hostname.replace(/^www\./, ''); return h === 'commons.wikimedia.org' ? 'Wikimedia Commons' : h; } catch { return 'Source'; } };
 
+/* No photo? Use the video's YouTube thumbnail: hq720 (16:9, no bars); if a video has none, hqdefault (4:3 with bars, zoomed past by .lb). */
+const ytErr = "if(this.src.includes('hq720')){this.src=this.src.replace('hq720','hqdefault');this.classList.add('lb')}else this.closest('figure,.gpop img')?.remove()";
+const ytThumb = e => { const m = !e.img && e.video && (e.video.url || '').match(/(?:youtube\.com\/(?:watch\?.*v=|shorts\/|embed\/|live\/)|youtu\.be\/)([\w-]{11})/); return m ? `https://i.ytimg.com/vi/${m[1]}/hq720.jpg` : ''; };
+const imgOf = e => e.img || ytThumb(e);
+
 /* Compact card: photo, name, place and a one-line hook. Click it for the full view. */
 const hookOf = e => e.behavior || ((e.what || e.detail || '').match(/^.*?[.!?](\s|$)/) || [e.what || e.detail || ''])[0].trim();
 const credit = e => e.src ? `<a class="cr" href="${esc(e.src)}" target="_blank" rel="noopener">${esc(srcLabel(e.src))}</a>` : e.wiki ? `<a class="cr" href="https://en.wikipedia.org/wiki/${encodeURIComponent(e.wiki.replace(/ /g,'_'))}" target="_blank" rel="noopener">Wikipedia</a>` : '';
@@ -76,8 +81,8 @@ function card(e, T, file, score) {
   const t = T && T[e.type];
   const id = kid(file, e), on = known.has(id);
   const meta = [e.where, e.when].filter(Boolean).join(' · ');
-  const photo = e.img ? `<figure class="ph"><img src="${esc(e.img)}" alt="${esc(e.name)}" loading="lazy" decoding="async" onerror="this.closest('figure').remove()">${e.video ? '<span class="play" aria-hidden="true">▶</span>' : ''}</figure>` : '';
-  return `<article class="card${on ? ' known' : ''}" data-id="${esc(id)}" tabindex="0" role="button" aria-label="Open ${esc(e.name)}">${photo}<div class="cb"><div class="top">${t ? `<span class="tag solid" style="background:${t.c}">${esc(t.l)}</span>` : '<span></span>'}${score ? `<span class="score" title="Novelty score of its video, out of 100">${score}</span>` : ''}<button class="know" aria-pressed="${on}" aria-label="I know this" title="${on ? 'Known: click to unmark' : 'Mark as known'}">✓</button></div><h3>${esc(e.name)}</h3>${meta ? `<div class="meta">${esc(meta)}</div>` : ''}<p class="hook">${esc(hookOf(e))}</p>${!e.img && e.video ? '<span class="vid">▶ video</span>' : ''}</div></article>`;
+  const photo = imgOf(e) ? `<figure class="ph${e.img ? '' : ' yt'}"><img src="${esc(imgOf(e))}" alt="${esc(e.name)}" loading="lazy" decoding="async" onerror="${e.img ? "this.closest('figure').remove()" : ytErr}">${e.video ? '<span class="play" aria-hidden="true">▶</span>' : ''}</figure>` : '';
+  return `<article class="card${on ? ' known' : ''}" data-id="${esc(id)}" tabindex="0" role="button" aria-label="Open ${esc(e.name)}">${photo}<div class="cb"><div class="top">${t ? `<span class="tag solid" style="background:${t.c}">${esc(t.l)}</span>` : '<span></span>'}${score ? `<span class="score" title="Novelty score of its video, out of 100">${score}</span>` : ''}<button class="know" aria-pressed="${on}" aria-label="I know this" title="${on ? 'Known: click to unmark' : 'Mark as known'}">✓</button></div><h3>${esc(e.name)}</h3>${meta ? `<div class="meta">${esc(meta)}</div>` : ''}<p class="hook">${esc(hookOf(e))}</p>${!imgOf(e) && e.video ? '<span class="vid">▶ video</span>' : ''}</div></article>`;
 }
 
 /* Enlarged view: full text, video (YouTube first) and a source to read. */
@@ -163,10 +168,81 @@ function openItem(list, i, onKnow) {
     e.wiki ? `<a class="chip" href="https://en.wikipedia.org/wiki/${encodeURIComponent(e.wiki.replace(/ /g,'_'))}" target="_blank" rel="noopener">Wikipedia</a>` : ''].join('');
   dlg.innerHTML = `<div class="ibox${v && v.frame && v.tall ? ' tallv' : ''}"><div class="ibar"><i class="grab" aria-hidden="true"></i><button class="nav" data-go="-1" aria-label="Previous" ${i ? '' : 'disabled'}>‹</button><span>${list.length > 1 ? `${i + 1} / ${list.length}` : ''}</span><button class="nav" data-go="1" aria-label="Next" ${i < list.length - 1 ? '' : 'disabled'}>›</button><button class="know" aria-pressed="${on}" aria-label="I know this" title="${on ? 'Known: click to unmark' : 'Mark as known'}">✓</button><button class="nav x" aria-label="Close">×</button></div>
   ${media}<div class="ib">${sec ? `<div class="isec">${esc(sec)}</div>` : ''}${t ? `<span class="tag solid" style="background:${t.c}">${esc(t.l)}</span>` : ''}<h2>${esc(e.name)}</h2>${e.latin ? `<div class="lat">${esc(e.latin)}</div>` : ''}<div class="meta">${esc([e.where, e.when].filter(Boolean).join(' · '))}</div>
+  ${e.geo || e.month ? `<div class="glance">${e.geo ? `<div class="mini" data-geo="${e.geo.join(',')}"></div>` : ''}${e.month ? yearBar(e) : ''}</div>` : ''}
   ${e.behavior ? `<p class="hook">${esc(e.behavior)}</p>` : ''}${e.detail || e.what ? `<p>${esc(e.detail || e.what)}</p>` : ''}${e.origin ? `<p class="why"><b>How it began:</b> ${esc(e.origin)}</p>` : ''}${e.why ? `<p class="why"><b>${esc(whyLabel)}:</b> ${esc(e.why)}</p>` : ''}${e.cause ? `<p class="why"><b>Cause:</b> ${esc(e.cause)}</p>` : ''}${e.folklore ? `<p class="why"><b>Folklore:</b> ${esc(e.folklore)}</p>` : ''}
   ${(e.tags||[]).length ? `<div>${e.tags.map(x => `<span class="tag">${esc(x)}</span>`).join('')}</div>` : ''}${links ? `<div class="links">${links}</div>` : ''}${v && v.frame && e.img ? '' : ''}</div></div>`;
   if (!dlg.open) dlg.showModal();
   dlg.querySelector('.ibox').scrollTop = 0;
+  const mini = dlg.querySelector('.mini'); if (mini) miniMap(mini, e.geo);
+}
+
+/* The year at a glance: twelve months, the festival's days marked, today as a tick. Days come from "when"
+   ("15 to 19 Mar", "Around 5 Dec"); with no day the whole month is shaded. */
+const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+function yearBar(e) {
+  const doy = (m, d) => (Date.UTC(2026, m - 1, d) - Date.UTC(2026, 0, 1)) / 864e5;
+  const dim = m => new Date(Date.UTC(2026, m, 0)).getUTCDate();
+  const r = (e.when || '').match(/\b(\d{1,2})(?:\s*(?:to|-|and)\s*(\d{1,2}))?\s+([A-Z][a-z]{2})/);
+  const m = e.month;
+  let a, b, exact = false;
+  if (r && MON.indexOf(r[3]) + 1 === e.month) { a = doy(m, +r[1]); b = doy(m, +(r[2] || r[1])) + 1; exact = true; }
+  else { a = doy(m, 1); b = doy(m, dim(m)) + 1; }
+  const pc = x => (100 * x / 365).toFixed(2) + '%', now = new Date(), today = doy(now.getMonth() + 1, now.getDate());
+  return `<div class="year" title="${esc(e.when || MON[m - 1])}"><div class="yr">${MON.map((x, i) => `<span${i + 1 === m ? ' class="on"' : ''}>${x[0]}</span>`).join('')}
+    <i class="ymark${exact ? '' : ' soft'}" style="left:${pc(a)};width:max(6px,${pc(b - a)})"></i><i class="ynow" style="left:${pc(today)}" title="Today"></i></div></div>`;
+}
+
+/* A small map cropped to the region round the pin, with the country it falls in filled and named.
+   Country shapes: world-atlas 110m (TopoJSON, jsDelivr), decoded by topojson-client; Mercator done here. */
+const BOXES = [['Europe',-25,34,42,71],['Africa',-19,-36,53,38],['Middle East',25,12,63,43],['South Asia',60,5,98,37],['East Asia',95,18,147,54],
+  ['Southeast Asia',92,-11,142,24],['Central and North Asia',45,35,180,78],['North America',-170,7,-50,72],['Central America and the Caribbean',-118,6,-58,33],
+  ['South America',-83,-56,-33,13],['Oceania',110,-48,180,-5],['Antarctica',-180,-85,180,-60],['Pacific',-180,-45,-120,30]]
+  .map(([n, x0, y0, x1, y1]) => ({n, x0, y0, x1, y1, area: (x1 - x0) * (y1 - y0)})).sort((a, b) => a.area - b.area);
+let worldP;
+const world = () => worldP ??= new Promise((ok, no) => {
+  const s = document.createElement('script'); s.src = 'https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js';
+  s.onload = () => fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json').then(r => r.json()).then(t => ok(topojson.feature(t, t.objects.countries).features)).catch(no);
+  s.onerror = no; document.head.appendChild(s);
+});
+const merc = ([lon, lat]) => [lon, 180 / Math.PI * Math.log(Math.tan(Math.PI / 4 + Math.max(-85, Math.min(85, lat)) * Math.PI / 360))];
+const inRing = ([x, y], ring) => { let c = false; for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) { const [xi, yi] = ring[i], [xj, yj] = ring[j];
+  if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) c = !c; } return c; };
+const polys = f => f.geometry ? (f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates) : [];
+const inCountry = (pt, f) => polys(f).some(p => inRing(pt, p[0]) && !p.slice(1).some(h => inRing(pt, h)));
+async function miniMap(el, [lat, lng]) {
+  let F; try { F = await world(); } catch { el.remove(); return; }
+  if (!el.isConnected) return;
+  const pt = [lng, lat];
+  const box = BOXES.find(b => lng >= b.x0 && lng <= b.x1 && lat >= b.y0 && lat <= b.y1) || {n: 'World', x0: -180, y0: -60, x1: 180, y1: 80};
+  let home = F.find(f => inCountry(pt, f));
+  if (!home) {  /* a coast or an island too small for the 110m shapes: take the nearest country within ~4 degrees */
+    let best = 16; for (const f of F) for (const p of polys(f)) for (const [x, y] of p[0]) { const d = (x - lng) ** 2 + (y - lat) ** 2; if (d < best) { best = d; home = f; } }
+  }
+  /* a short, wide strip round the country: its height fits the country (padded), its width shows the neighbours.
+     Drawn at the element's own pixel size, so the labels read at body-text size. */
+  const W = Math.round(el.clientWidth) || 600, H = Math.round(el.clientHeight) || 110;
+  const part = home && (polys(home).find(p => inRing(pt, p[0])) || [...polys(home)].sort((a, b) => b[0].length - a[0].length)[0]);
+  let y0 = lat - 4, y1 = lat + 4, x0 = lng - 4, x1 = lng + 4;
+  if (part) { const xs = part[0].map(c => c[0]), ys = part[0].map(c => c[1]); x0 = Math.min(...xs); x1 = Math.max(...xs); y0 = Math.min(...ys); y1 = Math.max(...ys); }
+  const pad = Math.max(1, (y1 - y0) * 0.12); y0 = Math.max(-80, y0 - pad); y1 = Math.min(82, y1 + pad);
+  if (y1 - y0 < 7) { const c = (y0 + y1) / 2; y0 = c - 3.5; y1 = c + 3.5; }  /* tiny countries: keep some surroundings */
+  const [ax, ay] = merc([x0, y0]), [bx, by] = merc([x1, y1]), [mx, my] = merc(pt);
+  const k = Math.min(H / (by - ay), W / ((bx - ax) * 1.15)), cx = (ax + bx) / 2, cy = (ay + by) / 2;
+  const m = 34, sx = W / 2 + k * (mx - cx), sy = H / 2 - k * (my - cy);
+  const dx = sx < m ? m - sx : sx > W - m ? W - m - sx : 0, dy = sy < 14 ? 14 - sy : sy > H - 14 ? H - 14 - sy : 0;
+  const P = c => { const [x, y] = merc(c); return [W / 2 + k * (x - cx) + dx, H / 2 - k * (y - cy) + dy]; };
+  const path = f => polys(f).map(p => p.map(r => 'M' + r.map(c => P(c).map(v => v.toFixed(1)).join(',')).join('L') + 'Z').join('')).join('');
+  const vis = f => polys(f).some(p => p[0].some(c => { const [x, y] = P(c); return x > -200 && x < W + 200 && y > -200 && y < H + 200; }));
+  const [px, py] = P(pt);
+  let lab = '';
+  if (home) {  /* name the country beside the pin, flipped to stay inside the frame */
+    const name = home.properties.name, right = px < W * 0.62;
+    lab = `<text x="${(right ? px + 12 : px - 12).toFixed(1)}" y="${(py + 5).toFixed(1)}" text-anchor="${right ? 'start' : 'end'}" class="mlab">${esc(name)}</text>`;
+  }
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc((home ? home.properties.name + ', ' : '') + box.n)}">
+    <rect width="${W}" height="${H}" class="msea"/>${F.filter(vis).map(f => `<path d="${path(f)}" class="${f === home ? 'mhome' : 'mland'}"/>`).join('')}
+    <circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="9" class="mhalo"/><circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="4.5" class="mpin"/>${lab}
+    <text x="8" y="${H - 7}" class="mreg">${esc(box.n)}</text></svg>`;
 }
 dlg.addEventListener('click', ev => {
   if (dlg._wi != null) { if (ev.target.closest('.x')) dlg.close(); return; }  /* the watch list handles its own dialog */
@@ -465,7 +541,7 @@ async function globe(filter) {
   });
   gmap.on('click', 'pt', ev => {
     const f = ev.features[0], p = pins[f.properties.i], e = p.e;
-    const html = `<div class="gpop">${e.img ? `<img src="${esc(e.img)}" alt="" onerror="this.remove()">` : ''}<div class="gpb"><span class="tag solid" style="background:${p.sec.scope.acc}">${esc(p.sec.scope.l)} · ${esc(p.sec.l)}</span>
+    const html = `<div class="gpop">${imgOf(e) ? `<img src="${esc(imgOf(e))}" alt="" onerror="this.remove()">` : ''}<div class="gpb"><span class="tag solid" style="background:${p.sec.scope.acc}">${esc(p.sec.scope.l)} · ${esc(p.sec.l)}</span>
       <b>${esc(e.name)}</b><small>${esc(e.where || '')}</small><p>${esc(e.behavior || (e.what || e.detail || '').split('. ')[0] + '.')}</p>
       <button class="gopen" data-pin="${f.properties.i}">Open${e.video ? ' · ▶ video' : ''}</button> <a href="#${p.sec.scope.k}-${p.sec.k}" data-focus="${esc(p.id)}">Go to section</a>${known.has(p.id) ? ' <span class="kn">✓ known</span>' : ''}</div></div>`;
     new maplibregl.Popup({maxWidth: '300px', offset: 12}).setLngLat(f.geometry.coordinates).setHTML(html).addTo(gmap);

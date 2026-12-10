@@ -1146,6 +1146,137 @@
     "url": "https://en.wikipedia.org/wiki/Nan_Madol",
     "title": "Nan Madol - Wikipedia"
    }
+  },
+  {
+   "name": "Temples of Humankind (Damanhur)",
+   "where": "Vidracco, Piedmont, Italy",
+   "region": "Europe",
+   "when": "Excavated since 1978",
+   "type": "place",
+   "what": "Members of the Damanhur spiritual commune spent 14 years secretly digging a multi-level temple complex 30 metres into a mountain by hand. The underground halls are covered in stained glass, mosaics, and murals, and were only revealed to Italian authorities in 1992.",
+   "why": "Founder Oberto Airaudi and his followers built the chambers as a sacred art project and meditation centre without planning permission, later winning retroactive legal approval.",
+   "tags": [
+    "underground",
+    "commune",
+    "architecture",
+    "secret",
+    "italy"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=H12z2JBcQkw",
+    "start": 0,
+    "kind": "youtube",
+    "title": "La historia del extraordinario templo subterráneo de Damanhur, el más grande del mundo"
+   },
+   "wiki": "Federation of Damanhur",
+   "geo": [
+    45.431,
+    7.748
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/44/Federacion_de_Damanhur.jpg"
+  },
+  {
+   "name": "Q'eswachaka Grass Bridge",
+   "where": "Quehue, Cusco Region, Peru",
+   "region": "South America",
+   "when": "Every June",
+   "type": "craft",
+   "what": "Four Quechua communities cut down an old 38-metre suspension bridge over the Apurimac River and weave a brand new one from twisted q'oya grass in three days. Men anchor the heavy cables across the gorge while women braid the thinner cords.",
+   "why": "It is the last surviving hand-woven Inca rope bridge, renewed annually to preserve ancestral engineering and community ties.",
+   "tags": [
+    "inca",
+    "bridge",
+    "weaving",
+    "peru",
+    "craft"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=dql-D6JQ1Bc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Weaving the Bridge at Q’eswachaka"
+   },
+   "wiki": "Queshuachaca",
+   "geo": [
+    -14.381,
+    -71.484
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/25/IRB-6-BringingDeckMat-KC603-8.jpg"
+  },
+  {
+   "name": "Nakagin Capsule Tower",
+   "where": "Tokyo, Japan",
+   "region": "East Asia",
+   "when": "1972 to 2022",
+   "type": "place",
+   "what": "This 13-story Tokyo building consisted of 140 tiny prefabricated concrete boxes bolted onto two central shafts, each with a round window and built-in appliances. Every capsule was engineered to be unbolted and swapped out individually like a worn machine part.",
+   "why": "Architect Kisho Kurokawa built it as the flagship of Japan's Metabolist movement, which imagined cities growing and renewing like living organisms, though no capsule was ever replaced before demolition in 2022.",
+   "tags": [
+    "architecture",
+    "metabolism",
+    "tokyo"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=T886pUd3vQU",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Demolition footage of the Nakagin Capsule Tower in Tokyo | Dezeen"
+   },
+   "wiki": "Nakagin Capsule Tower",
+   "geo": [
+    35.666,
+    139.763
+   ]
+  },
+  {
+   "name": "Toronto's Fake Utility Houses",
+   "where": "Toronto, Canada",
+   "region": "North America",
+   "when": "Built early to mid-20th century",
+   "type": "place",
+   "what": "Dozens of ordinary-looking brick houses across Toronto have manicured lawns, chimneys, and curtained windows, yet no one has ever lived in them. Behind the residential facades sit high-voltage electrical transformers and substation gear.",
+   "why": "Toronto Hydro designed the substations to resemble neighborhood homes so they would blend into residential streets without sparking complaints from neighbors.",
+   "tags": [
+    "infrastructure",
+    "disguise",
+    "toronto"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=bQ7VDwzEml8",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Fake houses"
+   },
+   "geo": [
+    43.653,
+    -79.383
+   ]
+  },
+  {
+   "name": "Sampuru Food Replicas",
+   "where": "Gujo Hachiman and Tokyo, Japan",
+   "region": "East Asia",
+   "when": "Since the 1920s",
+   "type": "craft",
+   "what": "Japanese workshops hand-craft hyper-realistic plastic and wax models of every dish on a restaurant's menu, down to glistening broth, melting butter, and suspended chopsticks. Diners inspect the three-dimensional meals in storefront windows before stepping inside.",
+   "why": "The craft arose in early 20th-century Japan as Western-style department store restaurants needed a visual way to explain unfamiliar dishes to customers.",
+   "tags": [
+    "food models",
+    "craft",
+    "japan"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=vZnnSlfIgf0",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Japan's Fake Food | CNA Insider"
+   },
+   "wiki": "Food model",
+   "geo": [
+    35.749,
+    136.964
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Fakefood1.JPG/960px-Fakefood1.JPG"
   }
  ],
  "patterns": {

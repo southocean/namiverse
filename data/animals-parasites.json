@@ -980,6 +980,58 @@
     "kind": "youtube",
     "title": "Living worm removed from Australian woman's brain"
    }
+  },
+  {
+   "name": "Barrel amphipod",
+   "latin": "Phronima sedentaria",
+   "where": "Open oceans worldwide",
+   "behavior": "This transparent deep-sea crustacean hollows out gelatinous salps and uses the living barrel as a mobile nursery.",
+   "detail": "Females attack barrel-shaped plankton called salps, eat their insides, and climb into the empty gelatinous shell. They lay their eggs inside the barrel and propel it through the open ocean with their swimming legs, feeding their young until they disperse. Its four-eyed head and parasitic nursery reportedly helped inspire the creature design in the film Alien.",
+   "why": "The stolen barrel hides the amphipod and its brood from open-ocean predators while letting the mother steer toward food.",
+   "tags": [
+    "parasitism",
+    "deep-sea",
+    "crustacean",
+    "parenting"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=5CUQ40jWX5g",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Weird and Wonderful: The barrel amphipod devours its host"
+   },
+   "wiki": "Phronima sedentaria",
+   "geo": [
+    36.8,
+    -122.0
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Phronima_sedentaria_%28YPM_IZ_075000%29.jpeg/960px-Phronima_sedentaria_%28YPM_IZ_075000%29.jpeg"
+  },
+  {
+   "name": "Greenland shark eye copepod",
+   "latin": "Ommatokoita elongata",
+   "where": "Cold North Atlantic and Arctic waters",
+   "behavior": "This parasitic crustacean permanently anchors itself to the eyeball of a Greenland shark and feeds on its cornea.",
+   "detail": "The yellowish-white female copepod grows up to 3 centimeters long and embeds its feeding organ directly into the shark's eye tissue. Most Greenland sharks carry one in each eye, leaving them severely visually impaired or blind. Scientists once wondered if the parasite acted as a glowing lure, but there is no solid evidence that it is bioluminescent.",
+   "why": "The shark's eye offers a safe, nutrient-rich perch in the freezing deep sea. Greenland sharks survive the blindness because they hunt mostly by smell and electrical sensing in near-total darkness.",
+   "tags": [
+    "parasite",
+    "copepod",
+    "shark",
+    "arctic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=0-e3V0cQn2Y",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Greenland shark captured on baited video camera"
+   },
+   "wiki": "Ommatokoita",
+   "geo": [
+    73.03,
+    -85.15
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Greenland_shark_profile.jpg/960px-Greenland_shark_profile.jpg"
   }
  ],
  "patterns": {

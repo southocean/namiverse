@@ -309,3 +309,28 @@ dialog.item[open]::backdrop{opacity:var(--fade,1)}
   .sort select{max-width:none}
 }
 @media(max-width:600px){.prog .pk .bar{flex:1 1 30px;min-width:30px}.prog #ptext{flex:none}}
+
+/* the open card: no page or dialog scrollbar beside it, nor its own while it is being dragged */
+html:has(dialog.item[open]){overflow:hidden;scrollbar-gutter:stable}
+dialog.item{overflow:visible}
+.ibox.drag{overflow:hidden}
+/* glance row: the place on a small regional map, the time on a year bar */
+.glance{display:grid;gap:6px;margin:2px 0 12px}
+.mini{border-radius:10px;overflow:hidden;border:1px solid var(--line);height:96px;background:var(--line)}
+.mini svg{display:block;width:100%;height:100%}
+.msea{fill:color-mix(in srgb,var(--acc) 7%,var(--card))}
+.mland{fill:color-mix(in srgb,var(--ink) 13%,var(--card));stroke:var(--card);stroke-width:1}
+.mhome{fill:color-mix(in srgb,var(--acc) 42%,var(--card));stroke:var(--acc);stroke-width:1.2}
+.mpin{fill:var(--acc);stroke:#fff;stroke-width:2}
+.mhalo{fill:var(--acc);opacity:.22}
+.mlab{font:700 14px Inter,system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round}
+.mreg{font:600 11px Inter,system-ui,sans-serif;fill:var(--mute);letter-spacing:.06em;text-transform:uppercase}
+.year .yr{position:relative;display:grid;grid-template-columns:repeat(12,1fr);height:22px;border-radius:7px;overflow:hidden;background:color-mix(in srgb,var(--ink) 6%,var(--card));border:1px solid var(--line)}
+.year .yr span{display:grid;place-items:center;font:600 12px/1 Inter,sans-serif;color:var(--mute);border-left:1px solid var(--line);position:relative;z-index:1}
+.year .yr span:first-child{border-left:0}
+.year .yr span.on{color:var(--ink);font-weight:700}
+.ymark{position:absolute;top:0;bottom:0;background:var(--acc);opacity:.85;border-radius:3px}
+.ymark.soft{opacity:.3}
+.ynow{position:absolute;top:-2px;bottom:-2px;width:2px;margin-left:-1px;background:var(--ink);opacity:.55;z-index:2}
+.ph.yt img.lb{transform:scale(1.34)}
+@media(min-width:700px){.mini{height:110px}}

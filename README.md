@@ -2,7 +2,7 @@
 
 Nam's universe, said as one word. A personal encyclopedia of the extremes of all things, collected as the outer edge for a fictional universe. Organised by scope, in three rings:
 
-1. **Human** (innermost): culture at its edges. Festivals, sports & games, rites & celebrations (personal milestones too), death & the dead, food & drink, body & beauty, arts & music, belief & magic, law & society (incl. crime and outlaws), places people live, weapons & war.
+1. **Human** (innermost): culture at its edges. Festivals, sports & games, rites & celebrations (personal milestones too), death & the dead, food & drink, body & beauty, arts & music, belief & magic, law & society (incl. crime and outlaws), places people live, weapons & war, records & human obsessions (`human-records.json`).
 2. **Living** (other living things): **Animals** (flying, land, water, insects, parasites, mass spectacles, patterns) and **Plants & fungi** (plants, fungi & slime moulds, microbes & viruses).
 3. **Inanimate** (outermost): natural phenomena, disasters, weather & climate, matter & materials, space & cosmos.
 

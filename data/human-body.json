@@ -204,7 +204,9 @@
    "article": {
     "url": "https://en.wikipedia.org/wiki/Potong_gigi",
     "title": "Potong gigi - Wikipedia"
-   }
+   },
+   "wiki": "Balinese Hinduism",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/TanahLot_2014.JPG/960px-TanahLot_2014.JPG"
   },
   {
    "name": "Apatani nose plugs (Yaping Hullo)",
@@ -545,7 +547,8 @@
    "article": {
     "url": "https://www.vam.ac.uk/articles/corsets-crinolines-and-bustles-fashionable-victorian-underwear",
     "title": "Crinoline - Victoria and Albert Museum"
-   }
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Princess_Dagmar_of_Denmark_with_her_dog.jpg/960px-Princess_Dagmar_of_Denmark_with_her_dog.jpg"
   },
   {
    "name": "Miao silver regalia",
@@ -852,7 +855,8 @@
    "article": {
     "url": "https://pubmed.ncbi.nlm.nih.gov/29677510/",
     "title": "Physiological and Genetic Adaptations to Diving in Sea Nomads - NIH / PubMed"
-   }
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Semporna_Sabah_Malaysia_Igal-Dancer-01.jpg/960px-Semporna_Sabah_Malaysia_Igal-Dancer-01.jpg"
   },
   {
    "name": "Sherpa and Tibetan altitude genes",
@@ -1009,6 +1013,110 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/12747831/",
     "title": "Superior Underwater Vision in a Human Population of Sea Gypsies - NIH / PubMed"
    }
+  },
+  {
+   "name": "Joy Milne's Parkinson's Sense of Smell",
+   "where": "Perth, Scotland",
+   "region": "Europe",
+   "when": "Documented since 2015",
+   "type": "adaptation",
+   "what": "Retired nurse Joy Milne noticed a musky change in her husband's scent more than a decade before he was diagnosed with Parkinson's disease. In a blinded university test of worn T-shirts, she identified every Parkinson's patient and flagged one control subject who was diagnosed months later.",
+   "why": "Scientists think she has hereditary hyperosmia that lets her detect subtle changes in skin sebum chemistry caused by the disease. Her ability has helped researchers develop experimental skin-swab tests.",
+   "tags": [
+    "smell",
+    "sensory",
+    "parkinsons",
+    "hyperosmia"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Xjo2M-XMYfs",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Can you smell Parkinson's? - with Perdita Barran and Joy Milne"
+   },
+   "wiki": "Perdita Barran",
+   "geo": [
+    56.395,
+    -3.431
+   ]
+  },
+  {
+   "name": "James Harrison's Anti-D Blood Plasma",
+   "where": "New South Wales, Australia",
+   "region": "Oceania",
+   "when": "1954 to 2018",
+   "type": "adaptation",
+   "what": "Australian blood donor James Harrison carried a rare antibody in his plasma used to make Anti-D injections, which prevent Rhesus disease in newborns. He donated plasma 1,173 times over six decades, and his blood is credited with helping protect an estimated 2.4 million babies.",
+   "why": "Doctors believe his unusual antibody developed after he received large blood transfusions during lung surgery at age 14, inspiring him to become a lifelong donor.",
+   "tags": [
+    "blood",
+    "plasma",
+    "antibodies",
+    "australia"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=LevpHcd3gnc",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Man who saved 2.4 million babies by donating blood dies at 88"
+   },
+   "wiki": "James Harrison (blood donor)",
+   "geo": [
+    -33.869,
+    151.209
+   ]
+  },
+  {
+   "name": "Daniel Kish's Human Echolocation",
+   "where": "Long Beach, California, United States",
+   "region": "North America",
+   "when": "Documented since 2000s",
+   "type": "limits",
+   "what": "Blind since infancy, Daniel Kish navigates the world by clicking his tongue and listening to the returning echoes to build a mental map of nearby objects. He rides a mountain bike, hikes alone, and teaches other blind people to use the same technique.",
+   "why": "Brain scans show that expert human echolocators process acoustic echoes in the visual cortex, repurposing sight-related brain regions for sound.",
+   "tags": [
+    "echolocation",
+    "blindness",
+    "sensory",
+    "neuroplasticity"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=xATIyq3uZM4",
+    "start": 0,
+    "kind": "youtube",
+    "title": "Shorts: Daniel Kish's echolocation in action"
+   },
+   "wiki": "Daniel Kish",
+   "geo": [
+    33.77,
+    -118.194
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Daniel_Kish_-_PopTech_2011_-_Camden_Maine_USA_3.jpg/960px-Daniel_Kish_-_PopTech_2011_-_Camden_Maine_USA_3.jpg"
+  },
+  {
+   "name": "Scotland Yard Super-Recognizers",
+   "where": "London, United Kingdom",
+   "region": "Europe",
+   "when": "Since 2011",
+   "type": "limits",
+   "what": "London's Metropolitan Police maintains a unit of officers with a rare innate ability to remember faces they have seen only briefly. They identify suspects in grainy, low-angle surveillance footage where facial-recognition software often fails.",
+   "why": "Researchers estimate that only about 1 to 2 percent of people possess this extreme perceptual skill, which police harnessed after the 2011 London riots.",
+   "tags": [
+    "memory",
+    "perception",
+    "policing"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=_lcEhZm8iUE",
+    "start": 0,
+    "kind": "youtube",
+    "title": "London police using crime-fighting \"super recognizers\""
+   },
+   "wiki": "Super recogniser",
+   "geo": [
+    51.502,
+    -0.125
+   ]
   }
  ],
  "patterns": {

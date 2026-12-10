@@ -8,9 +8,11 @@
    "title": "'Bone collector' caterpillar wears dead insect body parts as disguise🐛🕷️",
    "channel": "New Scientist",
    "scope": "living",
-   "topic": "camouflage",
-   "subject": "Oʻahu bone-collector caterpillar",
-   "why": "An Oʻahu caterpillar enters spiderwebs to scavenge and wears dead insects' body parts on its silk case.",
+   "topic": "Insects & spiders",
+   "subject": "Oahu bone-collector caterpillar",
+   "why": "This carnivorous caterpillar sneaks into spiderwebs to scavenge prey and glues dead insect parts onto its silk case.",
+   "item": "animals-insects|Oahu bone-collector caterpillar",
+   "sec": "animals-insects",
    "parts": {
     "surprise": 25,
     "extreme": 25,
@@ -28,11 +30,12 @@
    "start": 0,
    "title": "Why Are There No Male Whalefish?",
    "channel": "SciShow",
-   "mins": 7.65,
    "scope": "living",
-   "topic": "extreme metamorphosis",
-   "subject": "Whalefish males and the tapetail transformation",
-   "why": "Three forms once assigned to three separate fish families turned out to be larval, male and female whalefish, and the adult males live on reserves stored in their livers.",
+   "topic": "Under water",
+   "subject": "Whalefish",
+   "why": "Three deep-sea fish once classified in separate families turned out to be the larvae, males, and females of the same fish.",
+   "item": "animals-water|Whalefish",
+   "sec": "animals-water",
    "parts": {
     "surprise": 25,
     "extreme": 25,
@@ -51,9 +54,11 @@
    "title": "外敵が巣に穴→自爆で修復　アブラムシ幼虫の行動発見",
    "channel": "朝日新聞",
    "scope": "living",
-   "topic": "colony defense",
-   "subject": "Suicidal gall repair by Japanese aphid soldiers",
-   "why": "In Japan, soldier aphids bleed a clot-forming fluid into holes in their colony's plant gall, and some die in the patch.",
+   "topic": "Insects & spiders",
+   "subject": "Gall-repairing soldier aphid",
+   "why": "Soldier aphids bleed a fast-clotting white fluid into holes in their plant gall, sealing the breach with their own bodies.",
+   "item": "animals-insects|Gall-repairing soldier aphid",
+   "sec": "animals-insects",
    "parts": {
     "surprise": 24,
     "extreme": 24,
@@ -94,11 +99,12 @@
    "start": 0,
    "title": "Lacrymaria: Vicious Long-Necked Predators",
    "channel": "Journey to the Microcosmos",
-   "mins": 9.62,
    "scope": "living",
-   "topic": "microbial predation",
-   "subject": "Long-necked ciliate Lacrymaria olor",
-   "why": "A single cell can unfold a hunting neck that reaches about 30 times its resting body length.",
+   "topic": "Microbes",
+   "subject": "Swan-necked ciliate",
+   "why": "This single-celled predator unfolds a hunting neck up to 30 times its resting body length in seconds.",
+   "item": "microbes|Swan-necked ciliate",
+   "sec": "plants-microbes",
    "parts": {
     "surprise": 25,
     "extreme": 25,
@@ -297,9 +303,11 @@
    "title": "Weird and Wonderful: Green bomber worms drop bioluminescent \"bombs\"",
    "channel": "MBARI (Monterey Bay Aquarium Research Institute)",
    "scope": "living",
-   "topic": "bioluminescent defense",
-   "subject": "Green bomber worms (Swima)",
-   "why": "Each deep-sea worm carries up to eight detachable organs that flare green when dropped as decoys.",
+   "topic": "Under water",
+   "subject": "Green bomber worm",
+   "why": "This swimming deep-sea worm drops detachable, glowing green organs to distract predators.",
+   "item": "animals-water|Green bomber worm",
+   "sec": "animals-water",
    "parts": {
     "surprise": 23,
     "extreme": 23,
@@ -340,11 +348,12 @@
    "start": 0,
    "title": "This Plant Attracts Bats With a Satellite Dish",
    "channel": "SciShow",
-   "mins": 3.53,
    "scope": "living",
-   "topic": "pollination",
-   "subject": "Cuban echo-reflecting vine Marcgravia evenia",
-   "why": "A dish-shaped leaf on this Cuban vine reflects echolocation calls so effectively that bats in an experiment found a feeder in about half the time.",
+   "topic": "Plants",
+   "subject": "Cuban echo-reflecting vine",
+   "why": "This rainforest vine grows a dish-shaped leaf that bounces bat echolocation calls back as a clear acoustic beacon.",
+   "item": "plants|Cuban echo-reflecting vine",
+   "sec": "plants-plants",
    "parts": {
     "surprise": 23,
     "extreme": 23,
@@ -381,6 +390,29 @@
    "rank": 17
   },
   {
+   "url": "https://www.youtube.com/watch?v=IutUwAk04RM",
+   "start": 0,
+   "title": "A Quick Look at the Biggest Explosion Ever Seen in the Universe",
+   "channel": "Chandra X-ray Observatory",
+   "scope": "inanimate",
+   "topic": "Space & cosmos",
+   "subject": "The Ophiuchus Supercluster Explosion",
+   "why": "An eruption from the central supermassive black hole of the Ophiuchus cluster carved a cavity in surrounding hot gas roughly 15 Milky Way galaxies wide.",
+   "item": "cosmos|The Ophiuchus Supercluster Explosion",
+   "sec": "inanimate-cosmos",
+   "parts": {
+    "surprise": 23,
+    "extreme": 25,
+    "obscure": 21,
+    "rare": 24
+   },
+   "score": 93,
+   "raters": {
+    "codex": 93
+   },
+   "rank": 18
+  },
+  {
    "url": "https://www.youtube.com/hashtag/kiviak",
    "start": 0,
    "title": "Why Greenland Ferments Birds Inside a Seal Skin (Kiviak)",
@@ -400,7 +432,7 @@
    "raters": {
     "codex": 93
    },
-   "rank": 18
+   "rank": 19
   },
   {
    "url": "https://www.youtube.com/shorts/kWcWVSyt97E",
@@ -423,28 +455,6 @@
    "raters": {
     "codex": 93
    },
-   "rank": 19
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=IutUwAk04RM",
-   "start": 0,
-   "title": "A Quick Look at the Biggest Explosion Ever Seen in the Universe",
-   "channel": "Chandra X-ray Observatory",
-   "mins": 1.22,
-   "scope": "inanimate",
-   "topic": "black hole eruptions",
-   "subject": "The Ophiuchus cluster’s giant explosion cavity",
-   "why": "An eruption from the Ophiuchus cluster’s central black hole carved a cavity in hot gas large enough to fit roughly 15 Milky Ways across.",
-   "parts": {
-    "surprise": 23,
-    "extreme": 25,
-    "obscure": 21,
-    "rare": 24
-   },
-   "score": 93,
-   "raters": {
-    "codex": 93
-   },
    "rank": 20
   },
   {
@@ -453,9 +463,11 @@
    "title": "Porphyrion’s Giant Jets (animation)",
    "channel": "caltech",
    "scope": "inanimate",
-   "topic": "black hole jets",
-   "subject": "Porphyrion’s 23-million-light-year jets",
-   "why": "Two jets from one supermassive black hole span about 23 million light-years from tip to tip.",
+   "topic": "Space & cosmos",
+   "subject": "Porphyrion's 23-Million-Light-Year Jets",
+   "why": "Two opposing jets fired from a single supermassive black hole span about 23 million light-years from tip to tip, roughly 140 times the width of the Milky Way.",
+   "item": "cosmos|Porphyrion's 23-Million-Light-Year Jets",
+   "sec": "inanimate-cosmos",
    "parts": {
     "surprise": 24,
     "extreme": 25,
@@ -565,11 +577,12 @@
    "start": 562,
    "title": "Double Supernova // Impossible Rings // Dark Brown Dwarfs",
    "channel": "Fraser Cain",
-   "mins": 19,
    "scope": "inanimate",
-   "topic": "minor planet rings",
-   "subject": "Quaoar’s ring beyond its Roche limit",
-   "why": "Quaoar’s outer ring orbits about 4,100 kilometers from its center, far enough out that particles might be expected to clump into a moon.",
+   "topic": "Space & cosmos",
+   "subject": "Quaoar's Impossible Ring",
+   "why": "The dwarf planet candidate Quaoar carries a dense ring orbiting about 4,100 kilometers from its center, well outside its classical Roche limit.",
+   "item": "cosmos|Quaoar's Impossible Ring",
+   "sec": "inanimate-cosmos",
    "parts": {
     "surprise": 22,
     "extreme": 24,
@@ -588,9 +601,11 @@
    "title": "Metallic water prepared for first time under terrestrial conditions",
    "channel": "IOCB Prague",
    "scope": "inanimate",
-   "topic": "metallic liquids",
-   "subject": "The gold-colored metallic water solution",
-   "why": "Researchers in Prague watched a thin layer of water turn gold as electrons from a sodium-potassium droplet made the layer metallic.",
+   "topic": "Matter & materials",
+   "subject": "Gold-Colored Metallic Water",
+   "why": "Pure water is normally an electrical insulator, and turning it metallic was long thought to require crushing pressures found only inside giant planets.",
+   "item": "matter|Gold-Colored Metallic Water",
+   "sec": "inanimate-matter",
    "parts": {
     "surprise": 24,
     "extreme": 23,
@@ -767,9 +782,11 @@
    "title": "NASA’s TESS Delivers New Insights Into an Ultrahot World",
    "channel": "NASA Goddard",
    "scope": "inanimate",
-   "topic": "exoplanet climates",
-   "subject": "KELT-9 b’s ultrahot polar orbit",
-   "why": "KELT-9 b reaches about 4,300 °C on its dayside and gets two summers and two winters during each 36-hour orbit around its star.",
+   "topic": "Space & cosmos",
+   "subject": "KELT-9b: The Star-Hot Exoplanet",
+   "why": "KELT-9b is the hottest known exoplanet, with a dayside temperature around 4,300 degrees Celsius, hotter than most stars in the galaxy.",
+   "item": "cosmos|KELT-9b: The Star-Hot Exoplanet",
+   "sec": "inanimate-cosmos",
    "parts": {
     "surprise": 22,
     "extreme": 25,
@@ -901,11 +918,12 @@
    "start": 0,
    "title": "Greenland tsunami shook earth for nine days | BBC News",
    "channel": "BBC News",
-   "mins": 2.27,
    "scope": "inanimate",
-   "topic": "landslide tsunamis",
-   "subject": "Dickson Fjord's nine-day seiche",
-   "why": "A 2023 rockslide set water sloshing back and forth in Greenland's Dickson Fjord, producing a seismic signal detected worldwide for nine days.",
+   "topic": "Natural phenomena",
+   "subject": "Dickson Fjord's Nine-Day Seiche",
+   "why": "In September 2023, a massive rockslide triggered a 200-meter tsunami in a remote Greenland fjord, trapping a standing wave that sloshed back and forth for nine straight days.",
+   "item": "phenomena|Dickson Fjord's Nine-Day Seiche",
+   "sec": "inanimate-phenomena",
    "parts": {
     "surprise": 24,
     "extreme": 25,
@@ -924,9 +942,11 @@
    "title": "大山祇神社 豊穣祈願 お田植祭 一人角力と早乙女田植え 2026.6.24放送",
    "channel": "今治CATV",
    "scope": "human",
-   "topic": "harvest rite",
-   "subject": "Hitori-zumō with the invisible rice spirit",
-   "why": "At Ōyamazumi Shrine, a lone wrestler grapples with an invisible rice spirit in a best-of-three match whose outcome is read as a harvest omen.",
+   "topic": "Belief & magic",
+   "subject": "Hitori-zumo (One-Man Sumo)",
+   "why": "A lone sumo wrestler steps into a ring at Oyamazumi Shrine and grapples with an invisible rice spirit in a best-of-three match.",
+   "item": "human-belief|Hitori-zumo (One-Man Sumo)",
+   "sec": "human-belief",
    "parts": {
     "surprise": 21,
     "extreme": 20,
@@ -985,6 +1005,29 @@
    "rank": 44
   },
   {
+   "url": "https://www.youtube.com/watch?v=VC3tAtXdaik",
+   "start": 0,
+   "title": "The harp sponge: an extraordinary new species of carnivorous sponge",
+   "channel": "MBARI (Monterey Bay Aquarium Research Institute)",
+   "scope": "living",
+   "topic": "Under water",
+   "subject": "Harp sponge",
+   "why": "Instead of filtering water, this deep-sea sponge snares small crustaceans on rows of hooked spines shaped like harp strings.",
+   "item": "animals-water|Harp sponge",
+   "sec": "animals-water",
+   "parts": {
+    "surprise": 23,
+    "extreme": 23,
+    "obscure": 21,
+    "rare": 23
+   },
+   "score": 90,
+   "raters": {
+    "codex": 90
+   },
+   "rank": 45
+  },
+  {
    "url": "https://www.youtube.com/watch?v=v3-W_sdv9Vo",
    "start": 0,
    "title": "What We Got Up To At The Bremen Drop Tower",
@@ -1005,7 +1048,7 @@
    "raters": {
     "codex": 90
    },
-   "rank": 45
+   "rank": 46
   },
   {
    "url": "https://www.youtube.com/shorts/2ftPFznOo4k",
@@ -1028,7 +1071,7 @@
    "raters": {
     "codex": 90
    },
-   "rank": 46
+   "rank": 47
   },
   {
    "url": "https://www.youtube.com/shorts/hYlav-nx4YU",
@@ -1051,29 +1094,30 @@
    "raters": {
     "codex": 90
    },
-   "rank": 47
+   "rank": 48
   },
   {
-   "url": "https://www.youtube.com/watch?v=VC3tAtXdaik",
+   "url": "https://www.youtube.com/watch?v=urBp2X5mBmQ",
    "start": 0,
-   "title": "The harp sponge: an extraordinary new species of carnivorous sponge",
-   "channel": "MBARI (Monterey Bay Aquarium Research Institute)",
-   "mins": 3.03,
+   "title": "Tentacled snake in action",
+   "channel": "Vanderbilt University",
    "scope": "living",
-   "topic": "deep-sea predation",
-   "subject": "Carnivorous harp sponge (Chondrocladia lyra)",
-   "why": "More than 3,300 meters down off California, this sponge snares small crustaceans on rows of hooked spicules arranged like harp strings.",
+   "topic": "Under water",
+   "subject": "Tentacled snake",
+   "why": "This aquatic snake fakes an attack on one side of a fish to trick it into swimming straight into its waiting jaws.",
+   "item": "animals-water|Tentacled snake",
+   "sec": "animals-water",
    "parts": {
     "surprise": 23,
     "extreme": 23,
-    "obscure": 21,
-    "rare": 23
+    "obscure": 20,
+    "rare": 24
    },
    "score": 90,
    "raters": {
     "codex": 90
    },
-   "rank": 48
+   "rank": 49
   },
   {
    "url": "https://www.youtube.com/hashtag/greatstorkderby",
@@ -1095,27 +1139,6 @@
    "raters": {
     "codex": 90
    },
-   "rank": 49
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=urBp2X5mBmQ",
-   "start": 0,
-   "title": "Tentacled snake in action",
-   "channel": "Vanderbilt University",
-   "scope": "living",
-   "topic": "hunting deception",
-   "subject": "Tentacled snake fakes an attack to make fish flee into its jaws",
-   "why": "A Southeast Asian tentacled snake flicks its body on one side of a fish, triggering an escape turn toward its waiting jaws on the other side.",
-   "parts": {
-    "surprise": 23,
-    "extreme": 23,
-    "obscure": 20,
-    "rare": 24
-   },
-   "score": 90,
-   "raters": {
-    "codex": 90
-   },
    "rank": 50
   },
   {
@@ -1124,9 +1147,11 @@
    "title": "Orchids that flower underground?! Flora Obscura with Chris Thorogood",
    "channel": "New Phytologist Foundation",
    "scope": "living",
-   "topic": "underground flowering",
-   "subject": "Australian underground orchids (Rhizanthella)",
-   "why": "These Australian orchids draw food through fungi and bloom beneath the soil.",
+   "topic": "Plants",
+   "subject": "Western underground orchid",
+   "why": "This leafless orchid spends its entire life, including flowering and setting seed, buried beneath the soil.",
+   "item": "plants|Western underground orchid",
+   "sec": "plants-plants",
    "parts": {
     "surprise": 23,
     "extreme": 24,
@@ -1743,9 +1768,11 @@
    "title": "The Great Daylight 1972 Fireball",
    "channel": "Rnastershake",
    "scope": "inanimate",
-   "topic": "atmospheric meteors",
-   "subject": "The 1972 Earth-grazing daylight fireball",
-   "why": "The meteoroid dipped to roughly 57 kilometres above Earth's surface, blazed across the daytime sky and escaped back into space over Canada.",
+   "topic": "Natural phenomena",
+   "subject": "The 1972 Great Daylight Fireball",
+   "why": "On August 10, 1972, a bus-sized asteroid dipped to about 57 kilometers above Earth, blazed across the bright afternoon sky for over a minute, and skipped back out into space.",
+   "item": "phenomena|The 1972 Great Daylight Fireball",
+   "sec": "inanimate-phenomena",
    "parts": {
     "surprise": 22,
     "extreme": 23,
@@ -1786,11 +1813,12 @@
    "start": 0,
    "title": "These ants can perform leg amputations and know when it's needed, study says",
    "channel": "ABC News",
-   "mins": 0.32,
    "scope": "living",
-   "topic": "social wound care",
-   "subject": "Florida carpenter ants selectively amputate injured legs",
-   "why": "Florida carpenter ants spend about 40 minutes chewing off a nestmate's leg after a thigh injury, but clean lower-leg wounds without amputating.",
+   "topic": "Insects & spiders",
+   "subject": "Florida carpenter ant",
+   "why": "Workers perform selective surgical amputations on injured nestmates, chewing off legs only when the wound is high enough for amputation to save them.",
+   "item": "animals-insects|Florida carpenter ant",
+   "sec": "animals-insects",
    "parts": {
     "surprise": 24,
     "extreme": 24,
@@ -1809,9 +1837,11 @@
    "title": "“Coldest” Lava in the World 🌋 Ol Doinyo Lengai, Tanzania",
    "channel": "Ryan Shirley",
    "scope": "inanimate",
-   "topic": "volcanology",
-   "subject": "Ol Doinyo Lengai carbonatite lava",
-   "why": "Tanzania's Ol Doinyo Lengai erupts unusually runny carbonate lava at roughly 500–600 °C, and the dark flows weather chalky white.",
+   "topic": "Natural phenomena",
+   "subject": "Ol Doinyo Lengai's Black Carbonatite Lava",
+   "why": "Ol Doinyo Lengai is the only active volcano on Earth that erupts natrocarbonatite lava, which is nearly as runny as water and erupts at just 500 to 600 degrees Celsius.",
+   "item": "phenomena|Ol Doinyo Lengai's Black Carbonatite Lava",
+   "sec": "inanimate-phenomena",
    "parts": {
     "surprise": 22,
     "extreme": 25,
@@ -1984,6 +2014,29 @@
    "rank": 88
   },
   {
+   "url": "https://www.youtube.com/watch?v=n_BIPF6a6Os",
+   "start": 0,
+   "title": "Piornal castigó a Jarramplas con 30 toneladas de nabos | | Muévete",
+   "channel": "Canal Extremadura",
+   "scope": "human",
+   "topic": "Festivals",
+   "subject": "Jarramplas",
+   "why": "A local volunteer dressed in a horned mask and colourful ribbons walks through town beating a drum while crowds hurl tens of tonnes of turnips at him.",
+   "item": "festivals|Jarramplas",
+   "sec": "human-festivals",
+   "parts": {
+    "surprise": 19,
+    "extreme": 22,
+    "obscure": 22,
+    "rare": 24
+   },
+   "score": 87,
+   "raters": {
+    "codex": 87
+   },
+   "rank": 89
+  },
+  {
    "url": "https://www.youtube.com/watch?v=GmbGa2TxL90",
    "start": 0,
    "title": "This Flower Changes Its Nectar When It Hears Bees! 😱🌼 | Oenothera drummondii",
@@ -1999,27 +2052,6 @@
     "extreme": 22,
     "obscure": 22,
     "rare": 19
-   },
-   "score": 87,
-   "raters": {
-    "codex": 87
-   },
-   "rank": 89
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=n_BIPF6a6Os",
-   "start": 0,
-   "title": "Piornal castigó a Jarramplas con 30 toneladas de nabos | | Muévete",
-   "channel": "Canal Extremadura",
-   "scope": "human",
-   "topic": "festival",
-   "subject": "Jarramplas turnip pelting",
-   "why": "In Piornal, Spain, crowds hurled 30 tonnes of turnips at a masked drummer during the festival filmed here.",
-   "parts": {
-    "surprise": 19,
-    "extreme": 22,
-    "obscure": 22,
-    "rare": 24
    },
    "score": 87,
    "raters": {
@@ -2050,6 +2082,29 @@
    "rank": 91
   },
   {
+   "url": "https://www.youtube.com/watch?v=DC15Gcasq-A",
+   "start": 0,
+   "title": "Save My Ink Forever Tattoo Preservation",
+   "channel": "Gail Rubin",
+   "scope": "human",
+   "topic": "Death & the dead",
+   "subject": "Postmortem Tattoo Preservation",
+   "why": "Specialist embalmers excise tattooed skin from a deceased person within days of death, preserve it with chemical treatments, and frame it like artwork for the family.",
+   "item": "human-death|Postmortem Tattoo Preservation",
+   "sec": "human-death",
+   "parts": {
+    "surprise": 22,
+    "extreme": 22,
+    "obscure": 21,
+    "rare": 22
+   },
+   "score": 87,
+   "raters": {
+    "codex": 87
+   },
+   "rank": 92
+  },
+  {
    "url": "https://www.youtube.com/shorts/BhYGkp6Gn8o",
    "start": 0,
    "title": "300 Players, 2 Poles, 2 Minutes: Japan's Bo-taoshi",
@@ -2065,27 +2120,6 @@
     "extreme": 23,
     "obscure": 21,
     "rare": 23
-   },
-   "score": 87,
-   "raters": {
-    "codex": 87
-   },
-   "rank": 92
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=DC15Gcasq-A",
-   "start": 0,
-   "title": "Save My Ink Forever Tattoo Preservation",
-   "channel": "Gail Rubin",
-   "scope": "human",
-   "topic": "memorial practice",
-   "subject": "Postmortem tattoo preservation",
-   "why": "At a 2016 funeral-industry convention in New Orleans, an embalmer explains how his business preserves and frames the actual tattooed skin of the deceased.",
-   "parts": {
-    "surprise": 22,
-    "extreme": 22,
-    "obscure": 21,
-    "rare": 22
    },
    "score": 87,
    "raters": {
@@ -2168,9 +2202,11 @@
    "title": "Palm cockatoos beat drum like Ringo Starr",
    "channel": "ANU TV",
    "scope": "living",
-   "topic": "courtship tool use",
-   "subject": "Palm cockatoos make and play drumsticks",
-   "why": "On Cape York Peninsula, male palm cockatoos snap off sticks and beat them against hollow trees in individually distinctive rhythms.",
+   "topic": "Flying animals",
+   "subject": "Palm cockatoo",
+   "why": "Males snap off branches, shape them into drumsticks, and beat regular, individual rhythms against hollow trees during courtship.",
+   "item": "animals-sky|Palm cockatoo",
+   "sec": "animals-sky",
    "parts": {
     "surprise": 22,
     "extreme": 24,
@@ -2188,11 +2224,12 @@
    "start": 0,
    "title": "Glass frogs hide their blood in a mirror-coated liver. #shorts #science #SciShow",
    "channel": "SciShow",
-   "mins": 0.87,
    "scope": "living",
-   "topic": "camouflage",
-   "subject": "Sleeping glass frog hides its red blood cells",
-   "why": "A sleeping glass frog can pack nearly 90 percent of its red blood cells into its liver, making the rest of its body harder to see.",
+   "topic": "Animals on land",
+   "subject": "Fleischmann's glass frog",
+   "why": "While sleeping on leaves, this frog packs nearly 90 percent of its red blood cells into its liver to turn itself transparent.",
+   "item": "animals-land|Fleischmann's glass frog",
+   "sec": "animals-land",
    "parts": {
     "surprise": 25,
     "extreme": 24,
@@ -2437,9 +2474,11 @@
    "title": "Springtails do the fastest backflip on earth!",
    "channel": "Ant Lab",
    "scope": "living",
-   "topic": "escape behaviour",
-   "subject": "Globular springtail's backflipping escape jump",
-   "why": "The tiny globular springtail can snap its forked spring against the ground and spin backward as fast as 368 rotations per second.",
+   "topic": "Insects & spiders",
+   "subject": "Globular springtail",
+   "why": "This tiny soil arthropod launches itself into the fastest backflip on Earth, spinning up to 368 times per second.",
+   "item": "animals-insects|Globular springtail",
+   "sec": "animals-insects",
    "parts": {
     "surprise": 20,
     "extreme": 25,
@@ -2458,9 +2497,11 @@
    "title": "Murciélago nóctulo caza aves en vuelo, confirma estudio",
    "channel": "NCCIberoamérica",
    "scope": "living",
-   "topic": "aerial hunting",
-   "subject": "Greater noctule bat catches birds in flight",
-   "why": "In Spain, researchers recorded greater noctule bats intercepting night-migrating birds in midair and chewing their prey while still flying.",
+   "topic": "Flying animals",
+   "subject": "Greater noctule bat",
+   "why": "Europe's largest bat hunts migrating songbirds high in the night sky, catching and eating them in midair.",
+   "item": "animals-sky|Greater noctule bat",
+   "sec": "animals-sky",
    "parts": {
     "surprise": 20,
     "extreme": 22,
@@ -2478,11 +2519,12 @@
    "start": 0,
    "title": "Cosmic Dust Rings Spotted by NASA’s James Webb Space Telescope",
    "channel": "NASA Jet Propulsion Laboratory",
-   "mins": 2.08,
    "scope": "inanimate",
-   "topic": "stellar dust",
-   "subject": "The recurring dust rings of Wolf–Rayet 140",
-   "why": "Two massive stars make a fresh dust shell when they swing close about every eight years, and Webb imaged at least 17 nested rings.",
+   "topic": "Space & cosmos",
+   "subject": "Wolf-Rayet 140's Cosmic Tree Rings",
+   "why": "Two massive stars orbiting each other produce a fresh shell of carbon-rich dust every time they swing close, roughly every 7.9 years.",
+   "item": "cosmos|Wolf-Rayet 140's Cosmic Tree Rings",
+   "sec": "inanimate-cosmos",
    "parts": {
     "surprise": 20,
     "extreme": 22,
@@ -2702,6 +2744,29 @@
    "rank": 120
   },
   {
+   "url": "https://www.youtube.com/watch?v=ygn8V5mHUBk",
+   "start": 0,
+   "title": "How One Spider Became (Mostly) Vegetarian",
+   "channel": "Bizarre Beasts",
+   "scope": "living",
+   "topic": "Insects & spiders",
+   "subject": "Vegetarian jumping spider",
+   "why": "Unlike almost all other spiders, this jumping spider gets most of its diet from plants by stealing nutritious tips from ant-guarded acacia trees.",
+   "item": "animals-insects|Vegetarian jumping spider",
+   "sec": "animals-insects",
+   "parts": {
+    "surprise": 20,
+    "extreme": 25,
+    "obscure": 16,
+    "rare": 25
+   },
+   "score": 86,
+   "raters": {
+    "codex": 86
+   },
+   "rank": 121
+  },
+  {
    "url": "https://www.youtube.com/shorts/VsI44Id9FXk",
    "start": 0,
    "title": "This Lichen Survived 18 Months in Open Space 🧡🚀 #shorts",
@@ -2722,7 +2787,7 @@
    "raters": {
     "codex": 86
    },
-   "rank": 121
+   "rank": 122
   },
   {
    "url": "https://www.youtube.com/shorts/LgjceQWYw60",
@@ -2740,28 +2805,6 @@
     "extreme": 25,
     "obscure": 16,
     "rare": 24
-   },
-   "score": 86,
-   "raters": {
-    "codex": 86
-   },
-   "rank": 122
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=ygn8V5mHUBk",
-   "start": 0,
-   "title": "How One Spider Became (Mostly) Vegetarian",
-   "channel": "Bizarre Beasts",
-   "mins": 6.57,
-   "scope": "living",
-   "topic": "feeding behaviour",
-   "subject": "Mostly vegetarian jumping spider Bagheera kiplingi",
-   "why": "In Mexico, this jumping spider dodges acacia-guarding ants to steal the nutritious plant tips the tree produces for them.",
-   "parts": {
-    "surprise": 20,
-    "extreme": 25,
-    "obscure": 16,
-    "rare": 25
    },
    "score": 86,
    "raters": {
@@ -2843,11 +2886,12 @@
    "start": 0,
    "title": "Earth's Two-Billion-Year-Old Nuclear Reactor",
    "channel": "SciShow",
-   "mins": 4.57,
    "scope": "inanimate",
-   "topic": "nuclear geology",
-   "subject": "Oklo natural fission reactors",
-   "why": "About two billion years ago, uranium deposits at Oklo in what is now Gabon sustained natural nuclear chain reactions.",
+   "topic": "Natural phenomena",
+   "subject": "Oklo Natural Nuclear Fission Reactors",
+   "why": "About two billion years ago, rich uranium deposits in Gabon sustained natural nuclear fission chain reactions for hundreds of thousands of years.",
+   "item": "phenomena|Oklo Natural Nuclear Fission Reactors",
+   "sec": "inanimate-phenomena",
    "parts": {
     "surprise": 25,
     "extreme": 25,
@@ -3158,9 +3202,11 @@
    "title": "What’s This Ridge on Iapetus?",
    "channel": "Fraser Cain",
    "scope": "inanimate",
-   "topic": "planetary landforms",
-   "subject": "The equatorial mountain ridge of Iapetus",
-   "why": "A mountain chain hugs the equator of Saturn’s moon Iapetus for roughly 1,300 kilometers.",
+   "topic": "Space & cosmos",
+   "subject": "Iapetus's Equatorial Mountain Wall",
+   "why": "A dramatic ridge of mountains up to 20 kilometers high runs almost straight along the equator of Saturn's moon Iapetus for roughly 1,300 kilometers.",
+   "item": "cosmos|Iapetus's Equatorial Mountain Wall",
+   "sec": "inanimate-cosmos",
    "parts": {
     "surprise": 19,
     "extreme": 24,
@@ -3172,6 +3218,29 @@
     "codex": 85
    },
    "rank": 141
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=RmP2Wth3OTA",
+   "start": 0,
+   "title": "Ogre-faced, net-casting spiders catch prey in dark of night",
+   "channel": "Cornell University",
+   "scope": "living",
+   "topic": "Insects & spiders",
+   "subject": "Ogre-faced spider",
+   "why": "This nocturnal spider holds a stretchy silk net between its front legs and lunges backward or downward to snare passing insects.",
+   "item": "animals-insects|Ogre-faced spider",
+   "sec": "animals-insects",
+   "parts": {
+    "surprise": 23,
+    "extreme": 24,
+    "obscure": 17,
+    "rare": 21
+   },
+   "score": 85,
+   "raters": {
+    "codex": 85
+   },
+   "rank": 142
   },
   {
    "url": "https://www.youtube.com/watch?v=4tg03bSCYgc",
@@ -3189,28 +3258,6 @@
     "extreme": 25,
     "obscure": 17,
     "rare": 24
-   },
-   "score": 85,
-   "raters": {
-    "codex": 85
-   },
-   "rank": 142
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=RmP2Wth3OTA",
-   "start": 0,
-   "title": "Ogre-faced, net-casting spiders catch prey in dark of night",
-   "channel": "Cornell University",
-   "mins": 2.7,
-   "scope": "living",
-   "topic": "hunting",
-   "subject": "Ogre-faced spider catches flying insects with a handheld net",
-   "why": "Florida ogre-faced spiders sense airborne prey through their legs and flip backward to catch it in a silk net.",
-   "parts": {
-    "surprise": 23,
-    "extreme": 24,
-    "obscure": 17,
-    "rare": 21
    },
    "score": 85,
    "raters": {
@@ -3269,11 +3316,12 @@
    "start": 0,
    "title": "Can you smell Parkinson's? - with Perdita Barran and Joy Milne",
    "channel": "The Royal Institution",
-   "mins": 12,
    "scope": "human",
-   "topic": "sensory ability",
-   "subject": "Joy Milne's ability to smell Parkinson's disease",
-   "why": "Scottish nurse Joy Milne detected a change in her husband's scent years before his Parkinson's diagnosis and later identified the scent on worn T-shirts.",
+   "topic": "Body & beauty",
+   "subject": "Joy Milne's Parkinson's Sense of Smell",
+   "why": "Retired nurse Joy Milne noticed a musky change in her husband's scent more than a decade before he was diagnosed with Parkinson's disease.",
+   "item": "human-body|Joy Milne's Parkinson's Sense of Smell",
+   "sec": "human-body",
    "parts": {
     "surprise": 24,
     "extreme": 24,
@@ -3384,9 +3432,11 @@
    "title": "参拝者が罵声…でも参道は笑顔　茨城・笠間の「悪態まつり」",
    "channel": "朝日新聞",
    "scope": "human",
-   "topic": "ritualized taboo",
-   "subject": "Akutai Matsuri cursing procession",
-   "why": "In Kasama, Japan, spectators shower 13 white-robed figures with insults as the procession climbs Mount Atago in silence.",
+   "topic": "Festivals",
+   "subject": "Akutai Matsuri (Cursing Festival)",
+   "why": "Thirteen priests dressed as white-robed tengu goblins hike silently up Mount Atago while spectators shout insults and curses at them.",
+   "item": "festivals|Akutai Matsuri (Cursing Festival)",
+   "sec": "human-festivals",
    "parts": {
     "surprise": 17,
     "extreme": 18,
@@ -3469,6 +3519,29 @@
    "rank": 154
   },
   {
+   "url": "https://www.youtube.com/watch?v=5CUQ40jWX5g",
+   "start": 0,
+   "title": "Weird and Wonderful: The barrel amphipod devours its host",
+   "channel": "MBARI (Monterey Bay Aquarium Research Institute)",
+   "scope": "living",
+   "topic": "Parasites",
+   "subject": "Barrel amphipod",
+   "why": "This transparent deep-sea crustacean hollows out gelatinous salps and uses the living barrel as a mobile nursery.",
+   "item": "animals-parasites|Barrel amphipod",
+   "sec": "animals-parasites",
+   "parts": {
+    "surprise": 22,
+    "extreme": 22,
+    "obscure": 21,
+    "rare": 19
+   },
+   "score": 84,
+   "raters": {
+    "codex": 84
+   },
+   "rank": 155
+  },
+  {
    "url": "https://music.youtube.com/search?q=%23petretoma",
    "start": 0,
    "title": "Romania's Modern Strigoi and the Last Vampire Trial #Shorts",
@@ -3483,27 +3556,6 @@
     "extreme": 20,
     "obscure": 21,
     "rare": 22
-   },
-   "score": 84,
-   "raters": {
-    "codex": 84
-   },
-   "rank": 155
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=5CUQ40jWX5g",
-   "start": 0,
-   "title": "Weird and Wonderful: The barrel amphipod devours its host",
-   "channel": "MBARI (Monterey Bay Aquarium Research Institute)",
-   "scope": "living",
-   "topic": "marine parasitism",
-   "subject": "Barrel amphipod (Phronima sedentaria)",
-   "why": "In Monterey Canyon, researchers filmed this crustacean brooding its eggs inside the hollowed-out body of a salp.",
-   "parts": {
-    "surprise": 22,
-    "extreme": 22,
-    "obscure": 21,
-    "rare": 19
    },
    "score": 84,
    "raters": {
@@ -3647,6 +3699,29 @@
    "rank": 162
   },
   {
+   "url": "https://www.youtube.com/watch?v=H12z2JBcQkw",
+   "start": 0,
+   "title": "La historia del extraordinario templo subterráneo de Damanhur, el más grande del mundo",
+   "channel": "BBC News Mundo",
+   "scope": "human",
+   "topic": "Arts & music",
+   "subject": "Temples of Humankind (Damanhur)",
+   "why": "Members of the Damanhur spiritual commune spent 14 years secretly digging a multi-level temple complex 30 metres into a mountain by hand.",
+   "item": "human-arts|Temples of Humankind (Damanhur)",
+   "sec": "human-arts",
+   "parts": {
+    "surprise": 20,
+    "extreme": 23,
+    "obscure": 17,
+    "rare": 24
+   },
+   "score": 84,
+   "raters": {
+    "codex": 84
+   },
+   "rank": 163
+  },
+  {
    "url": "https://www.youtube.com/watch?v=veQkt4tS0Tc",
    "start": 0,
    "title": "Mexican Pointy Boots",
@@ -3662,27 +3737,6 @@
     "extreme": 24,
     "obscure": 17,
     "rare": 22
-   },
-   "score": 84,
-   "raters": {
-    "codex": 84
-   },
-   "rank": 163
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=H12z2JBcQkw",
-   "start": 0,
-   "title": "La historia del extraordinario templo subterráneo de Damanhur, el más grande del mundo",
-   "channel": "BBC News Mundo",
-   "scope": "human",
-   "topic": "underground architecture",
-   "subject": "Damanhur’s Temples of Humankind",
-   "why": "Members of an Italian commune secretly carved a network of decorated temple halls into rock about 30 metres underground.",
-   "parts": {
-    "surprise": 20,
-    "extreme": 23,
-    "obscure": 17,
-    "rare": 24
    },
    "score": 84,
    "raters": {
@@ -3764,9 +3818,11 @@
    "title": "Weaving the Bridge at Q’eswachaka",
    "channel": "SmithsonianNMAI",
    "scope": "human",
-   "topic": "bridge building",
-   "subject": "Annual renewal of the Q’eswachaka grass bridge",
-   "why": "Four Quechua communities rebuild a 124-foot suspension bridge over Peru’s Apurímac River from woven grass every year.",
+   "topic": "Arts & music",
+   "subject": "Q'eswachaka Grass Bridge",
+   "why": "Four Quechua communities cut down an old 38-metre suspension bridge over the Apurimac River and weave a brand new one from twisted q'oya grass in three days.",
+   "item": "human-arts|Q'eswachaka Grass Bridge",
+   "sec": "human-arts",
    "parts": {
     "surprise": 21,
     "extreme": 24,
@@ -3808,9 +3864,11 @@
    "title": "Lake Peigneur (disappearing lake) History Channel footage",
    "channel": "imladynocturne",
    "scope": "inanimate",
-   "topic": "mining disaster",
-   "subject": "Lake Peigneur salt-mine drainage disaster",
-   "why": "In 1980, Louisiana's Lake Peigneur drained into an underlying salt mine so rapidly that its outlet canal temporarily flowed backward.",
+   "topic": "Natural phenomena",
+   "subject": "Lake Peigneur Salt-Mine Drainage Disaster",
+   "why": "In November 1980, an oil rig accidentally punctured the ceiling of a salt mine beneath shallow freshwater Lake Peigneur, turning the entire lake into a giant whirlpool drain.",
+   "item": "phenomena|Lake Peigneur Salt-Mine Drainage Disaster",
+   "sec": "inanimate-disasters",
    "parts": {
     "surprise": 22,
     "extreme": 24,
@@ -4166,6 +4224,29 @@
    "rank": 185
   },
   {
+   "url": "https://www.youtube.com/watch?v=vrZ2hNZsCuE",
+   "start": 0,
+   "title": "Tiger Moth Jams Bat Sonar",
+   "channel": "WIRED",
+   "scope": "living",
+   "topic": "Insects & spiders",
+   "subject": "Sonar-jamming tiger moth",
+   "why": "This moth fires up to 4,500 ultrasonic clicks per second to jam the echolocation of hunting bats.",
+   "item": "animals-insects|Sonar-jamming tiger moth",
+   "sec": "animals-insects",
+   "parts": {
+    "surprise": 22,
+    "extreme": 22,
+    "obscure": 18,
+    "rare": 21
+   },
+   "score": 83,
+   "raters": {
+    "codex": 83
+   },
+   "rank": 186
+  },
+  {
    "url": "https://www.youtube.com/watch?v=1XkPeN3AWIE",
    "start": 0,
    "title": "The Bowerbird's Grand Performance! | Life Story | BBC Earth",
@@ -4186,7 +4267,7 @@
    "raters": {
     "codex": 83
    },
-   "rank": 186
+   "rank": 187
   },
   {
    "url": "https://www.youtube.com/shorts/4k0xFyRSCxY",
@@ -4209,7 +4290,7 @@
    "raters": {
     "codex": 83
    },
-   "rank": 187
+   "rank": 188
   },
   {
    "url": "https://www.youtube.com/shorts/P9G1y7KkjXM",
@@ -4232,7 +4313,7 @@
    "raters": {
     "codex": 83
    },
-   "rank": 188
+   "rank": 189
   },
   {
    "url": "https://www.youtube.com/watch?v=XCzzlf38L3U",
@@ -4255,7 +4336,7 @@
    "raters": {
     "codex": 83
    },
-   "rank": 189
+   "rank": 190
   },
   {
    "url": "https://www.youtube.com/shorts/wZ8Awwyewgc",
@@ -4273,27 +4354,6 @@
     "extreme": 23,
     "obscure": 18,
     "rare": 24
-   },
-   "score": 83,
-   "raters": {
-    "codex": 83
-   },
-   "rank": 190
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=vrZ2hNZsCuE",
-   "start": 0,
-   "title": "Tiger Moth Jams Bat Sonar",
-   "channel": "WIRED",
-   "scope": "living",
-   "topic": "acoustic defense",
-   "subject": "Tiger moth Bertholdia trigona jams bat echolocation",
-   "why": "A tiger moth can fire hundreds of ultrasonic clicks in a tenth of a second, interfering with a bat's ability to locate it.",
-   "parts": {
-    "surprise": 22,
-    "extreme": 22,
-    "obscure": 18,
-    "rare": 21
    },
    "score": 83,
    "raters": {
@@ -4489,11 +4549,12 @@
    "start": 0,
    "title": "Weird Places: Movile Cave",
    "channel": "SciShow",
-   "mins": 4.5,
    "scope": "inanimate",
-   "topic": "cave geochemistry",
-   "subject": "Movile Cave's sulfide-rich underground lake",
-   "why": "More than 20 metres below ground in Romania, microbes using sulfur compounds and methane support a cave food web in complete darkness.",
+   "topic": "Natural phenomena",
+   "subject": "Movile Cave's Sealed Toxic Ecosystem",
+   "why": "Hidden more than 20 meters underground, Movile Cave was cut off from sunlight and surface water for roughly 5.5 million years.",
+   "item": "phenomena|Movile Cave's Sealed Toxic Ecosystem",
+   "sec": "inanimate-phenomena",
    "parts": {
     "surprise": 21,
     "extreme": 23,
@@ -4505,6 +4566,29 @@
     "codex": 83
    },
    "rank": 200
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=nREYBx4eZf8",
+   "start": 0,
+   "title": "White bellbirds produce loudest bird call ever recorded",
+   "channel": "SciNews",
+   "scope": "living",
+   "topic": "Flying animals",
+   "subject": "White bellbird",
+   "why": "Males produce the loudest bird call ever recorded, blasting roughly 125 decibels directly into a nearby female's face.",
+   "item": "animals-sky|White bellbird",
+   "sec": "animals-sky",
+   "parts": {
+    "surprise": 18,
+    "extreme": 25,
+    "obscure": 15,
+    "rare": 25
+   },
+   "score": 83,
+   "raters": {
+    "codex": 83
+   },
+   "rank": 201
   },
   {
    "url": "https://www.youtube.com/hashtag/verkhoyansk",
@@ -4526,7 +4610,7 @@
    "raters": {
     "codex": 83
    },
-   "rank": 201
+   "rank": 202
   },
   {
    "url": "https://www.youtube.com/watch?v=MOCbhSsuzXw",
@@ -4549,7 +4633,7 @@
    "raters": {
     "codex": 83
    },
-   "rank": 202
+   "rank": 203
   },
   {
    "url": "https://www.youtube.com/shorts/xKLFgkhLnlk",
@@ -4565,27 +4649,6 @@
    "parts": {
     "surprise": 20,
     "extreme": 23,
-    "obscure": 15,
-    "rare": 25
-   },
-   "score": 83,
-   "raters": {
-    "codex": 83
-   },
-   "rank": 203
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=nREYBx4eZf8",
-   "start": 0,
-   "title": "White bellbirds produce loudest bird call ever recorded",
-   "channel": "SciNews",
-   "scope": "living",
-   "topic": "courtship",
-   "subject": "White bellbird's exceptionally loud courtship call",
-   "why": "Male white bellbirds recorded in Brazil reached about 125 decibels and delivered their loudest call with a female perched close by.",
-   "parts": {
-    "surprise": 18,
-    "extreme": 25,
     "obscure": 15,
     "rare": 25
    },
@@ -4918,9 +4981,11 @@
    "title": "'Fireball Festival' in El Salvador commemorates historic volcano eruption | AFP",
    "channel": "AFP News Agency",
    "scope": "human",
-   "topic": "commemorative festival",
-   "subject": "Nejapa's Bolas de Fuego",
-   "why": "In Nejapa, El Salvador, two teams throw flaming balls at each other in a festival associated with the 1658 eruption of the San Salvador volcano.",
+   "topic": "Festivals",
+   "subject": "Bolas de Fuego (Balls of Fire)",
+   "why": "Two teams of young men hurl rag balls soaked in kerosene and set alight at one another through the town's main street.",
+   "item": "festivals|Bolas de Fuego (Balls of Fire)",
+   "sec": "human-festivals",
    "parts": {
     "surprise": 19,
     "extreme": 21,
@@ -5096,11 +5161,12 @@
    "start": 0,
    "title": "A Boy And His Atom: The World's Smallest Movie",
    "channel": "IBM",
-   "mins": 1.57,
    "scope": "inanimate",
-   "topic": "atomic manipulation",
-   "subject": "IBM’s stop-motion movie made by moving molecules",
-   "why": "IBM researchers made 242 stop-motion frames by moving individual carbon monoxide molecules across a copper surface with a scanning tunneling microscope.",
+   "topic": "Matter & materials",
+   "subject": "A Boy and His Atom",
+   "why": "IBM physicists created the world's smallest stop-motion movie by arranging individual carbon monoxide molecules on a copper surface into 242 frames.",
+   "item": "matter|A Boy and His Atom",
+   "sec": "inanimate-matter",
    "parts": {
     "surprise": 21,
     "extreme": 25,
@@ -5165,9 +5231,11 @@
    "title": "This CRAB Told My FORTUNE (It's Not Good!) 😱😱",
    "channel": "Phils Guide to the World!",
    "scope": "human",
-   "topic": "divination",
-   "subject": "Kapsiki crab divination in Rhumsiki",
-   "why": "In Rhumsiki, Cameroon, a diviner interprets how a live crab rearranges small objects in a clay pot to answer a client's question.",
+   "topic": "Belief & magic",
+   "subject": "Kapsiki Crab Divination",
+   "why": "A diviner places a live freshwater crab inside a clay pot filled with sand, sticks, stones, and calabash pieces representing people and life events.",
+   "item": "human-belief|Kapsiki Crab Divination",
+   "sec": "human-belief",
    "parts": {
     "surprise": 17,
     "extreme": 17,
@@ -6021,9 +6089,11 @@
    "title": "Mausoleum uses LED Buddhas to remember loved ones",
    "channel": "AP Archive",
    "scope": "human",
-   "topic": "funerary architecture",
-   "subject": "Tokyo's Ruriden LED Buddha mausoleum",
-   "why": "At Tokyo's Ruriden mausoleum, swiping a card singles out a relative's resting place by lighting up one of 2,046 glass Buddhas.",
+   "topic": "Death & the dead",
+   "subject": "Ruriden LED Buddha Mausoleum",
+   "why": "Inside Koukokuji Temple, 2,046 crystal Buddha statues line a darkened hall and glow in shifting LED colours.",
+   "item": "human-death|Ruriden LED Buddha Mausoleum",
+   "sec": "human-death",
    "parts": {
     "surprise": 15,
     "extreme": 19,
@@ -6104,6 +6174,29 @@
    "rank": 271
   },
   {
+   "url": "https://www.youtube.com/watch?v=UKQ2mkLWfjw",
+   "start": 0,
+   "title": "How Ulexite Works: Nature's Own Fiber-Optic Marvel",
+   "channel": "vt.physics",
+   "scope": "inanimate",
+   "topic": "Matter & materials",
+   "subject": "Ulexite (TV Rock)",
+   "why": "Polished slabs of the borate mineral ulexite act as natural fiber-optic cables.",
+   "item": "matter|Ulexite (TV Rock)",
+   "sec": "inanimate-matter",
+   "parts": {
+    "surprise": 22,
+    "extreme": 22,
+    "obscure": 17,
+    "rare": 19
+   },
+   "score": 80,
+   "raters": {
+    "codex": 80
+   },
+   "rank": 272
+  },
+  {
    "url": "https://www.youtube.com/watch?v=P8gcn59eMiI",
    "start": 780,
    "title": "Come Snorkel With Me — Pure Relaxation — Hideaway Island Underwater Post Office | Vanuatu 4K POV",
@@ -6117,27 +6210,6 @@
     "extreme": 22,
     "obscure": 17,
     "rare": 24
-   },
-   "score": 80,
-   "raters": {
-    "codex": 80
-   },
-   "rank": 272
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=UKQ2mkLWfjw",
-   "start": 0,
-   "title": "How Ulexite Works: Nature's Own Fiber-Optic Marvel",
-   "channel": "vt.physics",
-   "scope": "inanimate",
-   "topic": "mineral optics",
-   "subject": "Ulexite fiber-optic image transmission",
-   "why": "In a polished piece of ulexite, thousands of parallel mineral fibers carry the image of text from the bottom face to the top.",
-   "parts": {
-    "surprise": 22,
-    "extreme": 22,
-    "obscure": 17,
-    "rare": 19
    },
    "score": 80,
    "raters": {
@@ -6215,6 +6287,29 @@
    "rank": 276
   },
   {
+   "url": "https://www.youtube.com/watch?v=cEw74DoCv6Q",
+   "start": 0,
+   "title": "MBARI researchers film chance encounter with a rare deep-sea bigfin squid",
+   "channel": "MBARI (Monterey Bay Aquarium Research Institute)",
+   "scope": "living",
+   "topic": "Under water",
+   "subject": "Bigfin squid",
+   "why": "This ghostly deep-sea squid holds its arms bent at sharp right angles, dangling threadlike filaments up to several meters long.",
+   "item": "animals-water|Bigfin squid",
+   "sec": "animals-water",
+   "parts": {
+    "surprise": 20,
+    "extreme": 23,
+    "obscure": 15,
+    "rare": 22
+   },
+   "score": 80,
+   "raters": {
+    "codex": 80
+   },
+   "rank": 277
+  },
+  {
    "url": "https://www.youtube.com/shorts/12yGi8TTqJM",
    "start": 0,
    "title": "Inside Ethiopia's Danakil Depression: Boiling Acid Pools & 120°F Heat",
@@ -6235,7 +6330,7 @@
    "raters": {
     "codex": 80
    },
-   "rank": 277
+   "rank": 278
   },
   {
    "url": "https://www.youtube.com/shorts/fAHre_pFXyg",
@@ -6258,7 +6353,7 @@
    "raters": {
     "codex": 80
    },
-   "rank": 278
+   "rank": 279
   },
   {
    "url": "https://www.youtube.com/watch?v=qxs6mlL-1Ho",
@@ -6274,27 +6369,6 @@
     "extreme": 25,
     "obscure": 15,
     "rare": 24
-   },
-   "score": 80,
-   "raters": {
-    "codex": 80
-   },
-   "rank": 279
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=cEw74DoCv6Q",
-   "start": 0,
-   "title": "MBARI researchers film chance encounter with a rare deep-sea bigfin squid",
-   "channel": "MBARI (Monterey Bay Aquarium Research Institute)",
-   "scope": "living",
-   "topic": "deep-sea anatomy",
-   "subject": "Bigfin squid (Magnapinna)",
-   "why": "At 3,277 meters near Davidson Seamount, the squid held its arms out at sharp angles with long, threadlike filaments trailing below.",
-   "parts": {
-    "surprise": 20,
-    "extreme": 23,
-    "obscure": 15,
-    "rare": 22
    },
    "score": 80,
    "raters": {
@@ -6423,9 +6497,11 @@
    "title": "Inside the Fuggerei: The world’s oldest social housing | Living Differently",
    "channel": "DW Cultures",
    "scope": "human",
-   "topic": "social housing",
-   "subject": "Augsburg’s Fuggerei",
-   "why": "Residents of Augsburg’s Fuggerei pay €0.88 in annual base rent and are expected to say three prayers a day for the founder and his family.",
+   "topic": "Places people live",
+   "subject": "The Fuggerei",
+   "why": "Residents of this walled housing complex pay an annual base rent of 0.88 euros, the modern equivalent of one Rhenish guilder, a rate unchanged for five centuries.",
+   "item": "human-places|The Fuggerei",
+   "sec": "human-places",
    "parts": {
     "surprise": 17,
     "extreme": 25,
@@ -6505,6 +6581,29 @@
    "rank": 289
   },
   {
+   "url": "https://www.youtube.com/watch?v=jZCZF-HxeUk",
+   "start": 2398,
+   "title": "Battle of Castle Itter: When German And American Soldiers Fought Side-by-Side",
+   "channel": "War Stories",
+   "scope": "human",
+   "topic": "Weapons & war",
+   "subject": "Battle of Castle Itter",
+   "why": "Five days after Hitler's death, American soldiers, defecting German Wehrmacht troops, an Austrian resistance fighter, and French VIP prisoners fought side by side to defend a medieval castle from a Waffen-SS assault.",
+   "item": "human-war|Battle of Castle Itter",
+   "sec": "human-war",
+   "parts": {
+    "surprise": 20,
+    "extreme": 23,
+    "obscure": 12,
+    "rare": 25
+   },
+   "score": 80,
+   "raters": {
+    "codex": 80
+   },
+   "rank": 290
+  },
+  {
    "url": "https://www.youtube.com/watch?v=z6EEkXOwFWA",
    "start": 0,
    "title": "This rare condition causes his gut to produce alcohol",
@@ -6518,27 +6617,6 @@
     "extreme": 22,
     "obscure": 12,
     "rare": 23
-   },
-   "score": 80,
-   "raters": {
-    "codex": 80
-   },
-   "rank": 290
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=jZCZF-HxeUk",
-   "start": 2398,
-   "title": "Battle of Castle Itter: When German And American Soldiers Fought Side-by-Side",
-   "channel": "War Stories",
-   "scope": "human",
-   "topic": "wartime alliance",
-   "subject": "Battle of Castle Itter",
-   "why": "In May 1945, American soldiers and German army defectors fought together to defend French prisoners at an Austrian castle.",
-   "parts": {
-    "surprise": 20,
-    "extreme": 23,
-    "obscure": 12,
-    "rare": 25
    },
    "score": 80,
    "raters": {
@@ -6839,6 +6917,29 @@
    "rank": 304
   },
   {
+   "url": "https://www.youtube.com/watch?v=ergxhnOmFUE",
+   "start": 0,
+   "title": "Secrets of Velvet Worm Slime | ScienceTake | The New York Times",
+   "channel": "The New York Times",
+   "scope": "living",
+   "topic": "Animals on land",
+   "subject": "Velvet worm",
+   "why": "This ancient, caterpillar-like predator entangles prey by firing two oscillating jets of liquid that harden into a sticky mesh.",
+   "item": "animals-land|Velvet worm",
+   "sec": "animals-land",
+   "parts": {
+    "surprise": 21,
+    "extreme": 21,
+    "obscure": 18,
+    "rare": 19
+   },
+   "score": 79,
+   "raters": {
+    "codex": 79
+   },
+   "rank": 305
+  },
+  {
    "url": "https://www.youtube.com/shorts/PYGS6m7uZ8M",
    "start": 0,
    "title": "Witnessing the Ancient Fire Spirit Ritual of Kerala | Theyyam #Shorts",
@@ -6859,7 +6960,7 @@
    "raters": {
     "codex": 79
    },
-   "rank": 305
+   "rank": 306
   },
   {
    "url": "https://www.youtube.com/watch?v=xi5bF2Kj8P0",
@@ -6882,7 +6983,7 @@
    "raters": {
     "codex": 79
    },
-   "rank": 306
+   "rank": 307
   },
   {
    "url": "https://www.youtube.com/watch?v=FpwLrAf3kng",
@@ -6896,27 +6997,6 @@
    "parts": {
     "surprise": 20,
     "extreme": 22,
-    "obscure": 18,
-    "rare": 19
-   },
-   "score": 79,
-   "raters": {
-    "codex": 79
-   },
-   "rank": 307
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=ergxhnOmFUE",
-   "start": 0,
-   "title": "Secrets of Velvet Worm Slime | ScienceTake | The New York Times",
-   "channel": "The New York Times",
-   "scope": "living",
-   "topic": "hunting",
-   "subject": "Velvet worm sprays a crossing mesh of slime",
-   "why": "A velvet worm entangles prey by firing two jets of liquid that whip back and forth and form sticky threads.",
-   "parts": {
-    "surprise": 21,
-    "extreme": 21,
     "obscure": 18,
     "rare": 19
    },
@@ -7501,9 +7581,11 @@
    "title": "World Nettle Eating Championship sees plucky contestants eat painful plants",
    "channel": "The Independent",
    "scope": "human",
-   "topic": "eating contest",
-   "subject": "Dorset World Nettle Eating Championship",
-   "why": "At the Bottle Inn in Dorset, competitors eat raw stinging-nettle leaves and are scored by the length of the bare stalks they leave behind.",
+   "topic": "Sports & games",
+   "subject": "World Nettle Eating Championship",
+   "why": "Competitors sit for one hour stripping and eating raw stinging-nettle leaves from 60-centimetre stalks.",
+   "item": "human-sports|World Nettle Eating Championship",
+   "sec": "human-sports",
    "parts": {
     "surprise": 16,
     "extreme": 19,
@@ -7540,6 +7622,29 @@
    "rank": 335
   },
   {
+   "url": "https://www.youtube.com/watch?v=AwsCkYL9VH0",
+   "start": 0,
+   "title": "Cocullo, in 15 mila per il rito dei Serpari",
+   "channel": "TV SEI",
+   "scope": "human",
+   "topic": "Festivals",
+   "subject": "Feast of the Snake Catchers (Festa dei Serpari)",
+   "why": "Local snake catchers drape dozens of live, non-venomous snakes over a wooden statue of Saint Dominic before carrying it through the mountain village.",
+   "item": "festivals|Feast of the Snake Catchers (Festa dei Serpari)",
+   "sec": "human-festivals",
+   "parts": {
+    "surprise": 17,
+    "extreme": 19,
+    "obscure": 18,
+    "rare": 24
+   },
+   "score": 78,
+   "raters": {
+    "codex": 78
+   },
+   "rank": 336
+  },
+  {
    "url": "https://www.youtube.com/shorts/zmTcQRNaMVA",
    "start": 0,
    "title": "Discover Languages 015 | How Guugu and Yimithirr languages give directions using cardinal directions",
@@ -7560,7 +7665,7 @@
    "raters": {
     "codex": 78
    },
-   "rank": 336
+   "rank": 337
   },
   {
    "url": "https://www.youtube.com/watch?v=EpsrwfXEnhE",
@@ -7578,27 +7683,6 @@
     "extreme": 25,
     "obscure": 18,
     "rare": 14
-   },
-   "score": 78,
-   "raters": {
-    "codex": 78
-   },
-   "rank": 337
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=AwsCkYL9VH0",
-   "start": 0,
-   "title": "Cocullo, in 15 mila per il rito dei Serpari",
-   "channel": "TV SEI",
-   "scope": "human",
-   "topic": "religious procession",
-   "subject": "Cocullo's Feast of the Snake Catchers",
-   "why": "In Cocullo, Italy, residents drape live snakes over a statue of Saint Dominic before carrying it through the streets.",
-   "parts": {
-    "surprise": 17,
-    "extreme": 19,
-    "obscure": 18,
-    "rare": 24
    },
    "score": 78,
    "raters": {
@@ -7818,9 +7902,11 @@
    "title": "Man who saved 2.4 million babies by donating blood dies at 88",
    "channel": "ABC News",
    "scope": "human",
-   "topic": "medical oddity",
-   "subject": "James Harrison's anti-D plasma",
-   "why": "One Australian donor's antibody-rich plasma helped make anti-D treatment credited with protecting an estimated 2.4 million babies from a potentially fatal blood incompatibility.",
+   "topic": "Body & beauty",
+   "subject": "James Harrison's Anti-D Blood Plasma",
+   "why": "Australian blood donor James Harrison carried a rare antibody in his plasma used to make Anti-D injections, which prevent Rhesus disease in newborns.",
+   "item": "human-body|James Harrison's Anti-D Blood Plasma",
+   "sec": "human-body",
    "parts": {
     "surprise": 18,
     "extreme": 25,
@@ -8604,6 +8690,29 @@
    "rank": 382
   },
   {
+   "url": "https://www.youtube.com/watch?v=P2bOd75wdOA",
+   "start": 0,
+   "title": "This curious critter is a worm like no other: The pigbutt worm",
+   "channel": "MBARI (Monterey Bay Aquarium Research Institute)",
+   "scope": "living",
+   "topic": "Under water",
+   "subject": "Pigbutt worm",
+   "why": "This deep-sea worm floats in midwater like a tiny balloon and looks strikingly like a pig's rear.",
+   "item": "animals-water|Pigbutt worm",
+   "sec": "animals-water",
+   "parts": {
+    "surprise": 14,
+    "extreme": 16,
+    "obscure": 24,
+    "rare": 22
+   },
+   "score": 76,
+   "raters": {
+    "codex": 76
+   },
+   "rank": 383
+  },
+  {
    "url": "https://www.youtube.com/watch?v=u8LcByNCFcQ",
    "start": 0,
    "title": "We Found a Deep Sea Dandelion",
@@ -8618,27 +8727,6 @@
     "extreme": 16,
     "obscure": 24,
     "rare": 21
-   },
-   "score": 76,
-   "raters": {
-    "codex": 76
-   },
-   "rank": 383
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=P2bOd75wdOA",
-   "start": 0,
-   "title": "This curious critter is a worm like no other: The pigbutt worm",
-   "channel": "MBARI (Monterey Bay Aquarium Research Institute)",
-   "scope": "living",
-   "topic": "deep-sea feeding",
-   "subject": "Pigbutt worm (Chaetopterus pugaporcinus)",
-   "why": "Filmed at about 1,080 meters in Monterey Canyon, this round worm floats in open water and catches drifting food in mucus.",
-   "parts": {
-    "surprise": 14,
-    "extreme": 16,
-    "obscure": 24,
-    "rare": 22
    },
    "score": 76,
    "raters": {
@@ -8788,9 +8876,11 @@
    "title": "The Dunmow Flitch Trial (1930)",
    "channel": "British Pathé",
    "scope": "human",
-   "topic": "marriage custom",
-   "subject": "Dunmow Flitch marriage trials",
-   "why": "In this 1930 Essex newsreel, a married couple answers to a mock court for a side of bacon by swearing to a year and a day of marital harmony.",
+   "topic": "Rites & celebrations",
+   "subject": "Dunmow Flitch Trials",
+   "why": "Married couples appear before a mock court of a judge, barristers, and a jury of six bachelors and six maidens to prove they have not wished themselves unmarried for a year and a day.",
+   "item": "human-rites|Dunmow Flitch Trials",
+   "sec": "human-rites",
    "parts": {
     "surprise": 16,
     "extreme": 17,
@@ -8850,6 +8940,52 @@
    "rank": 393
   },
   {
+   "url": "https://www.youtube.com/watch?v=RroNMAvfLKc",
+   "start": 0,
+   "title": "Red-eyed tree frog embryos hatch to escape snake",
+   "channel": "SciNews",
+   "scope": "living",
+   "topic": "Animals on land",
+   "subject": "Red-eyed treefrog",
+   "why": "Unborn embryos detect the vibrations of an attacking snake and hatch within seconds to escape.",
+   "item": "animals-land|Red-eyed treefrog",
+   "sec": "animals-land",
+   "parts": {
+    "surprise": 21,
+    "extreme": 21,
+    "obscure": 17,
+    "rare": 17
+   },
+   "score": 76,
+   "raters": {
+    "codex": 76
+   },
+   "rank": 394
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=2Qdzdfr_4Ws",
+   "start": 0,
+   "title": "2023 March 12 - Saturn's Hyperion: A Moon with Odd Craters",
+   "channel": "APOD Podcast",
+   "scope": "inanimate",
+   "topic": "Space & cosmos",
+   "subject": "Hyperion: The Sponge Moon",
+   "why": "Saturn's irregularly shaped moon Hyperion is riddled with deep, sharp-edged craters that make it look like a floating sea sponge.",
+   "item": "cosmos|Hyperion: The Sponge Moon",
+   "sec": "inanimate-cosmos",
+   "parts": {
+    "surprise": 17,
+    "extreme": 20,
+    "obscure": 17,
+    "rare": 22
+   },
+   "score": 76,
+   "raters": {
+    "codex": 76
+   },
+   "rank": 395
+  },
+  {
    "url": "https://www.youtube.com/shorts/xT53lyXYNcc",
    "start": 0,
    "title": "The Real \"Dynamite Tree\" Whose Fruit Explodes And Fires Seeds At 150 MPH 💥 #shorts #sandboxtree",
@@ -8865,48 +9001,6 @@
     "extreme": 23,
     "obscure": 17,
     "rare": 16
-   },
-   "score": 76,
-   "raters": {
-    "codex": 76
-   },
-   "rank": 394
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=RroNMAvfLKc",
-   "start": 0,
-   "title": "Red-eyed tree frog embryos hatch to escape snake",
-   "channel": "SciNews",
-   "scope": "living",
-   "topic": "escape behaviour",
-   "subject": "Red-eyed treefrog embryos hatch early during a snake attack",
-   "why": "In Panama, red-eyed treefrog embryos can detect vibrations from a snake attack and hatch within seconds, dropping into the water below.",
-   "parts": {
-    "surprise": 21,
-    "extreme": 21,
-    "obscure": 17,
-    "rare": 17
-   },
-   "score": 76,
-   "raters": {
-    "codex": 76
-   },
-   "rank": 395
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=2Qdzdfr_4Ws",
-   "start": 0,
-   "title": "2023 March 12 - Saturn's Hyperion: A Moon with Odd Craters",
-   "channel": "APOD Podcast",
-   "scope": "inanimate",
-   "topic": "porous moons",
-   "subject": "Hyperion’s sponge-like craters",
-   "why": "About 40 percent of Hyperion’s volume is thought to be empty space, and deep, dark-bottomed craters give the moon the appearance of a sponge.",
-   "parts": {
-    "surprise": 17,
-    "extreme": 20,
-    "obscure": 17,
-    "rare": 22
    },
    "score": 76,
    "raters": {
@@ -9467,11 +9561,12 @@
    "start": 0,
    "title": "Die Republik Kugelmugel im Wiener Prater - Eine Reportage",
    "channel": "DK8KW",
-   "mins": 2.1,
    "scope": "human",
-   "topic": "micronation",
+   "topic": "Places people live",
    "subject": "Republic of Kugelmugel",
-   "why": "An artist turned a spherical house into a self-declared republic that now sits behind its own border fence in Vienna’s Prater.",
+   "why": "Artist Edwin Lipburger built a spherical house and declared it an independent micronation after a dispute with Austrian authorities over building permits.",
+   "item": "human-places|Republic of Kugelmugel",
+   "sec": "human-places",
    "parts": {
     "surprise": 14,
     "extreme": 16,
@@ -9920,11 +10015,12 @@
    "start": 0,
    "title": "The Siberian Traps: A 250 Million Year Old Crime Scene",
    "channel": "SciShow",
-   "mins": 5.47,
    "scope": "inanimate",
-   "topic": "flood basalt volcanism",
-   "subject": "Siberian Traps eruptions",
-   "why": "About 252 million years ago, vast eruptions and magma intrusions in Siberia coincided with the most severe known mass extinction.",
+   "topic": "Natural phenomena",
+   "subject": "The Siberian Traps Eruptions",
+   "why": "About 252 million years ago, fissures across Siberia poured out up to four million cubic kilometers of basalt lava, burying an area roughly the size of Western Europe.",
+   "item": "phenomena|The Siberian Traps Eruptions",
+   "sec": "inanimate-disasters",
    "parts": {
     "surprise": 15,
     "extreme": 25,
@@ -9988,11 +10084,12 @@
    "start": 0,
    "title": "Deadly Crystal Cave | National Geographic",
    "channel": "National Geographic",
-   "mins": 5.73,
    "scope": "inanimate",
-   "topic": "cave mineralogy",
+   "topic": "Natural phenomena",
    "subject": "Naica Cave of the Crystals",
-   "why": "Gypsum crystals more than 10 metres long cross a chamber beneath Naica, Mexico, where the hot, humid air severely limits visits.",
+   "why": "Lying 300 meters beneath a working mine in Mexico, this horseshoe-shaped chamber holds the largest natural crystals ever found, with milky selenite gypsum beams reaching up to 12 meters long and weighing 55 tons.",
+   "item": "phenomena|Naica Cave of the Crystals",
+   "sec": "inanimate-phenomena",
    "parts": {
     "surprise": 20,
     "extreme": 25,
@@ -10556,11 +10653,12 @@
    "start": 0,
    "title": "Soaring Over Titan: Extraterrestrial Land of Lakes",
    "channel": "NASA Jet Propulsion Laboratory",
-   "mins": 1.45,
    "scope": "inanimate",
-   "topic": "extraterrestrial seas",
-   "subject": "The methane and ethane seas of Titan",
-   "why": "Near Titan’s north pole, liquid methane and ethane fill lakes and seas including Kraken Mare, which stretches roughly 1,000 kilometers.",
+   "topic": "Space & cosmos",
+   "subject": "The Methane Seas of Titan",
+   "why": "Titan is the only world besides Earth known to hold stable bodies of liquid on its surface, with rivers, lakes, and seas clustered near its north pole.",
+   "item": "cosmos|The Methane Seas of Titan",
+   "sec": "inanimate-cosmos",
    "parts": {
     "surprise": 19,
     "extreme": 24,
@@ -10579,9 +10677,11 @@
    "title": "Saturn's Unique Hexagon in Full View",
    "channel": "NASA Jet Propulsion Laboratory",
    "scope": "inanimate",
-   "topic": "planetary jet streams",
-   "subject": "Saturn’s six-sided polar jet stream",
-   "why": "Cassini recorded a persistent six-sided jet stream roughly 30,000 kilometers wide around Saturn’s north pole.",
+   "topic": "Space & cosmos",
+   "subject": "Saturn's North Polar Hexagon",
+   "why": "A persistent, six-sided jet stream roughly 30,000 kilometers wide encircles Saturn's north pole, with each straight side wider than Earth.",
+   "item": "cosmos|Saturn's North Polar Hexagon",
+   "sec": "inanimate-cosmos",
    "parts": {
     "surprise": 20,
     "extreme": 24,
@@ -10928,6 +11028,29 @@
    "rank": 485
   },
   {
+   "url": "https://www.youtube.com/watch?v=ub026tuG-40",
+   "start": 0,
+   "title": "Image Sequence of V838 Monocerotis Epochs",
+   "channel": "Space Telescope Science Institute",
+   "scope": "inanimate",
+   "topic": "Space & cosmos",
+   "subject": "The light echo of V838 Monocerotis",
+   "why": "In early 2002, this star briefly became one of the brightest in the Milky Way.",
+   "item": "cosmos|The light echo of V838 Monocerotis",
+   "sec": "inanimate-cosmos",
+   "parts": {
+    "surprise": 18,
+    "extreme": 18,
+    "obscure": 17,
+    "rare": 20
+   },
+   "score": 73,
+   "raters": {
+    "codex": 73
+   },
+   "rank": 486
+  },
+  {
    "url": "https://www.youtube.com/shorts/aDP2xd2uLV0",
    "start": 0,
    "title": "Hanging Coffins of Sagada #philippines #ytshorts",
@@ -10943,27 +11066,6 @@
     "extreme": 19,
     "obscure": 17,
     "rare": 21
-   },
-   "score": 73,
-   "raters": {
-    "codex": 73
-   },
-   "rank": 486
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=ub026tuG-40",
-   "start": 0,
-   "title": "Image Sequence of V838 Monocerotis Epochs",
-   "channel": "Space Telescope Science Institute",
-   "scope": "inanimate",
-   "topic": "light echoes",
-   "subject": "The light echo of V838 Monocerotis",
-   "why": "Eight Hubble images show light from a 2002 stellar outburst successively illuminating different layers of dust around the star.",
-   "parts": {
-    "surprise": 18,
-    "extreme": 18,
-    "obscure": 17,
-    "rare": 20
    },
    "score": 73,
    "raters": {
@@ -10995,6 +11097,29 @@
    "rank": 488
   },
   {
+   "url": "https://www.youtube.com/watch?v=WgHY7KCiVKo",
+   "start": 0,
+   "title": "This Town Has No Doors, No Locks and No Crime",
+   "channel": "Great Big Story",
+   "scope": "human",
+   "topic": "Places people live",
+   "subject": "Shani Shingnapur (The Doorless Village)",
+   "why": "For generations, homes, shops, and even a commercial bank branch in this Indian village were built with open frames and no front doors or locks.",
+   "item": "human-places|Shani Shingnapur (The Doorless Village)",
+   "sec": "human-places",
+   "parts": {
+    "surprise": 16,
+    "extreme": 19,
+    "obscure": 16,
+    "rare": 22
+   },
+   "score": 73,
+   "raters": {
+    "codex": 73
+   },
+   "rank": 489
+  },
+  {
    "url": "https://m.youtube.com/shorts/43UPXZR6p_A",
    "start": 0,
    "title": "कुंभ विवाह क्या है? मिट्टी के घड़े से शादी क्यों? 🏺 | Kumbh Vivah Ritual",
@@ -11010,27 +11135,6 @@
     "extreme": 20,
     "obscure": 16,
     "rare": 18
-   },
-   "score": 73,
-   "raters": {
-    "codex": 73
-   },
-   "rank": 489
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=WgHY7KCiVKo",
-   "start": 0,
-   "title": "This Town Has No Doors, No Locks and No Crime",
-   "channel": "Great Big Story",
-   "scope": "human",
-   "topic": "religious custom",
-   "subject": "Doorless buildings in Shani Shingnapur",
-   "why": "Many households in Shani Shingnapur, Maharashtra, traditionally leave their entrances without doors because they trust the deity Shani to protect them.",
-   "parts": {
-    "surprise": 16,
-    "extreme": 19,
-    "obscure": 16,
-    "rare": 22
    },
    "score": 73,
    "raters": {
@@ -11454,11 +11558,12 @@
    "start": 0,
    "title": "Redstem Filaree (Erodium cicutarium) seed drilling into Soil",
    "channel": "BYUI Applied Plant Science Department",
-   "mins": 0.83,
    "scope": "living",
-   "topic": "seed dispersal",
-   "subject": "Self-drilling redstem filaree seed",
-   "why": "The fruit splits into five seed-bearing pieces, each with a tail that coils and uncoils with changing humidity and screws its seed into the soil.",
+   "topic": "Plants",
+   "subject": "Redstem filaree",
+   "why": "Its seeds carry corkscrew tails that drill themselves into the ground using changes in air humidity.",
+   "item": "plants|Redstem filaree",
+   "sec": "plants-plants",
    "parts": {
     "surprise": 21,
     "extreme": 19,
@@ -11500,9 +11605,11 @@
    "title": "Exploding Orchid Pollen 🌸",
    "channel": "Facts In Motion",
    "scope": "living",
-   "topic": "pollination",
-   "subject": "Catasetum orchids that fire pollen",
-   "why": "Male Catasetum orchids from tropical America fire a sticky pollen packet onto a bee when it brushes a trigger inside the flower.",
+   "topic": "Plants",
+   "subject": "Catasetum orchid",
+   "why": "Male flowers fire a sticky pollen packet at visiting bees with enough force to knock them off the blossom.",
+   "item": "plants|Catasetum orchid",
+   "sec": "plants-plants",
    "parts": {
     "surprise": 17,
     "extreme": 19,
@@ -11561,6 +11668,29 @@
    "rank": 513
   },
   {
+   "url": "https://www.youtube.com/watch?v=yXSmo24ut-8",
+   "start": 0,
+   "title": "The Blind Assassin Of The Desert | Planet Earth II",
+   "channel": "BBC Earth",
+   "scope": "living",
+   "topic": "Animals on land",
+   "subject": "Namib golden mole",
+   "why": "This blind mammal swims through loose desert sand and hunts by listening to vibrations from the surface.",
+   "item": "animals-land|Namib golden mole",
+   "sec": "animals-land",
+   "parts": {
+    "surprise": 17,
+    "extreme": 19,
+    "obscure": 15,
+    "rare": 21
+   },
+   "score": 72,
+   "raters": {
+    "codex": 72
+   },
+   "rank": 514
+  },
+  {
    "url": "https://m.youtube.com/shorts/j-XxnQ84tjM",
    "start": 0,
    "title": "Ivrea Orange Battle Italy 🇮🇹🍊 #shorts",
@@ -11581,7 +11711,7 @@
    "raters": {
     "codex": 72
    },
-   "rank": 514
+   "rank": 515
   },
   {
    "url": "https://www.youtube.com/shorts/kNeGG-Zftjo",
@@ -11594,28 +11724,6 @@
    "why": "Velvety green algae spheres that roll across the lakebed and rise and sink with the sun.",
    "item": "plants|Marimo moss balls",
    "sec": "plants-plants",
-   "parts": {
-    "surprise": 17,
-    "extreme": 19,
-    "obscure": 15,
-    "rare": 21
-   },
-   "score": 72,
-   "raters": {
-    "codex": 72
-   },
-   "rank": 515
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=yXSmo24ut-8",
-   "start": 0,
-   "title": "The Blind Assassin Of The Desert | Planet Earth II",
-   "channel": "BBC Earth",
-   "mins": 2.15,
-   "scope": "living",
-   "topic": "hunting",
-   "subject": "Namib golden mole hunts from inside a sand dune",
-   "why": "In the Namib Desert, a blind golden mole travels just under the sand and locates prey moving above it.",
    "parts": {
     "surprise": 17,
     "extreme": 19,
@@ -11795,9 +11903,11 @@
    "title": "Baarle: Living in Two Countries in the Same Town",
    "channel": "DW Cultures",
    "scope": "human",
-   "topic": "border settlement",
-   "subject": "The Belgian–Dutch border through Baarle’s houses",
-   "why": "The Belgian–Dutch border cuts through houses in Baarle, where the location of a front door can determine a home’s official address.",
+   "topic": "Places people live",
+   "subject": "Baarle-Hertog and Baarle-Nassau",
+   "why": "A tangle of 22 Belgian exclaves and 8 Dutch counter-exclaves cuts straight through streets, shops, and living rooms in one town.",
+   "item": "human-places|Baarle-Hertog and Baarle-Nassau",
+   "sec": "human-places",
    "parts": {
     "surprise": 17,
     "extreme": 24,
@@ -11815,11 +11925,12 @@
    "start": 0,
    "title": "Hang Son Doong — The World’s Largest Cave",
    "channel": "Ryan Deboodt",
-   "mins": 6.38,
    "scope": "inanimate",
-   "topic": "cave geology",
-   "subject": "Sơn Đoòng's underground forest",
-   "why": "Inside Vietnam's Sơn Đoòng cave, collapsed sections of ceiling admit enough sunlight for trees to grow far inside the cave system.",
+   "topic": "Natural phenomena",
+   "subject": "Son Doong's underground forest",
+   "why": "Deep inside Hang Son Doong, the world's largest known cave passage by volume, lush tropical jungles grow beneath the earth.",
+   "item": "phenomena|Son Doong's underground forest",
+   "sec": "inanimate-phenomena",
    "parts": {
     "surprise": 18,
     "extreme": 24,
@@ -12546,9 +12657,11 @@
    "title": "Tonga volcano shockwave seen from space",
    "channel": "Simon Proud",
    "scope": "inanimate",
-   "topic": "volcanic atmospheric waves",
+   "topic": "Natural phenomena",
    "subject": "Hunga Tonga's globe-circling pressure wave",
-   "why": "Satellite data show waves from the January 2022 eruption spreading around Earth and converging again over western Algeria.",
+   "why": "On January 15, 2022, an underwater volcanic eruption in Tonga unleashed the largest atmospheric explosion recorded by modern instruments.",
+   "item": "phenomena|Hunga Tonga's globe-circling pressure wave",
+   "sec": "inanimate-disasters",
    "parts": {
     "surprise": 17,
     "extreme": 24,
@@ -13002,9 +13115,11 @@
    "title": "Shorts: Daniel Kish's echolocation in action",
    "channel": "PopTech",
    "scope": "human",
-   "topic": "sensory ability",
-   "subject": "Daniel Kish's human echolocation",
-   "why": "Blind since he was 13 months old, Daniel Kish uses echoes from tongue clicks to judge where objects are around him.",
+   "topic": "Body & beauty",
+   "subject": "Daniel Kish's Human Echolocation",
+   "why": "Blind since infancy, Daniel Kish navigates the world by clicking his tongue and listening to the returning echoes to build a mental map of nearby objects.",
+   "item": "human-body|Daniel Kish's Human Echolocation",
+   "sec": "human-body",
    "parts": {
     "surprise": 19,
     "extreme": 22,
@@ -13091,11 +13206,12 @@
    "start": 0,
    "title": "Baby Toads Born from Mom's Back | World's Weirdest",
    "channel": "Nat Geo Animals",
-   "mins": 0.9,
    "scope": "living",
-   "topic": "parenting",
-   "subject": "Surinam toad broods eggs in the skin of her back",
-   "why": "In tropical South America, a Surinam toad's young develop in individual pockets of skin on her back and emerge as fully formed toadlets.",
+   "topic": "Under water",
+   "subject": "Surinam toad",
+   "why": "Females carry their developing young inside honeycomb-like pockets of skin on their own backs.",
+   "item": "animals-water|Surinam toad",
+   "sec": "animals-water",
    "parts": {
     "surprise": 22,
     "extreme": 22,
@@ -13247,11 +13363,12 @@
    "start": 0,
    "title": "These Walking Ciliates Are Frustrating",
    "channel": "Journey to the Microcosmos",
-   "mins": 9.35,
    "scope": "living",
-   "topic": "cellular movement",
-   "subject": "Walking ciliates and their cirri",
-   "why": "A Euplotes is just one cell, yet it walks across surfaces on bundles of cilia that move like little legs.",
+   "topic": "Microbes",
+   "subject": "Walking ciliate",
+   "why": "A single cell with no brain or nervous system walks across surfaces on leg-like bundles of cilia.",
+   "item": "microbes|Walking ciliate",
+   "sec": "plants-microbes",
    "parts": {
     "surprise": 18,
     "extreme": 16,
@@ -13355,6 +13472,29 @@
    "rank": 592
   },
   {
+   "url": "https://www.youtube.com/watch?v=X9gbqbyCiOg",
+   "start": 0,
+   "title": "The World Worm Charming Championships in Willaston 🪱",
+   "channel": "Will Ainslie",
+   "scope": "human",
+   "topic": "Sports & games",
+   "subject": "World Worm Charming Championships",
+   "why": "Competitors have 30 minutes to coax as many earthworms as possible out of a three-metre-square patch of soil using only vibrations.",
+   "item": "human-sports|World Worm Charming Championships",
+   "sec": "human-sports",
+   "parts": {
+    "surprise": 13,
+    "extreme": 16,
+    "obscure": 18,
+    "rare": 22
+   },
+   "score": 69,
+   "raters": {
+    "codex": 69
+   },
+   "rank": 593
+  },
+  {
    "url": "https://www.youtube.com/watch?v=Nit9hi83gcA",
    "start": 0,
    "title": "Κέρκυρα Πρώτη Ανάσταση Μπότηδες",
@@ -13368,27 +13508,6 @@
     "extreme": 16,
     "obscure": 18,
     "rare": 23
-   },
-   "score": 69,
-   "raters": {
-    "codex": 69
-   },
-   "rank": 593
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=X9gbqbyCiOg",
-   "start": 0,
-   "title": "The World Worm Charming Championships in Willaston 🪱",
-   "channel": "Will Ainslie",
-   "scope": "human",
-   "topic": "animal-charming contest",
-   "subject": "Willaston World Worm Charming Championships",
-   "why": "Competitors in Willaston have 30 minutes to coax as many earthworms as possible out of a three-metre-square patch of soil.",
-   "parts": {
-    "surprise": 13,
-    "extreme": 16,
-    "obscure": 18,
-    "rare": 22
    },
    "score": 69,
    "raters": {
@@ -13471,9 +13590,11 @@
    "title": "🕊️⚜️ Scoppio del Carro 2026 Pasqua Firenze, 5 aprile 2026",
    "channel": "Florence Tv",
    "scope": "human",
-   "topic": "Easter rite",
-   "subject": "Florence's Scoppio del Carro",
-   "why": "On Easter in Florence, a mechanical dove travels from the cathedral altar along a wire to ignite fireworks on a cart outside.",
+   "topic": "Festivals",
+   "subject": "Scoppio del Carro",
+   "why": "A mechanical dove carrying a lit fuse rockets along a wire from the high altar of Florence Cathedral out to a 30-foot wooden cart packed with fireworks.",
+   "item": "festivals|Scoppio del Carro",
+   "sec": "human-festivals",
    "parts": {
     "surprise": 14,
     "extreme": 17,
@@ -13555,19 +13676,21 @@
    "rank": 601
   },
   {
-   "url": "https://www.youtube.com/watch?v=72u_T1xkKrM",
+   "url": "https://www.youtube.com/watch?v=iT_EMKl2A3Y",
    "start": 0,
-   "title": "Valley of dolls: scarecrows outnumber people in Japan village | AFP",
-   "channel": "AFP News Agency",
-   "scope": "human",
-   "topic": "village life",
-   "subject": "Nagoro’s population of scarecrows",
-   "why": "In Nagoro on Japan’s Shikoku island, life-size cloth dolls outnumber residents and sit at bus stops and desks in the former school.",
+   "title": "Gulper Eel Balloons Its Massive Jaws | Nautilus Live",
+   "channel": "EVNautilus",
+   "scope": "living",
+   "topic": "Under water",
+   "subject": "Gulper eel",
+   "why": "This pencil-thin deep-sea eel inflates its hinged jaws into a massive balloon to engulf prey.",
+   "item": "animals-water|Gulper eel",
+   "sec": "animals-water",
    "parts": {
-    "surprise": 16,
-    "extreme": 19,
+    "surprise": 17,
+    "extreme": 22,
     "obscure": 11,
-    "rare": 23
+    "rare": 19
    },
    "score": 69,
    "raters": {
@@ -13576,20 +13699,21 @@
    "rank": 602
   },
   {
-   "url": "https://www.youtube.com/watch?v=iT_EMKl2A3Y",
+   "url": "https://www.youtube.com/watch?v=72u_T1xkKrM",
    "start": 0,
-   "title": "Gulper Eel Balloons Its Massive Jaws | Nautilus Live",
-   "channel": "EVNautilus",
-   "mins": 1.9,
-   "scope": "living",
-   "topic": "deep-sea anatomy",
-   "subject": "Gulper eel inflating its mouth",
-   "why": "Near the Northwestern Hawaiian Islands, a pencil-thin eel opened its enormous jaws and inflated its mouth into a balloon-like pouch.",
+   "title": "Valley of dolls: scarecrows outnumber people in Japan village | AFP",
+   "channel": "AFP News Agency",
+   "scope": "human",
+   "topic": "Places people live",
+   "subject": "Nagoro Scarecrow Village",
+   "why": "In this shrinking mountain village on Shikoku island, hundreds of life-size cloth dolls outnumber the few dozen living residents.",
+   "item": "human-places|Nagoro Scarecrow Village",
+   "sec": "human-places",
    "parts": {
-    "surprise": 17,
-    "extreme": 22,
+    "surprise": 16,
+    "extreme": 19,
     "obscure": 11,
-    "rare": 19
+    "rare": 23
    },
    "score": 69,
    "raters": {
@@ -13787,9 +13911,11 @@
    "title": "The Great Canadian Maple Syrup Heist",
    "channel": "Brendan Borrell",
    "scope": "human",
-   "topic": "commodity theft",
+   "topic": "Law & society",
    "subject": "Great Canadian Maple Syrup Heist",
-   "why": "Thieves stole nearly 10,000 barrels of maple syrup from Quebec’s strategic reserve, a stockpile worth millions of dollars.",
+   "why": "Thieves siphoned nearly 3,000 tonnes of maple syrup from Quebec's strategic reserve over several months, refilling the empty barrels with water so inspectors would not notice.",
+   "item": "human-society|Great Canadian Maple Syrup Heist",
+   "sec": "human-society",
    "parts": {
     "surprise": 16,
     "extreme": 23,
@@ -13983,6 +14109,52 @@
    "rank": 620
   },
   {
+   "url": "https://www.youtube.com/watch?v=deXXNokJEAM",
+   "start": 0,
+   "title": "Traffic calming zebras cross paths with La Paz drivers",
+   "channel": "RTÉ News",
+   "scope": "human",
+   "topic": "Law & society",
+   "subject": "La Paz Traffic Zebras",
+   "why": "Hundreds of young people in full-body zebra costumes dance at busy intersections, bow to polite drivers, and playfully shame motorists who block crosswalks.",
+   "item": "human-society|La Paz Traffic Zebras",
+   "sec": "human-society",
+   "parts": {
+    "surprise": 12,
+    "extreme": 14,
+    "obscure": 20,
+    "rare": 22
+   },
+   "score": 68,
+   "raters": {
+    "codex": 68
+   },
+   "rank": 621
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=XsXj3hQMKGw",
+   "start": 0,
+   "title": "This stone loses its colour in the dark",
+   "channel": "Mason Mignanelli",
+   "scope": "inanimate",
+   "topic": "Matter & materials",
+   "subject": "Hackmanite tenebrescence",
+   "why": "Hackmanite is a rare variety of the mineral sodalite that visibly changes color when exposed to ultraviolet light.",
+   "item": "matter|Hackmanite tenebrescence",
+   "sec": "inanimate-matter",
+   "parts": {
+    "surprise": 16,
+    "extreme": 16,
+    "obscure": 20,
+    "rare": 16
+   },
+   "score": 68,
+   "raters": {
+    "codex": 68
+   },
+   "rank": 622
+  },
+  {
    "url": "https://www.youtube.com/watch?v=slM_VBTnKn8",
    "start": 0,
    "title": "Purple Streak Named 'Steve' Is a Whole New Type of Aurora | National Geographic",
@@ -13998,48 +14170,6 @@
     "extreme": 16,
     "obscure": 20,
     "rare": 17
-   },
-   "score": 68,
-   "raters": {
-    "codex": 68
-   },
-   "rank": 621
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=deXXNokJEAM",
-   "start": 0,
-   "title": "Traffic calming zebras cross paths with La Paz drivers",
-   "channel": "RTÉ News",
-   "scope": "human",
-   "topic": "traffic safety job",
-   "subject": "La Paz traffic zebras",
-   "why": "In La Paz, Bolivia, people in full-body zebra costumes dance at crossings to get drivers to yield to pedestrians.",
-   "parts": {
-    "surprise": 12,
-    "extreme": 14,
-    "obscure": 20,
-    "rare": 22
-   },
-   "score": 68,
-   "raters": {
-    "codex": 68
-   },
-   "rank": 622
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=XsXj3hQMKGw",
-   "start": 0,
-   "title": "This stone loses its colour in the dark",
-   "channel": "Mason Mignanelli",
-   "scope": "inanimate",
-   "topic": "mineral optics",
-   "subject": "Hackmanite tenebrescence",
-   "why": "Hackmanite, first described from Greenland, can turn purple after exposure to ultraviolet light and return to a pale color as it fades.",
-   "parts": {
-    "surprise": 16,
-    "extreme": 16,
-    "obscure": 20,
-    "rare": 16
    },
    "score": 68,
    "raters": {
@@ -14303,9 +14433,11 @@
    "title": "Demolition footage of the Nakagin Capsule Tower in Tokyo | Dezeen",
    "channel": "Dezeen",
    "scope": "human",
-   "topic": "modular architecture",
+   "topic": "Arts & music",
    "subject": "Nakagin Capsule Tower",
-   "why": "Tokyo’s Nakagin tower held 140 prefabricated rooms designed to be individually unbolted and replaced.",
+   "why": "This 13-story Tokyo building consisted of 140 tiny prefabricated concrete boxes bolted onto two central shafts, each with a round window and built-in appliances.",
+   "item": "human-arts|Nakagin Capsule Tower",
+   "sec": "human-arts",
    "parts": {
     "surprise": 14,
     "extreme": 20,
@@ -14731,6 +14863,29 @@
    "rank": 653
   },
   {
+   "url": "https://www.youtube.com/watch?v=0-e3V0cQn2Y",
+   "start": 0,
+   "title": "Greenland shark captured on baited video camera",
+   "channel": "Rachel A.S. Forbes",
+   "scope": "living",
+   "topic": "Parasites",
+   "subject": "Greenland shark eye copepod",
+   "why": "This parasitic crustacean permanently anchors itself to the eyeball of a Greenland shark and feeds on its cornea.",
+   "item": "animals-parasites|Greenland shark eye copepod",
+   "sec": "animals-parasites",
+   "parts": {
+    "surprise": 16,
+    "extreme": 17,
+    "obscure": 15,
+    "rare": 19
+   },
+   "score": 67,
+   "raters": {
+    "codex": 67
+   },
+   "rank": 654
+  },
+  {
    "url": "https://www.youtube.com/shorts/TeN2SqzNJbI",
    "start": 0,
    "title": "How a squid uses glowing bacteria to vanish.",
@@ -14746,27 +14901,6 @@
     "extreme": 18,
     "obscure": 15,
     "rare": 15
-   },
-   "score": 67,
-   "raters": {
-    "codex": 67
-   },
-   "rank": 654
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=0-e3V0cQn2Y",
-   "start": 0,
-   "title": "Greenland shark captured on baited video camera",
-   "channel": "Rachel A.S. Forbes",
-   "scope": "living",
-   "topic": "marine parasitism",
-   "subject": "Greenland shark eye copepod (Ommatokoita elongata)",
-   "why": "A camera at 363 meters near Arctic Bay filmed a Greenland shark with a crustacean anchored directly to its eye.",
-   "parts": {
-    "surprise": 16,
-    "extreme": 17,
-    "obscure": 15,
-    "rare": 19
    },
    "score": 67,
    "raters": {
@@ -14797,6 +14931,29 @@
    "rank": 656
   },
   {
+   "url": "https://www.youtube.com/watch?v=pQ7WyXyXbiM",
+   "start": 0,
+   "title": "Rare volcanic vortex rings puff out of Mount Etna | REUTERS",
+   "channel": "Reuters",
+   "scope": "inanimate",
+   "topic": "Natural phenomena",
+   "subject": "Mount Etna volcanic vortex rings",
+   "why": "Mount Etna occasionally blows huge, near-perfect white smoke rings that drift hundreds of meters into the sky.",
+   "item": "phenomena|Mount Etna volcanic vortex rings",
+   "sec": "inanimate-phenomena",
+   "parts": {
+    "surprise": 17,
+    "extreme": 17,
+    "obscure": 14,
+    "rare": 19
+   },
+   "score": 67,
+   "raters": {
+    "codex": 67
+   },
+   "rank": 657
+  },
+  {
    "url": "https://www.abc.net.au/news/2024-07-25/header-pyramiden/104104716",
    "start": 0,
    "title": "The abandoned Soviet mining outpost of Pyramiden, in Svalbard, Norway.",
@@ -14811,27 +14968,6 @@
     "extreme": 19,
     "obscure": 14,
     "rare": 23
-   },
-   "score": 67,
-   "raters": {
-    "codex": 67
-   },
-   "rank": 657
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=pQ7WyXyXbiM",
-   "start": 0,
-   "title": "Rare volcanic vortex rings puff out of Mount Etna | REUTERS",
-   "channel": "Reuters",
-   "scope": "inanimate",
-   "topic": "volcanology",
-   "subject": "Mount Etna volcanic vortex rings",
-   "why": "At Sicily's Mount Etna, pulses of gas escaping a vent sometimes roll into near-perfect rings that drift intact into the sky.",
-   "parts": {
-    "surprise": 17,
-    "extreme": 17,
-    "obscure": 14,
-    "rare": 19
    },
    "score": 67,
    "raters": {
@@ -15137,9 +15273,11 @@
    "title": "The pilot-wave dynamics of walking droplets",
    "channel": "MITMathLab",
    "scope": "inanimate",
-   "topic": "fluid dynamics",
-   "subject": "Oil droplets that walk on their own waves",
-   "why": "At MIT, a bouncing oil droplet moved across a vibrating bath by interacting with the waves it generated on earlier bounces.",
+   "topic": "Matter & materials",
+   "subject": "Walking oil droplets",
+   "why": "When a tiny droplet of silicone oil is dropped onto a vertically vibrating bath of the same oil, it can bounce endlessly instead of merging.",
+   "item": "matter|Walking oil droplets",
+   "sec": "inanimate-matter",
    "parts": {
     "surprise": 19,
     "extreme": 13,
@@ -15294,9 +15432,11 @@
    "title": "Aerial View for Spotted Lake Osoyoos, BC Canada June 10,2024",
    "channel": "Chentse Yu",
    "scope": "inanimate",
-   "topic": "evaporite geology",
-   "subject": "Spotted Lake's mineral pools",
-   "why": "As Spotted Lake near Osoyoos, British Columbia, evaporates, dissolved minerals concentrate into a patchwork of brightly colored pools.",
+   "topic": "Natural phenomena",
+   "subject": "Spotted Lake",
+   "why": "Each summer, most of the water in Spotted Lake evaporates, leaving behind hundreds of small, separated pools set inside white mineral crusts.",
+   "item": "phenomena|Spotted Lake",
+   "sec": "inanimate-phenomena",
    "parts": {
     "surprise": 14,
     "extreme": 17,
@@ -15427,9 +15567,11 @@
    "title": "Mari Lwyd: Wales’ Most Unusual Tradition",
    "channel": "Wales Trails",
    "scope": "human",
-   "topic": "midwinter custom",
-   "subject": "Mari Lwyd horse-skull wassailing",
-   "why": "In Wales, a party carrying a draped horse skull trades improvised rhymes with people inside a house to gain entry.",
+   "topic": "Festivals",
+   "subject": "Mari Lwyd",
+   "why": "A party carries a decorated horse skull mounted on a pole under a white sheet from door to door, snapping its jaws at onlookers.",
+   "item": "festivals|Mari Lwyd",
+   "sec": "human-festivals",
    "parts": {
     "surprise": 17,
     "extreme": 18,
@@ -15512,6 +15654,29 @@
    "rank": 688
   },
   {
+   "url": "https://www.youtube.com/watch?v=5-urfpOddlk",
+   "start": 0,
+   "title": "The Volcano That Burns Blue",
+   "channel": "Great Big Story",
+   "scope": "inanimate",
+   "topic": "Natural phenomena",
+   "subject": "Kawah Ijen's blue sulfur flames",
+   "why": "At night, electric-blue flames up to five meters high flicker across the crater floor of the Kawah Ijen volcano.",
+   "item": "phenomena|Kawah Ijen's blue sulfur flames",
+   "sec": "inanimate-phenomena",
+   "parts": {
+    "surprise": 17,
+    "extreme": 20,
+    "obscure": 8,
+    "rare": 21
+   },
+   "score": 66,
+   "raters": {
+    "codex": 66
+   },
+   "rank": 689
+  },
+  {
    "url": "https://www.youtube.com/shorts/eDZfVU4aF2s",
    "start": 0,
    "title": "The Giant Amazon Water Lily 🌿 | Victoria Amazonica Botanical Timelapse",
@@ -15527,28 +15692,6 @@
     "extreme": 23,
     "obscure": 8,
     "rare": 18
-   },
-   "score": 66,
-   "raters": {
-    "codex": 66
-   },
-   "rank": 689
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=5-urfpOddlk",
-   "start": 0,
-   "title": "The Volcano That Burns Blue",
-   "channel": "Great Big Story",
-   "mins": 1.35,
-   "scope": "inanimate",
-   "topic": "volcanic chemistry",
-   "subject": "Kawah Ijen's blue sulfur flames",
-   "why": "At Kawah Ijen in East Java, sulfur-rich volcanic gases ignite into electric-blue flames that follow the contours of the crater.",
-   "parts": {
-    "surprise": 17,
-    "extreme": 20,
-    "obscure": 8,
-    "rare": 21
    },
    "score": 66,
    "raters": {
@@ -15945,6 +16088,29 @@
    "rank": 707
   },
   {
+   "url": "https://www.youtube.com/watch?v=10zv0SXylRQ",
+   "start": 0,
+   "title": "Did you know grasshopper mice have special venom-blocking proteins? 🐭 #AmericasNationalParks",
+   "channel": "Nat Geo Animals",
+   "scope": "living",
+   "topic": "Animals on land",
+   "subject": "Grasshopper mouse",
+   "why": "This carnivorous mouse hunts venomous bark scorpions, shrugs off their stings, and howls at the sky.",
+   "item": "animals-land|Grasshopper mouse",
+   "sec": "animals-land",
+   "parts": {
+    "surprise": 17,
+    "extreme": 19,
+    "obscure": 12,
+    "rare": 17
+   },
+   "score": 65,
+   "raters": {
+    "codex": 65
+   },
+   "rank": 708
+  },
+  {
    "url": "https://www.youtube.com/watch?v=P-Aoc_7R2X4",
    "start": 0,
    "title": "What is Raelism ? Belief System Rooted in Alien Encounters, UFOs, Elohim, Extraterrestrial Origin",
@@ -15960,27 +16126,6 @@
     "extreme": 18,
     "obscure": 12,
     "rare": 19
-   },
-   "score": 65,
-   "raters": {
-    "codex": 65
-   },
-   "rank": 708
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=10zv0SXylRQ",
-   "start": 0,
-   "title": "Did you know grasshopper mice have special venom-blocking proteins? 🐭 #AmericasNationalParks",
-   "channel": "Nat Geo Animals",
-   "scope": "living",
-   "topic": "hunting",
-   "subject": "Grasshopper mouse hunts venomous scorpions",
-   "why": "In Arizona's Saguaro National Park, a grasshopper mouse can keep attacking a scorpion after a sting that would stop many other small mammals.",
-   "parts": {
-    "surprise": 17,
-    "extreme": 19,
-    "obscure": 12,
-    "rare": 17
    },
    "score": 65,
    "raters": {
@@ -16108,9 +16253,11 @@
    "title": "Canada, Denmark end 'whisky war' over uninhabited Arctic island",
    "channel": "CBC News: The National",
    "scope": "human",
-   "topic": "territorial dispute",
+   "topic": "Weapons & war",
    "subject": "Hans Island Whisky War",
-   "why": "During a roughly 50-year dispute over an uninhabited Arctic island, Canadian and Danish visitors alternated leaving flags and bottles of liquor.",
+   "why": "For nearly fifty years, Canada and Denmark waged a bloodless territorial dispute over a barren Arctic rock by taking turns landing on it, swapping flags, and leaving behind bottles of Canadian whisky or Danish schnapps.",
+   "item": "human-war|Hans Island Whisky War",
+   "sec": "human-war",
    "parts": {
     "surprise": 14,
     "extreme": 19,
@@ -16219,9 +16366,11 @@
    "title": "First litter-picking ‘World Cup’ held in Tokyo",
    "channel": "Reuters",
    "scope": "human",
-   "topic": "competitive litter picking",
+   "topic": "Sports & games",
    "subject": "SpoGomi World Cup",
-   "why": "Tokyo hosted a World Cup in which national teams scored points by collecting and sorting street litter against the clock.",
+   "why": "National teams of three race through city streets collecting and sorting litter against a strict clock, earning higher point values for cigarette butts and plastics.",
+   "item": "human-sports|SpoGomi World Cup",
+   "sec": "human-sports",
    "parts": {
     "surprise": 10,
     "extreme": 15,
@@ -16398,9 +16547,11 @@
    "title": "black heron throws shade to catch prey ☂️ #Shorts",
    "channel": "BBC Earth",
    "scope": "living",
-   "topic": "hunting",
-   "subject": "Black heron fishes under a wing canopy",
-   "why": "In African shallows, the black heron curves both wings into an umbrella and fishes in the patch of shade it creates.",
+   "topic": "Flying animals",
+   "subject": "Black heron",
+   "why": "It folds both wings forward over its head like an umbrella to create a patch of shade while fishing.",
+   "item": "animals-sky|Black heron",
+   "sec": "animals-sky",
    "parts": {
     "surprise": 14,
     "extreme": 17,
@@ -16532,11 +16683,12 @@
    "start": 0,
    "title": "Weird Places: Mauritania's Eye of the Sahara",
    "channel": "SciShow",
-   "mins": 2.9,
    "scope": "inanimate",
-   "topic": "structural geology",
+   "topic": "Natural phenomena",
    "subject": "Richat Structure",
-   "why": "Erosion of a broad uplift in Mauritania exposed concentric rock ridges roughly 40 kilometres across.",
+   "why": "Carved into the western Sahara Desert is a giant bullseye of concentric stone rings roughly 40 kilometers across.",
+   "item": "phenomena|Richat Structure",
+   "sec": "inanimate-phenomena",
    "parts": {
     "surprise": 14,
     "extreme": 20,
@@ -16665,6 +16817,29 @@
    "rank": 739
   },
   {
+   "url": "https://www.youtube.com/watch?v=i0dsDUwQqJc",
+   "start": 0,
+   "title": "Kaye Effect, The Physics behind Bouncing Liquids!",
+   "channel": "Out of Office",
+   "scope": "inanimate",
+   "topic": "Matter & materials",
+   "subject": "The Kaye effect",
+   "why": "When a thin stream of shampoo or liquid soap is poured onto a puddle of the same liquid, the stream can suddenly leap back upward in a separate arching jet.",
+   "item": "matter|The Kaye effect",
+   "sec": "inanimate-matter",
+   "parts": {
+    "surprise": 19,
+    "extreme": 10,
+    "obscure": 22,
+    "rare": 12
+   },
+   "score": 63,
+   "raters": {
+    "codex": 63
+   },
+   "rank": 740
+  },
+  {
    "url": "https://www.youtube.com/watch?v=hHabEDpLMPI",
    "start": 0,
    "title": "Papua/New Guinea  63 Part 5 Les Peterkin DUK DUK & TUBUAN DANCERS",
@@ -16678,27 +16853,6 @@
     "extreme": 12,
     "obscure": 22,
     "rare": 22
-   },
-   "score": 63,
-   "raters": {
-    "codex": 63
-   },
-   "rank": 740
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=i0dsDUwQqJc",
-   "start": 0,
-   "title": "Kaye Effect, The Physics behind Bouncing Liquids!",
-   "channel": "Out of Office",
-   "scope": "inanimate",
-   "topic": "non-Newtonian fluids",
-   "subject": "The Kaye effect in a falling stream of shampoo",
-   "why": "High-speed footage at the University of Twente showed a falling liquid stream skidding over its own pool and shooting back up as a separate jet.",
-   "parts": {
-    "surprise": 19,
-    "extreme": 10,
-    "obscure": 22,
-    "rare": 12
    },
    "score": 63,
    "raters": {
@@ -16868,6 +17022,29 @@
    "rank": 748
   },
   {
+   "url": "https://www.youtube.com/watch?v=PjLOIrA28Tk",
+   "start": 0,
+   "title": "Nigerian town celebrates \"Twins festival\"",
+   "channel": "VOA Africa",
+   "scope": "human",
+   "topic": "Festivals",
+   "subject": "Igbo-Ora Twins Festival",
+   "why": "Hundreds of twins, triplets, and quadruplets gather in matching outfits to parade, dance, and celebrate in a town that calls itself the twin capital of the world.",
+   "item": "festivals|Igbo-Ora Twins Festival",
+   "sec": "human-festivals",
+   "parts": {
+    "surprise": 9,
+    "extreme": 18,
+    "obscure": 15,
+    "rare": 21
+   },
+   "score": 63,
+   "raters": {
+    "codex": 63
+   },
+   "rank": 749
+  },
+  {
    "url": "https://www.youtube.com/watch?v=YdRSv_REHCc",
    "start": 0,
    "title": "Why Can Andean People Breathe at High Altitude and You Can't?",
@@ -16883,27 +17060,6 @@
     "extreme": 19,
     "obscure": 15,
     "rare": 17
-   },
-   "score": 63,
-   "raters": {
-    "codex": 63
-   },
-   "rank": 749
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=PjLOIrA28Tk",
-   "start": 0,
-   "title": "Nigerian town celebrates \"Twins festival\"",
-   "channel": "VOA Africa",
-   "scope": "human",
-   "topic": "festival",
-   "subject": "Igbo-Ora Twins Festival",
-   "why": "Igbo-Ora, a Nigerian town with unusually frequent twin births, holds an annual gathering where twins parade in matching outfits.",
-   "parts": {
-    "surprise": 9,
-    "extreme": 18,
-    "obscure": 15,
-    "rare": 21
    },
    "score": 63,
    "raters": {
@@ -17094,6 +17250,29 @@
    "rank": 758
   },
   {
+   "url": "https://www.youtube.com/watch?v=-zjJpFYtx9s",
+   "start": 0,
+   "title": "Arson as a Christmas Tradition: The Gävle Goat",
+   "channel": "Tom Scott",
+   "scope": "human",
+   "topic": "Festivals",
+   "subject": "The Gävle Goat",
+   "why": "Each December, the Swedish city of Gävle builds a 13-meter straw Yule goat in its main square, and vandals repeatedly try to burn it down before New Year's Day.",
+   "item": "festivals|The Gävle Goat",
+   "sec": "human-festivals",
+   "parts": {
+    "surprise": 14,
+    "extreme": 20,
+    "obscure": 5,
+    "rare": 24
+   },
+   "score": 63,
+   "raters": {
+    "codex": 63
+   },
+   "rank": 759
+  },
+  {
    "url": "https://www.youtube.com/shorts/C4T2ZWwEOSI",
    "start": 0,
    "title": "Methuselah: Why the World's Oldest Tree's Location Is Secret #Shorts",
@@ -17109,28 +17288,6 @@
     "extreme": 25,
     "obscure": 5,
     "rare": 20
-   },
-   "score": 63,
-   "raters": {
-    "codex": 63
-   },
-   "rank": 759
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=-zjJpFYtx9s",
-   "start": 0,
-   "title": "Arson as a Christmas Tradition: The Gävle Goat",
-   "channel": "Tom Scott",
-   "mins": 3,
-   "scope": "human",
-   "topic": "holiday arson",
-   "subject": "The Gävle Goat",
-   "why": "Since 1966, Gävle has repeatedly erected a giant straw Christmas goat that arsonists keep burning down.",
-   "parts": {
-    "surprise": 14,
-    "extreme": 20,
-    "obscure": 5,
-    "rare": 24
    },
    "score": 63,
    "raters": {
@@ -17167,9 +17324,11 @@
    "title": "Les Touloulous au bal paré masqué",
    "channel": "horizonsprod",
    "scope": "human",
-   "topic": "carnival custom",
-   "subject": "Touloulou masked balls of French Guiana",
-   "why": "At masked balls in French Guiana, the Touloulous conceal themselves from head to toe and choose their own dance partners without revealing who they are.",
+   "topic": "Festivals",
+   "subject": "Touloulou Masked Balls",
+   "why": "At all-night carnival balls, women dress as Touloulous in layered gowns, gloves, hoods, wigs, and masks so that not a single inch of skin shows, even disguising their voices and eye color.",
+   "item": "festivals|Touloulou Masked Balls",
+   "sec": "human-festivals",
    "parts": {
     "surprise": 7,
     "extreme": 11,
@@ -17233,11 +17392,12 @@
    "start": 0,
    "title": "This Mushroom Can Fly | Deep Look",
    "channel": "Deep Look",
-   "mins": 3.37,
    "scope": "living",
-   "topic": "fungal spore dispersal",
-   "subject": "Bird’s nest fungi and their splash cups",
-   "why": "A raindrop can fling a spore packet more than a meter from the cup, and a sticky cord can snag it on a passing stem.",
+   "topic": "Fungi",
+   "subject": "Bird's nest fungi",
+   "why": "Their tiny cups use falling raindrops as catapults to launch spore packets more than a meter away.",
+   "item": "fungi|Bird's nest fungi",
+   "sec": "plants-fungi",
    "parts": {
     "surprise": 17,
     "extreme": 17,
@@ -17249,6 +17409,29 @@
     "codex": 62
    },
    "rank": 765
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=5nhuio5bgew",
+   "start": 0,
+   "title": "La historia del santo que fuma y bebe: Maximón (Santiago Atitlán, Guatemala)",
+   "channel": "Murmullos Inmortales",
+   "scope": "human",
+   "topic": "Belief & magic",
+   "subject": "Maximón Devotion",
+   "why": "Devotees visit a wooden effigy dressed in layers of scarves and a hat to pour liquor into its mouth and place lit cigarettes between its lips while asking for favors ranging from health to revenge.",
+   "item": "human-belief|Maximón Devotion",
+   "sec": "human-belief",
+   "parts": {
+    "surprise": 12,
+    "extreme": 14,
+    "obscure": 16,
+    "rare": 20
+   },
+   "score": 62,
+   "raters": {
+    "codex": 62
+   },
+   "rank": 766
   },
   {
    "url": "https://www.youtube.com/shorts/wegLnUblTIE",
@@ -17266,27 +17449,6 @@
     "extreme": 19,
     "obscure": 16,
     "rare": 15
-   },
-   "score": 62,
-   "raters": {
-    "codex": 62
-   },
-   "rank": 766
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=5nhuio5bgew",
-   "start": 0,
-   "title": "La historia del santo que fuma y bebe: Maximón (Santiago Atitlán, Guatemala)",
-   "channel": "Murmullos Inmortales",
-   "scope": "human",
-   "topic": "folk religion",
-   "subject": "Maximón devotion in Santiago Atitlán",
-   "why": "In Santiago Atitlán, Guatemala, devotees bring liquor and cigarettes to a wooden figure of Maximón when asking for favors.",
-   "parts": {
-    "surprise": 12,
-    "extreme": 14,
-    "obscure": 16,
-    "rare": 20
    },
    "score": 62,
    "raters": {
@@ -17911,6 +18073,29 @@
    "rank": 794
   },
   {
+   "url": "https://www.youtube.com/watch?v=fUeBejowIPk",
+   "start": 0,
+   "title": "This CHEESE is MITE-Y high in PROTEIN!",
+   "channel": "Walt (oneminmicro)",
+   "scope": "human",
+   "topic": "Food & drink",
+   "subject": "Mimolette Cheese Mites",
+   "why": "Traditional French mimolette is aged for up to two years with thousands of microscopic live cheese mites crawling across its surface.",
+   "item": "human-food|Mimolette Cheese Mites",
+   "sec": "human-food",
+   "parts": {
+    "surprise": 15,
+    "extreme": 16,
+    "obscure": 13,
+    "rare": 17
+   },
+   "score": 61,
+   "raters": {
+    "codex": 61
+   },
+   "rank": 795
+  },
+  {
    "url": "https://www.youtube.com/shorts/0uJUMi9YK2M",
    "start": 0,
    "title": "How Five Nations Chose Peace | The Great Law of Peace  #NativeAmericanHistory #IndigenousHistory",
@@ -17926,27 +18111,6 @@
     "extreme": 17,
     "obscure": 13,
     "rare": 21
-   },
-   "score": 61,
-   "raters": {
-    "codex": 61
-   },
-   "rank": 795
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=fUeBejowIPk",
-   "start": 0,
-   "title": "This CHEESE is MITE-Y high in PROTEIN!",
-   "channel": "Walt (oneminmicro)",
-   "scope": "human",
-   "topic": "cheese aging",
-   "subject": "Cheese mites on French mimolette",
-   "why": "Traditional French mimolette gets its pitted rind from thousands of tiny mites that graze on the cheese as it ages.",
-   "parts": {
-    "surprise": 15,
-    "extreme": 16,
-    "obscure": 13,
-    "rare": 17
    },
    "score": 61,
    "raters": {
@@ -18633,6 +18797,29 @@
    "rank": 826
   },
   {
+   "url": "https://www.youtube.com/watch?v=5i_rRofGdWA",
+   "start": 0,
+   "title": "This Mite-y Beetle Buries the Dead to Start a Family | Deep Look",
+   "channel": "Deep Look",
+   "scope": "living",
+   "topic": "Insects & spiders",
+   "subject": "Burying beetle",
+   "why": "A mated pair buries a dead mouse, strips its fur, embalms it, and feeds the flesh to their begging larvae.",
+   "item": "animals-insects|Burying beetle",
+   "sec": "animals-insects",
+   "parts": {
+    "surprise": 16,
+    "extreme": 16,
+    "obscure": 14,
+    "rare": 13
+   },
+   "score": 59,
+   "raters": {
+    "codex": 59
+   },
+   "rank": 827
+  },
+  {
    "url": "https://www.youtube.com/watch?v=9yn7iQxuty4",
    "start": 0,
    "title": "Extreme Bora in Croatia - 250 kmh Wind Gusts",
@@ -18653,28 +18840,6 @@
    "raters": {
     "codex": 59
    },
-   "rank": 827
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=5i_rRofGdWA",
-   "start": 0,
-   "title": "This Mite-y Beetle Buries the Dead to Start a Family | Deep Look",
-   "channel": "Deep Look",
-   "mins": 4.53,
-   "scope": "living",
-   "topic": "parenting",
-   "subject": "Burying beetles prepare a mouse carcass as a nursery",
-   "why": "A pair of burying beetles can bury a whole mouse, strip its fur and feed its flesh to their begging larvae.",
-   "parts": {
-    "surprise": 16,
-    "extreme": 16,
-    "obscure": 14,
-    "rare": 13
-   },
-   "score": 59,
-   "raters": {
-    "codex": 59
-   },
    "rank": 828
   },
   {
@@ -18682,11 +18847,12 @@
    "start": 0,
    "title": "Nature’s Puzzle! 🧩",
    "channel": "Rocks for the Spirit",
-   "mins": 0.77,
    "scope": "inanimate",
-   "topic": "mineralogy",
-   "subject": "Interlocking pyrite cubes at Navajún",
-   "why": "Pyrite from Navajún, Spain, grows into sharp metallic cubes that leave matching impressions where neighboring crystals touch.",
+   "topic": "Matter & materials",
+   "subject": "Navajun pyrite cubes",
+   "why": "In a single marl deposit in northern Spain, iron pyrite grows naturally into razor-sharp, mirror-smooth metallic cubes that look machine-milled.",
+   "item": "matter|Navajun pyrite cubes",
+   "sec": "inanimate-matter",
    "parts": {
     "surprise": 10,
     "extreme": 17,
@@ -18751,9 +18917,11 @@
    "title": "Quantum Levitation",
    "channel": "Association of Science and Technology Centers",
    "scope": "inanimate",
-   "topic": "superconductivity",
-   "subject": "A superconducting disk locked above and below a magnetic track",
-   "why": "In a Tel Aviv University demonstration, magnetic flux pinned inside a chilled superconducting film lets a disk glide around a track while hanging upside down.",
+   "topic": "Matter & materials",
+   "subject": "Quantum locking (superconducting flux pinning)",
+   "why": "A thin superconducting disk cooled with liquid nitrogen can lock itself in midair at any angle above or even upside down beneath a magnetic track.",
+   "item": "matter|Quantum locking (superconducting flux pinning)",
+   "sec": "inanimate-matter",
    "parts": {
     "surprise": 19,
     "extreme": 16,
@@ -19206,9 +19374,11 @@
    "title": "Lake Kaindy’s Sunken Forest | Breathtaking Drone Footage from Kazakhstan #shorts #viralshorts",
    "channel": "The Laiba Lens",
    "scope": "inanimate",
-   "topic": "landslide lakes",
+   "topic": "Natural phenomena",
    "subject": "Lake Kaindy's drowned spruce forest",
-   "why": "An earthquake-triggered landslide dammed a valley in Kazakhstan in 1911, leaving spruce trunks standing upright in the lake that formed.",
+   "why": "Pale, stripped trunks of dead Tian Shan spruce trees rise straight out of the bright turquoise water of Lake Kaindy like masts of sunken ships.",
+   "item": "phenomena|Lake Kaindy's drowned spruce forest",
+   "sec": "inanimate-phenomena",
    "parts": {
     "surprise": 12,
     "extreme": 15,
@@ -19568,9 +19738,11 @@
    "title": "Australia's Got \"Trash Can Parrots\"",
    "channel": "Live Science",
    "scope": "living",
-   "topic": "social learning",
-   "subject": "Sydney cockatoos spread garbage-bin opening between suburbs",
-   "why": "Sulphur-crested cockatoos learned to flip open wheelie-bin lids, and the habit spread from three Sydney suburbs to dozens.",
+   "topic": "Flying animals",
+   "subject": "Sulphur-crested cockatoo",
+   "why": "Wild cockatoos invented a way to open heavy garbage-bin lids and taught the skill across dozens of suburbs.",
+   "item": "animals-sky|Sulphur-crested cockatoo",
+   "sec": "animals-sky",
    "parts": {
     "surprise": 13,
     "extreme": 14,
@@ -20243,9 +20415,11 @@
    "title": "No Urn, No Grave — Turning Human Ashes Into Gems",
    "channel": "CNA Insider",
    "scope": "human",
-   "topic": "memorial practice",
-   "subject": "South Korean memorial gemstones made from human remains",
-   "why": "A South Korean memorial business makes keepsake stones using material from the deceased, including cremated remains, hair, and nails.",
+   "topic": "Death & the dead",
+   "subject": "South Korean Memorial Beads",
+   "why": "Specialist companies melt cremated human remains at ultra-high temperatures and cool them into smooth, colorful glass-like beads.",
+   "item": "human-death|South Korean Memorial Beads",
+   "sec": "human-death",
    "parts": {
     "surprise": 11,
     "extreme": 12,
@@ -20286,9 +20460,11 @@
    "title": "When a Volcano Creates Golden Lava; The Highly Unusual Pele's Hair",
    "channel": "GeologyHub",
    "scope": "inanimate",
-   "topic": "volcanic glass",
-   "subject": "Pele's hair volcanic glass fibers",
-   "why": "Lava fountains at Kīlauea can stretch droplets into fine golden glass fibers that gather in tangles on the ground.",
+   "topic": "Natural phenomena",
+   "subject": "Pele's hair",
+   "why": "During vigorous lava fountains, volcanoes can spin molten rock into golden, hair-thin strands of natural glass.",
+   "item": "phenomena|Pele's hair",
+   "sec": "inanimate-phenomena",
    "parts": {
     "surprise": 15,
     "extreme": 15,
@@ -20420,9 +20596,11 @@
    "title": "Fake houses",
    "channel": "InsiderToronto",
    "scope": "human",
-   "topic": "disguised infrastructure",
-   "subject": "Toronto’s house-shaped utility buildings",
-   "why": "Some apparently ordinary houses in Toronto were built to conceal electrical equipment and never had residents.",
+   "topic": "Arts & music",
+   "subject": "Toronto's Fake Utility Houses",
+   "why": "Dozens of ordinary-looking brick houses across Toronto have manicured lawns, chimneys, and curtained windows, yet no one has ever lived in them.",
+   "item": "human-arts|Toronto's Fake Utility Houses",
+   "sec": "human-arts",
    "parts": {
     "surprise": 12,
     "extreme": 10,
@@ -20598,11 +20776,12 @@
    "start": 0,
    "title": "Bad Boys' Island - BASTØY",
    "channel": "Északi Napló",
-   "mins": 8.57,
    "scope": "human",
-   "topic": "open prison",
-   "subject": "Bastøy island prison",
-   "why": "On Norway’s Bastøy prison island, people serving sentences live in cottages and work at jobs such as farming in an open prison.",
+   "topic": "Law & society",
+   "subject": "Bastøy Island Prison",
+   "why": "Inmates on this Norwegian island live in shared wooden cottages, cook their own meals, farm livestock, and ride bicycles to work with no perimeter fence or armed guards.",
+   "item": "human-society|Bastøy Island Prison",
+   "sec": "human-society",
    "parts": {
     "surprise": 10,
     "extreme": 16,
@@ -20614,6 +20793,29 @@
     "codex": 54
    },
    "rank": 914
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=_LLLEQ1TMXo",
+   "start": 0,
+   "title": "Did You Know Butterflies Drink Turtle Tears? | National Geographic",
+   "channel": "National Geographic",
+   "scope": "living",
+   "topic": "Insects & spiders",
+   "subject": "Tear-drinking butterflies",
+   "why": "Groups of butterflies gather on the heads of river turtles to drink tears straight from their eyes.",
+   "item": "animals-insects|Tear-drinking butterflies",
+   "sec": "animals-insects",
+   "parts": {
+    "surprise": 18,
+    "extreme": 13,
+    "obscure": 10,
+    "rare": 13
+   },
+   "score": 54,
+   "raters": {
+    "codex": 54
+   },
+   "rank": 915
   },
   {
    "url": "https://www.youtube.com/shorts/wXmOLm9gS3o",
@@ -20629,27 +20831,6 @@
    "parts": {
     "surprise": 14,
     "extreme": 17,
-    "obscure": 10,
-    "rare": 13
-   },
-   "score": 54,
-   "raters": {
-    "codex": 54
-   },
-   "rank": 915
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=_LLLEQ1TMXo",
-   "start": 0,
-   "title": "Did You Know Butterflies Drink Turtle Tears? | National Geographic",
-   "channel": "National Geographic",
-   "scope": "living",
-   "topic": "feeding behaviour",
-   "subject": "Amazonian butterflies drink turtle tears",
-   "why": "In the Amazon, butterflies gather around turtles' eyes and sip their tears to obtain salts.",
-   "parts": {
-    "surprise": 18,
-    "extreme": 13,
     "obscure": 10,
     "rare": 13
    },
@@ -20868,11 +21049,12 @@
    "start": 0,
    "title": "London police using crime-fighting \"super recognizers\"",
    "channel": "CBS Mornings",
-   "mins": 3.63,
    "scope": "human",
-   "topic": "perceptual ability",
-   "subject": "Scotland Yard's facial super-recognizers",
-   "why": "Scotland Yard uses officers with exceptional face memory to pick out people they have seen before in grainy London surveillance footage.",
+   "topic": "Body & beauty",
+   "subject": "Scotland Yard Super-Recognizers",
+   "why": "London's Metropolitan Police maintains a unit of officers with a rare innate ability to remember faces they have seen only briefly.",
+   "item": "human-body|Scotland Yard Super-Recognizers",
+   "sec": "human-body",
    "parts": {
     "surprise": 8,
     "extreme": 17,
@@ -21143,9 +21325,11 @@
    "title": "Fallstreak holes: Strange cloud formation spotted across BC bewilders residents",
    "channel": "Global News",
    "scope": "inanimate",
-   "topic": "cloud formations",
-   "subject": "Fallstreak holes over British Columbia",
-   "why": "Over British Columbia, patches of supercooled cloud froze into falling ice crystals, leaving clean-edged holes in an otherwise continuous cloud deck.",
+   "topic": "Natural phenomena",
+   "subject": "Fallstreak holes (hole punch clouds)",
+   "why": "A fallstreak hole is a sharp-edged circular or oval gap punched cleanly out of a flat layer of clouds, often spanning kilometers across.",
+   "item": "phenomena|Fallstreak holes (hole punch clouds)",
+   "sec": "inanimate-phenomena",
    "parts": {
     "surprise": 14,
     "extreme": 9,
@@ -21385,6 +21569,29 @@
    "rank": 948
   },
   {
+   "url": "https://www.youtube.com/watch?v=r8A8BwEdOTE",
+   "start": 0,
+   "title": "Gulf of Mexico: Methane Hydrate and Bubbles",
+   "channel": "Global Foundation For Ocean Exploration",
+   "scope": "inanimate",
+   "topic": "Matter & materials",
+   "subject": "Methane hydrate (fire ice)",
+   "why": "Methane hydrate looks like ordinary snowy ice, yet it bursts into bright orange flames when touched with a match.",
+   "item": "matter|Methane hydrate (fire ice)",
+   "sec": "inanimate-matter",
+   "parts": {
+    "surprise": 15,
+    "extreme": 11,
+    "obscure": 15,
+    "rare": 10
+   },
+   "score": 51,
+   "raters": {
+    "codex": 51
+   },
+   "rank": 949
+  },
+  {
    "url": "https://www.youtube.com/watch?v=Bd6RESaCxc4",
    "start": 0,
    "title": "This Mushroom Fakes Its Own Death To Trick Flies | Deep Look",
@@ -21401,27 +21608,6 @@
     "extreme": 13,
     "obscure": 15,
     "rare": 9
-   },
-   "score": 51,
-   "raters": {
-    "codex": 51
-   },
-   "rank": 949
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=r8A8BwEdOTE",
-   "start": 0,
-   "title": "Gulf of Mexico: Methane Hydrate and Bubbles",
-   "channel": "Global Foundation For Ocean Exploration",
-   "scope": "inanimate",
-   "topic": "marine geochemistry",
-   "subject": "Methane hydrate at a deep-sea seep",
-   "why": "On the Gulf of Mexico seafloor, methane can exist as rising gas bubbles beside a solid ice-like material whose water molecules cage the same gas.",
-   "parts": {
-    "surprise": 15,
-    "extreme": 11,
-    "obscure": 15,
-    "rare": 10
    },
    "score": 51,
    "raters": {
@@ -21866,9 +22052,11 @@
    "title": "Hobbyhorse enthusiasts trot to Finland for championships | AFP",
    "channel": "AFP News Agency",
    "scope": "human",
-   "topic": "competitive subculture",
-   "subject": "Finnish hobbyhorse championships",
-   "why": "At Finland’s hobbyhorse championships, people perform dressage and clear show-jumping obstacles while riding stick horses.",
+   "topic": "Sports & games",
+   "subject": "Finnish Hobbyhorse Championships",
+   "why": "Hundreds of competitors, mostly teenage girls, perform strict dressage routines and leap over show-jumping fences exceeding a meter high while riding handmade stuffed horse heads on wooden sticks.",
+   "item": "human-sports|Finnish Hobbyhorse Championships",
+   "sec": "human-sports",
    "parts": {
     "surprise": 10,
     "extreme": 15,
@@ -21882,19 +22070,21 @@
    "rank": 970
   },
   {
-   "url": "https://www.euronews.com/video/2017/06/23/incy-wincy-cambodian-spider",
+   "url": "https://www.youtube.com/watch?v=N_WlgFudDNg",
    "start": 0,
-   "title": "Incy wincy fried Cambodian spider yum yum!",
-   "channel": "Euronews",
-   "scope": "human",
-   "topic": "street food",
-   "subject": "Fried tarantulas of Skuon",
-   "why": "In Skuon, about 75 kilometres from Phnom Penh, vendors sell whole fried tarantulas as a snack.",
+   "title": "Fire Ants Build a Living Raft | A Perfect Planet | BBC Earth",
+   "channel": "BBC Earth",
+   "scope": "living",
+   "topic": "Insects & spiders",
+   "subject": "Red imported fire ant",
+   "why": "During floods, thousands of fire ants lock together into a waterproof living raft that can float for weeks.",
+   "item": "animals-insects|Red imported fire ant",
+   "sec": "animals-insects",
    "parts": {
-    "surprise": 12,
-    "extreme": 14,
+    "surprise": 15,
+    "extreme": 17,
     "obscure": 7,
-    "rare": 17
+    "rare": 11
    },
    "score": 50,
    "raters": {
@@ -21903,20 +22093,21 @@
    "rank": 971
   },
   {
-   "url": "https://www.youtube.com/watch?v=N_WlgFudDNg",
+   "url": "https://www.euronews.com/video/2017/06/23/incy-wincy-cambodian-spider",
    "start": 0,
-   "title": "Fire Ants Build a Living Raft | A Perfect Planet | BBC Earth",
-   "channel": "BBC Earth",
-   "mins": 2.97,
-   "scope": "living",
-   "topic": "collective behaviour",
-   "subject": "Fire ant colonies form living flood rafts",
-   "why": "During floods, thousands of fire ants grip one another to form a floating raft that carries the colony.",
+   "title": "Incy wincy fried Cambodian spider yum yum!",
+   "channel": "Euronews",
+   "scope": "human",
+   "topic": "Food & drink",
+   "subject": "Fried Tarantulas of Skuon",
+   "why": "Roadside vendors in the Cambodian town of Skuon pile trays high with palm-sized zebra tarantulas deep-fried in garlic, salt, and sugar.",
+   "item": "human-food|Fried Tarantulas of Skuon",
+   "sec": "human-food",
    "parts": {
-    "surprise": 15,
-    "extreme": 17,
+    "surprise": 12,
+    "extreme": 14,
     "obscure": 7,
-    "rare": 11
+    "rare": 17
    },
    "score": 50,
    "raters": {
@@ -22129,6 +22320,29 @@
    "rank": 981
   },
   {
+   "url": "https://www.youtube.com/watch?v=lOgP5NzcTuA",
+   "start": 0,
+   "title": "What Gall! The Crazy Cribs of Parasitic Wasps | Deep Look",
+   "channel": "Deep Look",
+   "scope": "living",
+   "topic": "Insects & spiders",
+   "subject": "Oak gall wasps",
+   "why": "These tiny wasps chemically reprogram oak trees to grow custom-built nurseries around their larvae.",
+   "item": "animals-insects|Oak gall wasps",
+   "sec": "animals-insects",
+   "parts": {
+    "surprise": 16,
+    "extreme": 18,
+    "obscure": 10,
+    "rare": 5
+   },
+   "score": 49,
+   "raters": {
+    "codex": 49
+   },
+   "rank": 982
+  },
+  {
    "url": "https://www.youtube.com/shorts/sj9feVN6hVk",
    "start": 0,
    "title": "The Famous Great Crested Grebe Courtship Dance | Wildlife Short",
@@ -22149,7 +22363,7 @@
    "raters": {
     "codex": 49
    },
-   "rank": 982
+   "rank": 983
   },
   {
    "url": "https://www.youtube.com/shorts/Txpha4_L5JY",
@@ -22167,28 +22381,6 @@
     "extreme": 15,
     "obscure": 10,
     "rare": 10
-   },
-   "score": 49,
-   "raters": {
-    "codex": 49
-   },
-   "rank": 983
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=lOgP5NzcTuA",
-   "start": 0,
-   "title": "What Gall! The Crazy Cribs of Parasitic Wasps | Deep Look",
-   "channel": "Deep Look",
-   "mins": 2.97,
-   "scope": "living",
-   "topic": "gall formation",
-   "subject": "Oak gall wasps that induce custom plant growths",
-   "why": "A single oak can carry dozens of kinds of galls, each shaped by a different organism that induces the tree to grow it a shelter.",
-   "parts": {
-    "surprise": 16,
-    "extreme": 18,
-    "obscure": 10,
-    "rare": 5
    },
    "score": 49,
    "raters": {
@@ -22312,6 +22504,29 @@
    "rank": 989
   },
   {
+   "url": "https://www.youtube.com/watch?v=gprFxckjlLk",
+   "start": 0,
+   "title": "BLEEDING FUNGUS|DEVIL'S TOOTH|HYDNELLUM PECKII|",
+   "channel": "Debjani Dutta Mitra",
+   "scope": "living",
+   "topic": "Fungi",
+   "subject": "Bleeding tooth fungus",
+   "why": "Young caps of this pale mushroom ooze thick, bright red droplets that look like fresh blood.",
+   "item": "fungi|Bleeding tooth fungus",
+   "sec": "plants-fungi",
+   "parts": {
+    "surprise": 14,
+    "extreme": 12,
+    "obscure": 12,
+    "rare": 10
+   },
+   "score": 48,
+   "raters": {
+    "codex": 48
+   },
+   "rank": 990
+  },
+  {
    "url": "https://www.youtube.com/watch?v=fY6m89lLyrs",
    "start": 0,
    "title": "Wasp Builds Unique Nest for Her Young | Trials Of Life | BBC Earth",
@@ -22324,27 +22539,6 @@
    "parts": {
     "surprise": 13,
     "extreme": 13,
-    "obscure": 12,
-    "rare": 10
-   },
-   "score": 48,
-   "raters": {
-    "codex": 48
-   },
-   "rank": 990
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=gprFxckjlLk",
-   "start": 0,
-   "title": "BLEEDING FUNGUS|DEVIL'S TOOTH|HYDNELLUM PECKII|",
-   "channel": "Debjani Dutta Mitra",
-   "scope": "living",
-   "topic": "fungal guttation",
-   "subject": "Bleeding tooth fungus (Hydnellum peckii)",
-   "why": "Young fruiting bodies of this fungus, found in the Pacific Northwest, can ooze bright red droplets through their pale caps.",
-   "parts": {
-    "surprise": 14,
-    "extreme": 12,
     "obscure": 12,
     "rare": 10
    },
@@ -22381,11 +22575,12 @@
    "start": 0,
    "title": "Navy Art Reflects: Dazzle Camouflage",
    "channel": "Naval History and Heritage",
-   "mins": 1.47,
    "scope": "human",
-   "topic": "wartime ship painting",
-   "subject": "First World War dazzle camouflage",
-   "why": "During the First World War, ships were painted in conspicuous zigzags to make their course harder to judge through a periscope.",
+   "topic": "Weapons & war",
+   "subject": "First World War Dazzle Camouflage",
+   "why": "Thousands of Allied warships and merchant vessels were painted in jarring, high-contrast stripes, zigzags, and bold geometric blocks.",
+   "item": "human-war|First World War Dazzle Camouflage",
+   "sec": "human-war",
    "parts": {
     "surprise": 13,
     "extreme": 17,
@@ -22716,6 +22911,29 @@
    "rank": 1007
   },
   {
+   "url": "https://www.youtube.com/watch?v=chxn2szgEAg",
+   "start": 0,
+   "title": "Did you know that ice can sing? - Ice sounds - Singing ice",
+   "channel": "Jonna Jinton",
+   "scope": "inanimate",
+   "topic": "Natural phenomena",
+   "subject": "Singing lake ice",
+   "why": "Skating across or tossing a stone onto thin, snow-free lake ice can unleash loud, cascading sci-fi tones that sound like laser blasters or whale songs.",
+   "item": "phenomena|Singing lake ice",
+   "sec": "inanimate-phenomena",
+   "parts": {
+    "surprise": 16,
+    "extreme": 6,
+    "obscure": 15,
+    "rare": 8
+   },
+   "score": 45,
+   "raters": {
+    "codex": 45
+   },
+   "rank": 1008
+  },
+  {
    "url": "https://www.youtube.com/watch?v=TuD08N1nYyI",
    "start": 0,
    "title": "We Found a Huge Phantom Quartz Cluster at Night 🌌",
@@ -22730,28 +22948,6 @@
     "extreme": 10,
     "obscure": 15,
     "rare": 9
-   },
-   "score": 45,
-   "raters": {
-    "codex": 45
-   },
-   "rank": 1008
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=chxn2szgEAg",
-   "start": 0,
-   "title": "Did you know that ice can sing? - Ice sounds - Singing ice",
-   "channel": "Jonna Jinton",
-   "mins": 3.78,
-   "scope": "inanimate",
-   "topic": "ice acoustics",
-   "subject": "Singing lake ice",
-   "why": "On frozen lakes in Sweden, vibrations traveling through the ice produce long descending tones that sound like electronic effects.",
-   "parts": {
-    "surprise": 16,
-    "extreme": 6,
-    "obscure": 15,
-    "rare": 8
    },
    "score": 45,
    "raters": {
@@ -22788,9 +22984,11 @@
    "title": "Can Lightning Turn Sand into Glass?",
    "channel": "Ministry of Mines, Govt of India",
    "scope": "inanimate",
-   "topic": "natural glass",
-   "subject": "Fulgurites",
-   "why": "In seconds, lightning can fuse sand along its underground path into a hollow, branching glass cast.",
+   "topic": "Natural phenomena",
+   "subject": "Fulgurites (petrified lightning)",
+   "why": "When lightning strikes dry sand or soil, it can fuse the ground along its underground path into hollow, branching tubes of natural glass.",
+   "item": "phenomena|Fulgurites (petrified lightning)",
+   "sec": "inanimate-phenomena",
    "parts": {
     "surprise": 16,
     "extreme": 8,
@@ -23542,9 +23740,11 @@
    "title": "WHAT IS HUITLACOCHE? | #SHORTS",
    "channel": "New Garden Road",
    "scope": "human",
-   "topic": "regional food",
-   "subject": "Huitlacoche corn smut",
-   "why": "In Mexico, the swollen, dark galls of a fungal disease on corn are harvested as a filling for quesadillas.",
+   "topic": "Food & drink",
+   "subject": "Huitlacoche",
+   "why": "A parasitic fungus infects growing ears of corn and swells the kernels into bulbous, soot-gray galls that farmers in the United States pay to eradicate.",
+   "item": "human-food|Huitlacoche",
+   "sec": "human-food",
    "parts": {
     "surprise": 9,
     "extreme": 11,
@@ -24044,11 +24244,12 @@
    "start": 0,
    "title": "Don't eat the watermelon snow! #shorts #throwbackthursday #science #SciShow",
    "channel": "SciShow",
-   "mins": 0.93,
    "scope": "living",
-   "topic": "snow ecology",
+   "topic": "Microbes",
    "subject": "Watermelon snow",
-   "why": "In places such as California's Sierra Nevada, pigment from algae growing in melting snow can turn whole patches pink or red.",
+   "why": "Cold-loving algae bloom inside melting snow and stain whole mountainsides pink or blood red.",
+   "item": "microbes|Watermelon snow",
+   "sec": "plants-microbes",
    "parts": {
     "surprise": 13,
     "extreme": 7,
@@ -24202,11 +24403,12 @@
    "start": 0,
    "title": "Antlion Cone Death Trap | The Hunt | BBC Earth",
    "channel": "BBC Earth",
-   "mins": 3.57,
    "scope": "living",
-   "topic": "hunting",
-   "subject": "Antlion larva triggers sand avalanches to trap ants",
-   "why": "A larva waits under the sand at the bottom of a cone and throws grains up the slope when one escaping ant tries to climb out.",
+   "topic": "Insects & spiders",
+   "subject": "Antlion larva",
+   "why": "It digs a steep funnel in loose sand and pelts escaping ants with sand grains to trigger miniature landslides.",
+   "item": "animals-insects|Antlion larva",
+   "sec": "animals-insects",
    "parts": {
     "surprise": 11,
     "extreme": 12,
@@ -25140,9 +25342,11 @@
    "title": "Japan's Fake Food | CNA Insider",
    "channel": "CNA Insider",
    "scope": "human",
-   "topic": "specialist craft",
-   "subject": "Sampuru restaurant food replica makers",
-   "why": "Japanese workshops make lifelike replicas of cooked meals so diners can examine the menu in three dimensions before ordering.",
+   "topic": "Arts & music",
+   "subject": "Sampuru Food Replicas",
+   "why": "Japanese workshops hand-craft hyper-realistic plastic and wax models of every dish on a restaurant's menu, down to glistening broth, melting butter, and suspended chopsticks.",
+   "item": "human-arts|Sampuru Food Replicas",
+   "sec": "human-arts",
    "parts": {
     "surprise": 4,
     "extreme": 8,
