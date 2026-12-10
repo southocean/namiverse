@@ -13,7 +13,9 @@
    "tags": [
     "extremophile",
     "dormancy"
-   ]
+   ],
+   "wiki": "Deinococcus radiodurans",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/73/Deinococcus_radiodurans.jpg"
   },
   {
    "name": "Giant mangrove bacterium",
@@ -26,7 +28,9 @@
     "giant",
     "weird-body",
     "evolution"
-   ]
+   ],
+   "wiki": "Thiomargarita magnifica",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Morphology_and_ultrastructure_of_Ca._T._magnifica.jpg/960px-Morphology_and_ultrastructure_of_Ca._T._magnifica.jpg"
   },
   {
    "name": "Male-killing Wolbachia",
@@ -39,7 +43,9 @@
     "parasite",
     "hijack",
     "planet-scale"
-   ]
+   ],
+   "wiki": "Wolbachia",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Wolbachia.png/960px-Wolbachia.png"
   },
   {
    "name": "Cable bacteria",
@@ -52,7 +58,9 @@
     "cooperation",
     "chemistry",
     "weird-body"
-   ]
+   ],
+   "wiki": "Cable bacteria",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Cable_bacteria_in_sediment.png/960px-Cable_bacteria_in_sediment.png"
   },
   {
    "name": "Deep-seafloor survivors",
@@ -65,7 +73,9 @@
     "extremophile",
     "dormancy",
     "deep-time"
-   ]
+   ],
+   "wiki": "Deep biosphere",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/77/Subsurface_life_environments.jpg"
   },
   {
    "name": "Magnetotactic bacteria",
@@ -77,7 +87,10 @@
    "tags": [
     "senses",
     "chemistry"
-   ]
+   ],
+   "wiki": "Magnetotactic bacteria",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Magnetite_magnetosomes_in_Gammaproteobacteria.png",
+   "src": "https://commons.wikimedia.org/wiki/File:Magnetite_magnetosomes_in_Gammaproteobacteria.png"
   },
   {
    "name": "Squid-lighting bacteria",
@@ -89,7 +102,9 @@
    "tags": [
     "cooperation",
     "senses"
-   ]
+   ],
+   "wiki": "Aliivibrio fischeri",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Aliivibrio_Fischeri.jpg"
   },
   {
    "name": "Strain 121",
@@ -101,7 +116,9 @@
    "tags": [
     "extremophile",
     "chemistry"
-   ]
+   ],
+   "wiki": "Strain 121",
+   "noimg": true
   },
   {
    "name": "Gold-mine loner",
@@ -114,7 +131,9 @@
     "extremophile",
     "chemistry",
     "deep-time"
-   ]
+   ],
+   "wiki": "Desulforudis audaxviator",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Desulforudis_audaxviator.jpg/960px-Desulforudis_audaxviator.jpg"
   },
   {
    "name": "Permafrost freezer",
@@ -126,7 +145,8 @@
    "tags": [
     "extremophile",
     "dormancy"
-   ]
+   ],
+   "wiki": "Planococcus halocryophilus"
   },
   {
    "name": "Battery-acid archaeon",
@@ -138,7 +158,9 @@
    "tags": [
     "extremophile",
     "chemistry"
-   ]
+   ],
+   "wiki": "Picrophilus",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/03/723604.fig.001.jpg"
   },
   {
    "name": "Square archaeon",
@@ -150,7 +172,9 @@
    "tags": [
     "extremophile",
     "weird-body"
-   ]
+   ],
+   "wiki": "Haloquadratum walsbyi",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/03/Haloquadratum_walsbyi00.jpg"
   },
   {
    "name": "Ocean oxygen engine",
@@ -162,7 +186,9 @@
    "tags": [
     "planet-scale",
     "chemistry"
-   ]
+   ],
+   "wiki": "Prochlorococcus",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Prochlorococcus_marinus.jpg/960px-Prochlorococcus_marinus.jpg"
   },
   {
    "name": "Vampire bacterium",
@@ -174,7 +200,9 @@
    "tags": [
     "predator",
     "parasite"
-   ]
+   ],
+   "wiki": "Bdellovibrio",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/33/Slice_from_electron_cryotomogram_of_Bdellovibrio_bacteriovorus_cell.jpg"
   },
   {
    "name": "Wolf-pack bacteria",
@@ -187,7 +215,9 @@
     "cooperation",
     "predator",
     "dormancy"
-   ]
+   ],
+   "wiki": "Myxococcus xanthus",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/M._xanthus_development.png/960px-M._xanthus_development.png"
   },
   {
    "name": "Rain-making bacterium",
@@ -199,7 +229,9 @@
    "tags": [
     "planet-scale",
     "chemistry"
-   ]
+   ],
+   "wiki": "Pseudomonas syringae",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Pseudomonas_syringae_cultures.jpg/960px-Pseudomonas_syringae_cultures.jpg"
   },
   {
    "name": "Plastic-eating bacterium",
@@ -211,7 +243,9 @@
    "tags": [
     "chemistry",
     "evolution"
-   ]
+   ],
+   "wiki": "Pseudideonella sakaiensis",
+   "noimg": true
   },
   {
    "name": "Cleanroom survivor",
@@ -223,7 +257,9 @@
    "tags": [
     "extremophile",
     "dormancy"
-   ]
+   ],
+   "wiki": "Tersicoccus phoenicis",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/ba/PIA17369-NASA-Bacteria-TersicoccusPhoenicis-20131106.jpg"
   },
   {
    "name": "Botulinum bacterium",
@@ -235,7 +271,9 @@
    "tags": [
     "deadly",
     "chemistry"
-   ]
+   ],
+   "wiki": "Clostridium botulinum",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/58/Clostridium_botulinum_01.png"
   },
   {
    "name": "Brain-eating amoeba",
@@ -248,7 +286,8 @@
     "parasite",
     "predator",
     "deadly"
-   ]
+   ],
+   "wiki": "Naegleria fowleri"
   },
   {
    "name": "Eyeball microbe",
@@ -261,7 +300,10 @@
     "senses",
     "predator",
     "weird-body"
-   ]
+   ],
+   "wiki": "Erythropsidinium",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/38/Bmc_evol_bio_hoppenrath_Erythropsidinium_ocelloid_piston_fig1r.png",
+   "src": "https://commons.wikimedia.org/wiki/File:Bmc_evol_bio_hoppenrath_Erythropsidinium_ocelloid_piston_fig1r.png"
   },
   {
    "name": "Five-in-one protist",
@@ -273,7 +315,9 @@
    "tags": [
     "cooperation",
     "weird-body"
-   ]
+   ],
+   "wiki": "Mixotricha",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/27/Mixotricha_paradoxa_color_and.png"
   },
   {
    "name": "Mimivirus",
@@ -287,7 +331,10 @@
     "virus",
     "edge-of-life",
     "evolution"
-   ]
+   ],
+   "wiki": "Mimivirus",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/68/Electron-micrographs-of-mimivirus-shirakomae-particles-eg.png",
+   "src": "https://commons.wikimedia.org/wiki/File:Electron-micrographs-of-mimivirus-shirakomae-particles-eg.png"
   },
   {
    "name": "Permafrost giant",
@@ -301,7 +348,9 @@
     "virus",
     "dormancy",
     "deep-time"
-   ]
+   ],
+   "wiki": "Pithovirus",
+   "noimg": true
   },
   {
    "name": "Pandoravirus",
@@ -315,7 +364,9 @@
     "virus",
     "edge-of-life",
     "evolution"
-   ]
+   ],
+   "wiki": "Pandoravirus",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/41467_2018_4698_Fig1_HTML_Pandoraviruses.jpg/960px-41467_2018_4698_Fig1_HTML_Pandoraviruses.jpg"
   },
   {
    "name": "Virus-hunting virophage",
@@ -328,7 +379,9 @@
     "virus",
     "parasite",
     "hijack"
-   ]
+   ],
+   "wiki": "Sputnik virophage",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Sputnik_virofago.jpg"
   },
   {
    "name": "Bacteriophages",
@@ -342,7 +395,9 @@
     "predator",
     "parasite",
     "planet-scale"
-   ]
+   ],
+   "wiki": "Bacteriophage",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/T4_Bacteriophage.gif/960px-T4_Bacteriophage.gif"
   },
   {
    "name": "Wasp-domesticated viruses",
@@ -356,7 +411,9 @@
     "hijack",
     "cooperation",
     "parasite"
-   ]
+   ],
+   "wiki": "Polydnaviriformidae",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6e/GiBV-em.jpg"
   },
   {
    "name": "Rabies virus",
@@ -370,7 +427,9 @@
     "parasite",
     "hijack",
     "deadly"
-   ]
+   ],
+   "wiki": "Rabies virus",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Rabies_Virus_%2851706598561%29.jpg/960px-Rabies_Virus_%2851706598561%29.jpg"
   },
   {
    "name": "Human viral DNA",
@@ -384,7 +443,9 @@
     "hijack",
     "evolution",
     "deep-time"
-   ]
+   ],
+   "wiki": "Endogenous retrovirus",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Classes_of_ERVs.svg/960px-Classes_of_ERVs.svg.png"
   },
   {
    "name": "Origin of mitochondria",
@@ -397,7 +458,10 @@
     "cooperation",
     "evolution",
     "deep-time"
-   ]
+   ],
+   "wiki": "Mitochondrion",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Bathycoccus_prasinos_RCC1105_electron_micrograph.webp/960px-Bathycoccus_prasinos_RCC1105_electron_micrograph.webp",
+   "src": "https://commons.wikimedia.org/wiki/File:Bathycoccus_prasinos_RCC1105_electron_micrograph.webp"
   },
   {
    "name": "Sea snot",
@@ -409,7 +473,10 @@
    "tags": [
     "planet-scale",
     "chemistry"
-   ]
+   ],
+   "wiki": "Marine mucilage",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Sea_snot_in_the_Marmara_Sea_%28Copernicus%29.jpg/960px-Sea_snot_in_the_Marmara_Sea_%28Copernicus%29.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Sea_snot_in_the_Marmara_Sea_(Copernicus).jpg"
   },
   {
    "name": "Prions",
@@ -421,7 +488,9 @@
    "tags": [
     "edge-of-life",
     "deadly"
-   ]
+   ],
+   "wiki": "Prion",
+   "noimg": true
   }
  ],
  "patterns": {

@@ -14,7 +14,9 @@
     "mind-control",
     "zombie",
     "death"
-   ]
+   ],
+   "wiki": "Ophiocordyceps unilateralis",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Ophiocordyceps_unilateralis.png/960px-Ophiocordyceps_unilateralis.png"
   },
   {
    "name": "Cicada saltshaker fungus",
@@ -28,7 +30,10 @@
     "sex",
     "deception",
     "mind-control"
-   ]
+   ],
+   "wiki": "Massospora cicadina",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Cicada_with_extensive_abdomen_fungus_2021-05-31_093621_1_crop.jpg/960px-Cicada_with_extensive_abdomen_fungus_2021-05-31_093621_1_crop.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Cicada_with_extensive_abdomen_fungus_2021-05-31_093621_1_crop.jpg"
   },
   {
    "name": "Fly-killing fungus",
@@ -42,7 +47,9 @@
     "death",
     "sex",
     "deception"
-   ]
+   ],
+   "wiki": "Entomophthora muscae",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Entomophthora_muscae_on_Scathophaga_stercoraria_%28lateral_view%29.jpg/960px-Entomophthora_muscae_on_Scathophaga_stercoraria_%28lateral_view%29.jpg"
   },
   {
    "name": "Wood ant summit fungus",
@@ -55,7 +62,8 @@
     "zombie",
     "mind-control",
     "death"
-   ]
+   ],
+   "wiki": "Pandora formicae"
   },
   {
    "name": "Caterpillar fungus",
@@ -68,7 +76,9 @@
     "body-snatching",
     "death",
     "extreme-body"
-   ]
+   ],
+   "wiki": "Ophiocordyceps sinensis",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Cordyceps_sinensis.jpg/960px-Cordyceps_sinensis.jpg"
   },
   {
    "name": "Amphibian chytrid",
@@ -80,7 +90,9 @@
    "tags": [
     "death",
     "extreme-body"
-   ]
+   ],
+   "wiki": "Batrachochytrium dendrobatidis",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Batrachochytrium_dendrobatidis.jpg"
   },
   {
    "name": "Humongous fungus",
@@ -94,7 +106,9 @@
     "immortality",
     "light",
     "death"
-   ]
+   ],
+   "wiki": "Armillaria ostoyae",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Armillaria_ostoyae.jpg"
   },
   {
    "name": "Coconut flower mushroom",
@@ -106,7 +120,8 @@
    "tags": [
     "light",
     "deception"
-   ]
+   ],
+   "wiki": "Neonothopanus gardneri"
   },
   {
    "name": "Nematode lasso fungus",
@@ -119,7 +134,10 @@
     "hunting",
     "death",
     "extreme-body"
-   ]
+   ],
+   "wiki": "Carnivorous fungus",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Dead_nematod%2C_constricted.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Dead_nematod,_constricted.jpg"
   },
   {
    "name": "Oyster mushroom",
@@ -131,7 +149,9 @@
    "tags": [
     "hunting",
     "death"
-   ]
+   ],
+   "wiki": "Pleurotus ostreatus",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Pleurotus_ostreatus_JPG7.jpg/960px-Pleurotus_ostreatus_JPG7.jpg"
   },
   {
    "name": "Shaggy ink cap",
@@ -144,7 +164,9 @@
     "hunting",
     "sacrifice",
     "extreme-body"
-   ]
+   ],
+   "wiki": "Coprinus comatus",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Coprinus_comatus%2C_the_shaggy_ink_cap%2C_lawyer%27s_wig%2C_or_shaggy_mane_mushroom.jpg/960px-Coprinus_comatus%2C_the_shaggy_ink_cap%2C_lawyer%27s_wig%2C_or_shaggy_mane_mushroom.jpg"
   },
   {
    "name": "Leafcutter ant fungus",
@@ -156,7 +178,9 @@
    "tags": [
     "farming",
     "cooperation"
-   ]
+   ],
+   "wiki": "Leucocoprinus gongylophorus",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Leucoagaricus_gongylophorus_%28Singer%29_M%C3%B6ller_214876.jpg/960px-Leucoagaricus_gongylophorus_%28Singer%29_M%C3%B6ller_214876.jpg"
   },
   {
    "name": "Termite mushroom",
@@ -169,7 +193,9 @@
     "farming",
     "cooperation",
     "extreme-body"
-   ]
+   ],
+   "wiki": "Termitomyces titanicus",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Termitomyces_titanicus.jpg/960px-Termitomyces_titanicus.jpg"
   },
   {
    "name": "Ambrosia beetle gardens",
@@ -181,7 +207,10 @@
    "tags": [
     "farming",
     "cooperation"
-   ]
+   ],
+   "wiki": "Ambrosia beetle",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Persea_palustris.jpg/960px-Persea_palustris.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Persea_palustris.jpg"
   },
   {
    "name": "Many-headed slime mould",
@@ -193,7 +222,9 @@
    "tags": [
     "intelligence",
     "network"
-   ]
+   ],
+   "wiki": "Physarum polycephalum",
+   "noimg": true
   },
   {
    "name": "Social amoeba",
@@ -207,7 +238,10 @@
     "cooperation",
     "farming",
     "death"
-   ]
+   ],
+   "wiki": "Dictyostelium discoideum",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Dictyostelium_discoideum_09.tif/lossy-page1-960px-Dictyostelium_discoideum_09.tif.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Dictyostelium_discoideum_09.tif"
   },
   {
    "name": "Wood wide web",
@@ -219,7 +253,10 @@
    "tags": [
     "network",
     "cooperation"
-   ]
+   ],
+   "wiki": "Mycorrhizal network",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Arbuscular_mycorrhizal_fungi_%2810.3897-mycokeys.42.26118%29_Figure_3.jpg/960px-Arbuscular_mycorrhizal_fungi_%2810.3897-mycokeys.42.26118%29_Figure_3.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Arbuscular_mycorrhizal_fungi_(10.3897-mycokeys.42.26118)_Figure_3.jpg"
   },
   {
    "name": "Radiation-loving black fungi",
@@ -231,7 +268,9 @@
    "tags": [
     "extreme-body",
     "immortality"
-   ]
+   ],
+   "wiki": "Radiotrophic fungus",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Cryptococcus_neoformans_using_a_light_India_ink_staining_preparation_PHIL_3771_lores.jpg/960px-Cryptococcus_neoformans_using_a_light_India_ink_staining_preparation_PHIL_3771_lores.jpg"
   },
   {
    "name": "Plastic-eating fungus",
@@ -242,7 +281,10 @@
    "why": "Fungi make enzymes to break down tough natural polymers like wood, and some of these also attack similar synthetic bonds.",
    "tags": [
     "extreme-body"
-   ]
+   ],
+   "wiki": "Pestalotiopsis microspora",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Pestalotiopsis_microspora_%28Speg.%29_G.C._Zhao_%26_N._Li_%28517923%29.jpg/960px-Pestalotiopsis_microspora_%28Speg.%29_G.C._Zhao_%26_N._Li_%28517923%29.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Pestalotiopsis_microspora_(Speg.)_G.C._Zhao_%26_N._Li_(517923).jpg"
   },
   {
    "name": "Hat thrower",
@@ -254,7 +296,9 @@
    "tags": [
     "extreme-body",
     "light"
-   ]
+   ],
+   "wiki": "Pilobolus crystallinus",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Pilobolus_crystallinus_%28F.H._Wigg.%29_Tode_1013949.jpg/960px-Pilobolus_crystallinus_%28F.H._Wigg.%29_Tode_1013949.jpg"
   },
   {
    "name": "Stinkhorn",
@@ -267,7 +311,9 @@
     "deception",
     "mimicry",
     "sex"
-   ]
+   ],
+   "wiki": "Phallus impudicus",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Phallus_impudicus_LC0235.jpg/960px-Phallus_impudicus_LC0235.jpg"
   },
   {
    "name": "Lichen",
@@ -280,7 +326,9 @@
     "cooperation",
     "immortality",
     "extreme-body"
-   ]
+   ],
+   "wiki": "Lichen",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Letharia_vulpina_JHollinger_crop.jpg/960px-Letharia_vulpina_JHollinger_crop.jpg"
   },
   {
    "name": "Ergot",
@@ -293,7 +341,9 @@
     "mind-control",
     "death",
     "body-snatching"
-   ]
+   ],
+   "wiki": "Claviceps purpurea",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Claviceps_purpurea.JPG/960px-Claviceps_purpurea.JPG"
   },
   {
    "name": "White-nose fungus",
@@ -305,7 +355,9 @@
    "tags": [
     "death",
     "extreme-body"
-   ]
+   ],
+   "wiki": "Pseudogymnoascus destructans",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Little_Brown_Bat_with_White_Nose_Syndrome_%28Greeley_Mine%2C_cropped%29.jpg/960px-Little_Brown_Bat_with_White_Nose_Syndrome_%28Greeley_Mine%2C_cropped%29.jpg"
   },
   {
    "name": "Lobster mushroom",
@@ -317,7 +369,9 @@
    "tags": [
     "body-snatching",
     "extreme-body"
-   ]
+   ],
+   "wiki": "Hypomyces lactifluorum",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Hypomyces_lactifluorum.JPG/960px-Hypomyces_lactifluorum.JPG"
   },
   {
    "name": "Beetle-hanger fungi",
@@ -329,7 +383,9 @@
    "tags": [
     "sex",
     "extreme-body"
-   ]
+   ],
+   "wiki": "Laboulbeniales",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Harmonia.axyridis.with.Laboulbeniales.jpg/960px-Harmonia.axyridis.with.Laboulbeniales.jpg"
   },
   {
    "name": "Attenborough's spider fungus",
@@ -342,7 +398,10 @@
     "zombie",
     "mind-control",
     "death"
-   ]
+   ],
+   "wiki": "Gibellula attenboroughii",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Spider-killing_Fungus_%2823018654880%29.jpg/960px-Spider-killing_Fungus_%2823018654880%29.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Spider-killing_Fungus_(23018654880).jpg"
   },
   {
    "name": "Foxfire",
@@ -352,7 +411,8 @@
    "folklore": "Aristotle noted it; Benjamin Franklin suggested it to light the gauges of the Turtle submarine in 1776. In Appalachian lore it was fairy fire, and its glow in forests fed stories of ghosts.",
    "tags": [
     "glow"
-   ]
+   ],
+   "wiki": "Foxfire"
   },
   {
    "name": "Glowing mushrooms",
@@ -362,7 +422,8 @@
    "folklore": "Japanese call Mycena chlorophos yakoutake (night light mushroom), and Hachijō-jima tells of ancestor spirits in the glow. In Brazil one glowing mushroom is known as coconut flower.",
    "tags": [
     "glow"
-   ]
+   ],
+   "wiki": "Mycena chlorophos"
   }
  ],
  "patterns": {

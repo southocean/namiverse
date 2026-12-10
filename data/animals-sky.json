@@ -1,372 +1,615 @@
 {
-  "category": "sky",
-  "title": "Flying animals",
-  "intro": "Birds, bats and gliders that turned the air into a stage, a weapon or a hiding place. Every entry is a documented behaviour; where science is unsure, the text says so.",
-  "entries": [
-    {
-      "name": "Great bowerbird",
-      "latin": "Chlamydera nuchalis",
-      "where": "Northern Australia, dry woodland",
-      "behavior": "Builds an optical illusion to make himself look bigger.",
-      "detail": "The male builds an avenue of sticks and lays a court of bones, shells and stones in front of it. He arranges the objects from small near the avenue to large further away, which creates forced perspective for a female looking out. He maintains the gradient and puts it back if researchers scramble it.",
-      "why": "The illusion makes the court look evenly sized and may make the male look larger or more vivid. Studies found males with stronger illusions tended to get more matings, though the exact mechanism is still debated.",
-      "tags": ["courtship", "architecture", "deception"]
-    },
-    {
-      "name": "Superb lyrebird",
-      "latin": "Menura novaehollandiae",
-      "where": "Southeastern Australia, wet forest",
-      "behavior": "Fakes a whole flock in panic to keep a female close.",
-      "detail": "Males copy dozens of other species with near perfect accuracy. During mating, males produce a convincing imitation of a mixed flock mobbing a predator, often just as the female tries to leave. Captive lyrebirds have copied camera shutters and construction noise; wild chainsaw mimicry is widely reported but less rigorously documented.",
-      "why": "Mimicry repertoire is a sexual signal of skill and age. The fake mobbing chorus may trick the female into staying put because she thinks danger is nearby.",
-      "tags": ["mimicry", "deception", "courtship"]
-    },
-    {
-      "name": "Fork-tailed drongo",
-      "latin": "Dicrurus adsimilis",
-      "where": "Kalahari, southern Africa",
-      "behavior": "Cries wolf in other species' languages to steal their lunch.",
-      "detail": "Drongos follow meerkats and pied babblers and give honest alarm calls when hawks appear. When a meerkat digs up a juicy prey item, the drongo gives a false alarm, sometimes mimicking the meerkats' own alarm call. The meerkat drops the food and runs, and the drongo takes it.",
-      "why": "Honest calls build trust that the false calls exploit. When targets start ignoring one call type, drongos switch to a different mimicked alarm.",
-      "tags": ["deception", "mimicry", "theft"]
-    },
-    {
-      "name": "Common cuckoo",
-      "latin": "Cuculus canorus",
-      "where": "Europe and Asia",
-      "behavior": "A blind newborn shoves its foster siblings out of the nest.",
-      "detail": "The female lays one egg in another species' nest, often matching the host's egg colour. Within hours of hatching, the naked, blind cuckoo chick balances each host egg or chick on a hollow in its back and tips it over the edge. Females look like sparrowhawks, and after laying they give a chuckle call that resembles a hawk, distracting the hosts.",
-      "why": "Raising no young of their own frees cuckoos from parental costs. Hosts evolve egg rejection, cuckoos evolve better forgeries, a classic arms race.",
-      "tags": ["deception", "mimicry", "cruelty", "parenting"]
-    },
-    {
-      "name": "Greater honeyguide",
-      "latin": "Indicator indicator",
-      "where": "Sub-Saharan Africa",
-      "behavior": "Leads human hunters to bee nests and answers a special call.",
-      "detail": "The bird chatters and flies tree to tree to guide people to wild bee colonies, then eats the wax left after humans break the nest open. In Mozambique, Yao honey hunters use a trilled 'brrr-hm' call, and birds are more likely to guide people who make it. Honeyguide chicks are brood parasites born with a sharp bill hook they use to kill host chicks.",
-      "why": "Neither partner can easily open a nest alone: people find it, birds eat wax. Local call traditions show the partnership is partly learned on both sides.",
-      "tags": ["cooperation", "communication", "cruelty"]
-    },
-    {
-      "name": "Common vampire bat",
-      "latin": "Desmodus rotundus",
-      "where": "Central and South America",
-      "behavior": "Vomits blood into the mouths of hungry roostmates.",
-      "detail": "Vampire bats starve after about two or three nights without blood. A bat that fed well regurgitates part of its meal to a roostmate that failed. They favour bats that have shared with them before, and they form friendships that persist across years.",
-      "why": "Feeding success is a lottery, so sharing insures everyone. Tracking who gave before keeps cheaters from exploiting the system.",
-      "tags": ["cooperation", "sacrifice", "extreme-body"]
-    },
-    {
-      "name": "Firehawk raptors",
-      "latin": "Milvus migrans, Haliastur sphenurus, Falco berigora",
-      "where": "Northern Australia, savanna",
-      "behavior": "Reportedly carry burning sticks to spread wildfire.",
-      "detail": "Black kites, whistling kites and brown falcons gather at fire fronts to catch fleeing animals. Indigenous knowledge and firefighter accounts describe birds picking up smouldering sticks and dropping them in unburnt grass, starting new fires. The accounts are numerous but the behaviour has not yet been confirmed on film.",
-      "why": "A new fire flushes fresh prey. If confirmed, it would be deliberate use of fire, not just opportunism.",
-      "tags": ["tools", "hunting"]
-    },
-    {
-      "name": "Bar-tailed godwit",
-      "latin": "Limosa lapponica",
-      "where": "Alaska to New Zealand and Australia",
-      "behavior": "Flies more than 13,000 km without landing, eating or drinking.",
-      "detail": "Before migration the bird nearly doubles its weight in fat and shrinks its gut and liver. In 2022 a tagged juvenile flew about 13,500 km from Alaska to Tasmania in roughly 11 days, nonstop over open ocean. They seem to time departure to ride favourable winds from storm systems.",
-      "why": "The Pacific has nowhere to rest, so shedding digestive organs saves weight. Shorebirds cannot land on water.",
-      "tags": ["navigation", "extreme-body"]
-    },
-    {
-      "name": "Great frigatebird",
-      "latin": "Fregata minor",
-      "where": "Tropical Pacific and Indian Oceans",
-      "behavior": "Sleeps in flight, one half of the brain at a time.",
-      "detail": "Frigatebirds stay aloft for weeks over the ocean. Brain recordings showed they sleep in seconds-long bursts while gliding, often with one hemisphere awake and the eye on the flight path open, totalling under an hour a day. They also chase other seabirds, grabbing their tails until they vomit their catch.",
-      "why": "Their feathers are not waterproof, so landing at sea is not an option. Theft supplements fishing when prey is scarce.",
-      "tags": ["extreme-body", "theft", "senses"]
-    },
-    {
-      "name": "Bearded vulture",
-      "latin": "Gypaetus barbatus",
-      "where": "Mountains of Europe, Africa and Asia",
-      "behavior": "Eats bones and dyes itself rust red with mud.",
-      "detail": "Bone makes up most of its diet. It carries large bones high and drops them on rocks to shatter them, then swallows shards that its powerful stomach acid dissolves. Its natural white feathers turn orange because it bathes in iron rich mud and water.",
-      "why": "Bone marrow is a food source almost nobody else competes for. The cosmetic dye may signal status, though its function is still debated.",
-      "tags": ["tools", "extreme-body", "communication"]
-    },
-    {
-      "name": "New Caledonian crow",
-      "latin": "Corvus moneduloides",
-      "where": "New Caledonia, Pacific",
-      "behavior": "Manufactures hooked tools with regional design traditions.",
-      "detail": "Crows strip and sculpt twigs into hooks to pull grubs from wood. They also cut stepped tools from barbed pandanus leaves, and the shapes differ by region. In experiments, some combined short pieces into longer compound tools.",
-      "why": "Wood boring larvae are rich food locked behind bark. Tool designs passed on socially look like a simple form of culture.",
-      "tags": ["tools", "hunting"]
-    },
-    {
-      "name": "American crow",
-      "latin": "Corvus brachyrhynchos",
-      "where": "North America",
-      "behavior": "Holds loud gatherings around its dead.",
-      "detail": "When a crow finds a dead crow it calls, and others flock in to scold and circle. Afterwards they avoid the place and anyone seen holding the body, sometimes for weeks. In a minority of trials, crows also pecked at, or tried to mate with, the dead bird.",
-      "why": "A dead crow is information: something dangerous happened here. The 'funeral' teaches the group about the threat; the stranger responses are poorly understood.",
-      "tags": ["death", "communication"]
-    },
-    {
-      "name": "Hoatzin",
-      "latin": "Opisthocomus hoazin",
-      "where": "Amazon and Orinoco basins, flooded forest",
-      "behavior": "Clawed chicks dive into rivers and climb back up.",
-      "detail": "Hoatzins eat leaves and ferment them in an enlarged crop like a cow, which gives them a manure smell. Chicks have two claws on each wing. When a predator approaches, they drop from the nest into the water, swim, then climb back using wing claws, bill and feet.",
-      "why": "Leaves are cheap but hard to digest, so they rely on gut bacteria. Wing claws give helpless chicks a dramatic escape route.",
-      "tags": ["extreme-body", "defense"]
-    },
-    {
-      "name": "Oilbird",
-      "latin": "Steatornis caripensis",
-      "where": "Northern South America, caves",
-      "behavior": "A fruit eater that echolocates through pitch dark caves.",
-      "detail": "Oilbirds nest deep in caves and navigate using audible clicks, a rare skill in birds. They forage at night for oily palm fruit, finding trees partly by smell. Chicks grow fatter than adults, and people once boiled them down for lamp oil.",
-      "why": "Caves are safe from predators but lightless, so sound replaced sight. Fatty fruit lets chicks store energy during long feeding gaps.",
-      "tags": ["senses", "navigation", "extreme-body"]
-    },
-    {
-      "name": "Club-winged manakin",
-      "latin": "Machaeropterus deliciosus",
-      "where": "Andes of Colombia and Ecuador, cloud forest",
-      "behavior": "Plays its wing feathers like a violin.",
-      "detail": "The male raises his wings and shakes them more than 100 times a second. A ridged feather strikes a neighbouring stiff feather, producing a clear ringing tone. Unlike almost all birds, its wing bones are solid rather than hollow, to withstand the vibration.",
-      "why": "Females choose males by sound, so selection rebuilt the wing into an instrument. The cost is a heavier bone and a less efficient wing.",
-      "tags": ["courtship", "extreme-body", "communication"]
-    },
-    {
-      "name": "Long-tailed manakin",
-      "latin": "Chiroxiphia linearis",
-      "where": "Central America, dry forest",
-      "behavior": "Junior males dance for years so their boss can mate.",
-      "detail": "Two males perform a coordinated leapfrog dance and duet for a female. Only the alpha mates. The beta may wait many years, sometimes over a decade, before inheriting the display perch.",
-      "why": "Females demand a duet, so a lone male cannot succeed. Patience is the beta's only route to future breeding.",
-      "tags": ["courtship", "cooperation", "sacrifice"]
-    },
-    {
-      "name": "Ruff",
-      "latin": "Calidris pugnax",
-      "where": "Northern Eurasia, wet meadows",
-      "behavior": "Some males disguise themselves as females to sneak matings.",
-      "detail": "Ruffs have three kinds of male. Independents fight on display grounds, satellites with white ruffs are tolerated hangers-on, and rare 'faeders' look like females. Faeders slip into the arena and mate while the big males are distracted.",
-      "why": "The three types are inherited through a single flipped block of genes. Each strategy pays when it is rare, so all three persist.",
-      "tags": ["mimicry", "sex", "deception"]
-    },
-    {
-      "name": "Loggerhead shrike",
-      "latin": "Lanius ludovicianus",
-      "where": "North America, open country",
-      "behavior": "Impales prey on thorns and waits for the poison to fade.",
-      "detail": "Shrikes lack strong talons, so they spear insects, lizards and mice on thorns or barbed wire. They impale toxic lubber grasshoppers and leave them for a day or two before eating them. Larders also advertise a male's hunting skill to females.",
-      "why": "The thorn works as a vice for tearing meat. Waiting lets the grasshopper's toxins break down.",
-      "tags": ["hunting", "tools", "cruelty"]
-    },
-    {
-      "name": "Hammerkop",
-      "latin": "Scopus umbretta",
-      "where": "Sub-Saharan Africa and Madagascar, wetlands",
-      "behavior": "A small bird builds a house others move into.",
-      "detail": "A pair builds a domed nest of thousands of sticks, up to about 1.5 m across, with a mud lined chamber and a side entrance. Owls, snakes, genets and other birds take over or share old nests. In some local folklore the bird is an omen of bad luck or lightning.",
-      "why": "The roofed fortress keeps chicks safe and cool. Pairs build several nests a year, more than they need, for reasons not fully understood.",
-      "tags": ["architecture", "parenting"]
-    },
-    {
-      "name": "Sociable weaver",
-      "latin": "Philetairus socius",
-      "where": "Kalahari and Namibia",
-      "behavior": "Hundreds of birds share one haystack apartment block.",
-      "detail": "Colonies build a single thatched nest that can weigh a tonne and hold hundreds of birds in separate chambers. Some nests last a century and can collapse the tree. Pygmy falcons live inside and sometimes eat their landlords.",
-      "why": "Thick thatch buffers desert temperatures, staying warm at night and cool by day. Young helpers assist breeding pairs.",
-      "tags": ["architecture", "cooperation"]
-    },
-    {
-      "name": "Malleefowl",
-      "latin": "Leipoa ocellata",
-      "where": "Southern Australia, mallee scrub",
-      "behavior": "Incubates eggs in a compost heap, testing heat with its beak.",
-      "detail": "The male builds a mound of soil and leaf litter that heats as it rots. For most of the year he digs and refills it, probing with his bill to hold eggs near 33 C. Chicks dig themselves out, never meet their parents and can fly within a day.",
-      "why": "The heap replaces body heat, so parents never sit on eggs. Extremely developed chicks make parental care unnecessary.",
-      "tags": ["architecture", "parenting", "senses"]
-    },
-    {
-      "name": "Bohemian waxwing",
-      "latin": "Bombycilla garrulus",
-      "where": "Northern forests of Europe, Asia and America",
-      "behavior": "Gets drunk on fermented berries and crashes.",
-      "detail": "In late winter, waxwings gorge on overripe rowan and other berries that have fermented. Birds have been found unable to fly, and some die after hitting windows; autopsies have confirmed ethanol. Waxwings have relatively large livers that may help process alcohol.",
-      "why": "Fruit is the main winter food, and frost ferments it. Their tolerance helps but has limits.",
-      "tags": ["intoxication", "extreme-body"]
-    },
-    {
-      "name": "Fringe-lipped bat",
-      "latin": "Trachops cirrhosus",
-      "where": "Central and South American rainforest",
-      "behavior": "Eavesdrops on frog love songs to find dinner.",
-      "detail": "Male tungara frogs call to females, adding 'chucks' that make the call sexier. The bats home in on those same calls, and prefer the fancier ones. Frogs fall silent when they sense a bat shadow.",
-      "why": "Any signal can be intercepted. The frog trades mating success against being eaten.",
-      "tags": ["hunting", "senses", "communication"]
-    },
-    {
-      "name": "Greater short-nosed fruit bat",
-      "latin": "Cynopterus sphinx",
-      "where": "South and Southeast Asia",
-      "behavior": "Females perform oral sex during mating.",
-      "detail": "A 2009 study observed females licking the male's penis during copulation. Matings with licking lasted longer. Similar behaviour was later reported in the Indian flying fox.",
-      "why": "Longer copulation may raise fertilisation chances. It may also help guard against infection, but that remains speculative.",
-      "tags": ["sex", "courtship"]
-    },
-    {
-      "name": "Dayak fruit bat",
-      "latin": "Dyacopterus spadiceus",
-      "where": "Malaysia and Indonesia, rainforest",
-      "behavior": "Males produce milk.",
-      "detail": "Wild caught males were found with functional mammary glands producing milk. It is one of very few wild mammals where males lactate naturally. Nobody has yet watched a male nurse a pup, so whether fathers feed young is unconfirmed.",
-      "why": "It may reflect fathers sharing feeding duties, or a side effect of plant compounds in the diet. The question is open.",
-      "tags": ["extreme-body", "parenting"]
-    },
-    {
-      "name": "Spix's disc-winged bat",
-      "latin": "Thyroptera tricolor",
-      "where": "Central and South America, rainforest",
-      "behavior": "Sleeps head up inside a rolled leaf, moving daily.",
-      "detail": "Unlike most bats, it roosts upright, stuck by adhesive pads on wrists and ankles. It lives in young heliconia leaves still curled into tubes. Leaves unroll within a day, so the group must find a new home every night and keeps in contact with calls.",
-      "why": "The tube is a perfect hiding spot. Its brief lifespan forced constant moving and vocal coordination.",
-      "tags": ["extreme-body", "communication"]
-    },
-    {
-      "name": "Honduran white bat",
-      "latin": "Ectophylla alba",
-      "where": "Central America, rainforest",
-      "behavior": "Cuts leaves into tents and glows green inside.",
-      "detail": "These tiny white bats nibble along the ribs of a heliconia leaf so it folds into a tent. A handful huddle underneath by day. Light filtering through the leaf turns their white fur green, hiding them from below.",
-      "why": "Building shelter lets them live where caves are scarce. White fur works as camouflage only because of the green light.",
-      "tags": ["architecture", "defense"]
-    },
-    {
-      "name": "Anna's hummingbird",
-      "latin": "Calypte anna",
-      "where": "Western North America",
-      "behavior": "Dive bombs females and sings with its tail feathers.",
-      "detail": "The male climbs up to 30 m, then plunges, reaching about 385 body lengths per second. At the bottom he fans his tail, and air flutters the outer feathers to make a loud chirp. He pulls about nine times the force of gravity.",
-      "why": "Females judge males on the speed and sound of the dive. It is one of the fastest moves for size of any vertebrate.",
-      "tags": ["courtship", "extreme-body", "communication"]
-    },
-    {
-      "name": "Flying fish",
-      "latin": "Exocoetidae",
-      "where": "Warm oceans worldwide",
-      "behavior": "Taxis on the sea with its tail, then glides for hundreds of meters.",
-      "detail": "Fish burst from the water, beat the lower tail lobe against the surface to accelerate, then spread wing-like fins. A glide can cover around 50 m, and repeated tail touches can stretch it much further. A flight of 45 seconds has been filmed.",
-      "why": "Leaving the water escapes tuna and dolphins. Dolphinfish chase them from below, and birds wait above.",
-      "tags": ["defense", "extreme-body"]
-    },
-    {
-      "name": "Flying dragon",
-      "latin": "Draco volans",
-      "where": "Southeast Asia, forest",
-      "behavior": "A lizard that unfolds its ribs into wings.",
-      "detail": "Elongated ribs spread skin flaps, letting it glide tens of meters between trees. It grabs the flaps with its front feet to steer. Males flash a coloured throat flag to rivals and females.",
-      "why": "Gliding is cheaper than climbing down and up again. It also escapes predators instantly.",
-      "tags": ["extreme-body", "communication"]
-    },
-    {
-      "name": "Green heron",
-      "latin": "Butorides virescens",
-      "where": "Americas, wetlands",
-      "behavior": "Fishes with bait it drops on the water.",
-      "detail": "Some herons drop bread, insects, feathers or twigs onto water and wait for fish to come up. They adjust or recover the bait if it drifts. Related striated herons in Japan do the same, and individuals learn it locally.",
-      "why": "The lure brings fish into striking range. Only a few individuals do it, suggesting learning.",
-      "tags": ["tools", "hunting", "deception"]
-    },
-    {
-      "name": "Kea",
-      "latin": "Nestor notabilis",
-      "where": "New Zealand, Southern Alps",
-      "behavior": "Has a contagious 'laugh' that makes others start to play.",
-      "detail": "Kea are famous for dismantling cars and stealing from tourists. A specific warbling call accompanies play. When researchers played it back, wild kea started tumbling and play fighting.",
-      "why": "Play builds skill in a harsh alpine environment. The call works like laughter, an emotional contagion signal.",
-      "tags": ["play", "communication"]
-    },
-    {
-      "name": "Superb fairywren",
-      "latin": "Malurus cyaneus",
-      "where": "Southeastern Australia",
-      "behavior": "Mothers teach a password to unhatched chicks.",
-      "detail": "The female sings a call to her eggs during incubation. After hatching, chicks include an element of that call in begging. Cuckoo chicks reproduce it less accurately, which can help parents detect them.",
-      "why": "Embryos can learn sounds, so parents encode identity before hatch. Cheating cuckoos fail the test.",
-      "tags": ["parenting", "communication", "defense"]
-    },
-    {
-      "name": "Burrowing owl",
-      "latin": "Athene cunicularia",
-      "where": "Americas, grassland",
-      "behavior": "Baits its doorstep with dung and hisses like a rattlesnake.",
-      "detail": "Owls scatter mammal dung around the burrow, which attracts dung beetles that they then eat. Chicks cornered in the burrow make a buzzing hiss that resembles a rattlesnake's rattle. Ground squirrels flee from it.",
-      "why": "Dung is a cheap lure. The hiss exploits predators' fear of a deadly snake.",
-      "tags": ["tools", "mimicry", "hunting"]
-    },
-    {
-      "name": "Brown-headed cowbird",
-      "latin": "Molothrus ater",
-      "where": "North America",
-      "behavior": "Wrecks the nests of hosts that reject its eggs.",
-      "detail": "Cowbirds lay eggs in other birds' nests. When researchers removed the cowbird egg from warbler nests, those nests were destroyed far more often than nests left alone. Cowbirds seem to check on their eggs and punish rejection.",
-      "why": "Retaliation makes accepting cheaper than rejecting. It is called the 'mafia hypothesis'.",
-      "tags": ["cruelty", "deception", "parenting"]
-    },
-    {
-      "name": "Nazca booby",
-      "latin": "Sula granti",
-      "where": "Galapagos and eastern Pacific",
-      "behavior": "Firstborn kills its sibling; abused chicks become abusers.",
-      "detail": "Parents lay two eggs, but the older chick nearly always pushes the younger out of the nest to die. Adults that are not parents wander to visit chicks, biting or courting them. Chicks harassed this way are more likely to abuse others later.",
-      "why": "The second egg is insurance. The cycle of abuse is a striking example of behaviour passed on by experience.",
-      "tags": ["cruelty", "parenting", "death"]
-    },
-    {
-      "name": "Hooded pitohui",
-      "latin": "Pitohui dichrous",
-      "where": "New Guinea, forest",
-      "behavior": "A poisonous bird whose feathers numb your fingers.",
-      "detail": "Its skin and feathers contain batrachotoxin, the poison of dart frogs. Handling it causes tingling and numbness. It obtains the toxin from beetles it eats.",
-      "why": "The toxin likely deters parasites and predators. Its bright orange and black warn others.",
-      "tags": ["defense", "extreme-body"]
-    }
-  ],
-  "patterns": {
-    "intro": "The strangest aerial behaviours come from a few repeating pressures. Use them as rules, and an invented creature will feel like it could exist.",
-    "sections": [
-      {
-        "h": "Arms races and stolen signals",
-        "items": [
-          {"b": "Every signal can be hijacked", "t": "A call meant for a mate or an ally is overheard by an enemy. The fringe-lipped bat hunts tungara frogs by their love songs, and the drongo uses alarm calls as a weapon."},
-          {"b": "Honesty is the currency of lies", "t": "Deception only works if most signals are true. The drongo gives real alarms to earn trust before the fake ones, and switches calls when it is found out."},
-          {"b": "Parasites and hosts escalate", "t": "Cuckoos forge eggs, hosts reject them, cuckoos improve. Fairywrens invented a password; cowbirds answered with punishment."},
-          {"b": "Mimic the thing everyone fears", "t": "The burrowing owl chick sounds like a rattlesnake, and the cuckoo looks like a hawk. Borrowing a predator's identity is cheap protection."}
-        ]
-      },
-      {
-        "h": "Sex and spectacle",
-        "items": [
-          {"b": "Female choice rebuilds bodies", "t": "Choosy females can drive males into costly extremes. The club-winged manakin has solid wing bones to play its music, and Anna's hummingbird risks a nine-g dive."},
-          {"b": "Art and illusion are courtship", "t": "Bowerbirds and lyrebirds win with design and performance rather than size. The great bowerbird builds forced perspective; the lyrebird stages fake danger."},
-          {"b": "Alternative strategies coexist", "t": "Where a few males win, others find side doors. Ruff faeders dress as females, and beta manakins wait a decade for the throne."},
-          {"b": "Odd sexual acts often extend contact", "t": "Behaviours like fruit bat licking lengthen mating. In fiction, unusual rituals can be explained by a hidden practical payoff."}
-        ]
-      },
-      {
-        "h": "Bodies built for the limit",
-        "items": [
-          {"b": "Shed what you do not need", "t": "Godwits shrink their guts for a nonstop ocean crossing. A believable creature makes trade-offs, giving up one organ to boost another."},
-          {"b": "Never touching down changes the brain", "t": "Frigatebirds sleep one hemisphere at a time in flight. If a creature cannot land, it must solve sleep, food and water in the air."},
-          {"b": "Borrow from the environment", "t": "The pitohui takes poison from beetles, the bearded vulture its colour from mud, and the malleefowl its body heat from rotting leaves."},
-          {"b": "Cooperation buys survival in lean times", "t": "Vampire bats share blood because hunting is a lottery. Sociable weavers share one giant roof against desert extremes."}
-        ]
-      }
-    ]
+ "category": "sky",
+ "title": "Flying animals",
+ "intro": "Birds, bats and gliders that turned the air into a stage, a weapon or a hiding place. Every entry is a documented behaviour; where science is unsure, the text says so.",
+ "entries": [
+  {
+   "name": "Great bowerbird",
+   "latin": "Chlamydera nuchalis",
+   "where": "Northern Australia, dry woodland",
+   "behavior": "Builds an optical illusion to make himself look bigger.",
+   "detail": "The male builds an avenue of sticks and lays a court of bones, shells and stones in front of it. He arranges the objects from small near the avenue to large further away, which creates forced perspective for a female looking out. He maintains the gradient and puts it back if researchers scramble it.",
+   "why": "The illusion makes the court look evenly sized and may make the male look larger or more vivid. Studies found males with stronger illusions tended to get more matings, though the exact mechanism is still debated.",
+   "tags": [
+    "courtship",
+    "architecture",
+    "deception"
+   ],
+   "wiki": "Great bowerbird",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/90/Chlamydera_nuchalis_by_Bowdler_Sharpe.jpg"
+  },
+  {
+   "name": "Superb lyrebird",
+   "latin": "Menura novaehollandiae",
+   "where": "Southeastern Australia, wet forest",
+   "behavior": "Fakes a whole flock in panic to keep a female close.",
+   "detail": "Males copy dozens of other species with near perfect accuracy. During mating, males produce a convincing imitation of a mixed flock mobbing a predator, often just as the female tries to leave. Captive lyrebirds have copied camera shutters and construction noise; wild chainsaw mimicry is widely reported but less rigorously documented.",
+   "why": "Mimicry repertoire is a sexual signal of skill and age. The fake mobbing chorus may trick the female into staying put because she thinks danger is nearby.",
+   "tags": [
+    "mimicry",
+    "deception",
+    "courtship"
+   ],
+   "wiki": "Superb lyrebird",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Superb_lyrbird_in_scrub.jpg/960px-Superb_lyrbird_in_scrub.jpg"
+  },
+  {
+   "name": "Fork-tailed drongo",
+   "latin": "Dicrurus adsimilis",
+   "where": "Kalahari, southern Africa",
+   "behavior": "Cries wolf in other species' languages to steal their lunch.",
+   "detail": "Drongos follow meerkats and pied babblers and give honest alarm calls when hawks appear. When a meerkat digs up a juicy prey item, the drongo gives a false alarm, sometimes mimicking the meerkats' own alarm call. The meerkat drops the food and runs, and the drongo takes it.",
+   "why": "Honest calls build trust that the false calls exploit. When targets start ignoring one call type, drongos switch to a different mimicked alarm.",
+   "tags": [
+    "deception",
+    "mimicry",
+    "theft"
+   ],
+   "wiki": "Fork-tailed drongo",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Fork-tailed_drongo_%28Dicrurus_adsimilis_adsimilis%29_Kruger_2.jpg/960px-Fork-tailed_drongo_%28Dicrurus_adsimilis_adsimilis%29_Kruger_2.jpg"
+  },
+  {
+   "name": "Common cuckoo",
+   "latin": "Cuculus canorus",
+   "where": "Europe and Asia",
+   "behavior": "A blind newborn shoves its foster siblings out of the nest.",
+   "detail": "The female lays one egg in another species' nest, often matching the host's egg colour. Within hours of hatching, the naked, blind cuckoo chick balances each host egg or chick on a hollow in its back and tips it over the edge. Females look like sparrowhawks, and after laying they give a chuckle call that resembles a hawk, distracting the hosts.",
+   "why": "Raising no young of their own frees cuckoos from parental costs. Hosts evolve egg rejection, cuckoos evolve better forgeries, a classic arms race.",
+   "tags": [
+    "deception",
+    "mimicry",
+    "cruelty",
+    "parenting"
+   ],
+   "wiki": "Common cuckoo",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Cuckoo_%2851169010335%29.jpg/960px-Cuckoo_%2851169010335%29.jpg"
+  },
+  {
+   "name": "Greater honeyguide",
+   "latin": "Indicator indicator",
+   "where": "Sub-Saharan Africa",
+   "behavior": "Leads human hunters to bee nests and answers a special call.",
+   "detail": "The bird chatters and flies tree to tree to guide people to wild bee colonies, then eats the wax left after humans break the nest open. In Mozambique, Yao honey hunters use a trilled 'brrr-hm' call, and birds are more likely to guide people who make it. Honeyguide chicks are brood parasites born with a sharp bill hook they use to kill host chicks.",
+   "why": "Neither partner can easily open a nest alone: people find it, birds eat wax. Local call traditions show the partnership is partly learned on both sides.",
+   "tags": [
+    "cooperation",
+    "communication",
+    "cruelty"
+   ],
+   "wiki": "Greater honeyguide",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Greater_Honeyguide_%28Indicator_indicator%29_%2845663851145%29%2C_crop.jpg/960px-Greater_Honeyguide_%28Indicator_indicator%29_%2845663851145%29%2C_crop.jpg"
+  },
+  {
+   "name": "Common vampire bat",
+   "latin": "Desmodus rotundus",
+   "where": "Central and South America",
+   "behavior": "Vomits blood into the mouths of hungry roostmates.",
+   "detail": "Vampire bats starve after about two or three nights without blood. A bat that fed well regurgitates part of its meal to a roostmate that failed. They favour bats that have shared with them before, and they form friendships that persist across years.",
+   "why": "Feeding success is a lottery, so sharing insures everyone. Tracking who gave before keeps cheaters from exploiting the system.",
+   "tags": [
+    "cooperation",
+    "sacrifice",
+    "extreme-body"
+   ],
+   "wiki": "Common vampire bat",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Desmo-Flug-01.jpg/960px-Desmo-Flug-01.jpg"
+  },
+  {
+   "name": "Firehawk raptors",
+   "latin": "Milvus migrans, Haliastur sphenurus, Falco berigora",
+   "where": "Northern Australia, savanna",
+   "behavior": "Reportedly carry burning sticks to spread wildfire.",
+   "detail": "Black kites, whistling kites and brown falcons gather at fire fronts to catch fleeing animals. Indigenous knowledge and firefighter accounts describe birds picking up smouldering sticks and dropping them in unburnt grass, starting new fires. The accounts are numerous but the behaviour has not yet been confirmed on film.",
+   "why": "A new fire flushes fresh prey. If confirmed, it would be deliberate use of fire, not just opportunism.",
+   "tags": [
+    "tools",
+    "hunting"
+   ],
+   "wiki": "Black kite",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Schwarzmilan.jpg/960px-Schwarzmilan.jpg"
+  },
+  {
+   "name": "Bar-tailed godwit",
+   "latin": "Limosa lapponica",
+   "where": "Alaska to New Zealand and Australia",
+   "behavior": "Flies more than 13,000 km without landing, eating or drinking.",
+   "detail": "Before migration the bird nearly doubles its weight in fat and shrinks its gut and liver. In 2022 a tagged juvenile flew about 13,500 km from Alaska to Tasmania in roughly 11 days, nonstop over open ocean. They seem to time departure to ride favourable winds from storm systems.",
+   "why": "The Pacific has nowhere to rest, so shedding digestive organs saves weight. Shorebirds cannot land on water.",
+   "tags": [
+    "navigation",
+    "extreme-body"
+   ],
+   "wiki": "Bar-tailed godwit",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Bar-tailed_Godwit.jpg/960px-Bar-tailed_Godwit.jpg"
+  },
+  {
+   "name": "Great frigatebird",
+   "latin": "Fregata minor",
+   "where": "Tropical Pacific and Indian Oceans",
+   "behavior": "Sleeps in flight, one half of the brain at a time.",
+   "detail": "Frigatebirds stay aloft for weeks over the ocean. Brain recordings showed they sleep in seconds-long bursts while gliding, often with one hemisphere awake and the eye on the flight path open, totalling under an hour a day. They also chase other seabirds, grabbing their tails until they vomit their catch.",
+   "why": "Their feathers are not waterproof, so landing at sea is not an option. Theft supplements fishing when prey is scarce.",
+   "tags": [
+    "extreme-body",
+    "theft",
+    "senses"
+   ],
+   "wiki": "Great frigatebird",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Male_greater_frigate_bird_displaying.jpg/960px-Male_greater_frigate_bird_displaying.jpg"
+  },
+  {
+   "name": "Bearded vulture",
+   "latin": "Gypaetus barbatus",
+   "where": "Mountains of Europe, Africa and Asia",
+   "behavior": "Eats bones and dyes itself rust red with mud.",
+   "detail": "Bone makes up most of its diet. It carries large bones high and drops them on rocks to shatter them, then swallows shards that its powerful stomach acid dissolves. Its natural white feathers turn orange because it bathes in iron rich mud and water.",
+   "why": "Bone marrow is a food source almost nobody else competes for. The cosmetic dye may signal status, though its function is still debated.",
+   "tags": [
+    "tools",
+    "extreme-body",
+    "communication"
+   ],
+   "wiki": "Bearded vulture",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/010e_Wild_Bearded_Vulture_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg/960px-010e_Wild_Bearded_Vulture_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg"
+  },
+  {
+   "name": "New Caledonian crow",
+   "latin": "Corvus moneduloides",
+   "where": "New Caledonia, Pacific",
+   "behavior": "Manufactures hooked tools with regional design traditions.",
+   "detail": "Crows strip and sculpt twigs into hooks to pull grubs from wood. They also cut stepped tools from barbed pandanus leaves, and the shapes differ by region. In experiments, some combined short pieces into longer compound tools.",
+   "why": "Wood boring larvae are rich food locked behind bark. Tool designs passed on socially look like a simple form of culture.",
+   "tags": [
+    "tools",
+    "hunting"
+   ],
+   "wiki": "New Caledonian crow",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Corvus_moneduloides_718440887.jpg/960px-Corvus_moneduloides_718440887.jpg"
+  },
+  {
+   "name": "American crow",
+   "latin": "Corvus brachyrhynchos",
+   "where": "North America",
+   "behavior": "Holds loud gatherings around its dead.",
+   "detail": "When a crow finds a dead crow it calls, and others flock in to scold and circle. Afterwards they avoid the place and anyone seen holding the body, sometimes for weeks. In a minority of trials, crows also pecked at, or tried to mate with, the dead bird.",
+   "why": "A dead crow is information: something dangerous happened here. The 'funeral' teaches the group about the threat; the stranger responses are poorly understood.",
+   "tags": [
+    "death",
+    "communication"
+   ],
+   "wiki": "American crow",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Corvus-brachyrhynchos-001.jpg/960px-Corvus-brachyrhynchos-001.jpg"
+  },
+  {
+   "name": "Hoatzin",
+   "latin": "Opisthocomus hoazin",
+   "where": "Amazon and Orinoco basins, flooded forest",
+   "behavior": "Clawed chicks dive into rivers and climb back up.",
+   "detail": "Hoatzins eat leaves and ferment them in an enlarged crop like a cow, which gives them a manure smell. Chicks have two claws on each wing. When a predator approaches, they drop from the nest into the water, swim, then climb back using wing claws, bill and feet.",
+   "why": "Leaves are cheap but hard to digest, so they rely on gut bacteria. Wing claws give helpless chicks a dramatic escape route.",
+   "tags": [
+    "extreme-body",
+    "defense"
+   ],
+   "wiki": "Hoatzin",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Hoatzin_%28Opisthocomus_hoazin%29_Rio_Napo.jpg/960px-Hoatzin_%28Opisthocomus_hoazin%29_Rio_Napo.jpg"
+  },
+  {
+   "name": "Oilbird",
+   "latin": "Steatornis caripensis",
+   "where": "Northern South America, caves",
+   "behavior": "A fruit eater that echolocates through pitch dark caves.",
+   "detail": "Oilbirds nest deep in caves and navigate using audible clicks, a rare skill in birds. They forage at night for oily palm fruit, finding trees partly by smell. Chicks grow fatter than adults, and people once boiled them down for lamp oil.",
+   "why": "Caves are safe from predators but lightless, so sound replaced sight. Fatty fruit lets chicks store energy during long feeding gaps.",
+   "tags": [
+    "senses",
+    "navigation",
+    "extreme-body"
+   ],
+   "wiki": "Oilbird",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Oilbirds.jpg/960px-Oilbirds.jpg"
+  },
+  {
+   "name": "Club-winged manakin",
+   "latin": "Machaeropterus deliciosus",
+   "where": "Andes of Colombia and Ecuador, cloud forest",
+   "behavior": "Plays its wing feathers like a violin.",
+   "detail": "The male raises his wings and shakes them more than 100 times a second. A ridged feather strikes a neighbouring stiff feather, producing a clear ringing tone. Unlike almost all birds, its wing bones are solid rather than hollow, to withstand the vibration.",
+   "why": "Females choose males by sound, so selection rebuilt the wing into an instrument. The cost is a heavier bone and a less efficient wing.",
+   "tags": [
+    "courtship",
+    "extreme-body",
+    "communication"
+   ],
+   "wiki": "Club-winged manakin",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Machaeropterus_deliciosus_104827992_%28cropped%29.jpg/960px-Machaeropterus_deliciosus_104827992_%28cropped%29.jpg"
+  },
+  {
+   "name": "Long-tailed manakin",
+   "latin": "Chiroxiphia linearis",
+   "where": "Central America, dry forest",
+   "behavior": "Junior males dance for years so their boss can mate.",
+   "detail": "Two males perform a coordinated leapfrog dance and duet for a female. Only the alpha mates. The beta may wait many years, sometimes over a decade, before inheriting the display perch.",
+   "why": "Females demand a duet, so a lone male cannot succeed. Patience is the beta's only route to future breeding.",
+   "tags": [
+    "courtship",
+    "cooperation",
+    "sacrifice"
+   ],
+   "wiki": "Long-tailed manakin",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Long-tailed_Mankin_%28Chiroxiphia_linearis%29.jpg/960px-Long-tailed_Mankin_%28Chiroxiphia_linearis%29.jpg"
+  },
+  {
+   "name": "Ruff",
+   "latin": "Calidris pugnax",
+   "where": "Northern Eurasia, wet meadows",
+   "behavior": "Some males disguise themselves as females to sneak matings.",
+   "detail": "Ruffs have three kinds of male. Independents fight on display grounds, satellites with white ruffs are tolerated hangers-on, and rare 'faeders' look like females. Faeders slip into the arena and mate while the big males are distracted.",
+   "why": "The three types are inherited through a single flipped block of genes. Each strategy pays when it is rare, so all three persist.",
+   "tags": [
+    "mimicry",
+    "sex",
+    "deception"
+   ],
+   "wiki": "Ruff (bird)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Philomachus_pugnax_-Diergaarde_Blijdorp-8c.jpg/960px-Philomachus_pugnax_-Diergaarde_Blijdorp-8c.jpg"
+  },
+  {
+   "name": "Loggerhead shrike",
+   "latin": "Lanius ludovicianus",
+   "where": "North America, open country",
+   "behavior": "Impales prey on thorns and waits for the poison to fade.",
+   "detail": "Shrikes lack strong talons, so they spear insects, lizards and mice on thorns or barbed wire. They impale toxic lubber grasshoppers and leave them for a day or two before eating them. Larders also advertise a male's hunting skill to females.",
+   "why": "The thorn works as a vice for tearing meat. Waiting lets the grasshopper's toxins break down.",
+   "tags": [
+    "hunting",
+    "tools",
+    "cruelty"
+   ],
+   "wiki": "Loggerhead shrike",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Shrike_Loggerhead_JG.jpg/960px-Shrike_Loggerhead_JG.jpg"
+  },
+  {
+   "name": "Hammerkop",
+   "latin": "Scopus umbretta",
+   "where": "Sub-Saharan Africa and Madagascar, wetlands",
+   "behavior": "A small bird builds a house others move into.",
+   "detail": "A pair builds a domed nest of thousands of sticks, up to about 1.5 m across, with a mud lined chamber and a side entrance. Owls, snakes, genets and other birds take over or share old nests. In some local folklore the bird is an omen of bad luck or lightning.",
+   "why": "The roofed fortress keeps chicks safe and cool. Pairs build several nests a year, more than they need, for reasons not fully understood.",
+   "tags": [
+    "architecture",
+    "parenting"
+   ],
+   "wiki": "Hamerkop",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Hamerkop_%28Scopus_umbretta_umbretta%29_2.jpg/960px-Hamerkop_%28Scopus_umbretta_umbretta%29_2.jpg"
+  },
+  {
+   "name": "Sociable weaver",
+   "latin": "Philetairus socius",
+   "where": "Kalahari and Namibia",
+   "behavior": "Hundreds of birds share one haystack apartment block.",
+   "detail": "Colonies build a single thatched nest that can weigh a tonne and hold hundreds of birds in separate chambers. Some nests last a century and can collapse the tree. Pygmy falcons live inside and sometimes eat their landlords.",
+   "why": "Thick thatch buffers desert temperatures, staying warm at night and cool by day. Young helpers assist breeding pairs.",
+   "tags": [
+    "architecture",
+    "cooperation"
+   ],
+   "wiki": "Sociable weaver",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Sociable_weaver_%28Philetairus_socius%29.jpg/960px-Sociable_weaver_%28Philetairus_socius%29.jpg"
+  },
+  {
+   "name": "Malleefowl",
+   "latin": "Leipoa ocellata",
+   "where": "Southern Australia, mallee scrub",
+   "behavior": "Incubates eggs in a compost heap, testing heat with its beak.",
+   "detail": "The male builds a mound of soil and leaf litter that heats as it rots. For most of the year he digs and refills it, probing with his bill to hold eggs near 33 C. Chicks dig themselves out, never meet their parents and can fly within a day.",
+   "why": "The heap replaces body heat, so parents never sit on eggs. Extremely developed chicks make parental care unnecessary.",
+   "tags": [
+    "architecture",
+    "parenting",
+    "senses"
+   ],
+   "wiki": "Malleefowl",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Malleefowl_0A2A4564.jpg/960px-Malleefowl_0A2A4564.jpg"
+  },
+  {
+   "name": "Bohemian waxwing",
+   "latin": "Bombycilla garrulus",
+   "where": "Northern forests of Europe, Asia and America",
+   "behavior": "Gets drunk on fermented berries and crashes.",
+   "detail": "In late winter, waxwings gorge on overripe rowan and other berries that have fermented. Birds have been found unable to fly, and some die after hitting windows; autopsies have confirmed ethanol. Waxwings have relatively large livers that may help process alcohol.",
+   "why": "Fruit is the main winter food, and frost ferments it. Their tolerance helps but has limits.",
+   "tags": [
+    "intoxication",
+    "extreme-body"
+   ],
+   "wiki": "Bohemian waxwing",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Bombycilla_garrulus%2C_Novosibirsk_1.jpg/960px-Bombycilla_garrulus%2C_Novosibirsk_1.jpg"
+  },
+  {
+   "name": "Fringe-lipped bat",
+   "latin": "Trachops cirrhosus",
+   "where": "Central and South American rainforest",
+   "behavior": "Eavesdrops on frog love songs to find dinner.",
+   "detail": "Male tungara frogs call to females, adding 'chucks' that make the call sexier. The bats home in on those same calls, and prefer the fancier ones. Frogs fall silent when they sense a bat shadow.",
+   "why": "Any signal can be intercepted. The frog trades mating success against being eaten.",
+   "tags": [
+    "hunting",
+    "senses",
+    "communication"
+   ],
+   "wiki": "Fringe-lipped bat",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Trachops_cirrhosus.jpg"
+  },
+  {
+   "name": "Greater short-nosed fruit bat",
+   "latin": "Cynopterus sphinx",
+   "where": "South and Southeast Asia",
+   "behavior": "Females perform oral sex during mating.",
+   "detail": "A 2009 study observed females licking the male's penis during copulation. Matings with licking lasted longer. Similar behaviour was later reported in the Indian flying fox.",
+   "why": "Longer copulation may raise fertilisation chances. It may also help guard against infection, but that remains speculative.",
+   "tags": [
+    "sex",
+    "courtship"
+   ],
+   "wiki": "Greater short-nosed fruit bat",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/66/Short-nosed_Fruit_Bat_%28Cynopterus_sphinx%29_Photograph_By_Shantanu_Kuveskar.jpg"
+  },
+  {
+   "name": "Dayak fruit bat",
+   "latin": "Dyacopterus spadiceus",
+   "where": "Malaysia and Indonesia, rainforest",
+   "behavior": "Males produce milk.",
+   "detail": "Wild caught males were found with functional mammary glands producing milk. It is one of very few wild mammals where males lactate naturally. Nobody has yet watched a male nurse a pup, so whether fathers feed young is unconfirmed.",
+   "why": "It may reflect fathers sharing feeding duties, or a side effect of plant compounds in the diet. The question is open.",
+   "tags": [
+    "extreme-body",
+    "parenting"
+   ],
+   "wiki": "Dayak fruit bat",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Dayak_Fruit_Bat_area.png"
+  },
+  {
+   "name": "Spix's disc-winged bat",
+   "latin": "Thyroptera tricolor",
+   "where": "Central and South America, rainforest",
+   "behavior": "Sleeps head up inside a rolled leaf, moving daily.",
+   "detail": "Unlike most bats, it roosts upright, stuck by adhesive pads on wrists and ankles. It lives in young heliconia leaves still curled into tubes. Leaves unroll within a day, so the group must find a new home every night and keeps in contact with calls.",
+   "why": "The tube is a perfect hiding spot. Its brief lifespan forced constant moving and vocal coordination.",
+   "tags": [
+    "extreme-body",
+    "communication"
+   ],
+   "wiki": "Spix's disk-winged bat",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Naturalis_Biodiversity_Center_-_RMNH.MAM.25037.b_ven_-_Thyroptera_tricolor_tricolor_-_skin.jpeg/960px-Naturalis_Biodiversity_Center_-_RMNH.MAM.25037.b_ven_-_Thyroptera_tricolor_tricolor_-_skin.jpeg"
+  },
+  {
+   "name": "Honduran white bat",
+   "latin": "Ectophylla alba",
+   "where": "Central America, rainforest",
+   "behavior": "Cuts leaves into tents and glows green inside.",
+   "detail": "These tiny white bats nibble along the ribs of a heliconia leaf so it folds into a tent. A handful huddle underneath by day. Light filtering through the leaf turns their white fur green, hiding them from below.",
+   "why": "Building shelter lets them live where caves are scarce. White fur works as camouflage only because of the green light.",
+   "tags": [
+    "architecture",
+    "defense"
+   ],
+   "wiki": "Honduran white bat",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Ectophylla_alba_Costa_Rica.jpg/960px-Ectophylla_alba_Costa_Rica.jpg"
+  },
+  {
+   "name": "Anna's hummingbird",
+   "latin": "Calypte anna",
+   "where": "Western North America",
+   "behavior": "Dive bombs females and sings with its tail feathers.",
+   "detail": "The male climbs up to 30 m, then plunges, reaching about 385 body lengths per second. At the bottom he fans his tail, and air flutters the outer feathers to make a loud chirp. He pulls about nine times the force of gravity.",
+   "why": "Females judge males on the speed and sound of the dive. It is one of the fastest moves for size of any vertebrate.",
+   "tags": [
+    "courtship",
+    "extreme-body",
+    "communication"
+   ],
+   "wiki": "Anna's hummingbird",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Anna%27s_hummingbird_%28Calypte_anna%29_male_in_flight_Campbell_River.jpg/960px-Anna%27s_hummingbird_%28Calypte_anna%29_male_in_flight_Campbell_River.jpg"
+  },
+  {
+   "name": "Flying fish",
+   "latin": "Exocoetidae",
+   "where": "Warm oceans worldwide",
+   "behavior": "Taxis on the sea with its tail, then glides for hundreds of meters.",
+   "detail": "Fish burst from the water, beat the lower tail lobe against the surface to accelerate, then spread wing-like fins. A glide can cover around 50 m, and repeated tail touches can stretch it much further. A flight of 45 seconds has been filmed.",
+   "why": "Leaving the water escapes tuna and dolphins. Dolphinfish chase them from below, and birds wait above.",
+   "tags": [
+    "defense",
+    "extreme-body"
+   ],
+   "wiki": "Flying fish",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/72/Sailfin_flyingfish.jpg"
+  },
+  {
+   "name": "Flying dragon",
+   "latin": "Draco volans",
+   "where": "Southeast Asia, forest",
+   "behavior": "A lizard that unfolds its ribs into wings.",
+   "detail": "Elongated ribs spread skin flaps, letting it glide tens of meters between trees. It grabs the flaps with its front feet to steer. Males flash a coloured throat flag to rivals and females.",
+   "why": "Gliding is cheaper than climbing down and up again. It also escapes predators instantly.",
+   "tags": [
+    "extreme-body",
+    "communication"
+   ],
+   "wiki": "Draco volans",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Draco_volans_01.JPG/960px-Draco_volans_01.JPG"
+  },
+  {
+   "name": "Green heron",
+   "latin": "Butorides virescens",
+   "where": "Americas, wetlands",
+   "behavior": "Fishes with bait it drops on the water.",
+   "detail": "Some herons drop bread, insects, feathers or twigs onto water and wait for fish to come up. They adjust or recover the bait if it drifts. Related striated herons in Japan do the same, and individuals learn it locally.",
+   "why": "The lure brings fish into striking range. Only a few individuals do it, suggesting learning.",
+   "tags": [
+    "tools",
+    "hunting",
+    "deception"
+   ],
+   "wiki": "Green heron",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Green_heron_%28Butorides_virescens%29%2C_South_Padre_Island%2C_Texas%2C_USA_%28cropped%29.jpg/960px-Green_heron_%28Butorides_virescens%29%2C_South_Padre_Island%2C_Texas%2C_USA_%28cropped%29.jpg"
+  },
+  {
+   "name": "Kea",
+   "latin": "Nestor notabilis",
+   "where": "New Zealand, Southern Alps",
+   "behavior": "Has a contagious 'laugh' that makes others start to play.",
+   "detail": "Kea are famous for dismantling cars and stealing from tourists. A specific warbling call accompanies play. When researchers played it back, wild kea started tumbling and play fighting.",
+   "why": "Play builds skill in a harsh alpine environment. The call works like laughter, an emotional contagion signal.",
+   "tags": [
+    "play",
+    "communication"
+   ],
+   "wiki": "Kea",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Nestor_notabilis_-Fiordland%2C_New_Zealand-8b.jpg/960px-Nestor_notabilis_-Fiordland%2C_New_Zealand-8b.jpg"
+  },
+  {
+   "name": "Superb fairywren",
+   "latin": "Malurus cyaneus",
+   "where": "Southeastern Australia",
+   "behavior": "Mothers teach a password to unhatched chicks.",
+   "detail": "The female sings a call to her eggs during incubation. After hatching, chicks include an element of that call in begging. Cuckoo chicks reproduce it less accurately, which can help parents detect them.",
+   "why": "Embryos can learn sounds, so parents encode identity before hatch. Cheating cuckoos fail the test.",
+   "tags": [
+    "parenting",
+    "communication",
+    "defense"
+   ],
+   "wiki": "Superb fairywren",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Malurus_cyaneus_cyanochlamys_.jpg/960px-Malurus_cyaneus_cyanochlamys_.jpg"
+  },
+  {
+   "name": "Burrowing owl",
+   "latin": "Athene cunicularia",
+   "where": "Americas, grassland",
+   "behavior": "Baits its doorstep with dung and hisses like a rattlesnake.",
+   "detail": "Owls scatter mammal dung around the burrow, which attracts dung beetles that they then eat. Chicks cornered in the burrow make a buzzing hiss that resembles a rattlesnake's rattle. Ground squirrels flee from it.",
+   "why": "Dung is a cheap lure. The hiss exploits predators' fear of a deadly snake.",
+   "tags": [
+    "tools",
+    "mimicry",
+    "hunting"
+   ],
+   "wiki": "Burrowing owl",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Southern_burrowing_owl_%28Athene_cunicularia_cunicularia%29_Colonia.jpg/960px-Southern_burrowing_owl_%28Athene_cunicularia_cunicularia%29_Colonia.jpg"
+  },
+  {
+   "name": "Brown-headed cowbird",
+   "latin": "Molothrus ater",
+   "where": "North America",
+   "behavior": "Wrecks the nests of hosts that reject its eggs.",
+   "detail": "Cowbirds lay eggs in other birds' nests. When researchers removed the cowbird egg from warbler nests, those nests were destroyed far more often than nests left alone. Cowbirds seem to check on their eggs and punish rejection.",
+   "why": "Retaliation makes accepting cheaper than rejecting. It is called the 'mafia hypothesis'.",
+   "tags": [
+    "cruelty",
+    "deception",
+    "parenting"
+   ],
+   "wiki": "Brown-headed cowbird",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Brown-headed_cowbird_male_%2871126%29.jpg/960px-Brown-headed_cowbird_male_%2871126%29.jpg"
+  },
+  {
+   "name": "Nazca booby",
+   "latin": "Sula granti",
+   "where": "Galapagos and eastern Pacific",
+   "behavior": "Firstborn kills its sibling; abused chicks become abusers.",
+   "detail": "Parents lay two eggs, but the older chick nearly always pushes the younger out of the nest to die. Adults that are not parents wander to visit chicks, biting or courting them. Chicks harassed this way are more likely to abuse others later.",
+   "why": "The second egg is insurance. The cycle of abuse is a striking example of behaviour passed on by experience.",
+   "tags": [
+    "cruelty",
+    "parenting",
+    "death"
+   ],
+   "wiki": "Nazca booby",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Nazca-Booby.jpg/960px-Nazca-Booby.jpg"
+  },
+  {
+   "name": "Hooded pitohui",
+   "latin": "Pitohui dichrous",
+   "where": "New Guinea, forest",
+   "behavior": "A poisonous bird whose feathers numb your fingers.",
+   "detail": "Its skin and feathers contain batrachotoxin, the poison of dart frogs. Handling it causes tingling and numbness. It obtains the toxin from beetles it eats.",
+   "why": "The toxin likely deters parasites and predators. Its bright orange and black warn others.",
+   "tags": [
+    "defense",
+    "extreme-body"
+   ],
+   "wiki": "Hooded pitohui",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/61/Pitohui_dichrous.jpg"
   }
+ ],
+ "patterns": {
+  "intro": "The strangest aerial behaviours come from a few repeating pressures. Use them as rules, and an invented creature will feel like it could exist.",
+  "sections": [
+   {
+    "h": "Arms races and stolen signals",
+    "items": [
+     {
+      "b": "Every signal can be hijacked",
+      "t": "A call meant for a mate or an ally is overheard by an enemy. The fringe-lipped bat hunts tungara frogs by their love songs, and the drongo uses alarm calls as a weapon."
+     },
+     {
+      "b": "Honesty is the currency of lies",
+      "t": "Deception only works if most signals are true. The drongo gives real alarms to earn trust before the fake ones, and switches calls when it is found out."
+     },
+     {
+      "b": "Parasites and hosts escalate",
+      "t": "Cuckoos forge eggs, hosts reject them, cuckoos improve. Fairywrens invented a password; cowbirds answered with punishment."
+     },
+     {
+      "b": "Mimic the thing everyone fears",
+      "t": "The burrowing owl chick sounds like a rattlesnake, and the cuckoo looks like a hawk. Borrowing a predator's identity is cheap protection."
+     }
+    ]
+   },
+   {
+    "h": "Sex and spectacle",
+    "items": [
+     {
+      "b": "Female choice rebuilds bodies",
+      "t": "Choosy females can drive males into costly extremes. The club-winged manakin has solid wing bones to play its music, and Anna's hummingbird risks a nine-g dive."
+     },
+     {
+      "b": "Art and illusion are courtship",
+      "t": "Bowerbirds and lyrebirds win with design and performance rather than size. The great bowerbird builds forced perspective; the lyrebird stages fake danger."
+     },
+     {
+      "b": "Alternative strategies coexist",
+      "t": "Where a few males win, others find side doors. Ruff faeders dress as females, and beta manakins wait a decade for the throne."
+     },
+     {
+      "b": "Odd sexual acts often extend contact",
+      "t": "Behaviours like fruit bat licking lengthen mating. In fiction, unusual rituals can be explained by a hidden practical payoff."
+     }
+    ]
+   },
+   {
+    "h": "Bodies built for the limit",
+    "items": [
+     {
+      "b": "Shed what you do not need",
+      "t": "Godwits shrink their guts for a nonstop ocean crossing. A believable creature makes trade-offs, giving up one organ to boost another."
+     },
+     {
+      "b": "Never touching down changes the brain",
+      "t": "Frigatebirds sleep one hemisphere at a time in flight. If a creature cannot land, it must solve sleep, food and water in the air."
+     },
+     {
+      "b": "Borrow from the environment",
+      "t": "The pitohui takes poison from beetles, the bearded vulture its colour from mud, and the malleefowl its body heat from rotting leaves."
+     },
+     {
+      "b": "Cooperation buys survival in lean times",
+      "t": "Vampire bats share blood because hunting is a lottery. Sociable weavers share one giant roof against desert extremes."
+     }
+    ]
+   }
+  ]
+ }
 }

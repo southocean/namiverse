@@ -3,17 +3,6 @@
  "intro": "Domains still to collect, sorted by scope ring. Each would become its own section with the same shape: the outliers, then the patterns behind them.",
  "entries": [
   {
-   "name": "Places people live",
-   "why": "Extreme settlements show how far people will adapt.",
-   "examples": [
-    "Coober Pedy, a town underground",
-    "La Rinconada, a gold town at 5,100 metres",
-    "Floating reed islands of the Uros",
-    "Oymyakon at minus 50 degrees"
-   ],
-   "scope": "Human"
-  },
-  {
    "name": "Architecture and structures",
    "why": "What people build when they believe something strongly.",
    "examples": [
@@ -67,39 +56,6 @@
     "Collections of absurd things"
    ],
    "scope": "Human"
-  },
-  {
-   "name": "Crime and outlaws",
-   "scope": "Human",
-   "why": "How people break the rules shows what the rules really are.",
-   "examples": [
-    "The Yakuza's finger-cutting apology (yubitsume)",
-    "Pirate codes that gave crews votes and injury pay",
-    "Thuggee: the strangler cult of colonial India (partly a British invention)",
-    "Prison economies run on ramen and stamps"
-   ]
-  },
-  {
-   "name": "Weapons and war",
-   "scope": "Human",
-   "why": "War pushes invention and ritual to their limits.",
-   "examples": [
-    "Flower wars of the Aztecs, fought to take captives",
-    "The 335-year war between the Netherlands and the Scilly Isles",
-    "Bat bombs and pigeon-guided missiles",
-    "Japanese holdout Hiroo Onoda, fighting until 1974"
-   ]
-  },
-  {
-   "name": "Weather and climate extremes",
-   "scope": "Inanimate",
-   "why": "The hottest, coldest, wettest and driest places shape how anything can live.",
-   "examples": [
-    "Death Valley at 56.7 C",
-    "Vostok Station at -89.2 C",
-    "Mawsynram, the wettest inhabited place",
-    "The Atacama, where some stations have never recorded rain"
-   ]
   }
  ]
 }

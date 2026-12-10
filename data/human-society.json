@@ -32,6 +32,11 @@
    "l": "Strange governance",
    "c": "#0f766e",
    "d": "Unusual ways of choosing leaders, sharing resources or living without a state: Venetian Doge lotteries, Kowloon Walled City, Bali's water temples and Oromo Gadaa democracy."
+  },
+  "crime": {
+   "l": "Crime and outlaws",
+   "c": "#334155",
+   "d": "Extreme heists, ingenious cons and the strict codes of outlaws: Ching Shih's pirate fleet, Yakuza yubitsume, Ned Kelly's armour and the Antwerp diamond heist."
   }
  },
  "entries": [
@@ -48,7 +53,9 @@
     "animals",
     "medieval",
     "punishment"
-   ]
+   ],
+   "wiki": "Animal trial",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Trial_of_a_sow_and_pigs_at_Lavegny.png/960px-Trial_of_a_sow_and_pigs_at_Lavegny.png"
   },
   {
    "name": "Inuit song duels",
@@ -63,7 +70,9 @@
     "music",
     "arctic",
     "honour"
-   ]
+   ],
+   "wiki": "Inuit music",
+   "noimg": true
   },
   {
    "name": "Trial by ordeal",
@@ -78,7 +87,9 @@
     "religion",
     "ritual",
     "proof"
-   ]
+   ],
+   "wiki": "Trial by ordeal",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Water-ordeal.jpg"
   },
   {
    "name": "Sassywood poison ordeal",
@@ -93,7 +104,8 @@
     "poison",
     "customary law",
     "witchcraft"
-   ]
+   ],
+   "wiki": "Sassywood"
   },
   {
    "name": "Xeer customary law",
@@ -108,7 +120,8 @@
     "compensation",
     "clans",
     "customary law"
-   ]
+   ],
+   "wiki": "Xeer"
   },
   {
    "name": "Nine familial exterminations",
@@ -123,7 +136,9 @@
     "treason",
     "empire",
     "terror"
-   ]
+   ],
+   "wiki": "Nine familial exterminations",
+   "noimg": true
   },
   {
    "name": "Rai stones of Yap",
@@ -138,7 +153,9 @@
     "ledger",
     "islands",
     "trust"
-   ]
+   ],
+   "wiki": "Rai stones",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/54/Yap_Stone_Money.jpg"
   },
   {
    "name": "Kula ring",
@@ -153,7 +170,9 @@
     "trade",
     "shells",
     "alliances"
-   ]
+   ],
+   "wiki": "Kula ring",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Trobriand.png"
   },
   {
    "name": "Potlatch",
@@ -168,7 +187,9 @@
     "status",
     "feasts",
     "banned"
-   ]
+   ],
+   "wiki": "Potlatch",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Wawadit%27la%28Mungo_Martin_House%29_a_Kwakwaka%27wakw_big_house.jpg/960px-Wawadit%27la%28Mungo_Martin_House%29_a_Kwakwaka%27wakw_big_house.jpg"
   },
   {
    "name": "Tulip mania",
@@ -183,7 +204,9 @@
     "finance",
     "markets",
     "mania"
-   ]
+   ],
+   "wiki": "Tulip mania",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Jan_Brueghel_the_Younger%2C_Satire_on_Tulip_Mania%2C_c._1640.jpg/960px-Jan_Brueghel_the_Younger%2C_Satire_on_Tulip_Mania%2C_c._1640.jpg"
   },
   {
    "name": "Cowrie shell currency",
@@ -198,7 +221,8 @@
     "trade",
     "shells",
     "inflation"
-   ]
+   ],
+   "wiki": "Shell money"
   },
   {
    "name": "Hawala informal banking",
@@ -213,7 +237,9 @@
     "trust",
     "remittances",
     "trade"
-   ]
+   ],
+   "wiki": "Hawala",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Assorted_United_States_coins.jpg/960px-Assorted_United_States_coins.jpg"
   },
   {
    "name": "Silbo Gomero",
@@ -228,7 +254,9 @@
     "mountains",
     "signalling",
     "unesco"
-   ]
+   ],
+   "wiki": "Silbo Gomero",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/El_Silbo.jpg/960px-El_Silbo.jpg"
   },
   {
    "name": "Piraha language",
@@ -243,7 +271,8 @@
     "amazon",
     "linguistics",
     "disputed"
-   ]
+   ],
+   "wiki": "Pirahã language"
   },
   {
    "name": "Martha's Vineyard Sign Language",
@@ -258,7 +287,8 @@
     "islands",
     "deafness",
     "inclusion"
-   ]
+   ],
+   "wiki": "Martha's Vineyard Sign Language"
   },
   {
    "name": "Guugu Yimithirr compass speech",
@@ -273,7 +303,8 @@
     "space",
     "cognition",
     "australia"
-   ]
+   ],
+   "wiki": "Guugu Yimithirr language"
   },
   {
    "name": "Nushu women's script",
@@ -288,7 +319,8 @@
     "women",
     "secret",
     "literacy"
-   ]
+   ],
+   "wiki": "Nüshu"
   },
   {
    "name": "Pashtunwali",
@@ -303,7 +335,10 @@
     "hospitality",
     "revenge",
     "code"
-   ]
+   ],
+   "wiki": "Pashtunwali",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Afghan_men_of_the_Alizay_Kulay_village_in_Kandahar_Province.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Afghan_men_of_the_Alizay_Kulay_village_in_Kandahar_Province.jpg"
   },
   {
    "name": "Sankin-kotai (alternate attendance)",
@@ -318,7 +353,9 @@
     "feudal",
     "control",
     "shogunate"
-   ]
+   ],
+   "wiki": "Sankin-kōtai",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Tokugawa_Seiseiroku_001.jpg"
   },
   {
    "name": "Adat Minangkabau",
@@ -333,7 +370,9 @@
     "inheritance",
     "property",
     "migration"
-   ]
+   ],
+   "wiki": "Minangkabau culture",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Istano_Pagaruyuang.jpg/960px-Istano_Pagaruyuang.jpg"
   },
   {
    "name": "Bishnoi 29 rules",
@@ -348,7 +387,9 @@
     "taboo",
     "desert",
     "religion"
-   ]
+   ],
+   "wiki": "Bishnoi",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Vishnois_At_Khejarli_Environment_Fair.jpg/960px-Vishnois_At_Khejarli_Environment_Fair.jpg"
   },
   {
    "name": "Dancing plague of 1518",
@@ -363,7 +404,9 @@
     "medieval",
     "crowd",
     "stress"
-   ]
+   ],
+   "wiki": "Dancing plague of 1518",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Dancingplague2_%28alt%29.jpg/960px-Dancingplague2_%28alt%29.jpg"
   },
   {
    "name": "Tanganyika laughter epidemic",
@@ -378,7 +421,9 @@
     "schools",
     "laughter",
     "contagion"
-   ]
+   ],
+   "wiki": "Tanganyika laughter epidemic",
+   "noimg": true
   },
   {
    "name": "The Great Stork Derby",
@@ -393,7 +438,9 @@
     "prank",
     "depression",
     "wills"
-   ]
+   ],
+   "wiki": "Great Stork Derby",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/92/Charles_Vance_Millar.jpg"
   },
   {
    "name": "Toilet paper panic of 1973",
@@ -408,7 +455,8 @@
     "rumour",
     "shortage",
     "media"
-   ]
+   ],
+   "noimg": true
   },
   {
    "name": "1995 Hindu milk miracle",
@@ -423,7 +471,9 @@
     "crowd",
     "rumour",
     "physics"
-   ]
+   ],
+   "wiki": "Ganesha drinking milk miracle",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Ganesh_with_flower.jpg"
   },
   {
    "name": "Venetian Doge election",
@@ -438,22 +488,9 @@
     "elections",
     "republic",
     "anti-corruption"
-   ]
-  },
-  {
-   "name": "Kowloon Walled City",
-   "where": "Hong Kong",
-   "region": "East Asia",
-   "when": "1940s to 1993",
-   "type": "governance",
-   "what": "A 2.6-hectare block of roughly 350 fused high-rises built without architects or building codes, packing between 33,000 and 50,000 people at a density of over 1.2 million per square kilometre, the densest settlement ever recorded. Neither Britain nor China enforced regular law inside for decades, yet residents ran unlicensed dentists, noodle factories, rooftop playgrounds, water pipes and neighbourhood committees.",
-   "why": "An 1898 treaty leasing the New Territories to Britain left the old Qing military fort as a legal loophole. Refugees poured in after the Chinese Civil War and built upwards until low-flying jets into Kai Tak airport capped the height at 14 storeys; it was demolished in 1993 and turned into a park.",
-   "tags": [
-    "enclave",
-    "density",
-    "stateless",
-    "urban"
-   ]
+   ],
+   "wiki": "Doge of Venice",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Lodovico_Manin.jpg"
   },
   {
    "name": "Haudenosaunee Great Law of Peace",
@@ -468,7 +505,9 @@
     "consensus",
     "women",
     "confederacy"
-   ]
+   ],
+   "wiki": "Great Law of Peace",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Hiawatha_Belt_vector.svg/960px-Hiawatha_Belt_vector.svg.png"
   },
   {
    "name": "Gadaa age-grade democracy",
@@ -483,7 +522,9 @@
     "term limits",
     "age grades",
     "unesco"
-   ]
+   ],
+   "wiki": "Gadaa",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Professor_Asmerom_Legesse_in_Abbaa_Gadaa_cloth.jpg"
   },
   {
    "name": "Subak water temples",
@@ -498,7 +539,9 @@
     "commons",
     "temples",
     "cooperation"
-   ]
+   ],
+   "wiki": "Subak (irrigation)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Batukaru1.JPG/960px-Batukaru1.JPG"
   },
   {
    "name": "Zomia stateless highlands",
@@ -513,7 +556,314 @@
     "mountains",
     "evasion",
     "disputed"
-   ]
+   ],
+   "wiki": "Southeast Asian Massif",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/GENERAL-Massif_2May2010.jpg/960px-GENERAL-Massif_2May2010.jpg"
+  },
+  {
+   "name": "Yakuza yubitsume",
+   "where": "Japan",
+   "region": "East Asia",
+   "when": "17th century to present",
+   "type": "crime",
+   "what": "When a member of a Japanese yakuza syndicate makes a serious mistake or disobeys a boss, he may atone by cutting off the top joint of his own little finger with a short knife or chisel, wrapping the severed tip in cloth and presenting it to his superior. Further offences require cutting further down the same finger or moving to the next. A 1993 Japanese government survey found that 45 percent of yakuza members had at least one shortened finger.",
+   "why": "The ritual began among Edo-period gamblers (bakuto) as a physical penalty for unpaid debts and weakened a swordsman's grip on his hilt, forcing him to rely more heavily on his boss for protection. Modern Japanese anti-gang laws have made missing fingers an obvious liability, so many members now pay fines or wear prosthetic fingertips instead.",
+   "tags": [
+    "ritual",
+    "syndicates",
+    "punishment",
+    "loyalty"
+   ],
+   "wiki": "Yubitsume",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Yubitsume-hand-nov-2015.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Yubitsume-hand-nov-2015.jpg"
+  },
+  {
+   "name": "Pirate articles",
+   "where": "Caribbean, Atlantic and Indian Ocean",
+   "region": "Worldwide",
+   "when": "1650s to 1730s",
+   "type": "crime",
+   "what": "Before setting sail, Golden Age pirate crews signed written constitutions called articles that set out votes, shares of plunder and fixed disability payouts. Under Bartholomew Roberts's 1721 articles, every sailor received one equal share while the captain took only two, and a crewman who lost a limb received 800 pieces of eight from the common fund. Captains held absolute authority only during battle; at all other times an elected quartermaster handled discipline and could be voted out by the crew.",
+   "why": "Merchant sailors endured harsh floggings and low pay, so pirate ships offered democracy and injury insurance to attract volunteers and stop mutinies. Economist Peter Leeson has shown that these written checks and balances predated many national constitutions, though historians note the rules only protected fellow crewmen and not captives.",
+   "tags": [
+    "constitutions",
+    "pirates",
+    "democracy",
+    "insurance"
+   ],
+   "wiki": "Pirate code",
+   "noimg": true
+  },
+  {
+   "name": "Ching Shih's pirate fleet",
+   "where": "South China Sea, Guangdong, China",
+   "region": "East Asia",
+   "when": "1807 to 1810",
+   "type": "crime",
+   "what": "After her husband died in 1807, former Canton sex worker Zheng Yi Sao, widely known in English as Ching Shih, took command of the Red Flag Fleet and led a confederation of hundreds of junks and roughly 40,000 to 70,000 pirates, though contemporary estimates vary widely. She enforced a strict written code: disobeying an order or stealing from the common treasury meant immediate beheading, while raping a female captive carried the death penalty. Her fleet taxed coastal villages, sold protection passes to merchant ships and defeated Qing imperial navies.",
+   "why": "Unable to crush her at sea, the Qing government offered a full amnesty in 1810. Ching Shih walked into the governor-general's office unarmed to negotiate terms, retired with her loot, kept dozens of ships and ran a gambling house in Guangzhou until her death in 1844.",
+   "tags": [
+    "pirates",
+    "code",
+    "amnesty",
+    "fleet"
+   ],
+   "wiki": "Zheng Yi Sao",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/19/%E9%84%AD%E4%B8%80%E5%AB%82.jpg"
+  },
+  {
+   "name": "Thuggee",
+   "where": "Northern and central India",
+   "region": "South & West Asia",
+   "when": "17th to 19th century",
+   "type": "crime",
+   "what": "Travelling highway robbers in India known as thugs befriended lone merchants and pilgrims on the road before strangling them with a cloth or cord, burying the bodies and taking their goods. In the 1830s, British East India Company official William Sleeman launched a massive crackdown, arresting more than 3,000 suspected thugs and executing over 400 based largely on confessions from informants granted immunity. Colonial reports sensationalised the gangs as a single nationwide secret cult worshipping the goddess Kali.",
+   "why": "Modern historians such as Kim Wagner have shown that the British heavily distorted the evidence, lumping unrelated seasonal bandits and disbanded soldiers into one mythic religious conspiracy. The exaggerated panic gave the East India Company a moral excuse to expand police powers and pass sweeping laws that convicted suspects merely for belonging to a suspected gang.",
+   "tags": [
+    "bandits",
+    "colonialism",
+    "disputed",
+    "policing"
+   ],
+   "wiki": "Thuggee",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Thugs_About_To_Strangle_Traveller.jpg/960px-Thugs_About_To_Strangle_Traveller.jpg"
+  },
+  {
+   "name": "Ned Kelly's armour",
+   "where": "Glenrowan, Victoria, Australia",
+   "region": "Oceania",
+   "when": "28 June 1880",
+   "type": "crime",
+   "what": "Before their final stand against Victoria Police at the Glenrowan Inn, Australian bushranger Ned Kelly and his three gang members hammered stolen iron plough mouldboards into four suits of bulletproof armour. Kelly's suit weighed about 44 kilograms and covered his head, torso and groin, leaving his arms and legs bare. At dawn on 28 June 1880, Kelly walked out of the bush into police gunfire, absorbing around 18 bullets on his plates before officers shot him in the unprotected legs and captured him.",
+   "why": "Kelly hoped the iron suits would let his gang survive a planned ambush of a police train, but a schoolteacher warned the driver in time. The other three gang members died in the burning inn, and Kelly was hanged in Melbourne in November 1880, becoming a divisive folk figure.",
+   "tags": [
+    "armour",
+    "outlaws",
+    "shootout",
+    "bushrangers"
+   ],
+   "wiki": "Armour of the Kelly gang",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Ned_kelly_armour_library.JPG/960px-Ned_kelly_armour_library.JPG"
+  },
+  {
+   "name": "Victor Lustig sells the Eiffel Tower",
+   "where": "Paris, France",
+   "region": "Europe",
+   "when": "May 1925",
+   "type": "crime",
+   "what": "Posing as a deputy director of the French Ministry of Posts and Telegraphs, Austro-Hungarian con man Victor Lustig invited five Paris scrap-metal dealers to a secret meeting at the Hotel de Crillon and claimed the city was quietly dismantling the rusting Eiffel Tower. He drove them to the tower in a hired limousine, gauged who was most eager, and solicited a bribe from dealer Andre Poisson to guarantee the winning bid. Poisson handed over a suitcase full of cash and Lustig boarded a train to Vienna, later boasting he tried the same scam a second time before fleeing.",
+   "why": "Lustig counted on Poisson being too embarrassed to tell the police he had paid a bribe to buy a national monument, and Poisson never reported the crime. Historians note that details of the second attempt come largely from Lustig's own later boasts, though his arrest record for counterfeiting in the United States is well documented.",
+   "tags": [
+    "con artist",
+    "fraud",
+    "landmarks",
+    "bribery"
+   ],
+   "wiki": "Victor Lustig",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/63/Victor_Lustig_%28cropped%29.jpg"
+  },
+  {
+   "name": "1911 Mona Lisa theft",
+   "where": "Louvre Museum, Paris, France",
+   "region": "Europe",
+   "when": "21 August 1911",
+   "type": "crime",
+   "what": "On a Monday morning when the Louvre was closed for maintenance, Italian handyman Vincenzo Peruggia, who had previously built glass cases for the museum, walked in wearing a white worker's smock, lifted Leonardo da Vinci's Mona Lisa off four iron pegs and walked out with it hidden under his coat. Museum staff did not notice the painting was missing for more than 24 hours, assuming a photographer had borrowed it. Police briefly detained poet Guillaume Apollinaire and questioned Pablo Picasso before Peruggia was caught in Florence in December 1913 trying to sell the painting to an art dealer.",
+   "why": "Peruggia claimed he stole the painting to return it to Italy, unaware that Leonardo had carried it to France himself and sold it to King Francis I. Before 1911 the Mona Lisa was admired mostly by art experts, and the two-year global media frenzy turned it into the most famous painting on Earth.",
+   "tags": [
+    "art theft",
+    "museum",
+    "fame",
+    "heist"
+   ],
+   "wiki": "Vincenzo Peruggia",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Vincenzo_peruggia.jpg"
+  },
+  {
+   "name": "D. B. Cooper hijacking",
+   "where": "Portland, Oregon to Seattle, Washington, USA",
+   "region": "Americas",
+   "when": "24 November 1971",
+   "type": "crime",
+   "what": "A polite man in a dark suit who bought a ticket under the name Dan Cooper boarded Northwest Orient Airlines Flight 305, handed a flight attendant a note claiming he had a bomb in his briefcase, and demanded 200,000 US dollars in twenty-dollar bills and four parachutes. After the Boeing 727 refuelled in Seattle and released its 36 passengers, he ordered the pilots to fly low and slow towards Mexico City, lowered the rear airstair in freezing rain and jumped into the dark somewhere over southwestern Washington. In 1980 an eight-year-old boy found 5,800 dollars of the rotting ransom bills buried along the Columbia River.",
+   "why": "The FBI closed its active investigation in 2016 without ever identifying Cooper or proving whether he survived the jump, making it the only unsolved air piracy case in US history. The hijacking led airlines to install mechanical 'Cooper vanes' on Boeing 727s so the rear stairs could never be opened in flight again.",
+   "tags": [
+    "hijacking",
+    "unsolved",
+    "aviation",
+    "ransom"
+   ],
+   "wiki": "D. B. Cooper",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/99/CompositeB-FBI-1973.jpg"
+  },
+  {
+   "name": "Antwerp diamond heist",
+   "where": "Antwerp, Belgium",
+   "region": "Europe",
+   "when": "15 to 16 February 2003",
+   "type": "crime",
+   "what": "Over a single weekend, an Italian crew led by Leonardo Notarbartolo broke into the underground vault of the Antwerp Diamond Centre and emptied 109 of its 189 safe-deposit boxes, escaping with diamonds, gold and jewellery valued at more than 100 million US dollars. The vault was guarded by a lock with 100 million combinations, Doppler radar, infrared heat sensors, a seismic detector and a magnetic field. The thieves rented an office in the building for two years beforehand, filmed the guards' combinations with hidden cameras, sprayed hairspray on the thermal sensor and taped aluminium strips over the magnetic alarm.",
+   "why": "The near-flawless plan unravelled over rubbish: fleeing down a motorway, an accomplice dumped a bin bag in the woods containing a half-eaten salami sandwich, a supermarket receipt and security tapes from the vault. Police traced the DNA and receipt to Notarbartolo, who was sentenced to ten years in prison, though most of the stolen gems were never recovered.",
+   "tags": [
+    "heist",
+    "diamonds",
+    "security",
+    "forensics"
+   ],
+   "wiki": "Antwerp diamond heist",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Antwerpen_Hoveniersstraat.JPG/960px-Antwerpen_Hoveniersstraat.JPG"
+  },
+  {
+   "name": "Banco Central Fortaleza tunnel",
+   "where": "Fortaleza, Ceara, Brazil",
+   "region": "Americas",
+   "when": "6 to 7 August 2005",
+   "type": "crime",
+   "what": "A gang of about 25 thieves rented a house three blocks from the Central Bank of Brazil branch in Fortaleza, set up a fake artificial-turf and landscaping business as cover for hauling away sacks of soil, and spent three months digging a 78-metre tunnel four metres underground. They lined the shaft with wood and plastic, wired it with electric lights and air conditioning, and bored straight up through 1.1 metres of steel-reinforced concrete into the bank's vault over a weekend. They hauled away 3.5 tonnes of worn 50-real banknotes worth 164.7 million reais, roughly 70 million US dollars at the time.",
+   "why": "Because the stolen notes were uncirculated old bills slated for sorting and had non-sequential serial numbers, they were almost impossible to trace at first. Police later arrested dozens of suspects after thieves bought luxury cars with cash, yet only a fraction of the money was ever recovered.",
+   "tags": [
+    "heist",
+    "tunnel",
+    "banking",
+    "engineering"
+   ],
+   "wiki": "Banco Central burglary at Fortaleza",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/BCB.png/960px-BCB.png"
+  },
+  {
+   "name": "Isabella Stewart Gardner Museum theft",
+   "where": "Boston, Massachusetts, USA",
+   "region": "Americas",
+   "when": "18 March 1990",
+   "type": "crime",
+   "what": "At 1:24 am during St Patrick's Day celebrations, two men dressed as Boston police officers buzzed the side door of the Isabella Stewart Gardner Museum claiming to answer a disturbance call. Once an inexperienced night guard broke protocol and let them in, they handcuffed both guards in the basement and spent 81 minutes cutting 13 artworks from their frames, including Johannes Vermeer's The Concert and Rembrandt's only seascape, The Storm on the Sea of Galilee. The haul is valued at roughly 500 million US dollars, making it the largest property theft in history.",
+   "why": "Because the museum's founder left a strict will forbidding any change to the galleries, the empty frames still hang on the walls as placeholders. Despite a 10 million US dollar reward and FBI leads pointing to New England organised crime figures, none of the 13 works have been recovered.",
+   "tags": [
+    "art theft",
+    "museum",
+    "unsolved",
+    "heist"
+   ],
+   "wiki": "Isabella Stewart Gardner Museum theft",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Empty_Frames_at_Isabella_Stewart_Gardner_Museum.jpg/960px-Empty_Frames_at_Isabella_Stewart_Gardner_Museum.jpg"
+  },
+  {
+   "name": "Vory v zakone tattoos",
+   "where": "Soviet Union and Russia",
+   "region": "Europe",
+   "when": "1930s to present",
+   "type": "crime",
+   "what": "Inside the Soviet Gulag labour camps, elite career criminals called vory v zakone ('thieves in law') developed a strict brotherhood with its own courts, a total ban on cooperating with the state, and a visual biography tattooed onto their skin. Cathedral domes counted prison terms, eight-pointed stars on the knees meant the wearer would never kneel to authorities, and epaulettes on the shoulders marked criminal rank. Wearing an unearned tattoo brought violent punishment or forced removal by other inmates.",
+   "why": "In vast camps where newcomers arrived without papers or witnesses, permanent ink worked as an unforgeable criminal passport that everyone could read at a glance. After the Soviet Union collapsed in 1991, many vory moved into post-Soviet business and organised crime, and the old tattoo code gradually faded.",
+   "tags": [
+    "tattoos",
+    "prisons",
+    "code",
+    "gulag"
+   ],
+   "wiki": "Russian criminal tattoos",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Tattooed_former_Soviet_prisoner.jpg"
+  },
+  {
+   "name": "Prison commodity currencies",
+   "where": "United States, United Kingdom and worldwide",
+   "region": "Worldwide",
+   "when": "20th century to present",
+   "type": "crime",
+   "what": "Because inmates are banned from holding cash, prison populations routinely invent their own commodity money from canteen goods to pay for haircuts, laundry, gambling debts and contraband. Cigarettes served as the standard currency across Western prisons for decades, just as Red Cross parcels did in Second World War prisoner-of-war camps. After US federal prisons banned smoking in 2004, inmates quickly switched to foil pouches of mackerel ('macks'), postage stamps and packets of instant ramen noodles.",
+   "why": "Good prison money needs the same traits as gold: durable, uniform, easy to divide and widely wanted. Sociologist Michael Gibson-Light found in 2016 that cheap ramen overtook cigarettes in a US state prison partly because cuts to prison food budgets made extra calories more valuable than tobacco.",
+   "tags": [
+    "currency",
+    "prisons",
+    "economy",
+    "barter"
+   ],
+   "wiki": "Prison economy"
+  },
+  {
+   "name": "San Pedro prison",
+   "where": "La Paz, Bolivia",
+   "region": "Americas",
+   "when": "Late 19th century to present",
+   "type": "crime",
+   "what": "Covering a city block in central La Paz, San Pedro prison operates like a walled town of around 2,000 to 3,000 inmates where guards patrol only the outer perimeter and rarely enter the yard. Inside, prisoners have to buy or rent their own cells through inmate-run real estate committees, with prices ranging from cramped bare rooms to luxury suites with tiled bathrooms and cable television. For decades, hundreds of wives and children lived inside alongside inmates, running food stalls, barbershops and laundries, and until authorities cracked down in 2009 inmates even gave paid tours to backpackers.",
+   "why": "Chronic underfunding left the Bolivian state unable to feed, house or police its prisoners, so inmates built a self-governing market economy to fill the gap. Although it spares some families from homelessness, the system concentrates power in wealthy drug traffickers and leaves poor prisoners sleeping in corridors.",
+   "tags": [
+    "prisons",
+    "self-governing",
+    "markets",
+    "bolivia"
+   ],
+   "wiki": "San Pedro prison",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/San_Pedro_prison.jpg/960px-San_Pedro_prison.jpg"
+  },
+  {
+   "name": "Mafia omerta",
+   "where": "Sicily and southern Italy",
+   "region": "Europe",
+   "when": "19th century to present",
+   "type": "crime",
+   "what": "Omerta is a strict code of silence forbidding anyone from testifying to police, naming an attacker or seeking help from state courts, even when they or their relatives are the victims. Within Sicily's Cosa Nostra, new recruits swore a blood oath over a burning saint's card promising never to speak to authorities, knowing that informing meant death for themselves and often their families. For generations, the rule made Mafia murders almost impossible to prosecute.",
+   "why": "Historians trace omerta to centuries of foreign rule in southern Italy, where ordinary people viewed state officials as corrupt outsiders and settled scores privately. The code finally cracked in 1984 when senior mobster Tommaso Buscetta turned state witness for magistrate Giovanni Falcone, supplying evidence for the 1986 Maxi Trial that convicted over 300 mafiosi.",
+   "tags": [
+    "code",
+    "silence",
+    "mafia",
+    "witnesses"
+   ],
+   "wiki": "Omertà"
+  },
+  {
+   "name": "Prohibition bootleggers",
+   "where": "United States, Canada and Caribbean",
+   "region": "Americas",
+   "when": "1920 to 1933",
+   "type": "crime",
+   "what": "When the Eighteenth Amendment banned the manufacture and sale of alcohol across the United States in January 1920, an entire underground supply chain sprang up overnight. Fleets of foreign freighters anchored on 'Rum Row' just outside the three-mile US territorial limit while fast speedboats dashed out at night to haul whisky ashore, and drivers modified Ford coupes with souped-up engines to outrun federal agents on mountain roads. In Chicago alone, Al Capone's syndicate earned tens of millions of dollars a year from illegal breweries and speakeasies.",
+   "why": "Banning a widely desired product without eliminating demand handed a multi-billion-dollar monopoly to violent gangs, turning local street crews into national crime syndicates. Moonshine runners' custom-built cars even laid the foundations for NASCAR stock-car racing, and Congress repealed Prohibition in 1933.",
+   "tags": [
+    "smuggling",
+    "prohibition",
+    "syndicates",
+    "alcohol"
+   ],
+   "wiki": "Prohibition in the United States",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Detroit_police_inspecting_equipment_found_in_a_clandestine_underground_brewery_during_the_prohibition_era_-_NARA_-_541928.jpg/960px-Detroit_police_inspecting_equipment_found_in_a_clandestine_underground_brewery_during_the_prohibition_era_-_NARA_-_541928.jpg"
+  },
+  {
+   "name": "South African Numbers Gangs",
+   "where": "South Africa",
+   "region": "Africa",
+   "when": "Late 19th century to present",
+   "type": "crime",
+   "what": "Inside South African prisons, inmates are governed by three rival brotherhoods known as the 26s, 27s and 28s, each with its own oral history, military ranks, secret slang (Sabela) and formal division of labour. The 26s specialise in smuggling money and contraband by cunning, the 28s control prison politics and forced sexual hierarchies, and the 27s act as enforcers of gang law. Recruits must memorise detailed founding legends and carry out violent initiations to move up through ranks such as general, judge and doctor.",
+   "why": "Historian Charles van Onselen traced the gangs to Nongoloza Mathebula, a bandit leader who organised displaced migrant workers in the Johannesburg gold-mine compounds in the 1890s and later spread his code through colonial prisons. Over more than a century, the structure survived apartheid and democracy alike by giving inmates a rigid parallel justice system.",
+   "tags": [
+    "prisons",
+    "gangs",
+    "code",
+    "ranks"
+   ],
+   "wiki": "Numbers Gang",
+   "noimg": true
+  },
+  {
+   "name": "The Great Train Robbery",
+   "where": "Bridego Railway Bridge, Buckinghamshire, England",
+   "region": "Europe",
+   "when": "8 August 1963",
+   "type": "crime",
+   "what": "In the early hours of 8 August 1963, a 15-man gang led by Bruce Reynolds rigged a trackside railway signal with a glove and a six-volt battery to halt the Royal Mail night train travelling from Glasgow to London. They uncoupled the high-value second coach, drove it to a quiet bridge and formed a human chain to unload 120 mailbags containing 2.6 million pounds in used banknotes, roughly 60 million pounds in modern value. The robbers hid at a rented farmhouse nearby, where they played Monopoly with real cash before scattering.",
+   "why": "The gang left fingerprints on the Monopoly board and ketchup bottles at the farmhouse, allowing police to arrest most of the crew and hand down unusually harsh 30-year sentences. Two robbers, Charlie Wilson and Ronnie Biggs, staged brazen prison escapes, and Biggs spent 35 years on the run in Australia and Brazil before voluntarily returning to Britain in 2001.",
+   "tags": [
+    "heist",
+    "trains",
+    "cash",
+    "escape"
+   ],
+   "wiki": "Great Train Robbery (1963)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Train_Robbers%27_Bridge.jpg/960px-Train_Robbers%27_Bridge.jpg"
   }
  ],
  "patterns": {
@@ -545,6 +895,10 @@
      {
       "b": "Stress turns small sparks into crowds",
       "t": "Mass behaviour rarely needs a real physical cause. Famine, rigid schools or a single late-night joke were enough to launch the 1518 dancing plague, the Tanganyika laughter epidemic and the 1973 toilet paper panic."
+     },
+     {
+      "b": "Outlaws copy the states they fight",
+      "t": "Criminals who cannot call the police still need contracts, insurance and discipline. Pirate crews voted on captains and paid fixed sums for lost limbs, Ching Shih enforced a strict legal code across tens of thousands of fighters, and prison inmates build working currencies out of ramen packets and pouches of mackerel."
      }
     ]
    },

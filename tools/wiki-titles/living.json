@@ -1,0 +1,734 @@
+{
+  "plants.json": {
+    "Venus flytrap": {
+      "wiki": "Venus flytrap",
+      "commons": "Venus flytrap Dionaea muscipula"
+    },
+    "Bladderwort": {
+      "wiki": "Utricularia",
+      "commons": "Utricularia bladderwort trap"
+    },
+    "Giant pitcher plant": {
+      "wiki": "Nepenthes rajah",
+      "commons": "Nepenthes rajah pitcher"
+    },
+    "Cobra lily": {
+      "wiki": "Darlingtonia californica",
+      "commons": "Darlingtonia californica cobra lily"
+    },
+    "Catapult sundew": {
+      "wiki": "Drosera glanduligera",
+      "commons": "Drosera glanduligera sundew"
+    },
+    "Rafflesia": {
+      "wiki": "Rafflesia arnoldii",
+      "commons": "Rafflesia arnoldii flower"
+    },
+    "Jackal food": {
+      "wiki": "Hydnora africana",
+      "commons": "Hydnora africana flower"
+    },
+    "Dodder": {
+      "wiki": "Cuscuta",
+      "commons": "Cuscuta dodder vine"
+    },
+    "Strangler fig": {
+      "wiki": "Strangler fig",
+      "commons": "Strangler fig roots tree"
+    },
+    "Ghost pipe": {
+      "wiki": "Monotropa uniflora",
+      "commons": "Monotropa uniflora ghost pipe"
+    },
+    "Corpse flower": {
+      "wiki": "Amorphophallus titanum",
+      "commons": "Amorphophallus titanum bloom"
+    },
+    "Ophrys orchids": {
+      "wiki": "Ophrys",
+      "commons": "Ophrys bee orchid flower"
+    },
+    "Boquila vine": {
+      "wiki": "Boquila",
+      "commons": "Boquila trifoliolata leaves"
+    },
+    "Living stones": {
+      "wiki": "Lithops",
+      "commons": "Lithops living stones"
+    },
+    "Sensitive plant": {
+      "wiki": "Mimosa pudica",
+      "commons": "Mimosa pudica leaves"
+    },
+    "Sandbox tree": {
+      "wiki": "Hura crepitans",
+      "commons": "Hura crepitans trunk spines"
+    },
+    "Squirting cucumber": {
+      "wiki": "Ecballium",
+      "commons": "Ecballium elaterium squirting cucumber"
+    },
+    "Eucalyptus": {
+      "wiki": "Eucalyptus",
+      "commons": "Eucalyptus tree Australia"
+    },
+    "Giant sequoia": {
+      "wiki": "Sequoiadendron giganteum",
+      "commons": "Sequoiadendron giganteum giant sequoia"
+    },
+    "Telegraph plant": {
+      "wiki": "Codariocalyx motorius",
+      "commons": "Codariocalyx motorius telegraph plant"
+    },
+    "Gympie-gympie": {
+      "wiki": "Dendrocnide moroides",
+      "commons": "Dendrocnide moroides gympie leaf"
+    },
+    "Manchineel": {
+      "wiki": "Manchineel",
+      "commons": "Hippomane mancinella manchineel tree"
+    },
+    "Bullhorn acacia": {
+      "wiki": "Vachellia cornigera",
+      "commons": "Vachellia cornigera thorns ants"
+    },
+    "Wild tobacco": {
+      "wiki": "Nicotiana attenuata",
+      "commons": "Nicotiana attenuata flower"
+    },
+    "Pando": {
+      "wiki": "Pando (tree)",
+      "commons": "Pando aspen grove Utah"
+    },
+    "Great Basin bristlecone pine": {
+      "wiki": "Pinus longaeva",
+      "commons": "Pinus longaeva bristlecone pine"
+    },
+    "Welwitschia": {
+      "wiki": "Welwitschia",
+      "commons": "Welwitschia mirabilis Namib"
+    },
+    "Judean date palm": {
+      "wiki": "Judean date palm",
+      "commons": "Judean date palm Methuselah"
+    },
+    "Resurrection plant": {
+      "wiki": "Selaginella lepidophylla",
+      "commons": "Selaginella lepidophylla resurrection plant"
+    },
+    "Dragon's blood tree": {
+      "wiki": "Dracaena cinnabari",
+      "commons": "Dracaena cinnabari Socotra"
+    },
+    "Beach evening primrose": {
+      "wiki": "Oenothera drummondii",
+      "commons": "Oenothera drummondii flower"
+    },
+    "Thale cress": {
+      "wiki": "Arabidopsis thaliana",
+      "commons": "Arabidopsis thaliana plant"
+    },
+    "Sagebrush": {
+      "wiki": "Artemisia tridentata",
+      "commons": "Artemisia tridentata sagebrush"
+    }
+  },
+  "fungi.json": {
+    "Zombie-ant fungus": {
+      "wiki": "Ophiocordyceps unilateralis",
+      "commons": "Ophiocordyceps unilateralis ant"
+    },
+    "Cicada saltshaker fungus": {
+      "wiki": "Massospora cicadina",
+      "commons": "Massospora cicadina cicada"
+    },
+    "Fly-killing fungus": {
+      "wiki": "Entomophthora muscae",
+      "commons": "Entomophthora muscae fly"
+    },
+    "Wood ant summit fungus": {
+      "wiki": "Pandora formicae",
+      "commons": "Pandora formicae ant"
+    },
+    "Caterpillar fungus": {
+      "wiki": "Ophiocordyceps sinensis",
+      "commons": "Ophiocordyceps sinensis caterpillar"
+    },
+    "Amphibian chytrid": {
+      "wiki": "Batrachochytrium dendrobatidis",
+      "commons": "Batrachochytrium dendrobatidis chytrid"
+    },
+    "Humongous fungus": {
+      "wiki": "Armillaria ostoyae",
+      "commons": "Armillaria ostoyae honey fungus"
+    },
+    "Coconut flower mushroom": {
+      "wiki": "Neonothopanus gardneri",
+      "commons": "Neonothopanus gardneri glowing mushroom"
+    },
+    "Nematode lasso fungus": {
+      "wiki": "Carnivorous fungus",
+      "commons": "Arthrobotrys nematode trapping fungus"
+    },
+    "Oyster mushroom": {
+      "wiki": "Pleurotus ostreatus",
+      "commons": "Pleurotus ostreatus oyster mushroom"
+    },
+    "Shaggy ink cap": {
+      "wiki": "Coprinus comatus",
+      "commons": "Coprinus comatus shaggy ink cap"
+    },
+    "Leafcutter ant fungus": {
+      "wiki": "Leucocoprinus gongylophorus",
+      "commons": "Leucoagaricus gongylophorus ant garden"
+    },
+    "Termite mushroom": {
+      "wiki": "Termitomyces titanicus",
+      "commons": "Termitomyces titanicus mushroom"
+    },
+    "Ambrosia beetle gardens": {
+      "wiki": "Ambrosia beetle",
+      "commons": "Ambrosia beetle gallery fungus"
+    },
+    "Many-headed slime mould": {
+      "wiki": "Physarum polycephalum",
+      "commons": "Physarum polycephalum slime mold"
+    },
+    "Social amoeba": {
+      "wiki": "Dictyostelium discoideum",
+      "commons": "Dictyostelium discoideum fruiting body"
+    },
+    "Wood wide web": {
+      "wiki": "Mycorrhizal network",
+      "commons": "Mycorrhizal fungi tree roots"
+    },
+    "Radiation-loving black fungi": {
+      "wiki": "Radiotrophic fungus",
+      "commons": "Cladosporium sphaerospermum black fungus"
+    },
+    "Plastic-eating fungus": {
+      "wiki": "Pestalotiopsis microspora",
+      "commons": "Pestalotiopsis microspora fungus"
+    },
+    "Hat thrower": {
+      "wiki": "Pilobolus crystallinus",
+      "commons": "Pilobolus crystallinus sporangia"
+    },
+    "Stinkhorn": {
+      "wiki": "Phallus impudicus",
+      "commons": "Phallus impudicus stinkhorn mushroom"
+    },
+    "Lichen": {
+      "wiki": "Lichen",
+      "commons": "Xanthoria elegans lichen rock"
+    },
+    "Ergot": {
+      "wiki": "Claviceps purpurea",
+      "commons": "Claviceps purpurea ergot rye"
+    },
+    "White-nose fungus": {
+      "wiki": "Pseudogymnoascus destructans",
+      "commons": "Pseudogymnoascus destructans bat"
+    },
+    "Lobster mushroom": {
+      "wiki": "Hypomyces lactifluorum",
+      "commons": "Hypomyces lactifluorum lobster mushroom"
+    },
+    "Beetle-hanger fungi": {
+      "wiki": "Laboulbeniales",
+      "commons": "Laboulbeniales Hesperomyces beetle"
+    },
+    "Attenborough's spider fungus": {
+      "wiki": "Gibellula attenboroughii",
+      "commons": "Gibellula spider fungus"
+    },
+    "Foxfire": {
+      "wiki": "Foxfire",
+      "commons": "Foxfire bioluminescent wood fungi"
+    },
+    "Glowing mushrooms": {
+      "wiki": "Mycena chlorophos",
+      "commons": "Mycena chlorophos glowing mushrooms"
+    }
+  },
+  "microbes.json": {
+    "Conan the bacterium": {
+      "wiki": "Deinococcus radiodurans",
+      "commons": "Deinococcus radiodurans micrograph"
+    },
+    "Giant mangrove bacterium": {
+      "wiki": "Thiomargarita magnifica",
+      "commons": "Thiomargarita magnifica bacterium"
+    },
+    "Male-killing Wolbachia": {
+      "wiki": "Wolbachia",
+      "commons": "Wolbachia bacteria micrograph"
+    },
+    "Cable bacteria": {
+      "wiki": "Cable bacteria",
+      "commons": "Cable bacteria filament micrograph"
+    },
+    "Deep-seafloor survivors": {
+      "wiki": "Deep biosphere",
+      "commons": "Deep seafloor sediment core"
+    },
+    "Magnetotactic bacteria": {
+      "wiki": "Magnetotactic bacteria",
+      "commons": "Magnetotactic bacteria magnetosomes"
+    },
+    "Squid-lighting bacteria": {
+      "wiki": "Aliivibrio fischeri",
+      "commons": "Aliivibrio fischeri bioluminescence"
+    },
+    "Strain 121": {
+      "wiki": "Strain 121",
+      "commons": "Hydrothermal vent black smoker"
+    },
+    "Gold-mine loner": {
+      "wiki": "Desulforudis audaxviator",
+      "commons": "Desulforudis audaxviator Mponeng mine"
+    },
+    "Permafrost freezer": {
+      "wiki": "Planococcus halocryophilus",
+      "commons": "Planococcus halocryophilus Arctic permafrost"
+    },
+    "Battery-acid archaeon": {
+      "wiki": "Picrophilus",
+      "commons": "Hokkaido acidic hot spring"
+    },
+    "Square archaeon": {
+      "wiki": "Haloquadratum walsbyi",
+      "commons": "Haloquadratum walsbyi square archaeon"
+    },
+    "Ocean oxygen engine": {
+      "wiki": "Prochlorococcus",
+      "commons": "Prochlorococcus marinus micrograph"
+    },
+    "Vampire bacterium": {
+      "wiki": "Bdellovibrio",
+      "commons": "Bdellovibrio bacteriovorus micrograph"
+    },
+    "Wolf-pack bacteria": {
+      "wiki": "Myxococcus xanthus",
+      "commons": "Myxococcus xanthus fruiting body"
+    },
+    "Rain-making bacterium": {
+      "wiki": "Pseudomonas syringae",
+      "commons": "Pseudomonas syringae bacteria"
+    },
+    "Plastic-eating bacterium": {
+      "wiki": "Pseudideonella sakaiensis",
+      "commons": "Ideonella sakaiensis PET plastic"
+    },
+    "Cleanroom survivor": {
+      "wiki": "Tersicoccus phoenicis",
+      "commons": "Tersicoccus phoenicis NASA bacterium"
+    },
+    "Botulinum bacterium": {
+      "wiki": "Clostridium botulinum",
+      "commons": "Clostridium botulinum micrograph"
+    },
+    "Brain-eating amoeba": {
+      "wiki": "Naegleria fowleri",
+      "commons": "Naegleria fowleri amoeba micrograph"
+    },
+    "Eyeball microbe": {
+      "wiki": "Erythropsidinium",
+      "commons": "Erythropsidinium ocelloid dinoflagellate"
+    },
+    "Five-in-one protist": {
+      "wiki": "Mixotricha paradoxa",
+      "commons": "Mixotricha paradoxa termite protist"
+    },
+    "Mimivirus": {
+      "wiki": "Mimivirus",
+      "commons": "Mimivirus electron micrograph"
+    },
+    "Permafrost giant": {
+      "wiki": "Pithovirus",
+      "commons": "Pithovirus sibericum giant virus"
+    },
+    "Pandoravirus": {
+      "wiki": "Pandoravirus",
+      "commons": "Pandoravirus electron micrograph"
+    },
+    "Virus-hunting virophage": {
+      "wiki": "Sputnik virophage",
+      "commons": "Sputnik virophage electron micrograph"
+    },
+    "Bacteriophages": {
+      "wiki": "Bacteriophage",
+      "commons": "Bacteriophage T4 electron micrograph"
+    },
+    "Wasp-domesticated viruses": {
+      "wiki": "Polydnaviriformidae",
+      "commons": "Polydnavirus braconid wasp micrograph"
+    },
+    "Rabies virus": {
+      "wiki": "Rabies virus",
+      "commons": "Rabies virus electron micrograph"
+    },
+    "Human viral DNA": {
+      "wiki": "Endogenous retrovirus",
+      "commons": "Endogenous retrovirus DNA"
+    },
+    "Origin of mitochondria": {
+      "wiki": "Mitochondrion",
+      "commons": "Mitochondrion electron micrograph"
+    },
+    "Sea snot": {
+      "wiki": "Marine mucilage",
+      "commons": "Marine mucilage Sea of Marmara"
+    },
+    "Prions": {
+      "wiki": "Prion",
+      "commons": "Prion protein structure brain"
+    }
+  },
+  "phenomena.json": {
+    "Ball lightning": {
+      "wiki": "Ball lightning",
+      "commons": "Ball lightning phenomenon"
+    },
+    "Red sprites": {
+      "wiki": "Sprite (lightning)",
+      "commons": "Red sprite lightning thunderstorm"
+    },
+    "Brocken spectre": {
+      "wiki": "Brocken spectre",
+      "commons": "Brocken spectre glory shadow"
+    },
+    "Fire rainbow (circumhorizontal arc)": {
+      "wiki": "Circumhorizontal arc",
+      "commons": "Circumhorizontal arc fire rainbow"
+    },
+    "Catatumbo lightning": {
+      "wiki": "Catatumbo lightning",
+      "commons": "Catatumbo lightning Lake Maracaibo"
+    },
+    "Light pillars": {
+      "wiki": "Light pillar",
+      "commons": "Light pillars winter night"
+    },
+    "Green flash": {
+      "wiki": "Green flash",
+      "commons": "Green flash sunset horizon"
+    },
+    "St Elmo's fire": {
+      "wiki": "St. Elmo's fire",
+      "commons": "St Elmo's fire cockpit"
+    },
+    "Earthquake lights": {
+      "wiki": "Earthquake light",
+      "commons": "Earthquake light sky glow"
+    },
+    "Noctilucent clouds": {
+      "wiki": "Noctilucent cloud",
+      "commons": "Noctilucent clouds night sky"
+    },
+    "Hessdalen lights": {
+      "wiki": "Hessdalen lights",
+      "commons": "Hessdalen lights Norway valley"
+    },
+    "STEVE": {
+      "wiki": "STEVE",
+      "commons": "STEVE aurora purple ribbon"
+    },
+    "Fata Morgana": {
+      "wiki": "Fata Morgana (mirage)",
+      "commons": "Fata Morgana mirage ship"
+    },
+    "Novaya Zemlya effect": {
+      "wiki": "Novaya Zemlya effect",
+      "commons": "Novaya Zemlya effect polar"
+    },
+    "Min Min lights": {
+      "wiki": "Min Min light",
+      "commons": "Min Min light Boulia"
+    },
+    "Volcanic lightning": {
+      "wiki": "Volcanic lightning",
+      "commons": "Volcanic lightning eruption ash"
+    },
+    "Sun dogs and three suns": {
+      "wiki": "Sun dog",
+      "commons": "Sun dog parhelion halo"
+    },
+    "Will-o'-the-wisp": {
+      "wiki": "Will-o'-the-wisp",
+      "commons": "Will-o'-the-wisp marsh light"
+    },
+    "Raining animals": {
+      "wiki": "Rain of animals",
+      "commons": "Rain of fish Yoro"
+    },
+    "Blood rain": {
+      "wiki": "Blood rain",
+      "commons": "Blood rain red Sahara dust"
+    },
+    "Fire whirls": {
+      "wiki": "Fire whirl",
+      "commons": "Fire whirl wildfire tornado"
+    },
+    "Morning Glory cloud": {
+      "wiki": "Morning Glory cloud",
+      "commons": "Morning Glory cloud Australia"
+    },
+    "Haboob": {
+      "wiki": "Haboob",
+      "commons": "Haboob dust storm wall"
+    },
+    "Thundersnow": {
+      "wiki": "Thundersnow",
+      "commons": "Thundersnow lightning winter storm"
+    },
+    "Frost flowers": {
+      "wiki": "Frost flower (sea ice)",
+      "commons": "Frost flowers sea ice"
+    },
+    "Needle ice": {
+      "wiki": "Needle ice",
+      "commons": "Needle ice soil frost"
+    },
+    "Hair ice": {
+      "wiki": "Hair ice",
+      "commons": "Hair ice rotting wood"
+    },
+    "Snow rollers": {
+      "wiki": "Snow roller",
+      "commons": "Snow roller winter field"
+    },
+    "Sailing stones": {
+      "wiki": "Sailing stones",
+      "commons": "Sailing stones Racetrack Playa"
+    },
+    "Mud volcanoes": {
+      "wiki": "Mud volcano",
+      "commons": "Mud volcano Gobustan Azerbaijan"
+    },
+    "Darvaza gas crater": {
+      "wiki": "Darvaza gas crater",
+      "commons": "Darvaza gas crater night"
+    },
+    "Sinkholes": {
+      "wiki": "Sinkhole",
+      "commons": "Guatemala City sinkhole"
+    },
+    "Frost quakes": {
+      "wiki": "Cryoseism",
+      "commons": "Frozen ground ice crack"
+    },
+    "Fairy circles": {
+      "wiki": "Fairy circle (arid grass formation)",
+      "commons": "Fairy circles Namib Desert"
+    },
+    "Eternal flames": {
+      "wiki": "Yanartaş",
+      "commons": "Yanartas Chimaera natural flames"
+    },
+    "Siberian blowout craters": {
+      "wiki": null,
+      "commons": "Yamal permafrost methane crater"
+    },
+    "Burning coal seams": {
+      "wiki": "Coal-seam fire",
+      "commons": "Coal seam fire smoke"
+    },
+    "Trovants": {
+      "wiki": "Concretion",
+      "commons": "Trovants Costesti Romania stones"
+    },
+    "Mima mounds": {
+      "wiki": "Mima mounds",
+      "commons": "Mima mounds Washington prairie"
+    },
+    "Penitentes": {
+      "wiki": "Penitente (snow formation)",
+      "commons": "Penitentes snow blades Andes"
+    },
+    "Tidal bores": {
+      "wiki": "Tidal bore",
+      "commons": "Qiantang River tidal bore"
+    },
+    "Naga fireballs": {
+      "wiki": "Naga fireball",
+      "commons": "Naga fireball Mekong River"
+    },
+    "Milky seas": {
+      "wiki": "Milky seas effect",
+      "commons": "Milky seas bioluminescent ocean"
+    },
+    "Rogue waves": {
+      "wiki": "Rogue wave",
+      "commons": "Rogue wave giant ocean"
+    },
+    "Brinicles": {
+      "wiki": "Brinicle",
+      "commons": "Brinicle underwater ice finger"
+    },
+    "Red tides": {
+      "wiki": "Harmful algal bloom",
+      "commons": "Red tide ocean bloom"
+    },
+    "Moskstraumen maelstrom": {
+      "wiki": "Moskstraumen",
+      "commons": "Moskstraumen maelstrom Lofoten Norway"
+    },
+    "Ice volcanoes": {
+      "wiki": "Ice volcano",
+      "commons": "Ice volcano Lake Michigan"
+    },
+    "The Boiling River": {
+      "wiki": "Shanay-timpishka",
+      "commons": "Shanay-Timpishka Boiling River Peru"
+    },
+    "Blood Falls": {
+      "wiki": "Blood Falls",
+      "commons": "Blood Falls Taylor Glacier"
+    },
+    "Underwater brine pools": {
+      "wiki": "Brine pool",
+      "commons": "Underwater brine pool seafloor"
+    },
+    "Skyquakes (mistpouffers)": {
+      "wiki": "Skyquake",
+      "commons": "Seneca Lake mist sky"
+    },
+    "The Hum": {
+      "wiki": "The Hum",
+      "commons": "Taos New Mexico landscape"
+    },
+    "The Bloop": {
+      "wiki": "Bloop",
+      "commons": "Bloop NOAA spectrogram"
+    },
+    "Booming dunes": {
+      "wiki": "Singing sand",
+      "commons": "Mingsha Shan singing sand dunes"
+    },
+    "Ringing rocks": {
+      "wiki": "Ringing Rocks Park",
+      "commons": "Ringing Rocks Park Pennsylvania"
+    },
+    "Tunguska event": {
+      "wiki": "Tunguska event",
+      "commons": "Tunguska event flattened trees"
+    },
+    "The Year Without a Summer": {
+      "wiki": "Year Without a Summer",
+      "commons": "Mount Tambora caldera Indonesia"
+    },
+    "Carrington event": {
+      "wiki": "Carrington Event",
+      "commons": "Carrington Event solar flare"
+    },
+    "Lake Nyos limnic eruption": {
+      "wiki": "Lake Nyos disaster",
+      "commons": "Lake Nyos Cameroon degassing"
+    },
+    "Krakatoa eruption": {
+      "wiki": "1883 eruption of Krakatoa",
+      "commons": "1883 Krakatoa eruption lithograph"
+    },
+    "New England's Dark Day": {
+      "wiki": "New England's Dark Day",
+      "commons": "New England Dark Day 1780"
+    },
+    "Lisbon earthquake": {
+      "wiki": "1755 Lisbon earthquake",
+      "commons": "1755 Lisbon earthquake ruins"
+    },
+    "Chelyabinsk meteor": {
+      "wiki": "Chelyabinsk meteor",
+      "commons": "Chelyabinsk meteor trail 2013"
+    },
+    "Toba supereruption": {
+      "wiki": "Youngest Toba eruption",
+      "commons": "Lake Toba caldera Sumatra"
+    },
+    "Storegga slide": {
+      "wiki": "Storegga Slide",
+      "commons": "Storegga Slide Norway map"
+    },
+    "Shaanxi earthquake": {
+      "wiki": "1556 Shaanxi earthquake",
+      "commons": "Shaanxi loess caves yaodong"
+    },
+    "Lituya Bay megatsunami": {
+      "wiki": "1958 Lituya Bay earthquake and megatsunami",
+      "commons": "Lituya Bay trimline megatsunami"
+    },
+    "1931 China floods": {
+      "wiki": "1931 China floods",
+      "commons": "1931 China floods Hankow"
+    },
+    "Tri-State Tornado": {
+      "wiki": "1925 Tri-State tornado",
+      "commons": "1925 Tri-State tornado damage"
+    },
+    "Bhola cyclone": {
+      "wiki": "1970 Bhola cyclone",
+      "commons": "1970 Bhola cyclone satellite"
+    },
+    "Mount Pelée eruption": {
+      "wiki": "1902 eruption of Mount Pelée",
+      "commons": "Mount Pelee 1902 eruption"
+    },
+    "Eruption of Mount Vesuvius": {
+      "wiki": "Eruption of Mount Vesuvius in 79 AD",
+      "commons": "Pompeii ruins Mount Vesuvius"
+    },
+    "Laki eruption and the Haze Famine": {
+      "wiki": "Laki",
+      "commons": "Laki volcanic craters Iceland"
+    },
+    "Valdivia earthquake": {
+      "wiki": "1960 Valdivia earthquake",
+      "commons": "1960 Valdivia earthquake damage"
+    },
+    "Indian Ocean tsunami": {
+      "wiki": "2004 Indian Ocean earthquake and tsunami",
+      "commons": "2004 Indian Ocean tsunami Aceh"
+    },
+    "Daulatpur-Saturia tornado": {
+      "wiki": "Daulatpur–Saturia tornado",
+      "commons": "Bangladesh tornado storm damage"
+    },
+    "Black Sunday dust storm": {
+      "wiki": "Black Sunday (storm)",
+      "commons": "Dust Bowl storm 1935"
+    },
+    "Armero tragedy": {
+      "wiki": "Armero tragedy",
+      "commons": "Armero tragedy Nevado del Ruiz"
+    },
+    "Huascarán avalanche": {
+      "wiki": "1970 Ancash earthquake",
+      "commons": "Yungay Huascaran avalanche Peru"
+    },
+    "Missoula floods": {
+      "wiki": "Missoula floods",
+      "commons": "Channeled Scablands Dry Falls"
+    },
+    "Chicxulub impact": {
+      "wiki": "Chicxulub crater",
+      "commons": "Chicxulub crater Yucatan cenote"
+    },
+    "Thera eruption": {
+      "wiki": "Minoan eruption",
+      "commons": "Santorini caldera Thera Greece"
+    },
+    "Glacial lake outburst floods": {
+      "wiki": "Glacial lake outburst flood",
+      "commons": "Glacial lake Palcacocha Peru"
+    },
+    "Mount Nyiragongo lava drain": {
+      "wiki": "Mount Nyiragongo",
+      "commons": "Mount Nyiragongo lava lake"
+    },
+    "Cyclone Mahina": {
+      "wiki": "Cyclone Mahina",
+      "commons": "Cyclone Mahina 1899 Queensland"
+    }
+  }
+}

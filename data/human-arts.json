@@ -43,7 +43,14 @@
    "type": "endurance",
    "what": "A live performance of John Cage's 1987 organ piece stretched to 639 years inside St Burchardi Church. The performance opened on 5 September 2001 with 17 months of total silence, and a single chord can drone uninterrupted for years before volunteers move sandbags on the custom-built organ keys.",
    "why": "Organists and scholars picked 639 years to match the span between Halberstadt's historic 1361 cathedral organ and the year 2000. It turns Cage's instruction to play 'as slow as possible' into a relay that no living listener will hear finish.",
-   "tags": ["organ", "duration", "avant-garde", "patience"]
+   "tags": [
+    "organ",
+    "duration",
+    "avant-garde",
+    "patience"
+   ],
+   "wiki": "As Slow as Possible",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Halberstadt_St-Burchardi-Kirche.jpg/960px-Halberstadt_St-Burchardi-Kirche.jpg"
   },
   {
    "name": "Vexations",
@@ -53,7 +60,14 @@
    "type": "endurance",
    "what": "A one-page piano piece by Erik Satie, barely a minute long, bearing a handwritten note advising the player to repeat it 840 times after preparing in deep silence. Played in full, it lasts 14 to 24 hours; John Cage organised the first complete performance in New York in 1963 with a relay of pianists, refunding audience members five cents for every 20 minutes they lasted.",
    "why": "Satie never published the score, and historians still debate whether the 840 repetitions were a deadpan joke or a private penance after a bitter breakup. Solo pianists now treat it as an endurance test that routinely induces exhaustion and mild hallucinations.",
-   "tags": ["piano", "repetition", "endurance", "avant-garde"]
+   "tags": [
+    "piano",
+    "repetition",
+    "endurance",
+    "avant-garde"
+   ],
+   "wiki": "Vexations",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Santiago_Rusinol_Portrait_of_Eric_Satie_at_the_harmonium.jpg"
   },
   {
    "name": "Bulgarian women's choirs",
@@ -63,7 +77,14 @@
    "type": "music",
    "what": "Village women sing close-harmony polyphony using a piercing, open-throated chest voice that cuts cleanly across mountain valleys. Two vocal lines often sit just a semitone apart, producing a ringing, metallic clash that sounds almost electronic to outside ears.",
    "why": "The technique grew from outdoor harvest and field songs designed to carry over long distances without instruments. Under Communist rule, composers arranged village songs for state ensembles such as Le Mystère des Voix Bulgares, preserving the sound while turning it into a global phenomenon in the 1980s.",
-   "tags": ["choir", "polyphony", "voice", "folk"]
+   "tags": [
+    "choir",
+    "polyphony",
+    "voice",
+    "folk"
+   ],
+   "wiki": "Bulgarian State Television Female Vocal Choir",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Misteriata-na-balgarskite-glasove.jpg/960px-Misteriata-na-balgarskite-glasove.jpg"
   },
   {
    "name": "Le Palais Idéal",
@@ -73,7 +94,14 @@
    "type": "place",
    "what": "A 26-metre-long, 12-metre-high fantasy palace of grottoes, Hindu temples, mosques and stone beasts built single-handedly by rural postman Ferdinand Cheval. For 33 years he pushed a wheelbarrow along his 32-kilometre daily mail route to gather odd stones, cementing them together by oil lamp at night.",
    "why": "In 1879 Cheval tripped over a strangely shaped rock that reminded him of a palace he had dreamed of years earlier. Mocked by neighbours as mad, he finished it aged 76; André Breton and Picasso later praised it, and France listed it as a historic monument in 1969.",
-   "tags": ["outsider art", "architecture", "stone", "obsession"]
+   "tags": [
+    "outsider art",
+    "architecture",
+    "stone",
+    "obsession"
+   ],
+   "wiki": "Ferdinand Cheval",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ferdinand_Cheval.jpg"
   },
   {
    "name": "Degenerate Art (Entartete Kunst)",
@@ -83,7 +111,14 @@
    "type": "suppressed",
    "what": "The Nazi regime seized more than 20,000 modern artworks from German museums and hung 650 of them crookedly in cramped, mocking rooms in Munich to teach citizens to despise them. Over two million people queued to see banned works by Chagall, Kandinsky, Klee and Dix, outdrawing the regime's official art show across the street by more than three to one.",
    "why": "Hitler's propaganda ministry aimed to purge art it labelled Jewish, Bolshevik or mentally ill. The exhibition accidentally gave modernism its largest audience yet; afterwards, thousands of confiscated works were sold abroad for foreign currency or burned in Berlin in 1939.",
-   "tags": ["censorship", "propaganda", "modernism", "exhibition"]
+   "tags": [
+    "censorship",
+    "propaganda",
+    "modernism",
+    "exhibition"
+   ],
+   "wiki": "Degenerate Art exhibition",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Entartete_Kunst._Ausstellungsf%C3%BChrer._Reichspropagandaleitung%2C_Amtsleitung_Kultur_1937._Heft._Degenerate_art._Exhibition_guide_cover._%22Der_neue_Mensch%22_by_Otto_Freundlich._df_dat_0005888.jpg/960px-thumbnail.jpg"
   },
   {
    "name": "Roentgenizdat (bone music)",
@@ -93,7 +128,14 @@
    "type": "suppressed",
    "what": "Underground bootleggers cut banned jazz, rock and roll and émigré songs onto discarded hospital X-ray films using improvised recording lathes. Each plastic sheet was trimmed into a circle with scissors and given a centre hole burned with a cigarette, leaving ghostly ribs, skulls and hands spinning on the turntable.",
    "why": "The Soviet state banned Western records and monopolised vinyl presses, while hospitals had to dispose of flammable X-ray film every year. Street dealers sold 'music on the ribs' for a ruble a disc, risking labour camps if caught.",
-   "tags": ["bootleg", "censorship", "vinyl", "underground"]
+   "tags": [
+    "bootleg",
+    "censorship",
+    "vinyl",
+    "underground"
+   ],
+   "wiki": "Ribs (recordings)",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/69/Rock_on_Bones2.jpg"
   },
   {
    "name": "Tuvan throat singing (Khoomei)",
@@ -103,7 +145,14 @@
    "type": "music",
    "what": "A single singer produces two or three distinct notes at once: a low, buzzing drone from the throat paired with a high, flute-like whistle shaped by the tongue and lips. Styles such as sygyt and kargyraa mimic rushing water, wind across grass and galloping horses without any instrument.",
    "why": "Nomadic herders developed overtone singing to converse with the landscape and calm livestock, believing mountains and rivers hold spirits that respond to sound. Once discouraged for women by local taboos, it is now performed by both men and women worldwide.",
-   "tags": ["voice", "overtones", "nomadic", "acoustic"]
+   "tags": [
+    "voice",
+    "overtones",
+    "nomadic",
+    "acoustic"
+   ],
+   "wiki": "Tuvan throat singing",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Alash-5x5-300dpi.jpg/960px-Alash-5x5-300dpi.jpg"
   },
   {
    "name": "Ise Grand Shrine (Shikinen Sengu)",
@@ -113,7 +162,14 @@
    "type": "place",
    "what": "Japan's most sacred Shinto complex is completely dismantled and rebuilt from scratch on an adjacent empty plot every 20 years, using unpainted Japanese cypress and zero nails. The 2013 rebuilding required roughly 10,000 trees and cost around 55 billion yen, recreating 65 structures and more than 1,500 sacred treasures.",
    "why": "Rebuilding renews the shrine's ritual purity and forces master carpenters, weavers and metalworkers to pass rare skills directly to apprentices within every working lifetime. No timber is older than 20 years, yet the architecture has survived over 1,300 years.",
-   "tags": ["architecture", "shinto", "carpentry", "renewal"]
+   "tags": [
+    "architecture",
+    "shinto",
+    "carpentry",
+    "renewal"
+   ],
+   "wiki": "Ise Shrine",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Naiku_04.jpg/960px-Naiku_04.jpg"
   },
   {
    "name": "Noh theatre",
@@ -123,7 +179,14 @@
    "type": "stage",
    "what": "One of the world's oldest continuously staged theatre forms, where masked actors glide across a polished cypress floor so slowly that crossing a few metres can take minutes. A slight tilt of the carved wooden mask shifts its expression from grief to joy, while drummers shatter the stillness with sharp vocal cries.",
    "why": "Codified by Kan'ami and his son Zeami in the 1300s under samurai patronage, Noh strips drama down to ghosts, memory and restraint. Several acting families have handed down the exact same roles through one bloodline for over 600 years.",
-   "tags": ["theatre", "masks", "slowness", "tradition"]
+   "tags": [
+    "theatre",
+    "masks",
+    "slowness",
+    "tradition"
+   ],
+   "wiki": "Noh",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Noh_Performance_%28235951661%29.jpeg/960px-Noh_Performance_%28235951661%29.jpeg"
   },
   {
    "name": "Butoh",
@@ -133,7 +196,14 @@
    "type": "stage",
    "what": "Dancers shave their heads, coat their near-naked bodies in white chalk and move in contorted, agonisingly slow spasms with rolled-back eyes and grimaces. A performer may spend ten minutes taking a single step or trembling on the floor like an insect or a corpse.",
    "why": "Founded by Tatsumi Hijikata and Kazuo Ohno in post-war Japan, Butoh rejected both Western ballet and polite classical dance after the shock of Hiroshima and rapid modernisation. Its first piece in 1959 provoked such outrage that Hijikata was expelled from the national dance association.",
-   "tags": ["dance", "avant-garde", "body", "post-war"]
+   "tags": [
+    "dance",
+    "avant-garde",
+    "body",
+    "post-war"
+   ],
+   "wiki": "Butoh",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/af/Kazuo_Ohno.jpg"
   },
   {
    "name": "Naxi ancient music (Dongjing)",
@@ -143,7 +213,14 @@
    "type": "music",
    "what": "Elderly Naxi musicians perform Taoist and court melodies linked to the Tang, Song and Yuan dynasties on rare instruments such as the pear-shaped sugudu lute. Some ensembles have been staffed largely by players in their seventies, eighties and nineties.",
    "why": "Tucked in the Himalayan foothills, the Naxi people kept court and ritual repertoires alive long after wars and political campaigns erased them elsewhere in China. During the Cultural Revolution, villagers buried instruments and hand-copied scores in gardens to save them from being burned.",
-   "tags": ["music", "preservation", "ancient", "elders"]
+   "tags": [
+    "music",
+    "preservation",
+    "ancient",
+    "elders"
+   ],
+   "wiki": "Dongjing",
+   "noimg": true
   },
   {
    "name": "Inuit katajjaq (throat singing)",
@@ -153,7 +230,14 @@
    "type": "music",
    "what": "Two women stand face to face, holding each other's arms and singing rhythmic, breathy pulses directly into each other's mouths. They trade voiced and unvoiced inhales and exhales at high speed until one runs out of breath, stumbles or bursts out laughing.",
    "why": "Traditionally a winter game played by women while men were away hunting, it imitated arctic winds, geese and sled dogs. Christian missionaries banned katajjaq across much of the 20th century, but Inuit artists revived it in the 1970s as a proud emblem of cultural survival.",
-   "tags": ["voice", "duel", "arctic", "revival"]
+   "tags": [
+    "voice",
+    "duel",
+    "arctic",
+    "revival"
+   ],
+   "wiki": "Inuit throat singing",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Throat_singing_1995-06-18.jpg/960px-Throat_singing_1995-06-18.jpg"
   },
   {
    "name": "Henry Darger's Realms of the Unreal",
@@ -163,7 +247,13 @@
    "type": "craft",
    "what": "When a reclusive hospital janitor died in 1973, his landlords found a 15,145-page fantasy novel stacked in his one-room flat alongside more than 300 watercolour panoramas up to three metres wide. The story follows seven young girls fighting a brutal war against child-enslaving soldiers, illustrated by tracing figures from newspapers and colouring books.",
    "why": "Darger spent his childhood in a Catholic asylum and worked menial jobs for 60 years, telling almost nobody about his private universe. He never tried to exhibit or sell a single page, making his room the most famous discovery in outsider art.",
-   "tags": ["outsider art", "illustration", "secret", "epic"]
+   "tags": [
+    "outsider art",
+    "illustration",
+    "secret",
+    "epic"
+   ],
+   "wiki": "Henry Darger"
   },
   {
    "name": "Watts Towers",
@@ -173,7 +263,14 @@
    "type": "place",
    "what": "Seventeen interconnected spires of steel rebar, wire mesh and hand-mixed mortar, the tallest reaching 30.3 metres, encrusted with tens of thousands of broken bottles, tiles, seashells and pottery shards. Italian immigrant tile-setter Simon Rodia built them alone in his back garden without scaffolding, blueprints or power tools.",
    "why": "Rodia called the towers Nuestro Pueblo ('Our Town') and said only that he 'had in mind to do something big'. After he walked away in 1954, the city tried to condemn them, but a 1959 stress test pulling with 4.5 tonnes of force failed to budge the structure.",
-   "tags": ["outsider art", "architecture", "recycled", "towers"]
+   "tags": [
+    "outsider art",
+    "architecture",
+    "recycled",
+    "towers"
+   ],
+   "wiki": "Watts Towers",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Watts-towers.jpg/960px-Watts-towers.jpg"
   },
   {
    "name": "One Year Performances (Tehching Hsieh)",
@@ -183,7 +280,14 @@
    "type": "endurance",
    "what": "Taiwanese-born artist Tehching Hsieh turned whole years of his life into strict, documented artworks. In one, he locked himself inside a wooden cage for 365 days without talking, reading or writing; in another, he punched a factory time clock every single hour on the hour for a year, never sleeping longer than 50 minutes at a stretch.",
    "why": "Living in New York as an undocumented immigrant, Hsieh treated raw time and confinement as his artistic medium. In 1983 he spent a full year tied to fellow artist Linda Montano by a 2.4-metre rope without ever touching her.",
-   "tags": ["performance", "endurance", "time", "confinement"]
+   "tags": [
+    "performance",
+    "endurance",
+    "time",
+    "confinement"
+   ],
+   "wiki": "Tehching Hsieh",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/96/TehchingHsiehExhibitMOMA.jpg"
   },
   {
    "name": "The Artist Is Present",
@@ -193,7 +297,14 @@
    "type": "endurance",
    "what": "Serbian artist Marina Abramović sat silently and motionless in a wooden chair at the Museum of Modern Art for 736 hours and 30 minutes across 79 days, taking no food, water or toilet breaks during opening hours. One by one, 1,545 strangers sat opposite her for as long as they wished, many breaking down in tears under her unbroken gaze.",
    "why": "Abramović wanted to test whether pure, stripped-down human presence could hold a crowded gallery still in an age of constant distraction. Visitors queued overnight outside the museum just for a few minutes of eye contact.",
-   "tags": ["performance", "endurance", "silence", "gaze"]
+   "tags": [
+    "performance",
+    "endurance",
+    "silence",
+    "gaze"
+   ],
+   "wiki": "Marina Abramović",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Marina_Abramovi%C4%87_-_The_Artist_Is_Present_-_Viennale_2012_%28cropped%29.jpg/960px-Marina_Abramovi%C4%87_-_The_Artist_Is_Present_-_Viennale_2012_%28cropped%29.jpg"
   },
   {
    "name": "Chilean arpilleras",
@@ -203,7 +314,14 @@
    "type": "suppressed",
    "what": "Brightly stitched burlap tapestries sewn with scraps of fabric, often cut from the clothes of disappeared relatives, depicting secret police raids, soup kitchens and empty chairs. Because they looked like harmless folk craft at a glance, activists smuggled them past military censors inside luggage and diplomatic pouches.",
    "why": "Under Augusto Pinochet's dictatorship, women formed sewing workshops backed by the Catholic Church to record human rights abuses that newspapers were forbidden to print. Sales abroad funded struggling families and alerted the world to the regime's crimes.",
-   "tags": ["textiles", "protest", "censorship", "craft"]
+   "tags": [
+    "textiles",
+    "protest",
+    "censorship",
+    "craft"
+   ],
+   "wiki": "Arpilleras",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Arpillera.jpg"
   },
   {
    "name": "Nazca Lines",
@@ -213,7 +331,14 @@
    "type": "craft",
    "what": "Hundreds of geometric lines and giant figures of hummingbirds, spiders, monkeys and whales etched across 450 square kilometres of arid plateau, some stretching over 300 metres long. Makers simply scraped away dark iron-oxide pebbles to expose pale subsoil underneath, creating drawings fully visible only from high ground or the air.",
    "why": "Archaeologists dismiss popular alien theories and largely link the lines to water rituals, ceremonial processions and astronomical alignments in one of the driest places on Earth. Because rain almost never falls and wind rarely shifts the pebbles, the shallow trenches have lasted two millennia.",
-   "tags": ["geoglyphs", "ancient", "desert", "scale"]
+   "tags": [
+    "geoglyphs",
+    "ancient",
+    "desert",
+    "scale"
+   ],
+   "wiki": "Nazca lines",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/L%C3%ADneas_de_Nazca%2C_Nazca%2C_Per%C3%BA%2C_2015-07-29%2C_DD_49.JPG/960px-L%C3%ADneas_de_Nazca%2C_Nazca%2C_Per%C3%BA%2C_2015-07-29%2C_DD_49.JPG"
   },
   {
    "name": "Ramnagar Ramlila",
@@ -223,7 +348,14 @@
    "type": "stage",
    "what": "A month-long open-air staging of the Hindu epic Ramayana where an entire town serves as the theatre set. Actors perform without microphones or electric lights, lit by flares and oil lamps, while tens of thousands of spectators walk kilometres each evening from palace to forest to battlefield as the plot moves.",
    "why": "Started around 1830 by the Maharaja of Banaras, the play transforms everyday lanes and ponds into sacred geography. Young boys chosen to play the gods live in seclusion during the month and are revered as living deities by the crowd.",
-   "tags": ["theatre", "epic", "marathon", "ritual"]
+   "tags": [
+    "theatre",
+    "epic",
+    "marathon",
+    "ritual"
+   ],
+   "wiki": "Ramlila",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Ramlila_Dasratha.jpg/960px-Ramlila_Dasratha.jpg"
   },
   {
    "name": "Tibetan sand mandalas",
@@ -233,7 +365,14 @@
    "type": "craft",
    "what": "Monks spend days or weeks tapping millions of grains of dyed crushed marble through narrow copper funnels to build a razor-sharp geometric palace up to two metres wide. Hours after placing the final grain, they sweep the entire artwork into a heap and pour the sand into a running river.",
    "why": "In Vajrayana Buddhism, the mandala maps an enlightened mind, and destroying it enacts the core teaching of impermanence. Pouring the sand into moving water is believed to carry its blessings downstream into the wider world.",
-   "tags": ["ephemeral", "buddhism", "sand", "craft"]
+   "tags": [
+    "ephemeral",
+    "buddhism",
+    "sand",
+    "craft"
+   ],
+   "wiki": "Sand mandala",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Chenrezig_Sand_Mandala.jpg/960px-Chenrezig_Sand_Mandala.jpg"
   },
   {
    "name": "Kathakali",
@@ -243,7 +382,14 @@
    "type": "stage",
    "what": "All-night dance-drama running from dusk until dawn, with towering crowns and layered rice-paste facial ridges that take three to four hours to apply. Performers never speak a word, acting out Hindu epics through 24 base hand gestures, rapid eye darts and tiny twitches of the cheeks and eyebrows.",
    "why": "Developed in Kerala's temples and courts in the 1600s, training lasts up to a decade and includes full-body oil massages given with the teacher's feet to keep joints elastic. Before stepping on stage, actors place a tiny plant seed under their eyelids to turn the whites of their eyes bright red.",
-   "tags": ["dance", "makeup", "all-night", "gesture"]
+   "tags": [
+    "dance",
+    "makeup",
+    "all-night",
+    "gesture"
+   ],
+   "wiki": "Kathakali",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Kathakali_-Play_with_Kaurava.jpg/960px-Kathakali_-Play_with_Kaurava.jpg"
   },
   {
    "name": "Kailasa Temple at Ellora",
@@ -253,7 +399,14 @@
    "type": "place",
    "what": "A monumental Hindu temple, 32 metres tall and 84 metres long, carved downward from a single solid basalt cliff rather than built from stacked blocks. Workers excavated an estimated 200,000 to 400,000 tonnes of rock by hand, leaving courtyards, bridges, life-size stone elephants and multi-storey galleries cut from one continuous stone.",
    "why": "Commissioned by Rashtrakuta king Krishna I around 756 CE to mirror Mount Kailasa, the home of Shiva. Because rock cannot be glued back once chipped away, sculptors had to plan every pillar, drain and statue before the first chisel hit the cliff top.",
-   "tags": ["architecture", "monolith", "stone", "carving"]
+   "tags": [
+    "architecture",
+    "monolith",
+    "stone",
+    "carving"
+   ],
+   "wiki": "Kailasa Temple, Ellora",
+   "img": "https://upload.wikimedia.org/wikipedia/en/f/fc/Kailash_temple_%28Ellora_cave_no_15%29_at_Verul.png"
   },
   {
    "name": "Whirling Dervishes (Sema)",
@@ -263,7 +416,14 @@
    "type": "stage",
    "what": "Mevlevi Sufi dancers spin anti-clockwise in wide white skirts for up to 45 minutes without pausing or losing balance, right palm turned to the sky and left palm to the earth. Novices traditionally trained their pivot by gripping a brass nail set into a wooden board between the toes of their left foot.",
    "why": "Inspired by the 13th-century poet Jalal al-Din Rumi, the spinning is a physical meditation meant to dissolve the ego and unite with God. Turkey banned Sufi orders in 1925, forcing the practice underground until it was permitted again as a cultural ceremony in the 1950s.",
-   "tags": ["dance", "trance", "sufi", "meditation"]
+   "tags": [
+    "dance",
+    "trance",
+    "sufi",
+    "meditation"
+   ],
+   "wiki": "Mevlevi Order",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Mainard-1890-Livre_d%27Or_des_voyages-Asie-23.jpg/960px-Mainard-1890-Livre_d%27Or_des_voyages-Asie-23.jpg"
   },
   {
    "name": "Javanese and Balinese Gamelan",
@@ -273,7 +433,14 @@
    "type": "music",
    "what": "An orchestra of up to 40 bronze gongs, metallophones and drums tuned as a single unique organism: no two gamelan sets share the exact same pitches, so instruments cannot be swapped between ensembles. In Bali, paired instruments are deliberately tuned slightly out of sync to create a shimmering acoustic pulse called ombak ('wave').",
    "why": "Rooted in Hindu-Buddhist court and village life, gamelan accompanies shadow plays, temple rites and dances. Older sets are given personal names, offered incense and treated as inhabited by spirits; players never step over an instrument.",
-   "tags": ["orchestra", "bronze", "tuning", "acoustic"]
+   "tags": [
+    "orchestra",
+    "bronze",
+    "tuning",
+    "acoustic"
+   ],
+   "wiki": "Gamelan",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Gamelan_Player_1.JPG/960px-Gamelan_Player_1.JPG"
   },
   {
    "name": "Kecak (monkey chant)",
@@ -283,7 +450,14 @@
    "type": "stage",
    "what": "Between 50 and 150 bare-chested men sit in concentric circles around a flickering oil torch and act as a human orchestra, chanting 'cak-cak-cak' in interlocking, high-speed rhythms with zero instruments. Their swaying arms become walls of fire, armies of monkeys and sea waves as dancers enact the Ramayana in the centre.",
    "why": "The chant came from Sanghyang, an older trance exorcism ritual, and was reshaped into a dramatic performance in the 1930s by Balinese dancer Wayan Limbak and German painter Walter Spies. It is a rare modern invention that quickly took on the weight of ancient tradition.",
-   "tags": ["chant", "theatre", "trance", "rhythm"]
+   "tags": [
+    "chant",
+    "theatre",
+    "trance",
+    "rhythm"
+   ],
+   "wiki": "Kecak",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Kecak_dancers_cliffside_Uluwatu.jpg/960px-Kecak_dancers_cliffside_Uluwatu.jpg"
   },
   {
    "name": "Wayang Kulit (all-night shadow puppetry)",
@@ -293,7 +467,14 @@
    "type": "stage",
    "what": "A single master puppeteer, the dalang, sits cross-legged behind a backlit cotton screen for eight to nine hours straight, from dusk until dawn, without a break. He voices dozens of characters, works intricate buffalo-hide puppets with both hands, strikes metal clappers with his foot and cues a full gamelan orchestra at the same time.",
    "why": "Blending Hindu epics with Javanese folklore and Islamic teaching, wayang kulit marks weddings, harvests and village cleansings. Audiences eat, chat, nap or walk behind the screen to watch the dalang's hands rather than the shadows.",
-   "tags": ["puppetry", "all-night", "endurance", "storytelling"]
+   "tags": [
+    "puppetry",
+    "all-night",
+    "endurance",
+    "storytelling"
+   ],
+   "wiki": "Wayang kulit",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Dalang_cilik_di_Pasar_Malam_Semawis%2C_Semarang.jpg/960px-Dalang_cilik_di_Pasar_Malam_Semawis%2C_Semarang.jpg"
   },
   {
    "name": "Angkor Wat bas-reliefs",
@@ -303,7 +484,14 @@
    "type": "craft",
    "what": "The outer gallery of Angkor Wat carries roughly 1,200 square metres of continuous sandstone relief carving, running about 600 metres around the temple. Thousands of figures depict the Churning of the Ocean of Milk, royal war marches and 37 detailed tiers of heaven and hell, cut just a few centimetres deep.",
    "why": "Built under Khmer king Suryavarman II between about 1113 and 1150, the reliefs are designed to be walked anti-clockwise, a direction linked to funeral rites. That layout leads historians to debate whether the monument served as both a state temple and a royal tomb.",
-   "tags": ["carving", "stone", "epic", "ancient"]
+   "tags": [
+    "carving",
+    "stone",
+    "epic",
+    "ancient"
+   ],
+   "wiki": "Angkor Wat",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Angkor_Wat.jpg/960px-Angkor_Wat.jpg"
   },
   {
    "name": "Lalibela's rock-hewn churches",
@@ -313,7 +501,14 @@
    "type": "place",
    "what": "Eleven medieval Christian churches chiselled straight down into solid red volcanic tuff, their roofs sitting flush with the surrounding hillside. The most famous, Bete Giyorgis, is a 12-metre-high cross-shaped monolith standing inside a 25-metre-wide pit, linked to its neighbours by dark tunnels and drainage trenches.",
    "why": "Built under King Gebre Mesqel Lalibela to create a 'New Jerusalem' after Muslim conquests made pilgrimage to the Holy Land harder. Local legend claims angels worked beside human masons at night to double each day's progress; all eleven remain active places of worship.",
-   "tags": ["architecture", "monolith", "stone", "pilgrimage"]
+   "tags": [
+    "architecture",
+    "monolith",
+    "stone",
+    "pilgrimage"
+   ],
+   "wiki": "Rock-Hewn Churches, Lalibela",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Lalibela%2C_san_giorgio%2C_esterno_24.jpg/960px-Lalibela%2C_san_giorgio%2C_esterno_24.jpg"
   },
   {
    "name": "West African talking drums (Dùndún)",
@@ -323,7 +518,14 @@
    "type": "music",
    "what": "An hourglass-shaped drum tucked under the armpit with leather tension cords linking both skins. By squeezing and releasing the cords while striking the head with a curved stick, a skilled drummer mimics the exact rising and falling pitches of Yoruba or Akan speech, sending proverbs, news and insults across kilometres.",
    "why": "Because many West African languages are tonal, pitch contours alone carry clear meaning, turning percussion into a long-distance message system long before wires existed. Today drummers still praise wedding guests by name and announce arriving chiefs.",
-   "tags": ["drums", "language", "acoustic", "communication"]
+   "tags": [
+    "drums",
+    "language",
+    "acoustic",
+    "communication"
+   ],
+   "wiki": "Talking drum",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/26/TalkingDrum.jpg"
   },
   {
    "name": "Aka and BaAka forest polyphony",
@@ -333,7 +535,14 @@
    "type": "music",
    "what": "Forest hunter-gatherers sing dense, four-part contrapuntal choirs with no conductor, no written score and no solo star. Singers improvise overlapping yodels and hockets in real time so that every performance is unique, yet no single voice dominates the group.",
    "why": "Ethnomusicologists link this leaderless musical structure to the fiercely egalitarian life of forest bands, where sharing food and curbing hierarchy are vital for survival. Songs accompany net hunts, honey gathering and funerals, and were recognised by UNESCO in 2003.",
-   "tags": ["polyphony", "improvisation", "voice", "egalitarian"]
+   "tags": [
+    "polyphony",
+    "improvisation",
+    "voice",
+    "egalitarian"
+   ],
+   "wiki": "Aka people",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Pygmy_languages_%28Bahuchet%29.png/960px-Pygmy_languages_%28Bahuchet%29.png"
   },
   {
    "name": "Ndebele house painting",
@@ -343,7 +552,14 @@
    "type": "craft",
    "what": "Entire mud-brick homesteads are painted freehand by women in razor-sharp geometric patterns, heavy black outlines and bright primary colours without rulers, stencils or tape. Artist Esther Mahlangu has scaled the same freehand precision onto a BMW Art Car, aircraft tails and museum walls worldwide.",
    "why": "Historians trace the distinctive wall art to the late 1800s, after the Ndzundza Ndebele were defeated and forced into indentured farm labour by Boer settlers. Painting unmistakable geometry onto their homes became a silent, legal way to assert identity and mark ceremonies.",
-   "tags": ["painting", "geometry", "architecture", "identity"]
+   "tags": [
+    "painting",
+    "geometry",
+    "architecture",
+    "identity"
+   ],
+   "wiki": "Ndebele house painting",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ndebele_Architecture.jpg/960px-Ndebele_Architecture.jpg"
   },
   {
    "name": "Dogon Dama masquerade",
@@ -353,7 +569,14 @@
    "type": "stage",
    "what": "Masked men dance across cliff-side plazas and rooftops wearing costumes that include the Sirige, a single carved wooden plank up to five metres tall held upright only by biting a wooden grip inside the mask. Dancers bend backwards until the tip of the five-metre tower touches the dirt, then snap back up.",
    "why": "Held roughly once a decade to escort the souls of all villagers who died in the intervening years to the ancestor world. The ceremony's rarity and cost make it a major reckoning of memory, balance and woodcarving skill.",
-   "tags": ["masks", "dance", "ritual", "balance"]
+   "tags": [
+    "masks",
+    "dance",
+    "ritual",
+    "balance"
+   ],
+   "wiki": "Dogon people",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Dogon12.jpg/960px-Dogon12.jpg"
   },
   {
    "name": "Māori Whakairo and Wharenui",
@@ -363,7 +586,14 @@
    "type": "craft",
    "what": "Carved tribal meeting houses where the whole building is literally the body of a named ancestor: the ridgepole is the spine, the rafters are ribs, the porch boards are outstretched arms and the gable mask is the face. Every spiral and notched line encodes genealogy, migrations and tribal treaties without a single written word.",
    "why": "Before European contact, whakairo served as a living library and legal record for Māori iwi. Stepping inside means entering the ancestor's body, so shoes come off and strict protocols govern who may speak and how visitors are received.",
-   "tags": ["carving", "architecture", "genealogy", "wood"]
+   "tags": [
+    "carving",
+    "architecture",
+    "genealogy",
+    "wood"
+   ],
+   "wiki": "Wharenui",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Tanenuiarangi.jpg/960px-Tanenuiarangi.jpg"
   },
   {
    "name": "Aboriginal Australian rock art",
@@ -373,7 +603,14 @@
    "type": "craft",
    "what": "Tens of thousands of ochre paintings shelter under sandstone overhangs across northern Australia, forming one of the longest unbroken art traditions on Earth. Arnhem Land panels include X-ray paintings showing animals' spines and organs, while Kimberley Gwion Gwion figures have been colonised by living pigmented bacteria and fungi that keep colours vivid for over 12,000 years.",
    "why": "Rock shelters served as teaching sites, territorial maps and spiritual records of the Dreaming, with some sites repainted across generations to renew the land. Exact dates for the oldest figurative works remain actively refined as mineral-crust dating improves.",
-   "tags": ["rock art", "ancient", "ochre", "living"]
+   "tags": [
+    "rock art",
+    "ancient",
+    "ochre",
+    "living"
+   ],
+   "wiki": "Indigenous Australian art",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Bradshaw_rock_paintings.jpg/960px-Bradshaw_rock_paintings.jpg"
   },
   {
    "name": "Didgeridoo (Yidaki) circular breathing",
@@ -383,7 +620,14 @@
    "type": "music",
    "what": "A eucalyptus branch naturally hollowed out by termites is played as an unbroken drone that can run for 40 minutes or more without a single pause for breath. Players use circular breathing, pushing air stored in puffed cheeks out through the lips while inhaling through the nose at the same instant.",
    "why": "Developed by Yolngu and neighbouring peoples of northern Australia for songlines and ceremonies, with rock art dating its use back at least 1,500 years and oral traditions claiming far longer. Because termites carve the bore, every yidaki has an acoustic fingerprint no factory can repeat.",
-   "tags": ["wind", "breathing", "drone", "termites"]
+   "tags": [
+    "wind",
+    "breathing",
+    "drone",
+    "termites"
+   ],
+   "wiki": "Didgeridoo",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Australiandidgeridoos.jpg/960px-Australiandidgeridoos.jpg"
   },
   {
    "name": "Nan Madol",
@@ -393,7 +637,14 @@
    "type": "place",
    "what": "A ruined ceremonial city of roughly 92 artificial islets built over a coral reef and tidal lagoon from stacked prismatic basalt logs weighing up to 50 tonnes each, with walls reaching 7.5 metres high. Canals thread between the stone platforms, earning it the nickname 'Venice of the Pacific'.",
    "why": "Built as the seat of the Saudeleur dynasty, it kept rival chiefs under the rulers' watchful eye on the water. Archaeologists still debate how builders hauled massive basalt columns across the island and reef without metal tools or pulleys; local oral history credits twin sorcerers who flew the stones through the air.",
-   "tags": ["architecture", "megalith", "basalt", "lagoon"]
+   "tags": [
+    "architecture",
+    "megalith",
+    "basalt",
+    "lagoon"
+   ],
+   "wiki": "Nan Madol",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Nan_madol.jpg/960px-Nan_madol.jpg"
   }
  ],
  "patterns": {

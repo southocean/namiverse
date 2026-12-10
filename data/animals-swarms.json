@@ -13,7 +13,9 @@
     "light",
     "swarm",
     "courtship"
-   ]
+   ],
+   "wiki": "Photinus carolinus",
+   "noimg": true
   },
   {
    "name": "Red crab migration",
@@ -24,7 +26,10 @@
    "tags": [
     "migration",
     "swarm"
-   ]
+   ],
+   "wiki": "Christmas Island red crab",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Crab_migration_extra_-_chris_bray-1.jpg/960px-Crab_migration_extra_-_chris_bray-1.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Crab_migration_extra_-_chris_bray-1.jpg"
   },
   {
    "name": "Starling murmurations",
@@ -35,7 +40,10 @@
    "tags": [
     "swarm",
     "flight"
-   ]
+   ],
+   "wiki": "Black sun (bird phenomenon)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Murmuration_11-2025.jpg/960px-Murmuration_11-2025.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Murmuration_11-2025.jpg"
   },
   {
    "name": "Periodical cicadas",
@@ -46,7 +54,9 @@
    "tags": [
     "swarm",
     "cycles"
-   ]
+   ],
+   "wiki": "Periodical cicadas",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Magicicada_septendecim_TPopp.jpg/960px-Magicicada_septendecim_TPopp.jpg"
   },
   {
    "name": "Monarch overwintering",
@@ -57,7 +67,9 @@
    "tags": [
     "migration",
     "swarm"
-   ]
+   ],
+   "wiki": "Monarch Butterfly Biosphere Reserve",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Abies_religiosa_Chincua_5.jpg/960px-Abies_religiosa_Chincua_5.jpg"
   },
   {
    "name": "Spider ballooning (angel hair)",
@@ -68,7 +80,9 @@
    "tags": [
     "flight",
     "migration"
-   ]
+   ],
+   "wiki": "Ballooning (spider)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Ballooning_spiderlings.jpg/960px-Ballooning_spiderlings.jpg"
   },
   {
    "name": "Jatinga bird phenomenon",
@@ -80,7 +94,9 @@
     "flight",
     "death",
     "mystery"
-   ]
+   ],
+   "wiki": "Jatinga",
+   "noimg": true
   },
   {
    "name": "The sardine run",
@@ -92,7 +108,9 @@
     "migration",
     "swarm",
     "ocean"
-   ]
+   ],
+   "wiki": "Sardine run",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/37/Agulhas_chla.png"
   },
   {
    "name": "Radar-sized mayfly hatches",
@@ -105,7 +123,9 @@
     "flight",
     "cycles",
     "death"
-   ]
+   ],
+   "wiki": "Mayfly",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Rhithrogena_germanica_subimago_on_Equisetum_hyemale.jpg/960px-Rhithrogena_germanica_subimago_on_Equisetum_hyemale.jpg"
   },
   {
    "name": "Desert locust plagues",
@@ -117,7 +137,9 @@
     "swarm",
     "flight",
     "plague"
-   ]
+   ],
+   "wiki": "Desert locust",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f2/SGR_laying.jpg"
   },
   {
    "name": "The Serengeti migration",
@@ -129,7 +151,9 @@
     "migration",
     "swarm",
     "cycles"
-   ]
+   ],
+   "wiki": "Serengeti",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Parks_Tanzania.svg/960px-Parks_Tanzania.svg.png"
   },
   {
    "name": "Bracken Cave bat emergence",
@@ -141,7 +165,9 @@
     "swarm",
     "flight",
     "migration"
-   ]
+   ],
+   "wiki": "Bracken Cave",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Bracken_Cave_Bats.jpg/960px-Bracken_Cave_Bats.jpg"
   },
   {
    "name": "Bioluminescent bays",
@@ -153,7 +179,8 @@
     "light",
     "ocean",
     "swarm"
-   ]
+   ],
+   "wiki": "Mosquito Bay"
   },
   {
    "name": "Coral mass spawning",
@@ -165,7 +192,9 @@
     "ocean",
     "cycles",
     "courtship"
-   ]
+   ],
+   "wiki": "Coral",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Coral_Outcrop_Flynn_Reef.jpg/960px-Coral_Outcrop_Flynn_Reef.jpg"
   },
   {
    "name": "Army ant swarms and death spirals",
@@ -176,7 +205,9 @@
    "tags": [
     "swarm",
     "death"
-   ]
+   ],
+   "wiki": "Ant mill",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/64/Ant_mill.gif"
   },
   {
    "name": "Bogong moth migration",
@@ -188,7 +219,9 @@
     "migration",
     "flight",
     "swarm"
-   ]
+   ],
+   "wiki": "Bogong moth",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Agrotis_infusa.jpg/960px-Agrotis_infusa.jpg"
   },
   {
    "name": "Snow goose blizzards",
@@ -200,7 +233,9 @@
     "migration",
     "flight",
     "swarm"
-   ]
+   ],
+   "wiki": "Snow goose",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Snow_goose_in_Central_Park_%2833138%29.jpg/960px-Snow_goose_in_Central_Park_%2833138%29.jpg"
   },
   {
    "name": "Lake Natron flamingos",
@@ -212,7 +247,9 @@
     "migration",
     "courtship",
     "swarm"
-   ]
+   ],
+   "wiki": "Lake Natron",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Lake_Natron_%28Tanzania%29_%E2%80%93_2017-03-06_%28very_early_in_rainy_season%29_%E2%80%93_satellite_image_%28cropped%29.jpg/960px-Lake_Natron_%28Tanzania%29_%E2%80%93_2017-03-06_%28very_early_in_rainy_season%29_%E2%80%93_satellite_image_%28cropped%29.jpg"
   },
   {
    "name": "Mass jellyfish blooms",
@@ -224,7 +261,9 @@
     "swarm",
     "ocean",
     "plague"
-   ]
+   ],
+   "wiki": "Nomura's jellyfish",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Nemopilema_nomurai1.jpg/960px-Nemopilema_nomurai1.jpg"
   },
   {
    "name": "Synchronised bamboo flowering and mautam",
@@ -236,7 +275,9 @@
     "cycles",
     "plague",
     "death"
-   ]
+   ],
+   "wiki": "Mautam",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/BambooFlowering.jpg/960px-BambooFlowering.jpg"
   },
   {
    "name": "Pacific salmon runs",
@@ -248,7 +289,9 @@
     "migration",
     "cycles",
     "death"
-   ]
+   ],
+   "wiki": "Salmon run",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Grizzly_Bear_Fishing_Brooks_Falls_%28flipped%29.jpg/960px-Grizzly_Bear_Fishing_Brooks_Falls_%28flipped%29.jpg"
   },
   {
    "name": "The vanished Rocky Mountain locust",
@@ -260,7 +303,9 @@
     "swarm",
     "plague",
     "mystery"
-   ]
+   ],
+   "wiki": "Rocky Mountain locust",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Melanoplus_spretusAnnReportAgExpStaUM1902B.jpg"
   }
  ],
  "patterns": {

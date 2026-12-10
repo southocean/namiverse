@@ -48,7 +48,9 @@
     "headbutts",
     "combat",
     "knockout"
-   ]
+   ],
+   "wiki": "Lethwei",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Tway_Ma_Shaung_fighting_Saw_Shark_in_Myanmar.png"
   },
   {
    "name": "Isle of Man TT",
@@ -63,7 +65,9 @@
     "road-racing",
     "fatal",
     "speed"
-   ]
+   ],
+   "wiki": "Isle of Man TT",
+   "noimg": true
   },
   {
    "name": "Dambe",
@@ -78,7 +82,9 @@
     "guild",
     "combat",
     "bare-knuckle"
-   ]
+   ],
+   "wiki": "Dambe",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Dambe_poses_-_Deidei_2010.jpg/960px-Dambe_poses_-_Deidei_2010.jpg"
   },
   {
    "name": "Bo-taoshi",
@@ -93,7 +99,9 @@
     "pole",
     "military",
     "team"
-   ]
+   ],
+   "wiki": "Bo-taoshi",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NDAJ_Bo-taoshi_4.JPG/960px-NDAJ_Bo-taoshi_4.JPG"
   },
   {
    "name": "Competitive woodchopping",
@@ -108,7 +116,9 @@
     "logging",
     "speed",
     "working-craft"
-   ]
+   ],
+   "wiki": "Woodchopping",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Corte_hachu.jpg"
   },
   {
    "name": "Wingsuit BASE jumping",
@@ -123,7 +133,9 @@
     "cliffs",
     "fatal",
     "extreme"
-   ]
+   ],
+   "wiki": "Wingsuit flying",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Wingsuit_Flying_over_Langar_Airfield_UK.jpg/960px-Wingsuit_Flying_over_Langar_Airfield_UK.jpg"
   },
   {
    "name": "Naadam",
@@ -138,7 +150,9 @@
     "nomads",
     "steppe",
     "archery"
-   ]
+   ],
+   "wiki": "Naadam",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Naadam_Festival_2024_Opening_Ceremony.jpg/960px-Naadam_Festival_2024_Opening_Ceremony.jpg"
   },
   {
    "name": "Berkutchi (golden eagle hunting)",
@@ -153,7 +167,9 @@
     "eagles",
     "horses",
     "nomads"
-   ]
+   ],
+   "wiki": "Hunting with eagles",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/%D0%95._%D0%A2%D0%98%D0%A5%D0%9C%D0%95%D0%9D%D0%95%D0%92._%D0%9E%D1%85%D0%BE%D1%82%D0%B0_%D1%81_%D0%B1%D0%B5%D1%80%D0%BA%D1%83%D1%82%D0%BE%D0%BC.jpg/960px-%D0%95._%D0%A2%D0%98%D0%A5%D0%9C%D0%95%D0%9D%D0%95%D0%92._%D0%9E%D1%85%D0%BE%D1%82%D0%B0_%D1%81_%D0%B1%D0%B5%D1%80%D0%BA%D1%83%D1%82%D0%BE%D0%BC.jpg"
   },
   {
    "name": "Pato",
@@ -168,7 +184,9 @@
     "ball-game",
     "gauchos",
     "national-sport"
-   ]
+   ],
+   "wiki": "Pato",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Patogame.JPG/960px-Patogame.JPG"
   },
   {
    "name": "Ostrich racing",
@@ -183,7 +201,9 @@
     "racing",
     "riding",
     "chaos"
-   ]
+   ],
+   "wiki": "Common ostrich",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Struthio_camelus_-_Etosha_2014_%283%29.jpg/960px-Struthio_camelus_-_Etosha_2014_%283%29.jpg"
   },
   {
    "name": "Jallikattu",
@@ -198,7 +218,9 @@
     "harvest",
     "bare-handed",
     "disputed"
-   ]
+   ],
+   "wiki": "Jallikattu",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Jallikattu.game_madurai.jpg/960px-Jallikattu.game_madurai.jpg"
   },
   {
    "name": "Sabong (cockfighting)",
@@ -213,7 +235,9 @@
     "birds",
     "blood-sport",
     "arena"
-   ]
+   ],
+   "wiki": "Cockfighting",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Microcosm_of_London_Plate_018_-_Royal_Cock_Pit_%28colour%29.jpg/960px-Microcosm_of_London_Plate_018_-_Royal_Cock_Pit_%28colour%29.jpg"
   },
   {
    "name": "Chess boxing",
@@ -228,7 +252,9 @@
     "boxing",
     "chess",
     "modern"
-   ]
+   ],
+   "wiki": "Chess boxing",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Schachboxen1.jpg/960px-Schachboxen1.jpg"
   },
   {
    "name": "Fierljeppen (canal vaulting)",
@@ -243,7 +269,9 @@
     "canals",
     "folk",
     "jumping"
-   ]
+   ],
+   "wiki": "Fierljeppen",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Fierljeppen_in_Linschoten.jpg/960px-Fierljeppen_in_Linschoten.jpg"
   },
   {
    "name": "World Toe Wrestling Championship",
@@ -258,7 +286,9 @@
     "wrestling",
     "feet",
     "quirky"
-   ]
+   ],
+   "wiki": "Toe wrestling",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Toedium.jpg/960px-Toedium.jpg"
   },
   {
    "name": "Yukigassen (competitive snowball fighting)",
@@ -273,7 +303,9 @@
     "team",
     "tactics",
     "winter"
-   ]
+   ],
+   "wiki": "Yukigassen",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/F9EHlNL5roI.jpg/960px-F9EHlNL5roI.jpg"
   },
   {
    "name": "Extreme ironing",
@@ -288,7 +320,9 @@
     "outdoor",
     "satire",
     "modern"
-   ]
+   ],
+   "wiki": "Extreme ironing",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Extermeironingrivelin.jpg"
   },
   {
    "name": "Tuna tossing",
@@ -303,7 +337,8 @@
     "fish",
     "coastal",
     "working-craft"
-   ]
+   ],
+   "wiki": "Tunarama"
   },
   {
    "name": "Mesoamerican ballgame",
@@ -318,7 +353,9 @@
     "rubber",
     "ritual",
     "pre-columbian"
-   ]
+   ],
+   "wiki": "Mesoamerican ballgame",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Pok_ta_pok_ballgame_maya_indians_mexico_3.JPG/960px-Pok_ta_pok_ballgame_maya_indians_mexico_3.JPG"
   },
   {
    "name": "Pankration",
@@ -333,7 +370,9 @@
     "combat",
     "no-holds-barred",
     "classical"
-   ]
+   ],
+   "wiki": "Pankration",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Pankration_panathenaic_amphora_BM_VaseB610.jpg/960px-Pankration_panathenaic_amphora_BM_VaseB610.jpg"
   },
   {
    "name": "Roman chariot racing",
@@ -348,7 +387,9 @@
     "factions",
     "stadium",
     "empire"
-   ]
+   ],
+   "wiki": "Chariot racing",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Jean_L%C3%A9on_G%C3%A9r%C3%B4me_-_Chariot_Race_-_1983.380_-_Art_Institute_of_Chicago.jpg/960px-Jean_L%C3%A9on_G%C3%A9r%C3%B4me_-_Chariot_Race_-_1983.380_-_Art_Institute_of_Chicago.jpg"
   },
   {
    "name": "Senet",
@@ -363,7 +404,9 @@
     "afterlife",
     "egypt",
     "lost-rules"
-   ]
+   ],
+   "wiki": "Senet",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Gaming_Board_Inscribed_for_Amenhotep_III_with_Separate_Sliding_Drawer%2C_ca._1390-1353_B.C.E.%2C49.56a-b.jpg/960px-Gaming_Board_Inscribed_for_Amenhotep_III_with_Separate_Sliding_Drawer%2C_ca._1390-1353_B.C.E.%2C49.56a-b.jpg"
   },
   {
    "name": "Royal Game of Ur",
@@ -378,7 +421,9 @@
     "mesopotamia",
     "cuneiform",
     "dice"
-   ]
+   ],
+   "wiki": "Royal Game of Ur",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/British_Museum_Royal_Game_of_Ur.jpg/960px-British_Museum_Royal_Game_of_Ur.jpg"
   },
   {
    "name": "He'e holua (lava sledding)",
@@ -393,7 +438,9 @@
     "volcano",
     "royalty",
     "polynesia"
-   ]
+   ],
+   "wiki": "Hawaiian lava sledding",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Holua_reproduction.jpg/960px-Holua_reproduction.jpg"
   },
   {
    "name": "Go (Weiqi / Baduk)",
@@ -408,7 +455,10 @@
     "strategy",
     "ai-milestone",
     "ancient"
-   ]
+   ],
+   "wiki": "Go (game)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Go_%2813%C3%9713%29_--_2021_--_6741.jpg/960px-Go_%2813%C3%9713%29_--_2021_--_6741.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Go_(13%C3%9713)_--_2021_--_6741.jpg"
   },
   {
    "name": "Pachisi",
@@ -423,7 +473,10 @@
     "dice",
     "royal",
     "gambling"
-   ]
+   ],
+   "wiki": "Pachisi",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Pachisi-real.jpg/960px-Pachisi-real.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Pachisi-real.jpg"
   },
   {
    "name": "Oware",
@@ -438,7 +491,9 @@
     "strategy",
     "solved-game",
     "mancala"
-   ]
+   ],
+   "wiki": "Oware",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/14/Awale.jpg"
   },
   {
    "name": "World Memory Championships",
@@ -453,7 +508,10 @@
     "mnemonics",
     "speed",
     "mental-sport"
-   ]
+   ],
+   "wiki": "World Memory Championships",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Ukrainian_competitor_on_World_Memory_Championships_2014.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Ukrainian_competitor_on_World_Memory_Championships_2014.jpg"
   },
   {
    "name": "Two-up",
@@ -468,7 +526,9 @@
     "coins",
     "illegal-normally",
     "wartime"
-   ]
+   ],
+   "wiki": "Two-up",
+   "noimg": true
   },
   {
    "name": "World Series of Poker",
@@ -483,7 +543,10 @@
     "gambling",
     "bluffing",
     "endurance"
-   ]
+   ],
+   "wiki": "World Series of Poker",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Rio_2008_World_Series_of_Poker.jpg/960px-Rio_2008_World_Series_of_Poker.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Rio_2008_World_Series_of_Poker.jpg"
   },
   {
    "name": "Barkley Marathons",
@@ -498,7 +561,10 @@
     "navigation",
     "secretive",
     "mountains"
-   ]
+   ],
+   "wiki": "Barkley Marathons",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Start_of_Barkley_2009.jpg/960px-Start_of_Barkley_2009.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Start_of_Barkley_2009.jpg"
   },
   {
    "name": "Rarámuri Rarajípari (ball-kicking race)",
@@ -513,7 +579,9 @@
     "indigenous",
     "ball-game",
     "altitude"
-   ]
+   ],
+   "wiki": "Rarámuri",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Bandera_raramuri.svg/960px-Bandera_raramuri.svg.png"
   },
   {
    "name": "Kabaddi",
@@ -528,7 +596,9 @@
     "wrestling",
     "tag",
     "team"
-   ]
+   ],
+   "wiki": "Kabaddi",
+   "noimg": true
   },
   {
    "name": "Sepak takraw",
@@ -543,7 +613,9 @@
     "kick-volleyball",
     "ball-game",
     "agility"
-   ]
+   ],
+   "wiki": "Sepak takraw",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Incheon_AsianGames_Sepaktakraw_09_%2815291705581%29.jpg/960px-Incheon_AsianGames_Sepaktakraw_09_%2815291705581%29.jpg"
   },
   {
    "name": "Sumo",
@@ -558,7 +630,9 @@
     "shinto",
     "weight",
     "ritual"
-   ]
+   ],
+   "wiki": "Sumo",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Asashoryu_fight_Jan08.JPG/960px-Asashoryu_fight_Jan08.JPG"
   }
  ],
  "patterns": {

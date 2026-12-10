@@ -1,0 +1,718 @@
+{
+  "human-sports.json": {
+    "Lethwei": {
+      "wiki": "Lethwei",
+      "commons": "Lethwei Myanmar boxing fight"
+    },
+    "Isle of Man TT": {
+      "wiki": "Isle of Man TT",
+      "commons": "Isle of Man TT motorcycle"
+    },
+    "Dambe": {
+      "wiki": "Dambe",
+      "commons": "Dambe boxing Nigeria"
+    },
+    "Bo-taoshi": {
+      "wiki": "Bo-taoshi",
+      "commons": "Bo-taoshi National Defense Academy"
+    },
+    "Competitive woodchopping": {
+      "wiki": "Woodchopping",
+      "commons": "woodchopping competition axe log"
+    },
+    "Wingsuit BASE jumping": {
+      "wiki": "Wingsuit flying",
+      "commons": "wingsuit flying cliff jump"
+    },
+    "Naadam": {
+      "wiki": "Naadam",
+      "commons": "Naadam festival Mongolia horse"
+    },
+    "Berkutchi (golden eagle hunting)": {
+      "wiki": "Hunting with eagles",
+      "commons": "Kazakh eagle hunter Mongolia"
+    },
+    "Pato": {
+      "wiki": "Pato",
+      "commons": "Pato sport Argentina horseback"
+    },
+    "Ostrich racing": {
+      "wiki": "Ostrich racing",
+      "commons": "ostrich racing jockey"
+    },
+    "Jallikattu": {
+      "wiki": "Jallikattu",
+      "commons": "Jallikattu Tamil Nadu bull"
+    },
+    "Sabong (cockfighting)": {
+      "wiki": "Cockfighting",
+      "commons": "cockfighting Philippines sabong arena"
+    },
+    "Chess boxing": {
+      "wiki": "Chess boxing",
+      "commons": "chess boxing match"
+    },
+    "Fierljeppen (canal vaulting)": {
+      "wiki": "Fierljeppen",
+      "commons": "Fierljeppen canal vaulting Netherlands"
+    },
+    "World Toe Wrestling Championship": {
+      "wiki": "Toe wrestling",
+      "commons": "toe wrestling championship"
+    },
+    "Yukigassen (competitive snowball fighting)": {
+      "wiki": "Yukigassen",
+      "commons": "Yukigassen snowball fighting"
+    },
+    "Extreme ironing": {
+      "wiki": "Extreme ironing",
+      "commons": "extreme ironing"
+    },
+    "Tuna tossing": {
+      "wiki": "Tunarama",
+      "commons": "tuna tossing Port Lincoln"
+    },
+    "Mesoamerican ballgame": {
+      "wiki": "Mesoamerican ballgame",
+      "commons": "Mesoamerican ballgame court ring"
+    },
+    "Pankration": {
+      "wiki": "Pankration",
+      "commons": "Pankration ancient Greek amphora"
+    },
+    "Roman chariot racing": {
+      "wiki": "Chariot racing",
+      "commons": "Roman chariot racing Circus Maximus"
+    },
+    "Senet": {
+      "wiki": "Senet",
+      "commons": "Senet ancient Egyptian board"
+    },
+    "Royal Game of Ur": {
+      "wiki": "Royal Game of Ur",
+      "commons": "Royal Game of Ur board"
+    },
+    "He'e holua (lava sledding)": {
+      "wiki": "Hawaiian lava sledding",
+      "commons": "holua Hawaiian lava sled"
+    },
+    "Go (Weiqi / Baduk)": {
+      "wiki": "Go (game)",
+      "commons": "Go board stones game"
+    },
+    "Pachisi": {
+      "wiki": "Pachisi",
+      "commons": "Pachisi board game India"
+    },
+    "Oware": {
+      "wiki": "Oware",
+      "commons": "Oware mancala board seeds"
+    },
+    "World Memory Championships": {
+      "wiki": "World Memory Championships",
+      "commons": "World Memory Championships"
+    },
+    "Two-up": {
+      "wiki": "Two-up",
+      "commons": "Two-up Anzac Day Australia"
+    },
+    "World Series of Poker": {
+      "wiki": "World Series of Poker",
+      "commons": "World Series of Poker"
+    },
+    "Barkley Marathons": {
+      "wiki": "Barkley Marathons",
+      "commons": "Barkley Marathons Frozen Head"
+    },
+    "Rarámuri Rarajípari (ball-kicking race)": {
+      "wiki": "Rarámuri",
+      "commons": "Raramuri Tarahumara runners Mexico"
+    },
+    "Kabaddi": {
+      "wiki": "Kabaddi",
+      "commons": "Kabaddi match India"
+    },
+    "Sepak takraw": {
+      "wiki": "Sepak takraw",
+      "commons": "Sepak takraw kick volleyball"
+    },
+    "Sumo": {
+      "wiki": "Sumo",
+      "commons": "Sumo wrestling bout Japan"
+    }
+  },
+  "human-rites.json": {
+    "Nyabutan (feet off the ground)": {
+      "wiki": "Balinese Hinduism",
+      "commons": "Balinese baby ceremony Bali"
+    },
+    "Couvade (male sympathetic labour)": {
+      "wiki": "Couvade",
+      "commons": "Couvade birth custom"
+    },
+    "Protective ugly names (Nergui)": {
+      "wiki": "Mongolian names",
+      "commons": "Mongolian child traditional clothes"
+    },
+    "Shrine baby tossing": {
+      "wiki": "Baba Umer Dargah",
+      "commons": "Baba Umer Dargah Solapur"
+    },
+    "Atiq (reincarnation naming)": {
+      "wiki": "Inuit religion",
+      "commons": "Inuit family child Arctic"
+    },
+    "Maasai spitting blessing": {
+      "wiki": "Maasai people",
+      "commons": "Maasai elders Kenya Tanzania"
+    },
+    "Sambia flute initiation": {
+      "wiki": "Simbari people",
+      "commons": "Papua New Guinea highlands initiation"
+    },
+    "Mepandes (tooth filing)": {
+      "wiki": "Human tooth sharpening",
+      "commons": "Mepandes Balinese tooth filing"
+    },
+    "Na'ii'ees (Apache Sunrise Dance)": {
+      "wiki": "Western Apache",
+      "commons": "Apache Sunrise Dance ceremony"
+    },
+    "Agoge and Krypteia": {
+      "wiki": "Agoge",
+      "commons": "Ancient Sparta warriors Agoge"
+    },
+    "Ulwaluko (bush school)": {
+      "wiki": "Ulwaluko",
+      "commons": "Ulwaluko Xhosa initiation South Africa"
+    },
+    "Tucandeira (bullet ant gloves)": {
+      "wiki": "Paraponera clavata",
+      "commons": "Paraponera clavata bullet ant"
+    },
+    "Sepik crocodile scarification": {
+      "wiki": "Scarification",
+      "commons": "Sepik crocodile scarification Papua"
+    },
+    "Sharo (Fulani flogging test)": {
+      "wiki": "Sharo Festival",
+      "commons": "Sharo Festival Fulani Nigeria"
+    },
+    "O-Kee-Pa (Mandan suspension ordeal)": {
+      "wiki": "Okipa",
+      "commons": "Mandan Okipa George Catlin"
+    },
+    "Mensur (academic fencing scars)": {
+      "wiki": "Academic fencing",
+      "commons": "Mensur academic fencing Germany"
+    },
+    "Sennichi Kaihōgyō (marathon monks)": {
+      "wiki": "Kaihōgyō",
+      "commons": "Kaihogyo Mount Hiei Tendai"
+    },
+    "Bomena (night hunting)": {
+      "wiki": "Bomena",
+      "commons": "Bhutan traditional wooden house"
+    },
+    "Bundling (clothed courtship in bed)": {
+      "wiki": "Bundling (tradition)",
+      "commons": "bundling courtship bed historical"
+    },
+    "Kreung love huts": {
+      "wiki": "Kreung people",
+      "commons": "Kreung love hut Cambodia"
+    },
+    "Pov Pob (ball-tossing courtship)": {
+      "wiki": "Hmong New Year",
+      "commons": "Hmong New Year ball tossing"
+    },
+    "Kickapoo whistled courtship": {
+      "wiki": "Kickapoo whistled speech",
+      "commons": "Kickapoo people Mexico Oklahoma"
+    },
+    "Tidong three-day bathroom ban": {
+      "wiki": "Tidong people",
+      "commons": "Tidong wedding Borneo"
+    },
+    "Minghun (Chinese ghost marriage)": {
+      "wiki": "Chinese ghost marriage",
+      "commons": "Chinese ghost marriage tablet"
+    },
+    "Kujia (Tujia weeping marriage)": {
+      "wiki": "Tujia people",
+      "commons": "Tujia traditional wedding China"
+    },
+    "Moorish divorce celebration": {
+      "wiki": "Women in Mauritania",
+      "commons": "Mauritania women celebration traditional"
+    },
+    "Blackening the bride and groom": {
+      "wiki": "Blackening (Scottish wedding custom)",
+      "commons": "Blackening Scottish wedding custom"
+    },
+    "Kumbh Vivah (marrying a tree or pot)": {
+      "wiki": "Tree marriage",
+      "commons": "Hindu wedding ceremony India"
+    },
+    "Tiwi prenatal betrothal": {
+      "wiki": "Tiwi people",
+      "commons": "Tiwi Islands people Australia"
+    },
+    "Tisese (Mosuo walking marriage)": {
+      "wiki": "Mosuo",
+      "commons": "Mosuo people Lugu Lake"
+    },
+    "Nyinba fraternal polyandry": {
+      "wiki": "Polyandry",
+      "commons": "Humla Nepal Himalayan village"
+    },
+    "Partible paternity": {
+      "wiki": "Partible paternity",
+      "commons": "Bari people Amazonia Venezuela"
+    },
+    "Nuer woman-to-woman marriage": {
+      "wiki": "Nuer people",
+      "commons": "Nuer people South Sudan"
+    },
+    "Burrnesha (Albanian sworn virgins)": {
+      "wiki": "Balkan sworn virgins",
+      "commons": "Albanian sworn virgin burrnesha"
+    },
+    "Trobriand maternal-uncle kinship": {
+      "wiki": "Trobriand people",
+      "commons": "Trobriand Islands Papua New Guinea"
+    },
+    "Mukoyōshi (adult son-in-law adoption)": {
+      "wiki": "Japanese adult adoption",
+      "commons": "Japanese family business traditional"
+    },
+    "Doljabi (first-birthday object grab)": {
+      "wiki": "Doljanchi",
+      "commons": "Doljanchi Doljabi Korea first birthday"
+    },
+    "Bairi Yan (hundred-day banquet)": {
+      "wiki": "Red egg and ginger party",
+      "commons": "Chinese baby longevity lock"
+    },
+    "Kpodziemo (Ga outdooring)": {
+      "wiki": "Outdooring",
+      "commons": "Ghana baby naming ceremony"
+    },
+    "Mundan (first head-shaving)": {
+      "wiki": "Chudakarana",
+      "commons": "Mundan head shaving Hindu child"
+    },
+    "Rutuchikuy (Andean first haircut)": {
+      "wiki": null,
+      "commons": "Quechua child Peru Bolivia"
+    },
+    "Hawaiian Baby Lūʻau": {
+      "wiki": "Lūʻau",
+      "commons": "Hawaiian luau feast lei"
+    },
+    "Danish cinnamon and pepper dousing": {
+      "wiki": null,
+      "commons": "cinnamon birthday Denmark"
+    },
+    "Sockenkranz and Domtreppenfegen": {
+      "wiki": null,
+      "commons": "Domtreppenfegen Bremen"
+    },
+    "Abraham and Sarah at 50": {
+      "wiki": null,
+      "commons": "Abraham pop 50 jaar"
+    },
+    "Quinceañera": {
+      "wiki": "Quinceañera",
+      "commons": "Quinceanera dress celebration Mexico"
+    },
+    "Seijin no Hi (Coming of Age Day)": {
+      "wiki": "Coming of Age Day",
+      "commons": "Coming of Age Day kimono"
+    },
+    "Filipino Debut (18th birthday gala)": {
+      "wiki": "Philippine debut",
+      "commons": "Philippine debut 18th birthday"
+    },
+    "Russefeiring (graduation party buses)": {
+      "wiki": "Russefeiring",
+      "commons": "Russefeiring Norway graduation bus"
+    },
+    "Promootio (doctoral sword and top hat)": {
+      "wiki": "Doctoral hat",
+      "commons": "Finnish doctoral hat sword"
+    },
+    "Studenten (graduation lorry parades)": {
+      "wiki": "Studentexamen",
+      "commons": "Studenten Sweden graduation truck"
+    },
+    "Gaokao exam send-offs": {
+      "wiki": "Gaokao",
+      "commons": "Gaokao exam China students"
+    },
+    "Ula lole (graduation lolly and cash leis)": {
+      "wiki": "Lei (garland)",
+      "commons": "Samoan graduation lolly lei"
+    },
+    "La Recibida (graduation egg-and-flour ambush)": {
+      "wiki": null,
+      "commons": "Argentina university graduation celebration"
+    },
+    "Nigerian money spraying": {
+      "wiki": null,
+      "commons": "Nigerian wedding money spraying"
+    },
+    "Indian Big Fat Wedding and Baraat": {
+      "wiki": "Baraat",
+      "commons": "Baraat Indian wedding procession"
+    },
+    "Mexican Tornaboda and La Víbora de la Mar": {
+      "wiki": null,
+      "commons": "Mexican wedding celebration dance"
+    },
+    "Indonesian mass Resepsi": {
+      "wiki": null,
+      "commons": "Indonesian wedding pelaminan bride"
+    },
+    "Moroccan seven-outfit Amariya wedding": {
+      "wiki": null,
+      "commons": "Moroccan wedding amariya bride"
+    },
+    "Golden and Diamond Wedding Anniversaries": {
+      "wiki": "Wedding anniversary",
+      "commons": "golden wedding anniversary"
+    },
+    "Auf der Walz (journeyman's three-year road trip)": {
+      "wiki": "Journeyman years",
+      "commons": "Wandergesellen Auf der Walz"
+    },
+    "Daruma eye-painting": {
+      "wiki": "Daruma doll",
+      "commons": "Daruma doll Japan eye"
+    },
+    "Crossing the Line (Shellback ceremony)": {
+      "wiki": "Line-crossing ceremony",
+      "commons": "Line-crossing ceremony equator navy"
+    },
+    "The Australian Shoey": {
+      "wiki": "Drinking from shoes",
+      "commons": "shoey podium celebration Australia"
+    },
+    "Freedom of the City of London (sheep drive)": {
+      "wiki": "Freedom of the City of London",
+      "commons": "London Bridge sheep drive"
+    },
+    "Igbo Ozo and chieftaincy title-taking": {
+      "wiki": "Nze na Ozo",
+      "commons": "Igbo chief red cap Nigeria"
+    },
+    "Kanreki (60th birthday in red)": {
+      "wiki": null,
+      "commons": "Kanreki red chanchanko Japan"
+    },
+    "Hwangap (60th birthday banquet)": {
+      "wiki": "Hwangap",
+      "commons": "Hwangap Korea 60th birthday"
+    },
+    "British Royal 100th Birthday Telegram": {
+      "wiki": null,
+      "commons": "Queen 100th birthday card"
+    },
+    "Janku (Chariot of Old Age)": {
+      "wiki": "Janku",
+      "commons": "Janku Newar ceremony Nepal"
+    },
+    "Sahasra Chandra Darshanam (thousand full moons)": {
+      "wiki": null,
+      "commons": "Hindu 80th birthday ceremony India"
+    },
+    "Mừng Thọ (Longevity Celebration)": {
+      "wiki": null,
+      "commons": "Mung Tho longevity Vietnam"
+    }
+  },
+  "human-death.json": {
+    "Tibetan sky burial (Jhator)": {
+      "wiki": "Sky burial",
+      "commons": "Tibetan sky burial vultures"
+    },
+    "Zoroastrian Towers of Silence (Dakhma)": {
+      "wiki": "Tower of Silence",
+      "commons": "Tower of Silence Yazd"
+    },
+    "Hanging coffins of Sagada": {
+      "wiki": "Hanging coffins",
+      "commons": "Hanging coffins Sagada Philippines"
+    },
+    "Yanomami funerary ash-eating": {
+      "wiki": "Endocannibalism",
+      "commons": "Yanomami Amazon village Brazil"
+    },
+    "Trunyan open-air tree burial": {
+      "wiki": "Trunyan",
+      "commons": "Trunyan Bali cemetery skulls"
+    },
+    "Hollow-log and platform burial (Larrakitj)": {
+      "wiki": "Larrakitj",
+      "commons": "Larrakitj hollow log coffin"
+    },
+    "Toraja living with the dead (To Makula')": {
+      "wiki": "Torajan people",
+      "commons": "Toraja funeral Rambu Solo"
+    },
+    "Anga smoked mummies": {
+      "wiki": "Anga people",
+      "commons": "Anga smoked mummies Papua"
+    },
+    "Capuchin Catacombs of Palermo": {
+      "wiki": "Catacombe dei Cappuccini",
+      "commons": "Capuchin Catacombs Palermo mummies"
+    },
+    "Victorian post-mortem photography": {
+      "wiki": "Post-mortem photography",
+      "commons": "Victorian post-mortem photography"
+    },
+    "Chinchorro artificial mummies": {
+      "wiki": "Chinchorro mummies",
+      "commons": "Chinchorro mummies Arica Chile"
+    },
+    "Sedlec Ossuary (Bone Church)": {
+      "wiki": "Sedlec Ossuary",
+      "commons": "Sedlec Ossuary chandelier bones"
+    },
+    "Dani finger amputation (Ikipalin)": {
+      "wiki": "Dani people",
+      "commons": "Dani people Baliem Valley"
+    },
+    "Luo Tero Buru cattle drive": {
+      "wiki": "Luo people of Kenya and Tanzania",
+      "commons": "Luo traditional funeral Kenya"
+    },
+    "Professional mourners": {
+      "wiki": "Professional mourning",
+      "commons": "professional mourners funeral"
+    },
+    "Taiwanese funeral strippers (Electric Flower Cars)": {
+      "wiki": "Funeral stripper",
+      "commons": "Electric Flower Car Taiwan"
+    },
+    "New Orleans jazz funerals (Second Line)": {
+      "wiki": "Jazz funeral",
+      "commons": "New Orleans jazz funeral"
+    },
+    "Ghanaian dancing pallbearers": {
+      "wiki": "Dancing Pallbearers",
+      "commons": "Ghanaian dancing pallbearers coffin"
+    },
+    "Sokushinbutsu (self-mummification)": {
+      "wiki": "Sokushinbutsu",
+      "commons": "Sokushinbutsu Buddhist mummy Japan"
+    },
+    "Ghanaian fantasy coffins (Abebuu Adekai)": {
+      "wiki": "Fantasy coffin",
+      "commons": "Ghana fantasy coffin Kane Kwei"
+    },
+    "Sallekhana (Jain ritual fasting)": {
+      "wiki": "Sallekhana",
+      "commons": "Sallekhana Nishidhi stone Jain"
+    },
+    "Swedish death cleaning (Döstädning)": {
+      "wiki": "Swedish death cleaning",
+      "commons": "Swedish death cleaning decluttering"
+    },
+    "Kashi Labh Mukti Bhawan (Death Hotel)": {
+      "wiki": null,
+      "commons": "Varanasi burning ghat Ganges"
+    },
+    "Safety coffins": {
+      "wiki": "Safety coffin",
+      "commons": "safety coffin patent bell"
+    },
+    "Chinese joss paper and ghost mansions": {
+      "wiki": "Joss paper",
+      "commons": "Chinese joss paper offerings"
+    },
+    "Balinese Ngaben cremation towers": {
+      "wiki": "Ngaben",
+      "commons": "Ngaben cremation tower Bali"
+    },
+    "Ancient Egyptian shabti servants": {
+      "wiki": "Ushabti",
+      "commons": "Egyptian ushabti shabti figurine"
+    },
+    "Yoruba Egungun ancestor masquerades": {
+      "wiki": "Egungun",
+      "commons": "Egungun masquerade Yoruba Nigeria"
+    },
+    "Forensic body farms": {
+      "wiki": "Body farm",
+      "commons": "forensic body farm anthropology"
+    },
+    "Memorial coral reef balls": {
+      "wiki": "Artificial reef",
+      "commons": "coral reef ball underwater"
+    },
+    "Human composting (Terramation)": {
+      "wiki": "Human composting",
+      "commons": "human composting soil vessel"
+    },
+    "Cryonics (freezing the dead)": {
+      "wiki": "Cryonics",
+      "commons": "cryonics liquid nitrogen dewar"
+    },
+    "Space burials": {
+      "wiki": "Space burial",
+      "commons": "space burial capsule rocket"
+    },
+    "Alkaline hydrolysis (Water cremation)": {
+      "wiki": "Water cremation",
+      "commons": "alkaline hydrolysis water cremation"
+    }
+  },
+  "human-food.json": {
+    "Casu marzu": {
+      "wiki": "Casu martzu",
+      "commons": "Casu marzu cheese Sardinia"
+    },
+    "Hákarl": {
+      "wiki": "Hákarl",
+      "commons": "Hakarl shark drying Iceland"
+    },
+    "Surströmming": {
+      "wiki": "Surströmming",
+      "commons": "Surstromming fermented herring Sweden"
+    },
+    "Kiviak": {
+      "wiki": "Kiviak",
+      "commons": "Kiviak little auk Greenland"
+    },
+    "Igunaq": {
+      "wiki": "Igunaq",
+      "commons": "Igunaq fermented walrus meat"
+    },
+    "Chicha de jora (chewed maize beer)": {
+      "wiki": "Chicha de jora",
+      "commons": "Chicha de jora Peru"
+    },
+    "Fugu licensing": {
+      "wiki": "Fugu",
+      "commons": "Fugu sashimi pufferfish Japan"
+    },
+    "Sannakji (live octopus)": {
+      "wiki": "San-nakji",
+      "commons": "Sannakji live octopus Korea"
+    },
+    "Koi pla": {
+      "wiki": "Koi (dish)",
+      "commons": "Koi pla raw fish Thailand"
+    },
+    "Unripe ackee": {
+      "wiki": "Ackee",
+      "commons": "Ackee fruit Blighia sapida"
+    },
+    "Bitter cassava": {
+      "wiki": "Cassava",
+      "commons": "cassava root tipiti Amazon"
+    },
+    "Giant African bullfrog (Omufuma)": {
+      "wiki": "African bullfrog",
+      "commons": "African bullfrog Pyxicephalus adspersus"
+    },
+    "Extreme chilli eating contests": {
+      "wiki": null,
+      "commons": "chili pepper eating contest"
+    },
+    "The Hindu cow taboo": {
+      "wiki": "Cattle in religion and mythology",
+      "commons": "sacred cow India street"
+    },
+    "Kosher and halal pork taboos": {
+      "wiki": "Religious restrictions on the consumption of pork",
+      "commons": "kosher halal dietary sign"
+    },
+    "Jain root-vegetable taboo": {
+      "wiki": "Jain vegetarianism",
+      "commons": "Jain vegetarian thali meal"
+    },
+    "Durian bans": {
+      "wiki": "Durian",
+      "commons": "no durian sign Singapore"
+    },
+    "Māori tapu food rules": {
+      "wiki": "Tapu (Polynesian culture)",
+      "commons": "Maori hangi food New Zealand"
+    },
+    "Fore mortuary cannibalism and kuru": {
+      "wiki": "Kuru (disease)",
+      "commons": "Fore people Papua New Guinea"
+    },
+    "Ortolan bunting": {
+      "wiki": "Ortolan bunting",
+      "commons": "Ortolan bunting Emberiza hortulana"
+    },
+    "Japanese tea ceremony (Chanoyu)": {
+      "wiki": "Japanese tea ceremony",
+      "commons": "Japanese tea ceremony matcha"
+    },
+    "Ethiopian coffee ceremony (Buna)": {
+      "wiki": "Coffee ceremony of Ethiopia and Eritrea",
+      "commons": "Ethiopian coffee ceremony jebena"
+    },
+    "Kava ceremony (Yaqona)": {
+      "wiki": "Kava culture",
+      "commons": "kava ceremony Fiji tanoa"
+    },
+    "Sikh langar": {
+      "wiki": "Langar (Sikhism)",
+      "commons": "Sikh langar Golden Temple"
+    },
+    "Kopi luwak (civet coffee)": {
+      "wiki": "Kopi luwak",
+      "commons": "Kopi luwak civet coffee"
+    },
+    "Edible bird's nest": {
+      "wiki": "Edible bird's nest",
+      "commons": "edible bird nest swiftlet"
+    },
+    "Saffron": {
+      "wiki": "Saffron",
+      "commons": "saffron threads Crocus sativus"
+    },
+    "Edible gold leaf": {
+      "wiki": "Edible gold",
+      "commons": "edible gold leaf food"
+    },
+    "Beluga caviar": {
+      "wiki": "Beluga caviar",
+      "commons": "Beluga caviar spoon"
+    },
+    "Geophagy (eating clay)": {
+      "wiki": "Geophagia",
+      "commons": "edible clay kaolin market"
+    },
+    "Maasai blood and milk": {
+      "wiki": "Maasai people",
+      "commons": "Maasai cattle herd Kenya"
+    },
+    "Kungu (lake fly cakes)": {
+      "wiki": "Kunga cake",
+      "commons": "Chaoborus lake fly Malawi"
+    },
+    "Tongzi dan (virgin boy eggs)": {
+      "wiki": "Virgin boy egg",
+      "commons": "virgin boy eggs Dongyang"
+    },
+    "Balut": {
+      "wiki": "Balut (food)",
+      "commons": "Balut duck egg Philippines"
+    },
+    "Snake wine (Rượu rắn)": {
+      "wiki": "Snake wine",
+      "commons": "snake wine bottle Vietnam"
+    },
+    "Palolo worm feast": {
+      "wiki": "Palola viridis",
+      "commons": "Palola viridis palolo worm"
+    }
+  }
+}

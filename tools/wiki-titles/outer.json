@@ -1,0 +1,424 @@
+{
+  "climate.json": {
+    "Furnace Creek, Death Valley": {
+      "wiki": "Furnace Creek, California",
+      "commons": "Furnace Creek Death Valley"
+    },
+    "Dallol, Danakil Depression": {
+      "wiki": "Dallol, Ethiopia",
+      "commons": "Dallol Danakil Depression Ethiopia"
+    },
+    "Dasht-e Lut surface heat": {
+      "wiki": "Dasht-e Lut",
+      "commons": "Dasht-e Lut desert Iran"
+    },
+    "Jacobabad and Persian Gulf wet-bulb limits": {
+      "wiki": "Wet-bulb temperature",
+      "commons": "Jacobabad Sindh Pakistan"
+    },
+    "Turpan Depression": {
+      "wiki": "Turpan Depression",
+      "commons": "Turpan Depression Flaming Mountains"
+    },
+    "Marble Bar's 160-day heatwave": {
+      "wiki": "Marble Bar, Western Australia",
+      "commons": "Marble Bar Western Australia"
+    },
+    "Vostok Station and the East Antarctic Plateau": {
+      "wiki": "Vostok Station",
+      "commons": "Vostok Station Antarctica"
+    },
+    "Klinck Station, Greenland Ice Sheet": {
+      "wiki": "Greenland ice sheet",
+      "commons": "Greenland Ice Sheet weather station"
+    },
+    "Ust-Shchuger European cold record": {
+      "wiki": "Ust-Shchuger",
+      "commons": "Ust-Shchuger Komi Russia"
+    },
+    "Mawsynram and Cherrapunji": {
+      "wiki": "Mawsynram",
+      "commons": "Mawsynram Meghalaya monsoon rain"
+    },
+    "Tutunendo and Lloró, Chocó": {
+      "wiki": "Tutunendo",
+      "commons": "Tutunendo Choco Colombia rainforest"
+    },
+    "Mount Baker snowfall record": {
+      "wiki": "Mount Baker Ski Area",
+      "commons": "Mount Baker Ski Area snow"
+    },
+    "Aomori and Japan's snow country": {
+      "wiki": "Aomori",
+      "commons": "Aomori Japan heavy snow"
+    },
+    "Foc-Foc, Réunion Island": {
+      "wiki": "Réunion",
+      "commons": "Reunion Island plateau clouds"
+    },
+    "Mount Waiʻaleʻale, Kauai": {
+      "wiki": "Mount Waiʻaleʻale",
+      "commons": "Mount Waialeale Kauai waterfalls"
+    },
+    "Atacama Desert": {
+      "wiki": "Atacama Desert",
+      "commons": "Atacama Desert Chile"
+    },
+    "McMurdo Dry Valleys": {
+      "wiki": "McMurdo Dry Valleys",
+      "commons": "McMurdo Dry Valleys Antarctica"
+    },
+    "Aral Sea desiccation": {
+      "wiki": "Aral Sea",
+      "commons": "Aral Sea stranded ships"
+    },
+    "Wadi Halfa and the eastern Sahara": {
+      "wiki": "Wadi Halfa",
+      "commons": "Wadi Halfa Sudan desert"
+    },
+    "Lake Eyre Basin and Coober Pedy": {
+      "wiki": "Lake Eyre",
+      "commons": "Lake Eyre salt pan Australia"
+    },
+    "Barrow Island 408 km/h gust": {
+      "wiki": "Cyclone Olivia",
+      "commons": "Cyclone Olivia Barrow Island"
+    },
+    "Commonwealth Bay katabatic winds": {
+      "wiki": "Commonwealth Bay",
+      "commons": "Commonwealth Bay Antarctica wind"
+    },
+    "Mount Washington summit": {
+      "wiki": "Mount Washington",
+      "commons": "Mount Washington Observatory winter"
+    },
+    "The Roaring Forties and Furious Fifties": {
+      "wiki": "Roaring Forties",
+      "commons": "Southern Ocean storm waves"
+    },
+    "The Bora of the Adriatic": {
+      "wiki": "Bora (wind)",
+      "commons": "Bora wind Adriatic ice"
+    },
+    "The 120-day wind of Sistan": {
+      "wiki": "Wind of 120 days",
+      "commons": "Sistan desert dust storm"
+    },
+    "Spearfish 2-minute temperature jump": {
+      "wiki": "Spearfish, South Dakota",
+      "commons": "Spearfish South Dakota winter"
+    },
+    "Verkhoyansk 105 C annual range": {
+      "wiki": "Verkhoyansk",
+      "commons": "Verkhoyansk Siberia Russia winter"
+    },
+    "Snow in the Sahara at Aïn Séfra": {
+      "wiki": "Aïn Séfra",
+      "commons": "Ain Sefra Sahara snow"
+    },
+    "Tórshavn's sunless, seasonless climate": {
+      "wiki": "Tórshavn",
+      "commons": "Torshavn Faroe Islands fog"
+    },
+    "Svalbard's rapid Arctic warming": {
+      "wiki": "Svalbard",
+      "commons": "Svalbard Longyearbyen Arctic"
+    },
+    "Vivian record hailstone": {
+      "wiki": "Vivian, South Dakota",
+      "commons": "Vivian South Dakota giant hailstone"
+    },
+    "Super Typhoon Tip": {
+      "wiki": "Typhoon Tip",
+      "commons": "Typhoon Tip satellite 1979"
+    },
+    "Megaflash lightning": {
+      "wiki": "Lightning",
+      "commons": "anvil crawler lightning storm"
+    },
+    "Bogor, the thunderstorm capital": {
+      "wiki": "Bogor",
+      "commons": "Bogor West Java rain"
+    }
+  },
+  "matter.json": {
+    "Superfluid helium": {
+      "wiki": "Superfluid helium-4",
+      "commons": "superfluid liquid helium"
+    },
+    "Bose-Einstein condensate": {
+      "wiki": "Bose–Einstein condensate",
+      "commons": "Bose Einstein condensate"
+    },
+    "Oobleck (shear-thickening fluid)": {
+      "wiki": "Dilatant",
+      "commons": "oobleck cornstarch non-Newtonian fluid"
+    },
+    "Metallic hydrogen": {
+      "wiki": "Metallic hydrogen",
+      "commons": "diamond anvil cell hydrogen"
+    },
+    "Time crystals": {
+      "wiki": "Time crystal",
+      "commons": "time crystal quantum"
+    },
+    "Supercritical fluids": {
+      "wiki": "Supercritical fluid",
+      "commons": "supercritical carbon dioxide"
+    },
+    "Prince Rupert's drop": {
+      "wiki": "Prince Rupert's drop",
+      "commons": "Prince Rupert's drop glass"
+    },
+    "Silica aerogel": {
+      "wiki": "Aerogel",
+      "commons": "silica aerogel hand"
+    },
+    "Graphene": {
+      "wiki": "Graphene",
+      "commons": "graphene honeycomb lattice"
+    },
+    "Ferrofluid": {
+      "wiki": "Ferrofluid",
+      "commons": "ferrofluid magnet spikes"
+    },
+    "Nitinol (shape-memory metal)": {
+      "wiki": "Nickel titanium",
+      "commons": "nitinol shape memory wire"
+    },
+    "Quasicrystals": {
+      "wiki": "Quasicrystal",
+      "commons": "quasicrystal diffraction icosahedral"
+    },
+    "Gallium": {
+      "wiki": "Gallium",
+      "commons": "gallium melting hand"
+    },
+    "Osmium": {
+      "wiki": "Osmium",
+      "commons": "osmium metal crystals"
+    },
+    "Francium": {
+      "wiki": "Francium",
+      "commons": "francium magneto-optical trap"
+    },
+    "Astatine": {
+      "wiki": "Astatine",
+      "commons": "astatine element periodic table"
+    },
+    "Caesium": {
+      "wiki": "Caesium",
+      "commons": "caesium ampoule golden metal"
+    },
+    "Oganesson": {
+      "wiki": "Oganesson",
+      "commons": "oganesson dubna cyclotron"
+    },
+    "Vantablack": {
+      "wiki": "Vantablack",
+      "commons": "Vantablack aluminum foil"
+    },
+    "Triboluminescence": {
+      "wiki": "Triboluminescence",
+      "commons": "triboluminescence crystal glow"
+    },
+    "Piezoelectric quartz": {
+      "wiki": "Piezoelectricity",
+      "commons": "quartz crystal oscillator"
+    },
+    "Sonoluminescence": {
+      "wiki": "Sonoluminescence",
+      "commons": "sonoluminescence bubble flask"
+    },
+    "Cherenkov radiation": {
+      "wiki": "Cherenkov radiation",
+      "commons": "Cherenkov radiation nuclear reactor"
+    },
+    "Thermite": {
+      "wiki": "Thermite",
+      "commons": "thermite reaction sparks"
+    },
+    "Cold welding in space": {
+      "wiki": "Cold welding",
+      "commons": "cold welding metal vacuum"
+    },
+    "Chlorine trifluoride": {
+      "wiki": "Chlorine trifluoride",
+      "commons": "chlorine trifluoride"
+    },
+    "Leidenfrost effect": {
+      "wiki": "Leidenfrost effect",
+      "commons": "Leidenfrost effect water droplet"
+    },
+    "Belousov-Zhabotinsky reaction": {
+      "wiki": "Belousov–Zhabotinsky reaction",
+      "commons": "Belousov Zhabotinsky reaction spirals"
+    },
+    "The Pitch drop experiment": {
+      "wiki": "Pitch drop experiment",
+      "commons": "pitch drop experiment Queensland"
+    },
+    "Hottest temperature made on Earth": {
+      "wiki": "Quark–gluon plasma",
+      "commons": "ALICE detector CERN LHC"
+    },
+    "Coldest temperature made on Earth": {
+      "wiki": "Fallturm Bremen",
+      "commons": "Fallturm Bremen drop tower"
+    },
+    "Neutron star matter (nuclear pasta)": {
+      "wiki": "Nuclear pasta",
+      "commons": "neutron star crust nuclear pasta"
+    },
+    "Highest static pressure on Earth": {
+      "wiki": "Diamond anvil cell",
+      "commons": "diamond anvil cell pressure"
+    },
+    "Carbyne (linear acetylenic carbon)": {
+      "wiki": "Linear acetylenic carbon",
+      "commons": "carbyne linear acetylenic carbon"
+    }
+  },
+  "cosmos.json": {
+    "Venus: a day longer than its year": {
+      "wiki": "Venus",
+      "commons": "Venus planet Mariner Magellan"
+    },
+    "Diamond rain on Neptune and Uranus": {
+      "wiki": "Neptune",
+      "commons": "Neptune Voyager 2"
+    },
+    "Io: the volcanic moon": {
+      "wiki": "Io (moon)",
+      "commons": "Io moon Jupiter Galileo"
+    },
+    "Enceladus: the geyser moon": {
+      "wiki": "Enceladus",
+      "commons": "Enceladus plumes Cassini"
+    },
+    "Olympus Mons": {
+      "wiki": "Olympus Mons",
+      "commons": "Olympus Mons Mars"
+    },
+    "Miranda and Verona Rupes": {
+      "wiki": "Verona Rupes",
+      "commons": "Verona Rupes Miranda Uranus"
+    },
+    "Kepler-16b: the two-sun planet": {
+      "wiki": "Kepler-16b",
+      "commons": "Kepler-16b exoplanet"
+    },
+    "HD 189733b: sideways glass rain": {
+      "wiki": "HD 189733 b",
+      "commons": "HD 189733b blue exoplanet"
+    },
+    "WASP-76b: iron rain on the nightside": {
+      "wiki": "WASP-76b",
+      "commons": "WASP-76b exoplanet"
+    },
+    "55 Cancri e: the magma super-Earth": {
+      "wiki": "55 Cancri Ae",
+      "commons": "55 Cancri e lava exoplanet"
+    },
+    "The Methuselah star (HD 140283)": {
+      "wiki": "HD 140283",
+      "commons": "HD 140283 Methuselah star"
+    },
+    "UY Scuti and Stephenson 2-18: hypergiant stars": {
+      "wiki": "UY Scuti",
+      "commons": "UY Scuti red supergiant"
+    },
+    "R136a1: the heaviest known star": {
+      "wiki": "R136a1",
+      "commons": "R136a1 Tarantula Nebula"
+    },
+    "Earendel (WHL0137-LS): the farthest known star": {
+      "wiki": "Earendel (astronomical object)",
+      "commons": "Earendel WHL0137-LS Hubble"
+    },
+    "PSR J1748-2446ad: the fastest-spinning star": {
+      "wiki": "PSR J1748−2446ad",
+      "commons": "Terzan 5 pulsar Hubble"
+    },
+    "Przybylski's Star": {
+      "wiki": "Przybylski's Star",
+      "commons": "Przybylski's Star Centaurus"
+    },
+    "Neutron star density": {
+      "wiki": "Neutron star",
+      "commons": "neutron star Crab Nebula"
+    },
+    "Magnetars: the strongest magnets in space": {
+      "wiki": "Magnetar",
+      "commons": "magnetar magnetic field"
+    },
+    "The sound of a black hole (Perseus cluster)": {
+      "wiki": "Perseus Cluster",
+      "commons": "Perseus galaxy cluster Chandra"
+    },
+    "TON 618 and Phoenix A: ultramassive black holes": {
+      "wiki": "TON 618",
+      "commons": "TON 618 quasar"
+    },
+    "M87*: the first photographed black hole": {
+      "wiki": "Messier 87",
+      "commons": "M87 black hole EHT"
+    },
+    "Lucy (BPM 37093): the crystallising white dwarf": {
+      "wiki": "BPM 37093",
+      "commons": "BPM 37093 white dwarf"
+    },
+    "The Boomerang Nebula: the coldest known place": {
+      "wiki": "Boomerang Nebula",
+      "commons": "Boomerang Nebula Hubble"
+    },
+    "Sagittarius B2: the raspberry-flavoured cloud": {
+      "wiki": "Sagittarius B2",
+      "commons": "Sagittarius B2 molecular cloud"
+    },
+    "APM 08279+5255: the largest water reservoir": {
+      "wiki": "APM 08279+5255",
+      "commons": "APM 08279+5255 quasar water"
+    },
+    "The Boötes Void": {
+      "wiki": "Boötes Void",
+      "commons": "Bootes Void galaxies"
+    },
+    "The Hercules-Corona Borealis Great Wall": {
+      "wiki": "Hercules–Corona Borealis Great Wall",
+      "commons": "Hercules Corona Borealis Great Wall"
+    },
+    "The Great Attractor": {
+      "wiki": "Great Attractor",
+      "commons": "Great Attractor Laniakea"
+    },
+    "Hoag's Object: the ring galaxy": {
+      "wiki": "Hoag's Object",
+      "commons": "Hoag's Object Hubble"
+    },
+    "Tabby's Star (KIC 8462852)": {
+      "wiki": "Tabby's Star",
+      "commons": "Tabby's Star KIC 8462852"
+    },
+    "'Oumuamua: the first interstellar visitor": {
+      "wiki": "1I/ʻOumuamua",
+      "commons": "Oumuamua interstellar object"
+    },
+    "The Wow! signal": {
+      "wiki": "Wow! signal",
+      "commons": "Wow signal printout"
+    },
+    "Fast radio bursts (FRBs)": {
+      "wiki": "Fast radio burst",
+      "commons": "fast radio burst telescope"
+    },
+    "The Cosmic Cold Spot": {
+      "wiki": "CMB cold spot",
+      "commons": "CMB cold spot Planck"
+    },
+    "Planet Nine: the suspected hidden world": {
+      "wiki": "Planet Nine",
+      "commons": "Planet Nine orbits"
+    }
+  }
+}

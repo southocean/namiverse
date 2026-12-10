@@ -1,0 +1,834 @@
+{
+ "animals-sky.json": {
+  "Great bowerbird": {
+   "wiki": "Great bowerbird",
+   "commons": "Great bowerbird bower"
+  },
+  "Superb lyrebird": {
+   "wiki": "Superb lyrebird",
+   "commons": "Superb lyrebird display"
+  },
+  "Fork-tailed drongo": {
+   "wiki": "Fork-tailed drongo",
+   "commons": "Fork-tailed drongo"
+  },
+  "Common cuckoo": {
+   "wiki": "Common cuckoo",
+   "commons": "Common cuckoo"
+  },
+  "Greater honeyguide": {
+   "wiki": "Greater honeyguide",
+   "commons": "Greater honeyguide bird"
+  },
+  "Common vampire bat": {
+   "wiki": "Common vampire bat",
+   "commons": "Common vampire bat"
+  },
+  "Firehawk raptors": {
+   "wiki": "Black kite",
+   "commons": "Black kite Australia fire"
+  },
+  "Bar-tailed godwit": {
+   "wiki": "Bar-tailed godwit",
+   "commons": "Bar-tailed godwit"
+  },
+  "Great frigatebird": {
+   "wiki": "Great frigatebird",
+   "commons": "Great frigatebird"
+  },
+  "Bearded vulture": {
+   "wiki": "Bearded vulture",
+   "commons": "Bearded vulture"
+  },
+  "New Caledonian crow": {
+   "wiki": "New Caledonian crow",
+   "commons": "New Caledonian crow"
+  },
+  "American crow": {
+   "wiki": "American crow",
+   "commons": "American crow"
+  },
+  "Hoatzin": {
+   "wiki": "Hoatzin",
+   "commons": "Hoatzin bird"
+  },
+  "Oilbird": {
+   "wiki": "Oilbird",
+   "commons": "Oilbird cave"
+  },
+  "Club-winged manakin": {
+   "wiki": "Club-winged manakin",
+   "commons": "Club-winged manakin"
+  },
+  "Long-tailed manakin": {
+   "wiki": "Long-tailed manakin",
+   "commons": "Long-tailed manakin"
+  },
+  "Ruff": {
+   "wiki": "Ruff (bird)",
+   "commons": "Ruff bird lek"
+  },
+  "Loggerhead shrike": {
+   "wiki": "Loggerhead shrike",
+   "commons": "Loggerhead shrike"
+  },
+  "Hammerkop": {
+   "wiki": "Hamerkop",
+   "commons": "Hamerkop nest"
+  },
+  "Sociable weaver": {
+   "wiki": "Sociable weaver",
+   "commons": "Sociable weaver nest"
+  },
+  "Malleefowl": {
+   "wiki": "Malleefowl",
+   "commons": "Malleefowl mound"
+  },
+  "Bohemian waxwing": {
+   "wiki": "Bohemian waxwing",
+   "commons": "Bohemian waxwing berries"
+  },
+  "Fringe-lipped bat": {
+   "wiki": "Fringe-lipped bat",
+   "commons": "Fringe-lipped bat"
+  },
+  "Greater short-nosed fruit bat": {
+   "wiki": "Greater short-nosed fruit bat",
+   "commons": "Greater short-nosed fruit bat"
+  },
+  "Dayak fruit bat": {
+   "wiki": "Dayak fruit bat",
+   "commons": "Dayak fruit bat"
+  },
+  "Spix's disc-winged bat": {
+   "wiki": "Spix's disk-winged bat",
+   "commons": "Spix's disk-winged bat"
+  },
+  "Honduran white bat": {
+   "wiki": "Honduran white bat",
+   "commons": "Honduran white bat leaf"
+  },
+  "Anna's hummingbird": {
+   "wiki": "Anna's hummingbird",
+   "commons": "Anna's hummingbird"
+  },
+  "Flying fish": {
+   "wiki": "Flying fish",
+   "commons": "Flying fish gliding"
+  },
+  "Flying dragon": {
+   "wiki": "Draco volans",
+   "commons": "Draco volans gliding lizard"
+  },
+  "Green heron": {
+   "wiki": "Green heron",
+   "commons": "Green heron"
+  },
+  "Kea": {
+   "wiki": "Kea",
+   "commons": "Kea parrot New Zealand"
+  },
+  "Superb fairywren": {
+   "wiki": "Superb fairywren",
+   "commons": "Superb fairywren"
+  },
+  "Burrowing owl": {
+   "wiki": "Burrowing owl",
+   "commons": "Burrowing owl"
+  },
+  "Brown-headed cowbird": {
+   "wiki": "Brown-headed cowbird",
+   "commons": "Brown-headed cowbird"
+  },
+  "Nazca booby": {
+   "wiki": "Nazca booby",
+   "commons": "Nazca booby"
+  },
+  "Hooded pitohui": {
+   "wiki": "Hooded pitohui",
+   "commons": "Hooded pitohui"
+  }
+ },
+ "animals-land.json": {
+  "Hairy frog": {
+   "wiki": "Hairy frog",
+   "commons": "Hairy frog Trichobatrachus robustus"
+  },
+  "Iberian ribbed newt": {
+   "wiki": "Iberian ribbed newt",
+   "commons": "Iberian ribbed newt"
+  },
+  "Texas horned lizard": {
+   "wiki": "Texas horned lizard",
+   "commons": "Texas horned lizard"
+  },
+  "Eastern hognose snake": {
+   "wiki": "Eastern hognose snake",
+   "commons": "Eastern hognose snake"
+  },
+  "Spotted hyena": {
+   "wiki": "Spotted hyena",
+   "commons": "Spotted hyena"
+  },
+  "Naked mole-rat": {
+   "wiki": "Naked mole-rat",
+   "commons": "Naked mole-rat"
+  },
+  "Asian elephant": {
+   "wiki": "Asian elephant",
+   "commons": "Asian elephant"
+  },
+  "West African chimpanzee": {
+   "wiki": "Western chimpanzee",
+   "commons": "Western chimpanzee"
+  },
+  "Gelada": {
+   "wiki": "Gelada",
+   "commons": "Gelada baboon Ethiopia"
+  },
+  "Sumatran orangutan": {
+   "wiki": "Sumatran orangutan",
+   "commons": "Sumatran orangutan"
+  },
+  "White-faced capuchin": {
+   "wiki": "Colombian white-faced capuchin",
+   "commons": "White-faced capuchin monkey"
+  },
+  "Bearded capuchin": {
+   "wiki": "Black-striped capuchin",
+   "commons": "Bearded capuchin Sapajus libidinosus"
+  },
+  "African crested rat": {
+   "wiki": "Maned rat",
+   "commons": "African crested rat Lophiomys"
+  },
+  "Slow loris": {
+   "wiki": "Slow loris",
+   "commons": "Slow loris"
+  },
+  "Star-nosed mole": {
+   "wiki": "Star-nosed mole",
+   "commons": "Star-nosed mole"
+  },
+  "Komodo dragon": {
+   "wiki": "Komodo dragon",
+   "commons": "Komodo dragon"
+  },
+  "Central bearded dragon": {
+   "wiki": "Central bearded dragon",
+   "commons": "Central bearded dragon"
+  },
+  "Taita African caecilian": {
+   "wiki": "Boulengerula taitana",
+   "commons": "Boulengerula taitana caecilian"
+  },
+  "Southern gastric-brooding frog": {
+   "wiki": "Rheobatrachus silus",
+   "commons": "Rheobatrachus silus frog"
+  },
+  "Wood frog": {
+   "wiki": "Wood frog",
+   "commons": "Wood frog"
+  },
+  "African spiny mouse": {
+   "wiki": "Spiny mouse",
+   "commons": "Spiny mouse Acomys"
+  },
+  "Common hippopotamus": {
+   "wiki": "Hippopotamus",
+   "commons": "Hippopotamus river Africa"
+  },
+  "Meerkat": {
+   "wiki": "Meerkat",
+   "commons": "Meerkat Kalahari"
+  },
+  "Brown antechinus": {
+   "wiki": "Brown antechinus",
+   "commons": "Brown antechinus"
+  },
+  "Common wombat": {
+   "wiki": "Common wombat",
+   "commons": "Common wombat"
+  },
+  "Armadillo girdled lizard": {
+   "wiki": "Armadillo girdled lizard",
+   "commons": "Armadillo girdled lizard"
+  },
+  "Thorny devil": {
+   "wiki": "Thorny devil",
+   "commons": "Thorny devil lizard"
+  },
+  "Marine iguana": {
+   "wiki": "Marine iguana",
+   "commons": "Marine iguana Galapagos"
+  },
+  "California ground squirrel": {
+   "wiki": "California ground squirrel",
+   "commons": "California ground squirrel"
+  },
+  "Kakapo": {
+   "wiki": "Kākāpō",
+   "commons": "Kakapo parrot New Zealand"
+  },
+  "Reindeer": {
+   "wiki": "Reindeer",
+   "commons": "Reindeer Arctic"
+  },
+  "Red-necked wallaby": {
+   "wiki": "Red-necked wallaby",
+   "commons": "Red-necked wallaby"
+  },
+  "Brown rat": {
+   "wiki": "Brown rat",
+   "commons": "Brown rat"
+  },
+  "Banded mongoose": {
+   "wiki": "Banded mongoose",
+   "commons": "Banded mongoose"
+  },
+  "Greater white-toothed shrew": {
+   "wiki": "Greater white-toothed shrew",
+   "commons": "Greater white-toothed shrew"
+  },
+  "Pen-tailed treeshrew": {
+   "wiki": "Pen-tailed treeshrew",
+   "commons": "Pen-tailed treeshrew Ptilocercus lowii"
+  },
+  "Common shrew": {
+   "wiki": "Common shrew",
+   "commons": "Common shrew"
+  }
+ },
+ "animals-water.json": {
+  "Mimic octopus": {
+   "wiki": "Mimic octopus",
+   "commons": "Mimic octopus"
+  },
+  "Sabre-toothed blenny": {
+   "wiki": "False cleanerfish",
+   "commons": "False cleanerfish Aspidontus taeniatus"
+  },
+  "Deep sea anglerfish": {
+   "wiki": "Ceratioidei",
+   "commons": "Deep sea anglerfish Ceratioidei"
+  },
+  "Immortal jellyfish": {
+   "wiki": "Turritopsis dohrnii",
+   "commons": "Turritopsis dohrnii jellyfish"
+  },
+  "Hawaiian bobtail squid": {
+   "wiki": "Euprymna scolopes",
+   "commons": "Hawaiian bobtail squid"
+  },
+  "Pistol shrimp": {
+   "wiki": "Alpheidae",
+   "commons": "Pistol shrimp Alpheus"
+  },
+  "Peacock mantis shrimp": {
+   "wiki": "Odontodactylus scyllarus",
+   "commons": "Peacock mantis shrimp"
+  },
+  "Bluestreak cleaner wrasse": {
+   "wiki": "Bluestreak cleaner wrasse",
+   "commons": "Bluestreak cleaner wrasse"
+  },
+  "Roving coral grouper and giant moray": {
+   "wiki": "Roving coral grouper",
+   "commons": "Roving coral grouper moray"
+  },
+  "White-spotted pufferfish": {
+   "wiki": "Torquigener albomaculosus",
+   "commons": "Torquigener albomaculosus sand circle"
+  },
+  "Clownfish": {
+   "wiki": "Anemonefish",
+   "commons": "Clownfish sea anemone"
+  },
+  "Seahorse": {
+   "wiki": "Seahorse",
+   "commons": "Seahorse Hippocampus"
+  },
+  "Giant cuttlefish": {
+   "wiki": "Australian giant cuttlefish",
+   "commons": "Giant cuttlefish Sepia apama"
+  },
+  "Greater argonaut": {
+   "wiki": "Argonauta argo",
+   "commons": "Argonauta argo paper nautilus"
+  },
+  "Bone-eating worm": {
+   "wiki": "Osedax",
+   "commons": "Osedax bone eating worm"
+  },
+  "Southern resident killer whales": {
+   "wiki": "Southern resident orcas",
+   "commons": "Southern resident orcas"
+  },
+  "Bottlenose dolphins and pufferfish": {
+   "wiki": "Common bottlenose dolphin",
+   "commons": "Common bottlenose dolphin"
+  },
+  "Shark Bay sponging dolphins": {
+   "wiki": "Indo-Pacific bottlenose dolphin",
+   "commons": "Indo-Pacific bottlenose dolphin Shark Bay"
+  },
+  "Humpback whale": {
+   "wiki": "Humpback whale",
+   "commons": "Humpback whale"
+  },
+  "Sea cucumber": {
+   "wiki": "Sea cucumber",
+   "commons": "Sea cucumber"
+  },
+  "Sacoglossan sea slug": {
+   "wiki": "Elysia marginata",
+   "commons": "Elysia marginata sea slug"
+  },
+  "Eastern emerald elysia": {
+   "wiki": "Elysia chlorotica",
+   "commons": "Elysia chlorotica sea slug"
+  },
+  "Blanket octopus": {
+   "wiki": "Common blanket octopus",
+   "commons": "Blanket octopus Tremoctopus"
+  },
+  "Veined octopus": {
+   "wiki": "Amphioctopus marginatus",
+   "commons": "Veined octopus coconut shell"
+  },
+  "Gloomy octopus": {
+   "wiki": "Common Sydney octopus",
+   "commons": "Octopus tetricus"
+  },
+  "Greenland shark": {
+   "wiki": "Greenland shark",
+   "commons": "Greenland shark"
+  },
+  "Sand tiger shark": {
+   "wiki": "Sand tiger shark",
+   "commons": "Sand tiger shark"
+  },
+  "Scaly-foot snail": {
+   "wiki": "Scaly-foot gastropod",
+   "commons": "Scaly-foot gastropod Chrysomallon"
+  },
+  "Yeti crab": {
+   "wiki": "Kiwa puravida",
+   "commons": "Yeti crab Kiwa"
+  },
+  "Volta's electric eel": {
+   "wiki": "Electrophorus voltai",
+   "commons": "Electrophorus electric eel"
+  },
+  "Portuguese man o' war": {
+   "wiki": "Portuguese man o' war",
+   "commons": "Portuguese man o war"
+  },
+  "Palolo worm": {
+   "wiki": "Palola viridis",
+   "commons": "Palola viridis worm"
+  },
+  "Caribbean spiny lobster": {
+   "wiki": "Panulirus argus",
+   "commons": "Caribbean spiny lobster"
+  },
+  "Shell-brooding cichlid": {
+   "wiki": "Neolamprologus callipterus",
+   "commons": "Neolamprologus callipterus"
+  },
+  "Cuckoo catfish": {
+   "wiki": "Synodontis multipunctatus",
+   "commons": "Synodontis multipunctatus"
+  },
+  "Stoplight loosejaw": {
+   "wiki": "Malacosteus niger",
+   "commons": "Malacosteus niger"
+  },
+  "Deep sea octopus": {
+   "wiki": "Graneledone boreopacifica",
+   "commons": "Graneledone boreopacifica"
+  }
+ },
+ "animals-insects.json": {
+  "Amazon ant": {
+   "wiki": "Polyergus",
+   "commons": "Polyergus ant"
+  },
+  "Rebel slave ants": {
+   "wiki": "Temnothorax longispinosus",
+   "commons": "Temnothorax longispinosus"
+  },
+  "Leafcutter ant": {
+   "wiki": "Leafcutter ant",
+   "commons": "Leafcutter ant carrying leaf"
+  },
+  "Exploding ant": {
+   "wiki": "Colobopsis explodens",
+   "commons": "Colobopsis explodens"
+  },
+  "Army ant": {
+   "wiki": "Eciton burchellii",
+   "commons": "Eciton burchellii army ant"
+  },
+  "Honeypot ant": {
+   "wiki": "Honeypot ant",
+   "commons": "Honeypot ant replete"
+  },
+  "Funeral ants": {
+   "wiki": "Pogonomyrmex badius",
+   "commons": "Pogonomyrmex badius ant"
+  },
+  "Matabele ant": {
+   "wiki": "Megaponera",
+   "commons": "Megaponera analis ant"
+  },
+  "Self-sealing ant": {
+   "wiki": "Forelius pusillus",
+   "commons": "Forelius pusillus ant"
+  },
+  "Aphid-farming ants": {
+   "wiki": "Black garden ant",
+   "commons": "Ant tending aphids"
+  },
+  "Fungus-growing termite": {
+   "wiki": "Macrotermes",
+   "commons": "Macrotermes termite mound"
+  },
+  "Blue backpack termite": {
+   "wiki": "Neocapritermes taracua",
+   "commons": "Neocapritermes taracua termite"
+  },
+  "Magnetic termite": {
+   "wiki": "Amitermes meridionalis",
+   "commons": "Magnetic termite mound"
+  },
+  "Japanese subterranean termite": {
+   "wiki": "Reticulitermes speratus",
+   "commons": "Reticulitermes speratus"
+  },
+  "Honeybee swarm": {
+   "wiki": "Swarming (honey bee)",
+   "commons": "Honey bee swarm"
+  },
+  "Japanese honeybee": {
+   "wiki": "Apis cerana japonica",
+   "commons": "Apis cerana japonica"
+  },
+  "Honeybee drone": {
+   "wiki": "Drone (bee)",
+   "commons": "Honey bee drone"
+  },
+  "Vulture bee": {
+   "wiki": "Vulture bee",
+   "commons": "Vulture bee Trigona"
+  },
+  "Bombardier beetle": {
+   "wiki": "Bombardier beetle",
+   "commons": "Bombardier beetle"
+  },
+  "Dung beetle": {
+   "wiki": "Scarabaeus satyrus",
+   "commons": "Dung beetle rolling ball"
+  },
+  "Australian jewel beetle": {
+   "wiki": "Julodimorpha bakewelli",
+   "commons": "Julodimorpha bakewelli"
+  },
+  "Femme fatale firefly": {
+   "wiki": "Photuris",
+   "commons": "Photuris firefly"
+  },
+  "Redback spider": {
+   "wiki": "Redback spider",
+   "commons": "Redback spider"
+  },
+  "Peacock spider": {
+   "wiki": "Maratus volans",
+   "commons": "Maratus volans peacock spider"
+  },
+  "Bolas spider": {
+   "wiki": "Bolas spider",
+   "commons": "Bolas spider Mastophora"
+  },
+  "Diving bell spider": {
+   "wiki": "Diving bell spider",
+   "commons": "Diving bell spider bubble"
+  },
+  "Portia jumping spider": {
+   "wiki": "Portia fimbriata",
+   "commons": "Portia fimbriata spider"
+  },
+  "Desert spider": {
+   "wiki": "Stegodyphus lineatus",
+   "commons": "Stegodyphus lineatus"
+  },
+  "Trashline orb weaver": {
+   "wiki": "Cyclosa",
+   "commons": "Cyclosa spider web"
+  },
+  "Ant-corpse assassin bug": {
+   "wiki": "Acanthaspis petax",
+   "commons": "Acanthaspis petax"
+  },
+  "European beewolf": {
+   "wiki": "European beewolf",
+   "commons": "European beewolf"
+  },
+  "Fig wasp": {
+   "wiki": "Fig wasp",
+   "commons": "Fig wasp"
+  },
+  "Alcon blue butterfly": {
+   "wiki": "Phengaris alcon",
+   "commons": "Phengaris alcon butterfly"
+  },
+  "Korean water strider": {
+   "wiki": "Gerris gracilicornis",
+   "commons": "Gerris water strider"
+  },
+  "Moorland hawker": {
+   "wiki": "Common hawker",
+   "commons": "Aeshna juncea dragonfly"
+  },
+  "Orchid mantis": {
+   "wiki": "Hymenopus coronatus",
+   "commons": "Orchid mantis Hymenopus coronatus"
+  },
+  "Desert locust": {
+   "wiki": "Desert locust",
+   "commons": "Desert locust"
+  }
+ },
+ "animals-parasites.json": {
+  "Green-banded broodsac": {
+   "wiki": "Leucochloridium paradoxum",
+   "commons": "Leucochloridium paradoxum snail"
+  },
+  "Toxoplasma": {
+   "wiki": "Toxoplasma gondii",
+   "commons": "Toxoplasma gondii"
+  },
+  "Lancet liver fluke": {
+   "wiki": "Dicrocoelium dendriticum",
+   "commons": "Dicrocoelium dendriticum"
+  },
+  "Killifish brain fluke": {
+   "wiki": "Euhaplorchis californiensis",
+   "commons": "Euhaplorchis californiensis fluke"
+  },
+  "Hairworm": {
+   "wiki": "Spinochordodes tellinii",
+   "commons": "Horsehair worm cricket"
+  },
+  "Emerald jewel wasp": {
+   "wiki": "Emerald cockroach wasp",
+   "commons": "Ampulex compressa wasp"
+  },
+  "Bodyguard caterpillar wasp": {
+   "wiki": "Glyptapanteles",
+   "commons": "Glyptapanteles caterpillar cocoons"
+  },
+  "Ladybird zombie wasp": {
+   "wiki": "Dinocampus coccinellae",
+   "commons": "Dinocampus coccinellae ladybug"
+  },
+  "Spider-web hijacking wasp": {
+   "wiki": "Hymenoepimecis argyraphaga",
+   "commons": "Hymenoepimecis argyraphaga"
+  },
+  "Tongue-eating louse": {
+   "wiki": "Cymothoa exigua",
+   "commons": "Cymothoa exigua fish"
+  },
+  "Crab castrator barnacle": {
+   "wiki": "Sacculina carcini",
+   "commons": "Sacculina carcini crab"
+  },
+  "Common cuckoo": {
+   "wiki": "Common cuckoo",
+   "commons": "Common cuckoo chick nest"
+  },
+  "Brown-headed cowbird": {
+   "wiki": "Brown-headed cowbird",
+   "commons": "Brown-headed cowbird"
+  },
+  "Greater honeyguide": {
+   "wiki": "Greater honeyguide",
+   "commons": "Greater honeyguide bird"
+  },
+  "Slave-making ant": {
+   "wiki": "Temnothorax americanus",
+   "commons": "Temnothorax americanus ant"
+  },
+  "Alcon and mountain Alcon blue": {
+   "wiki": "Phengaris alcon",
+   "commons": "Phengaris alcon butterfly"
+  },
+  "Magnificent frigatebird": {
+   "wiki": "Magnificent frigatebird",
+   "commons": "Magnificent frigatebird"
+  },
+  "Pearlfish": {
+   "wiki": "Pearlfish",
+   "commons": "Pearlfish sea cucumber"
+  },
+  "Candiru": {
+   "wiki": "Candiru (fish)",
+   "commons": "Vandellia cirrhosa candiru"
+  },
+  "Guinea worm": {
+   "wiki": "Dracunculus medinensis",
+   "commons": "Dracunculus medinensis Guinea worm"
+  },
+  "African eye worm": {
+   "wiki": "Loa loa",
+   "commons": "Loa loa eye worm"
+  },
+  "Human botfly": {
+   "wiki": "Dermatobia hominis",
+   "commons": "Dermatobia hominis botfly"
+  },
+  "Blood fluke": {
+   "wiki": "Schistosoma",
+   "commons": "Schistosoma mansoni"
+  },
+  "Wandering brain tapeworm": {
+   "wiki": "Spirometra erinaceieuropaei",
+   "commons": "Spirometra tapeworm"
+  },
+  "Salmon jellyfish parasite": {
+   "wiki": "Henneguya zschokkei",
+   "commons": "Henneguya zschokkei"
+  },
+  "Extra-leg frog fluke": {
+   "wiki": "Ribeiroia ondatrae",
+   "commons": "Ribeiroia ondatrae frog"
+  },
+  "Ant-decapitating fly": {
+   "wiki": "Pseudacteon",
+   "commons": "Pseudacteon phorid fly"
+  },
+  "Twisted-wing parasite": {
+   "wiki": "Xenos vesparum",
+   "commons": "Xenos vesparum wasp"
+  },
+  "Tree-top disease virus": {
+   "wiki": "Lymantria dispar multicapsid nuclear polyhedrosis virus",
+   "commons": "Lymantria dispar caterpillar"
+  },
+  "Duck spiny-headed worm": {
+   "wiki": "Polymorphus paradoxus",
+   "commons": "Polymorphus Acanthocephala Gammarus"
+  },
+  "Wolbachia": {
+   "wiki": "Wolbachia",
+   "commons": "Wolbachia bacteria"
+  },
+  "Russian-doll fish fluke": {
+   "wiki": "Gyrodactylus",
+   "commons": "Gyrodactylus salaris"
+  },
+  "Deep-sea anglerfish": {
+   "wiki": "Ceratioidei",
+   "commons": "Haplophryne mollis anglerfish"
+  },
+  "Cuckoo catfish": {
+   "wiki": "Synodontis multipunctatus",
+   "commons": "Synodontis multipunctatus"
+  },
+  "Malaria parasite": {
+   "wiki": "Plasmodium falciparum",
+   "commons": "Plasmodium falciparum malaria"
+  }
+ },
+ "animals-swarms.json": {
+  "Synchronous fireflies": {
+   "wiki": "Photinus carolinus",
+   "commons": "Synchronous fireflies Smoky Mountains"
+  },
+  "Red crab migration": {
+   "wiki": "Christmas Island red crab",
+   "commons": "Christmas Island red crab migration"
+  },
+  "Starling murmurations": {
+   "wiki": "Black sun (bird phenomenon)",
+   "commons": "Starling murmuration flock"
+  },
+  "Periodical cicadas": {
+   "wiki": "Periodical cicadas",
+   "commons": "Periodical cicada emergence"
+  },
+  "Monarch overwintering": {
+   "wiki": "Monarch Butterfly Biosphere Reserve",
+   "commons": "Monarch butterflies overwintering Mexico"
+  },
+  "Spider ballooning (angel hair)": {
+   "wiki": "Ballooning (spider)",
+   "commons": "Spider ballooning silk field"
+  },
+  "Jatinga bird phenomenon": {
+   "wiki": "Jatinga",
+   "commons": "Jatinga Assam"
+  },
+  "The sardine run": {
+   "wiki": "Sardine run",
+   "commons": "Sardine run South Africa"
+  },
+  "Radar-sized mayfly hatches": {
+   "wiki": "Mayfly",
+   "commons": "Mayfly swarm Mississippi"
+  },
+  "Desert locust plagues": {
+   "wiki": "Desert locust",
+   "commons": "Desert locust swarm"
+  },
+  "The Serengeti migration": {
+   "wiki": "Serengeti",
+   "commons": "Serengeti wildebeest migration"
+  },
+  "Bracken Cave bat emergence": {
+   "wiki": "Bracken Cave",
+   "commons": "Bracken Cave bat emergence"
+  },
+  "Bioluminescent bays": {
+   "wiki": "Mosquito Bay",
+   "commons": "Bioluminescent bay dinoflagellates"
+  },
+  "Coral mass spawning": {
+   "wiki": "Coral",
+   "commons": "Coral mass spawning"
+  },
+  "Army ant swarms and death spirals": {
+   "wiki": "Ant mill",
+   "commons": "Ant mill army ants"
+  },
+  "Bogong moth migration": {
+   "wiki": "Bogong moth",
+   "commons": "Bogong moth"
+  },
+  "Snow goose blizzards": {
+   "wiki": "Snow goose",
+   "commons": "Snow goose Bosque del Apache"
+  },
+  "Lake Natron flamingos": {
+   "wiki": "Lake Natron",
+   "commons": "Lake Natron lesser flamingos"
+  },
+  "Mass jellyfish blooms": {
+   "wiki": "Nomura's jellyfish",
+   "commons": "Jellyfish bloom swarm"
+  },
+  "Synchronised bamboo flowering and mautam": {
+   "wiki": "Mautam",
+   "commons": "Melocanna baccifera bamboo Mizoram"
+  },
+  "Pacific salmon runs": {
+   "wiki": "Salmon run",
+   "commons": "Pacific salmon run"
+  },
+  "The vanished Rocky Mountain locust": {
+   "wiki": "Rocky Mountain locust",
+   "commons": "Rocky Mountain locust"
+  }
+ }
+}

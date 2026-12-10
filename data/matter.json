@@ -43,7 +43,12 @@
    "type": "states",
    "what": "Cooled below 2.17 K (-270.98 °C), liquid helium-4 loses all viscosity and flows with zero friction. It climbs straight up the inside walls of an open beaker in a film 30 nanometres thick and drips off the bottom until the cup is empty.",
    "why": "At that temperature, a large fraction of the helium atoms drop into the same lowest quantum state and move as one unified body. Discovered independently by Pyotr Kapitsa in Moscow and John Allen and Don Misener in Cambridge, it also leaks through cracks too narrow for any normal gas.",
-   "tags": ["quantum", "cold", "zero friction"]
+   "tags": [
+    "quantum",
+    "cold",
+    "zero friction"
+   ],
+   "wiki": "Superfluid helium-4"
   },
   {
    "name": "Bose-Einstein condensate",
@@ -53,7 +58,13 @@
    "type": "states",
    "what": "A gas of rubidium atoms chilled to 170 nanokelvin, where thousands of separate atoms overlap and merge into a single quantum wave. Light passing through a condensate has been slowed down to 17 metres per second, slower than a racing bicycle.",
    "why": "Satyendra Nath Bose and Albert Einstein predicted this fifth state of matter in 1924, but lasers and magnetic traps took 70 years to get cold enough to make it. Eric Cornell and Carl Wieman created the first sample at JILA in Boulder.",
-   "tags": ["quantum", "ultracold", "fifth state"]
+   "tags": [
+    "quantum",
+    "ultracold",
+    "fifth state"
+   ],
+   "wiki": "Bose–Einstein condensate",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/QuantumPhaseTransition.svg/960px-QuantumPhaseTransition.svg.png"
   },
   {
    "name": "Oobleck (shear-thickening fluid)",
@@ -63,7 +74,13 @@
    "type": "states",
    "what": "A simple mix of two parts cornflour to one part water flows like thick cream when poured slowly, yet snaps into a hard solid the instant you punch it. Fill a swimming pool with it and you can sprint across the surface, but stop moving and you sink.",
    "why": "Sudden impact forces the water out from between the starch grains so they jam against each other like wet sand. Scientists call it a shear-thickening non-Newtonian fluid; the nickname comes from a 1949 Dr Seuss book, and similar liquids are tested in flexible body armour.",
-   "tags": ["non-newtonian", "kitchen physics", "impact"]
+   "tags": [
+    "non-newtonian",
+    "kitchen physics",
+    "impact"
+   ],
+   "wiki": "Dilatant",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/12/Shear_rate_vs._Shear_stress.png"
   },
   {
    "name": "Metallic hydrogen",
@@ -73,7 +90,14 @@
    "type": "states",
    "what": "Squeeze hydrogen gas to roughly 495 gigapascals, nearly five million atmospheres, and the lightest element should turn into a shiny metal. Theory suggests it could even be a room-temperature superconductor and a rocket fuel far stronger than any chemical propellant.",
    "why": "Eugene Wigner and Hillard Bell Huntington predicted it in 1935, and Jupiter's deep interior is thought to be full of it. In 2017 Isaac Silvera and Ranga Dias at Harvard claimed to have made a tiny speck in a diamond anvil cell, but rival labs dispute the measurement and the sample disappeared when the diamond broke.",
-   "tags": ["high pressure", "disputed", "superconductor"]
+   "tags": [
+    "high pressure",
+    "disputed",
+    "superconductor"
+   ],
+   "wiki": "Metallic hydrogen",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/U.S._Department_of_Energy_-_Science_-_362_034_001_%289578287808%29.jpg/960px-U.S._Department_of_Energy_-_Science_-_362_034_001_%289578287808%29.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:U.S._Department_of_Energy_-_Science_-_362_034_001_(9578287808).jpg"
   },
   {
    "name": "Time crystals",
@@ -83,7 +107,13 @@
    "type": "states",
    "what": "Ordinary crystals repeat a pattern of atoms in space; a time crystal repeats a pattern in time, flipping its atomic spins back and forth at a fixed rhythm. Even though a laser nudges it periodically, the crystal ticks at a slower fraction of that beat and absorbs no net energy.",
    "why": "Nobel laureate Frank Wilczek proposed the idea in 2012, and critics first proved his original version impossible. Teams at the University of Maryland and Harvard then built a workable driven version in 2016 using trapped ytterbium ions and flaws in diamond.",
-   "tags": ["quantum", "symmetry", "phase"]
+   "tags": [
+    "quantum",
+    "symmetry",
+    "phase"
+   ],
+   "wiki": "Time crystal",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/QuantumPhaseTransition.svg/960px-QuantumPhaseTransition.svg.png"
   },
   {
    "name": "Supercritical fluids",
@@ -93,7 +123,14 @@
    "type": "states",
    "what": "Heat and compress a substance past its critical point and the boundary between liquid and gas vanishes completely. The fluid fills a vessel like a gas while dissolving solids like a liquid, with no surface tension at all.",
    "why": "Charles Cagniard de la Tour discovered the effect in 1822 by heating alcohol in a sealed cannon barrel with a flint ball inside to listen for splashes. Supercritical carbon dioxide (above 31.1 °C and 73 atmospheres) is now used to decaffeinate coffee, and supercritical water occurs naturally at deep-sea hydrothermal vents.",
-   "tags": ["pressure", "phase", "industrial"]
+   "tags": [
+    "pressure",
+    "phase",
+    "industrial"
+   ],
+   "wiki": "Supercritical fluid",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Critical_carbon_dioxide-3.jpg/960px-Critical_carbon_dioxide-3.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Critical_carbon_dioxide-3.jpg"
   },
   {
    "name": "Prince Rupert's drop",
@@ -103,7 +140,13 @@
    "type": "materials",
    "what": "A tadpole-shaped tear of glass whose rounded head can take a full hammer blow or shatter a lead bullet without breaking. Yet nip the hair-thin tail with pliers and the entire drop explodes into fine powder in less than a millisecond.",
    "why": "Dropping molten glass into cold water cools the outer skin first into a rigid shell, while the shrinking core pulls the outside into huge compressive stress. Crack the tail and a shock wave races through the glass at over 1,400 metres per second; Prince Rupert of the Rhine brought the curiosities to King Charles II in 1660.",
-   "tags": ["glass", "stress", "shatter"]
+   "tags": [
+    "glass",
+    "stress",
+    "shatter"
+   ],
+   "wiki": "Prince Rupert's drop",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Prince_Ruperts_drops.jpg/960px-Prince_Ruperts_drops.jpg"
   },
   {
    "name": "Silica aerogel",
@@ -113,7 +156,13 @@
    "type": "materials",
    "what": "A ghostly blue solid that is up to 99.8% air, nicknamed frozen smoke. A block the size of an adult human weighs less than a kilogram, yet a thin slab can shield a flower from a blowtorch held right underneath it.",
    "why": "Samuel Kistler invented it in 1931 on a bet that he could replace the liquid inside a jelly with gas without letting the solid network collapse. NASA used tiles of silica aerogel on the Stardust spacecraft to catch fast-moving comet dust intact without melting it.",
-   "tags": ["ultralight", "insulator", "space"]
+   "tags": [
+    "ultralight",
+    "insulator",
+    "space"
+   ],
+   "wiki": "Aerogel",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Aerogel_hand.jpg"
   },
   {
    "name": "Graphene",
@@ -123,7 +172,13 @@
    "type": "materials",
    "what": "A honeycomb sheet of carbon just one atom thick, roughly 200 times stronger than steel by weight. It is almost completely transparent, bends like cling film and conducts electricity better than copper.",
    "why": "Andre Geim and Konstantin Novoselov isolated it at the University of Manchester in 2004 by peeling flakes off a lump of pencil graphite with ordinary sticky tape. Their Friday-night experiment won the 2010 Nobel Prize in Physics.",
-   "tags": ["carbon", "2d material", "strength"]
+   "tags": [
+    "carbon",
+    "2d material",
+    "strength"
+   ],
+   "wiki": "Graphene",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Graphen.jpg/960px-Graphen.jpg"
   },
   {
    "name": "Ferrofluid",
@@ -133,7 +188,13 @@
    "type": "materials",
    "what": "An ink-black oil that behaves like a normal liquid until a magnet comes near, when it suddenly bristles into sharp, rigid cones. Move the magnet and the spiky crown glides across the dish like a living hedgehog.",
    "why": "NASA engineer Steve Papell invented it in 1963 to pull liquid rocket fuel towards engine pumps in zero gravity using magnets. It is packed with iron-oxide particles about 10 nanometres wide, coated in soap-like molecules so they never clump together.",
-   "tags": ["magnetic", "liquid", "nasa"]
+   "tags": [
+    "magnetic",
+    "liquid",
+    "nasa"
+   ],
+   "wiki": "Ferrofluid",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Ferrofluid_Magnet_under_glass_edit.jpg/960px-Ferrofluid_Magnet_under_glass_edit.jpg"
   },
   {
    "name": "Nitinol (shape-memory metal)",
@@ -143,7 +204,13 @@
    "type": "materials",
    "what": "A wire made of equal parts nickel and titanium can be crumpled into a messy knot at room temperature, then dropped into hot water where it snaps instantly back into a straight line or pre-set shape. It can repeat the trick thousands of times without tiring.",
    "why": "Heating shifts its crystal structure from a soft, bendable arrangement to a stiff, ordered one that remembers how it was trained in a furnace. Discovered at the US Naval Ordnance Laboratory in 1959, it is now used in self-expanding heart stents and bendy spectacle frames.",
-   "tags": ["alloy", "memory", "medical"]
+   "tags": [
+    "alloy",
+    "memory",
+    "medical"
+   ],
+   "wiki": "Nickel titanium",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Nitinol_draht.jpg/960px-Nitinol_draht.jpg"
   },
   {
    "name": "Quasicrystals",
@@ -153,7 +220,13 @@
    "type": "materials",
    "what": "Crystals whose atoms are strictly ordered yet never repeat in a regular grid, showing fivefold and tenfold symmetry that textbooks once declared impossible. They are hard, slippery and poor conductors of heat.",
    "why": "Dan Shechtman spotted the first one in an aluminium-manganese alloy in 1982 and was ridiculed by senior chemists before winning the 2011 Nobel Prize. In 2009 scientists confirmed natural quasicrystals inside the Khatyrka meteorite from eastern Russia, formed in a violent asteroid collision billions of years ago.",
-   "tags": ["crystal", "meteorite", "symmetry"]
+   "tags": [
+    "crystal",
+    "meteorite",
+    "symmetry"
+   ],
+   "wiki": "Quasicrystal",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Quasicrystal1.jpg"
   },
   {
    "name": "Gallium",
@@ -163,7 +236,13 @@
    "type": "elements",
    "what": "A bright silvery metal that sits solid on a desk yet melts at 29.76 °C, turning into a mirror-like puddle in a warm hand. Pour a drop onto a solid aluminium block and it creeps between the metal grains, making the block crumble like wet cardboard.",
    "why": "Its atoms pair up into weak bonds that break at body temperature, even though the liquid does not boil until 2,400 °C. Paul-Emile Lecoq de Boisbaudran discovered it in 1875, matching a gap Dmitri Mendeleev had predicted in his periodic table.",
-   "tags": ["metal", "low melting", "embrittlement"]
+   "tags": [
+    "metal",
+    "low melting",
+    "embrittlement"
+   ],
+   "wiki": "Gallium",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Gallium_bar_cracked_open_to_show_crystal_structure_with_scale_1.png/960px-Gallium_bar_cracked_open_to_show_crystal_structure_with_scale_1.png"
   },
   {
    "name": "Osmium",
@@ -173,7 +252,13 @@
    "type": "elements",
    "what": "The densest naturally occurring element on Earth at 22.59 grams per cubic centimetre, almost twice as heavy as lead. A standard shoebox filled with solid osmium would weigh more than 160 kilograms.",
    "why": "Tightly packed atoms with heavy nuclei squeeze enormous mass into a tiny crystal lattice. Smithson Tennant isolated it in 1803 from platinum ore residue and named it from the Greek word for smell, because its oxide gives off a pungent, toxic stench of garlic and chlorine.",
-   "tags": ["densest", "heavy metal", "toxic"]
+   "tags": [
+    "densest",
+    "heavy metal",
+    "toxic"
+   ],
+   "wiki": "Osmium",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Osmium_crystals.jpg/960px-Osmium_crystals.jpg"
   },
   {
    "name": "Francium",
@@ -183,7 +268,12 @@
    "type": "elements",
    "what": "The rarest naturally occurring alkali metal: geologists estimate there are only 20 to 30 grams of francium in Earth's entire crust at any moment. Nobody has ever held or seen a visible lump of it.",
    "why": "Its longest-lived isotope, francium-223, has a half-life of just 22 minutes before decaying into radium or astatine. Marguerite Perey discovered it in 1939 at the Curie Institute, and it was the last naturally occurring element ever found.",
-   "tags": ["radioactive", "rare", "alkali"]
+   "tags": [
+    "radioactive",
+    "rare",
+    "alkali"
+   ],
+   "wiki": "Francium"
   },
   {
    "name": "Astatine",
@@ -193,7 +283,13 @@
    "type": "elements",
    "what": "Even scarcer than francium, with less than one gram thought to exist naturally across the whole of Earth's crust at any instant. If you somehow gathered a visible crumb, its own radioactive heat would instantly boil it into vapour.",
    "why": "Its most stable isotope lasts only 8.1 hours, so its bulk appearance is still inferred from calculations rather than direct sight. Dale Corson, Kenneth MacKenzie and Emilio Segre first made it in a cyclotron in 1940, naming it from the Greek word for unstable.",
-   "tags": ["radioactive", "rarest", "unstable"]
+   "tags": [
+    "radioactive",
+    "rarest",
+    "unstable"
+   ],
+   "wiki": "Astatine",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Glow_from_a_sample_of_astatine_%28cropped%29.jpg/960px-Glow_from_a_sample_of_astatine_%28cropped%29.jpg"
   },
   {
    "name": "Caesium",
@@ -203,7 +299,13 @@
    "type": "elements",
    "what": "A pale gold metal that melts on a warm summer day at 28.5 °C and explodes violently on contact with water, even with ice as cold as -116 °C. Inside atomic clocks, 9,192,631,770 vibrations of a caesium-133 atom officially define one second.",
    "why": "Its single outer electron sits so far from the nucleus that it rips away with almost no effort, driving fierce reactivity. Robert Bunsen and Gustav Kirchhoff discovered it in 1860 by spotting two bright sky-blue lines in mineral water spectra.",
-   "tags": ["explosive", "atomic clock", "alkali"]
+   "tags": [
+    "explosive",
+    "atomic clock",
+    "alkali"
+   ],
+   "wiki": "Caesium",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Cesium.jpg/960px-Cesium.jpg"
   },
   {
    "name": "Oganesson",
@@ -213,7 +315,12 @@
    "type": "elements",
    "what": "Element 118, the heaviest element yet confirmed, with only about five atoms ever detected in human history. Each atom survives for less than a millisecond before splitting apart.",
    "why": "A Russian and American team led by Yuri Oganessian forged it by firing calcium ions into a californium target for months. Although it sits at the bottom of the noble gas column, relativistic effects on its fast-moving electrons are predicted to make it a solid at room temperature.",
-   "tags": ["superheavy", "synthetic", "fleeting"]
+   "tags": [
+    "superheavy",
+    "synthetic",
+    "fleeting"
+   ],
+   "wiki": "Oganesson"
   },
   {
    "name": "Vantablack",
@@ -223,7 +330,13 @@
    "type": "light_sound",
    "what": "A coating made of millions of microscopic carbon nanotubes standing upright like a forest, absorbing 99.965% of visible light. Coat a crumpled sheet of aluminium foil in it and every crease disappears, leaving what looks like a flat hole cut out of space.",
    "why": "Light entering the nanotube forest bounces endlessly between the walls until it turns into heat instead of escaping to your eye. Surrey NanoSystems unveiled it in 2014 for telescope baffles, and an MIT nanotube film pushed absorption even further to 99.995% in 2019.",
-   "tags": ["darkest", "nanotubes", "optics"]
+   "tags": [
+    "darkest",
+    "nanotubes",
+    "optics"
+   ],
+   "wiki": "Vantablack",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Vantablack_02.JPG/960px-Vantablack_02.JPG"
   },
   {
    "name": "Triboluminescence",
@@ -233,7 +346,13 @@
    "type": "light_sound",
    "what": "Light produced purely by crushing, scratching or peeling solid matter. Bite a wintergreen mint in a dark room and it flashes blue; unroll ordinary Scotch tape inside a vacuum chamber and it emits X-rays strong enough to photograph a finger bone.",
    "why": "Tearing crystals or adhesive apart rips positive and negative charges apart until microscopic lightning leaps the gap. Francis Bacon noted glowing scraped sugar in 1605, and UCLA physicists demonstrated the sticky-tape X-ray machine in 2008.",
-   "tags": ["light", "x-rays", "everyday"]
+   "tags": [
+    "light",
+    "x-rays",
+    "everyday"
+   ],
+   "wiki": "Triboluminescence",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Triboluminescence_of_L-Nicotin_salicylat.JPG/960px-Triboluminescence_of_L-Nicotin_salicylat.JPG"
   },
   {
    "name": "Piezoelectric quartz",
@@ -243,7 +362,13 @@
    "type": "light_sound",
    "what": "Squeeze a quartz crystal and it produces an electric voltage; feed a voltage into it and it bends and vibrates with mechanical precision. A tiny tuning fork of quartz inside a cheap wristwatch vibrates exactly 32,768 times every second.",
    "why": "Quartz has an asymmetric crystal lattice, so pressing it shifts the balance of positive and negative charges inside. Brothers Jacques and Pierre Curie discovered the effect in 1880, and today it runs everything from gas-lighter sparks to sonar and medical ultrasound.",
-   "tags": ["crystal", "electricity", "timekeeping"]
+   "tags": [
+    "crystal",
+    "electricity",
+    "timekeeping"
+   ],
+   "wiki": "Piezoelectricity",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Piezoelectric_balance_presented_by_Pierre_Curie_to_Lord_Kelvin%2C_Hunterian_Museum%2C_Glasgow.jpg/960px-Piezoelectric_balance_presented_by_Pierre_Curie_to_Lord_Kelvin%2C_Hunterian_Museum%2C_Glasgow.jpg"
   },
   {
    "name": "Sonoluminescence",
@@ -253,7 +378,13 @@
    "type": "light_sound",
    "what": "Blasting a tiny gas bubble suspended in water with intense ultrasound makes it shrink to a fraction of its size and emit a sharp flash of blue light lasting a few trillionths of a second. Inside that collapsing pinpoint, the gas briefly reaches at least 10,000 °C, hotter than the surface of the Sun.",
    "why": "Sound waves trap and violently crush the bubble, compressing the gas inside faster than heat can escape. First seen by H. Frenzel and H. Schultes in 1934, the effect is nicknamed a star in a jar, and the exact light-making mechanism is still studied.",
-   "tags": ["sound", "light", "cavitation"]
+   "tags": [
+    "sound",
+    "light",
+    "cavitation"
+   ],
+   "wiki": "Sonoluminescence",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/91/Single_bubble_cropped.jpg"
   },
   {
    "name": "Cherenkov radiation",
@@ -263,7 +394,13 @@
    "type": "light_sound",
    "what": "The eerie electric-blue glow shining around submerged fuel rods in a water-cooled nuclear reactor. It is the optical equivalent of a sonic boom, created when a particle outruns light.",
    "why": "Nothing beats light in a vacuum, but light slows to about 75% of its top speed in water, allowing fast electrons from nuclear decay to overtake it and drag a cone of blue light behind them. Pavel Cherenkov spotted it in 1934, sharing the 1958 Nobel Prize with the theorists who explained it.",
-   "tags": ["nuclear", "blue glow", "relativity"]
+   "tags": [
+    "nuclear",
+    "blue glow",
+    "relativity"
+   ],
+   "wiki": "Cherenkov radiation",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Advanced_Test_Reactor.jpg/960px-Advanced_Test_Reactor.jpg"
   },
   {
    "name": "Thermite",
@@ -273,7 +410,13 @@
    "type": "reactions",
    "what": "A dull grey powder of aluminium and rust that takes about 1,600 °C to ignite, yet once lit burns at roughly 2,500 °C and pours out a stream of white-hot molten iron. It burns fiercely underwater and cannot be smothered with sand or carbon dioxide.",
    "why": "Aluminium steals oxygen straight from the iron oxide, so the reaction carries its own oxygen supply. Hans Goldschmidt developed it in 1893 to extract pure metals, and railway crews still use it every day to weld steel rails into seamless track.",
-   "tags": ["heat", "welding", "redox"]
+   "tags": [
+    "heat",
+    "welding",
+    "redox"
+   ],
+   "wiki": "Thermite",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Thermite_mix.jpg/960px-Thermite_mix.jpg"
   },
   {
    "name": "Cold welding in space",
@@ -283,7 +426,12 @@
    "type": "reactions",
    "what": "Press two clean, flat pieces of the same metal together in the vacuum of space and they fuse permanently into one solid block without any heat or melting. The atoms at the boundary simply cannot tell where one piece ends and the other begins.",
    "why": "On Earth, air instantly coats bare metal in an invisible skin of oxide that keeps surfaces separate; in vacuum, rubbing strips that shield away for good. Spacecraft hinges need special coatings to stop seizing, and engineers linked vacuum friction and worn lubricant to the jammed main antenna on NASA's Galileo probe in 1991.",
-   "tags": ["vacuum", "metals", "spacecraft"]
+   "tags": [
+    "vacuum",
+    "metals",
+    "spacecraft"
+   ],
+   "wiki": "Cold welding"
   },
   {
    "name": "Chlorine trifluoride",
@@ -293,7 +441,13 @@
    "type": "reactions",
    "what": "A pale greenish gas so aggressively oxidising that it sets fire on contact to glass, sand, asbestos, human flesh and things that have already been burned. In the 1950s a spill of nearly a tonne at a US plant burned straight through 30 centimetres of concrete and 90 centimetres of gravel beneath it.",
    "why": "It is a stronger oxidiser than oxygen itself, tearing electrons from almost any substance it touches and exploding on contact with water. Discovered by Otto Ruff and Herbert Krug in 1930, it was tested as a rocket oxidiser before engineers decided it was too terrifying to handle, though chip factories still use tiny amounts to clean chambers.",
-   "tags": ["oxidiser", "hazardous", "fluorine"]
+   "tags": [
+    "oxidiser",
+    "hazardous",
+    "fluorine"
+   ],
+   "wiki": "Chlorine trifluoride",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Chlorine_trifluoride.png/960px-Chlorine_trifluoride.png"
   },
   {
    "name": "Leidenfrost effect",
@@ -303,7 +457,13 @@
    "type": "reactions",
    "what": "Splash water onto a frying pan heated past about 193 °C and the drops stop boiling away instantly; instead they skate smoothly across the metal for up to a minute. The same effect lets a wet hand dip briefly into molten lead or liquid nitrogen without burning, though a fraction of a second too long causes severe injury.",
    "why": "The bottom of the drop flashes immediately into a thin cushion of steam that lifts the liquid off the hot surface and slows heat transfer. German doctor Johann Gottlob Leidenfrost documented the floating drops in 1756.",
-   "tags": ["vapour", "heat", "everyday"]
+   "tags": [
+    "vapour",
+    "heat",
+    "everyday"
+   ],
+   "wiki": "Leidenfrost effect",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Leidenfrost_droplet.svg/960px-Leidenfrost_droplet.svg.png"
   },
   {
    "name": "Belousov-Zhabotinsky reaction",
@@ -313,7 +473,13 @@
    "type": "reactions",
    "what": "A stirred chemical cocktail that refuses to settle down, instead cycling back and forth between yellow and colourless, or red and blue, every minute for half an hour. Poured into a shallow dish, it grows expanding target rings and spiral waves all on its own.",
    "why": "Competing feedback loops of bromine chemistry push the mixture past one colour, then flip it back until the fuel runs out. Boris Belousov's 1951 discovery was rejected by journals as breaking the laws of thermodynamics until Anatol Zhabotinsky verified it in 1961.",
-   "tags": ["oscillating", "patterns", "chemistry"]
+   "tags": [
+    "oscillating",
+    "patterns",
+    "chemistry"
+   ],
+   "wiki": "Belousov–Zhabotinsky reaction",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/d9/The_Belousov-Zhabotinsky_Reaction.gif"
   },
   {
    "name": "The Pitch drop experiment",
@@ -323,7 +489,13 @@
    "type": "records",
    "what": "A funnel full of black bitumen pitch that shatters like glass if hit with a hammer, yet slowly drips like honey at room temperature. In nearly a century, only nine drops have fallen, roughly one every eight to twelve years.",
    "why": "Thomas Parnell set it up at the University of Queensland in 1927 to prove that pitch is a liquid roughly 230 billion times more viscous than water. Its custodian for 52 years, John Mainstone, never saw a single drop fall live; a webcam finally caught the ninth drop snapping off in April 2014.",
-   "tags": ["viscosity", "slowest", "long experiment"]
+   "tags": [
+    "viscosity",
+    "slowest",
+    "long experiment"
+   ],
+   "wiki": "Pitch drop experiment",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/University_of_Queensland_Pitch_drop_experiment-white_bg.jpg/960px-University_of_Queensland_Pitch_drop_experiment-white_bg.jpg"
   },
   {
    "name": "Hottest temperature made on Earth",
@@ -333,7 +505,13 @@
    "type": "records",
    "what": "Inside CERN's Large Hadron Collider, head-on collisions of lead ions briefly reached about 5.5 trillion °C, more than 350,000 times hotter than the core of the Sun. The speck of superheated matter vanished in less than a trillionth of a trillionth of a second.",
    "why": "At that energy, protons and neutrons themselves melt into a free-flowing soup called quark-gluon plasma. The ALICE detector recorded the record in 2012, recreating the state of the whole universe a few microseconds after the Big Bang.",
-   "tags": ["hottest", "plasma", "collider"]
+   "tags": [
+    "hottest",
+    "plasma",
+    "collider"
+   ],
+   "wiki": "Quark–gluon plasma",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/PhasDiagQGP.png/960px-PhasDiagQGP.png"
   },
   {
    "name": "Coldest temperature made on Earth",
@@ -343,7 +521,14 @@
    "type": "records",
    "what": "Physicists chilled a cloud of 100,000 rubidium atoms to 38 picokelvin, just 38 trillionths of a degree above absolute zero (-273.15 °C). At that chill, atoms drift slower than a millimetre per second.",
    "why": "To stop gravity from pulling the atoms out of their magnetic trap, researchers at the University of Bremen dropped the entire experiment down a 120-metre vacuum tower in 2021. Magnetic lenses gently braked the expanding gas during two seconds of weightless free fall.",
-   "tags": ["coldest", "absolute zero", "free fall"]
+   "tags": [
+    "coldest",
+    "absolute zero",
+    "free fall"
+   ],
+   "wiki": "Fallturm Bremen",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/98/Bremen_fallturm2.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Bremen_fallturm2.jpg"
   },
   {
    "name": "Neutron star matter (nuclear pasta)",
@@ -353,7 +538,13 @@
    "type": "records",
    "what": "When a massive star collapses into a neutron star 20 kilometres wide, gravity crushes atoms so hard that a single teaspoon of the matter weighs roughly two billion tonnes. Deep in the star's crust, nuclear matter twists into tangled rods and sheets nicknamed nuclear pasta, estimated to be 10 billion times stronger than steel.",
    "why": "Immense gravity squeezes protons and electrons together into neutrons, while competing nuclear attraction and electric repulsion force the crust into shapes like spaghetti and lasagne. Jocelyn Bell Burnell discovered the first neutron star in 1967, and theorists proposed nuclear pasta in 1983.",
-   "tags": ["densest", "strongest", "astrophysics"]
+   "tags": [
+    "densest",
+    "strongest",
+    "astrophysics"
+   ],
+   "wiki": "Nuclear pasta",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Neutron_star_cross_section.svg/960px-Neutron_star_cross_section.svg.png"
   },
   {
    "name": "Highest static pressure on Earth",
@@ -363,7 +554,13 @@
    "type": "records",
    "what": "Squeezing microscopic samples between two tiny tips of nanocrystalline diamond has reached static pressures above 1,000 gigapascals, or 10 million atmospheres. That is nearly three times the crushing pressure at the centre of Earth's inner core.",
    "why": "Natalia Dubrovinskaia and Leonid Dubrovinsky developed double-stage diamond anvil cells in Bayreuth to push past the cracking point of ordinary gems. Under such pressure, familiar rules collapse: oxygen turns metallic and ordinary table salt forms forbidden formulas such as Na3Cl.",
-   "tags": ["pressure", "diamond anvil", "exotic chemistry"]
+   "tags": [
+    "pressure",
+    "diamond anvil",
+    "exotic chemistry"
+   ],
+   "wiki": "Diamond anvil cell",
+   "noimg": true
   },
   {
    "name": "Carbyne (linear acetylenic carbon)",
@@ -373,7 +570,13 @@
    "type": "records",
    "what": "A single-atom-wide chain of carbon atoms predicted to be twice as stiff as graphene and roughly 40 times stiffer than diamond, making it the strongest material ever calculated. Free chains snap or explode on contact with each other, so for decades chemists thought long ones could never exist.",
    "why": "In 2016 a team led by Thomas Pichler at the University of Vienna grew stable carbyne chains more than 6,000 atoms long by shielding them inside double-walled carbon nanotubes. The outer tube acts as a microscopic armour sleeve that stops the chain reacting with the outside world.",
-   "tags": ["carbon", "strongest", "nanotech"]
+   "tags": [
+    "carbon",
+    "strongest",
+    "nanotech"
+   ],
+   "wiki": "Linear acetylenic carbon",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Carbyne_TEM.jpg"
   }
  ],
  "patterns": {

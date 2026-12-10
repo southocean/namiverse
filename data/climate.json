@@ -1,0 +1,703 @@
+{
+ "category": "climate",
+ "title": "Weather and climate extremes",
+ "intro": "The hottest, coldest, wettest, driest, windiest and strangest weather records on Earth, all driven by air, water, rock and sunlight alone. These edge cases show how thin the band of comfortable climate really is, and how small shifts in geography can turn one valley into a furnace and the next into a rainforest.",
+ "types": {
+  "heat": {
+   "l": "Scorching heat",
+   "c": "#c92a2a",
+   "d": "Basins, deserts and humid coasts pushed to the edge of what life can bear: Death Valley, Dallol, the Lut Desert and Jacobabad."
+  },
+  "cold": {
+   "l": "Bitter cold",
+   "c": "#1864ab",
+   "d": "High ice sheets and trapped inland valleys where air freezes steel and breath crackles: Vostok Station, Oymyakon, Klinck Station and Ust-Shchuger."
+  },
+  "wet": {
+   "l": "Relentless rain and snow",
+   "c": "#0b7285",
+   "d": "Mountain walls that wring oceans dry in monsoons, cyclones or winter blizzards: Mawsynram, Tutunendo, Mount Baker and Foc-Foc."
+  },
+  "dry": {
+   "l": "Hyper-arid worlds",
+   "c": "#b45309",
+   "d": "Places where rain can vanish for years or millennia, or where human diversion dried a sea: the Atacama, McMurdo Dry Valleys, Wadi Halfa and the Aral Sea."
+  },
+  "wind": {
+   "l": "Fiercest winds",
+   "c": "#495057",
+   "d": "Coasts, summits and corridors hammered by cyclones, katabatic torrents or endless westerlies: Barrow Island, Commonwealth Bay, Mount Washington and the 120-day wind of Sistan."
+  },
+  "swings": {
+   "l": "Wild swings and anomalies",
+   "c": "#862e9c",
+   "d": "Sudden temperature leaps, freak snowfalls and climates that break the rules of their latitude: Spearfish, Verkhoyansk, Aïn Séfra and Svalbard."
+  },
+  "records": {
+   "l": "Freak weather records",
+   "c": "#237032",
+   "d": "Single storms and atmospheric outliers that set the outer limits of hail, pressure and lightning: Vivian's giant hailstone, Super Typhoon Tip, megaflashes and Bogor."
+  }
+ },
+ "entries": [
+  {
+   "name": "Furnace Creek, Death Valley",
+   "where": "California, USA",
+   "region": "Americas",
+   "when": "Summer (record 10 Jul 1913)",
+   "type": "heat",
+   "what": "Furnace Creek holds the official World Meteorological Organization air temperature record at 56.7 C, logged on 10 July 1913. That 1913 reading is disputed by several climate historians, who suspect observer error or heat radiated from nearby surfaces, especially after the WMO disqualified Libya's 58 C claim from 1922 in 2012. Even without 1913, modern calibrated sensors at Furnace Creek reached 54.4 C in both August 2020 and July 2021.",
+   "why": "The valley floor sits 86 metres below sea level, walled in by steep mountain ranges that block cool Pacific air. Sinking air compresses and heats up, while bare rock traps solar radiation and reradiates it into the narrow trough.",
+   "tags": [
+    "heat",
+    "record",
+    "desert",
+    "disputed"
+   ],
+   "wiki": "Furnace Creek, California",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Furnace_Creek_Ranch_Entrance_2.JPG/960px-Furnace_Creek_Ranch_Entrance_2.JPG"
+  },
+  {
+   "name": "Dallol, Danakil Depression",
+   "where": "Afar Region, Ethiopia",
+   "region": "Africa",
+   "when": "Ongoing (measured 1960 to 1966)",
+   "type": "heat",
+   "what": "Dallol holds the record for the highest average year-round temperature of any inhabited place, with a mean annual temperature of 34.6 C recorded at its former mining camp from 1960 to 1966. Average daily highs stayed above 41 C, and even the coolest months rarely dipped below 25 C at night. Today the settlement is a ghost town of salt blocks surrounded by acid springs.",
+   "why": "Dallol lies about 125 metres below sea level in the East African Rift, close to the equator and shielded from sea breezes by coastal hills. Shallow magma beneath the salt flat adds geothermal warmth to an already scorching desert basin.",
+   "tags": [
+    "heat",
+    "average",
+    "desert",
+    "rift"
+   ],
+   "wiki": "Dallol (ghost town)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Ruins_of_Dallol%2C_Ethiopia.jpg/960px-Ruins_of_Dallol%2C_Ethiopia.jpg"
+  },
+  {
+   "name": "Dasht-e Lut surface heat",
+   "where": "Kerman and Sistan-Baluchestan, Iran",
+   "region": "South & West Asia",
+   "when": "Summer (records 2005 and 2021)",
+   "type": "heat",
+   "what": "Satellite sensors measured the ground surface of the Lut Desert at 70.7 C in 2005, and a higher-resolution 2021 study found land surface temperatures reaching 80.8 C, a mark shared only with parts of Mexico's Sonoran Desert. That is ground temperature rather than air temperature, hot enough to fry an egg on bare gravel. A wide stretch of the central basin has no plants and almost no visible animal life.",
+   "why": "A vast plain of dark volcanic pebbles and wind-carved clay ridges lies surrounded by mountains that block moist air. With virtually no water to evaporate and dark stone absorbing sunlight, the surface bakes far hotter than the air above it.",
+   "tags": [
+    "heat",
+    "satellite",
+    "surface",
+    "desert"
+   ],
+   "wiki": "Lut Desert",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Dasht-e_Lut_Desert_in_Kerman_Province_02.jpg/960px-Dasht-e_Lut_Desert_in_Kerman_Province_02.jpg"
+  },
+  {
+   "name": "Jacobabad and Persian Gulf wet-bulb limits",
+   "where": "Sindh, Pakistan, and the Persian Gulf coast",
+   "region": "South & West Asia",
+   "when": "May to August (spikes since 2005)",
+   "type": "heat",
+   "what": "Jacobabad in Pakistan and coastal spots such as Ras Al Khaimah in the UAE and Bandar Mahshahr in Iran have briefly crossed a wet-bulb temperature of 35 C. Wet-bulb temperature combines heat and humidity; at 35 C, sweat can no longer evaporate fast enough to cool a resting human body, making outdoor exposure fatal within hours. Recent physiological studies suggest the practical limit for humans may be closer to 31 C.",
+   "why": "In the Persian Gulf, scorching desert air blows directly over shallow, bath-warm seawater that pumps vast moisture into the lower air. In Jacobabad, extreme dry heat collides with humid monsoon moisture and irrigated farmland.",
+   "tags": [
+    "heat",
+    "humidity",
+    "wet-bulb",
+    "lethal"
+   ],
+   "wiki": "Wet-bulb temperature",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Sling_psychrometer.JPG/960px-Sling_psychrometer.JPG"
+  },
+  {
+   "name": "Turpan Depression",
+   "where": "Xinjiang, China",
+   "region": "East Asia",
+   "when": "Summer (record 16 Jul 2023)",
+   "type": "heat",
+   "what": "China's lowest basin drops to 154 metres below sea level and bakes like a kiln every summer, with Sanbao township recording 52.2 C in July 2023 and the nearby Flaming Mountains reaching surface temperatures over 80 C. Yet the same oasis is famous for sweet grapes and melons. For roughly 2,000 years, locals have survived by channelling snowmelt through thousands of kilometres of underground karez tunnels so it does not evaporate.",
+   "why": "Turpan sits far from any ocean in the rain shadow of the Tian Shan mountains. Air descending into the deep basin warms by compression, and bare red sandstone cliffs hold the heat through the night.",
+   "tags": [
+    "heat",
+    "basin",
+    "desert",
+    "irrigation"
+   ],
+   "wiki": "Turpan Depression",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Turpan_Depression%2C_nestled_at_the_foot_of_China%E2%80%99s_Bogda_Mountains.jpg/960px-Turpan_Depression%2C_nestled_at_the_foot_of_China%E2%80%99s_Bogda_Mountains.jpg"
+  },
+  {
+   "name": "Marble Bar's 160-day heatwave",
+   "where": "Pilbara, Western Australia",
+   "region": "Oceania",
+   "when": "31 Oct 1923 to 7 Apr 1924",
+   "type": "heat",
+   "what": "Between October 1923 and April 1924, the small gold-mining town of Marble Bar recorded 160 consecutive days with maximum temperatures at or above 37.8 C (100 F), a world record for sustained extreme heat. The peak during that stretch reached 49.2 C. Even in ordinary years, the town averages more than 150 days a year above 35 C.",
+   "why": "Marble Bar sits inland in northwestern Australia, where a persistent summer heat low draws dry air off the interior deserts. Coastal sea breezes rarely push far enough inland to break the spell.",
+   "tags": [
+    "heat",
+    "heatwave",
+    "record",
+    "outback"
+   ],
+   "wiki": "Marble Bar, Western Australia",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/155_Chinaman%27s_Pool%2C_Marble_Bar%2C_July_1976_%2851776233978%29.jpg/960px-155_Chinaman%27s_Pool%2C_Marble_Bar%2C_July_1976_%2851776233978%29.jpg"
+  },
+  {
+   "name": "Vostok Station and the East Antarctic Plateau",
+   "where": "East Antarctica",
+   "region": "Antarctica",
+   "when": "Polar winter (record 21 Jul 1983)",
+   "type": "cold",
+   "what": "The Russian research base at Vostok recorded -89.2 C on 21 July 1983, the lowest air temperature ever measured at a weather station. Decades later, satellite scans of shallow snow hollows along the higher ice ridge between Dome Argus and Dome Fuji found surface temperatures dipping to about -98 C on clear winter nights. At those temperatures, kerosene turns to jelly and exhaled moisture freezes instantly into ice dust.",
+   "why": "The East Antarctic Plateau sits 3,500 to 4,000 metres above sea level, far from the moderating ocean, and gets no sunlight for months. Clear, bone-dry skies let heat radiate straight into space, while cold dense air settles into small depressions in the snow.",
+   "tags": [
+    "cold",
+    "record",
+    "polar",
+    "satellite"
+   ],
+   "wiki": "Vostok Station",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Vostok_Station_2024.png/960px-Vostok_Station_2024.png"
+  },
+  {
+   "name": "Klinck Station, Greenland Ice Sheet",
+   "where": "Central Greenland",
+   "region": "Americas",
+   "when": "Winter (record 22 Dec 1991)",
+   "type": "cold",
+   "what": "An automated weather station at Klinck, near the crest of the Greenland Ice Sheet, logged -69.6 C on 22 December 1991. The reading sat unnoticed in an archive for nearly thirty years until the World Meteorological Organization verified it in 2020 as the coldest temperature ever recorded in the Northern Hemisphere, beating both Verkhoyansk and Oymyakon by almost two degrees.",
+   "why": "At 3,105 metres above sea level on a bright white ice dome, Klinck combines high altitude, polar darkness and calm clear skies. The snow surface reflects any weak sunlight and radiates heat rapidly into space.",
+   "tags": [
+    "cold",
+    "record",
+    "ice-sheet",
+    "arctic"
+   ],
+   "wiki": "Greenland ice sheet",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Greenland_ice_sheet_AMSL_thickness_map-en.png/960px-Greenland_ice_sheet_AMSL_thickness_map-en.png"
+  },
+  {
+   "name": "Ust-Shchuger European cold record",
+   "where": "Komi Republic, Russia",
+   "region": "Europe",
+   "when": "Winter (record 31 Dec 1978)",
+   "type": "cold",
+   "what": "The small village of Ust-Shchuger, just west of the Ural Mountains, recorded -58.1 C on New Year's Eve 1978, the coldest verified temperature in Europe. That same cold snap pushed temperatures below -40 C across parts of Scandinavia and shattered railway tracks in northern Russia. Even far from Siberia, continental Europe can touch polar extremes.",
+   "why": "A massive Arctic air mass slid south from the Kara Sea and banked up against the western flank of the Urals. Clear skies and deep fresh snow let night-time temperatures plummet unchecked.",
+   "tags": [
+    "cold",
+    "record",
+    "europe",
+    "arctic-air"
+   ],
+   "wiki": "Ust-Shchuger"
+  },
+  {
+   "name": "Mawsynram and Cherrapunji",
+   "where": "Meghalaya, India",
+   "region": "South & West Asia",
+   "when": "June to September monsoon",
+   "type": "wet",
+   "what": "Two neighbouring villages on the Khasi Hills hold Earth's most famous rainfall records. Mawsynram averages about 11,870 mm of rain a year, roughly ten times London's rainfall, while Cherrapunji logged 26,470 mm in a single twelve-month stretch (1860 to 1861) and 9,300 mm in July 1861 alone. Locals weave full-body bamboo rain shields called knups and train living fig-tree roots across gorges because wooden bridges rot away.",
+   "why": "Warm, saturated monsoon winds sweep north across the Bay of Bengal and smash straight into a 1,400-metre escarpment. Forced abruptly upward, the air cools and dumps almost all its moisture on the cliff edge.",
+   "tags": [
+    "rain",
+    "monsoon",
+    "record",
+    "orographic"
+   ],
+   "wiki": "Mawsynram",
+   "noimg": true
+  },
+  {
+   "name": "Tutunendo and Lloró, Chocó",
+   "where": "Chocó Department, Colombia",
+   "region": "Americas",
+   "when": "Ongoing (year-round)",
+   "type": "wet",
+   "what": "Deep in Colombia's Pacific rainforest, Tutunendo averages roughly 11,770 mm of rain a year, and nearby Lloró has been estimated at up to 13,300 mm, though sparse and short-lived rain gauges keep its exact ranking against Mawsynram disputed. Unlike India's seasonal monsoon, rain here falls almost every day of the year, with more than 300 wet days annually and relentless humidity.",
+   "why": "Warm, wet trade winds from the Pacific Ocean run straight into the western wall of the Andes while the equatorial rain belt lingers overhead. Moist air rises daily, feeding near-constant afternoon and night-time downpours.",
+   "tags": [
+    "rain",
+    "rainforest",
+    "disputed",
+    "year-round"
+   ],
+   "wiki": "Tutunendo",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Llegando_la_noche_en_Tutunendo_28052019.jpg/960px-Llegando_la_noche_en_Tutunendo_28052019.jpg"
+  },
+  {
+   "name": "Mount Baker snowfall record",
+   "where": "Washington State, USA",
+   "region": "Americas",
+   "when": "Winter 1998 to 1999",
+   "type": "wet",
+   "what": "During the 1998 to 1999 winter, Mount Baker Ski Area recorded 28.96 metres of snowfall, the highest single-season snowfall ever officially measured anywhere on Earth. Lift towers, buildings and pine trees vanished beneath drifts as tall as a nine-storey block. Even in an average winter, the area gets more than 16 metres of snow.",
+   "why": "A strong La Niña aimed a steady stream of moist Pacific storms directly at the North Cascades. As the wet marine air climbed Mount Baker's steep slopes, it cooled just enough to fall as heavy, relentless snow.",
+   "tags": [
+    "snow",
+    "record",
+    "mountain",
+    "la-nina"
+   ],
+   "wiki": "Mt. Baker Ski Area",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/MtBakerSkiAreaLodge.JPG/960px-MtBakerSkiAreaLodge.JPG"
+  },
+  {
+   "name": "Aomori and Japan's snow country",
+   "where": "Honshu, Japan",
+   "region": "East Asia",
+   "when": "December to March",
+   "type": "wet",
+   "what": "Aomori is the snowiest major city on Earth, averaging nearly 8 metres of snow each winter despite sitting at sea level, while nearby Mount Ibuki recorded 11.82 metres of snow lying on the ground at once in February 1927, the deepest snowpack ever measured. Along the Tateyama Kurobe Alpine Route, ploughs carve 20-metre vertical snow canyons through drifts every spring.",
+   "why": "Freezing dry winds pour southeast out of Siberia, pick up huge amounts of moisture over the relatively warm Sea of Japan, and slam into Japan's central mountain spine. The effect works like a giant sea-effect snow machine.",
+   "tags": [
+    "snow",
+    "record",
+    "sea-effect",
+    "city"
+   ],
+   "wiki": "Aomori",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Aomori_Montage.jpg/960px-Aomori_Montage.jpg"
+  },
+  {
+   "name": "Foc-Foc, Réunion Island",
+   "where": "Réunion, Indian Ocean",
+   "region": "Africa",
+   "when": "Cyclone season (records 1966 and 2007)",
+   "type": "wet",
+   "what": "The high plateau of Foc-Foc on volcanic Réunion Island holds the world records for the heaviest rain in 12 hours (1,144 mm) and 24 hours (1,825 mm), both set during Tropical Cyclone Denise in January 1966. Nearby Commerson crater later logged 3,929 mm in 72 hours during Cyclone Gamede in 2007, more than three times the yearly rainfall of Seattle in three days.",
+   "why": "Réunion's volcanic peaks rise over 3,000 metres straight out of the warm Indian Ocean. When a slow-moving tropical cyclone stalls near the island, its spiralling rainbands are forced up the cliffs and wrung completely dry.",
+   "tags": [
+    "rain",
+    "cyclone",
+    "record",
+    "island"
+   ],
+   "wiki": "Réunion",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Armoiries_R%C3%A9union.svg/960px-Armoiries_R%C3%A9union.svg.png"
+  },
+  {
+   "name": "Mount Waiʻaleʻale, Kauai",
+   "where": "Hawaii, USA",
+   "region": "Oceania",
+   "when": "Ongoing (335 to 350 wet days a year)",
+   "type": "wet",
+   "what": "The eroded volcanic crater of Mount Waiʻaleʻale averages roughly 9,500 to 11,500 mm of rain a year and sits hidden under rain clouds up to 350 days annually. Waterfalls stream down every cliff face of the amphitheatre, earning it the name 'the Weeping Wall'. Just 25 kilometres away on the leeward coast, sunny beaches get less than 500 mm a year.",
+   "why": "Steady northeast trade winds carrying warm Pacific moisture are funnelled directly into the mountain's steep, concave valley walls. With nowhere else to go, the air shoots upward, cools and condenses into permanent rain.",
+   "tags": [
+    "rain",
+    "island",
+    "trade-winds",
+    "microclimate"
+   ],
+   "wiki": "Mount Waiʻaleʻale",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Whylake.jpg"
+  },
+  {
+   "name": "Atacama Desert",
+   "where": "Northern Chile and southern Peru",
+   "region": "Americas",
+   "when": "Ongoing (driest stretch 1903 to 1918)",
+   "type": "dry",
+   "what": "The Atacama is the driest non-polar desert on Earth. Parts of its hyper-arid core around Quillagua and Yungay average less than 1 mm of rain a year, and the coastal city of Arica went 173 consecutive months without measurable rain between 1903 and 1918. Some soils are so sterile and salt-baked that NASA uses them to test Mars rovers.",
+   "why": "A double barrier starves the desert of moisture: the high Andes block wet Amazon air from the east, while the cold Humboldt Current off the Pacific chills coastal air so it forms low fog rather than rain clouds.",
+   "tags": [
+    "desert",
+    "drought",
+    "rain-shadow",
+    "mars-analogue"
+   ],
+   "wiki": "Atacama Desert",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Atacama.png"
+  },
+  {
+   "name": "McMurdo Dry Valleys",
+   "where": "Victoria Land, Antarctica",
+   "region": "Antarctica",
+   "when": "Ongoing (about 2 million years dry)",
+   "type": "dry",
+   "what": "Covering roughly 4,800 square kilometres, the McMurdo Dry Valleys are bare gravel canyons in the middle of Antarctica, almost completely free of snow and ice. Scientists estimate parts of the valley floors have seen no meaningful rainfall for around two million years. Freeze-dried seal mummies that wandered inland centuries ago still lie intact on the stones.",
+   "why": "The Transantarctic Mountains hold back the East Antarctic Ice Sheet from spilling into the valleys. Meanwhile, dense katabatic winds plunge down the slopes at up to 320 km/h, warming slightly as they fall and evaporating any snow before it can accumulate.",
+   "tags": [
+    "desert",
+    "polar",
+    "katabatic",
+    "ice-free"
+   ],
+   "wiki": "McMurdo Dry Valleys",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Mcmurdo_sound_USGS_map.jpg"
+  },
+  {
+   "name": "Aral Sea desiccation",
+   "where": "Kazakhstan and Uzbekistan",
+   "region": "South & West Asia",
+   "when": "1960s to ongoing",
+   "type": "dry",
+   "what": "Once the world's fourth-largest inland lake, the Aral Sea lost roughly 90 percent of its water after 1960, leaving rusted fishing trawlers stranded in a new desert called the Aralkum. Removing that huge body of water changed the local climate itself: summers grew several degrees hotter, winters colder, and storms now lift tens of millions of tonnes of salty, pesticide-laced dust each year.",
+   "why": "Soviet planners diverted the Amu Darya and Syr Darya rivers to irrigate vast cotton fields in the desert. Without the lake's thermal buffer, the surrounding basin swung into harsher continental extremes; a dam built in 2005 has partially revived only the smaller northern arm.",
+   "tags": [
+    "aridification",
+    "human-made",
+    "dust",
+    "lake"
+   ],
+   "wiki": "Aral Sea",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Aral_Sea_1964_vs._August_25%2C_2026.png/960px-Aral_Sea_1964_vs._August_25%2C_2026.png"
+  },
+  {
+   "name": "Wadi Halfa and the eastern Sahara",
+   "where": "Northern Sudan and southern Egypt",
+   "region": "Africa",
+   "when": "Ongoing",
+   "type": "dry",
+   "what": "Wadi Halfa, on the Nile near the Egyptian border, averages less than 0.5 mm of rain a year, and wide stretches of the surrounding Libyan Desert can go decades without a single raindrop. Sunshine reaches roughly 97 percent of all possible daylight hours, making the region one of the sunniest and driest inhabited zones on the planet.",
+   "why": "The eastern Sahara sits beneath the sinking branch of the global Hadley circulation, where dry upper air descends continuously, warms and dissolves clouds. It also sits too far north for the tropical African monsoon and too far south for Mediterranean winter storms.",
+   "tags": [
+    "desert",
+    "sunshine",
+    "sahara",
+    "drought"
+   ],
+   "wiki": "Wadi Halfa",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/WadiHalfa%2Ccenter.jpg/960px-WadiHalfa%2Ccenter.jpg"
+  },
+  {
+   "name": "Lake Eyre Basin and Coober Pedy",
+   "where": "South Australia",
+   "region": "Oceania",
+   "when": "Ongoing (fills only a few times a century)",
+   "type": "dry",
+   "what": "Australia's driest core around Kati Thanda-Lake Eyre receives barely 125 mm of rain a year while potential evaporation tops 3,000 mm, leaving the continent's largest lake a blinding white salt pan almost all the time. Nearby Coober Pedy is so hot and parched that most residents live in 'dugouts', homes, churches and hotels carved underground into sandstone hills.",
+   "why": "The basin sits at the lowest point of a vast, flat interior far from ocean moisture under a persistent subtropical high-pressure belt. Only rare, heavy monsoon deluges thousands of kilometres away in Queensland send enough floodwater down dry creek beds to fill the lake.",
+   "tags": [
+    "desert",
+    "evaporation",
+    "salt-lake",
+    "outback"
+   ],
+   "wiki": "Kati Thanda–Lake Eyre",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/c6/NEO_lake_eyre_big.jpg"
+  },
+  {
+   "name": "Barrow Island 408 km/h gust",
+   "where": "Western Australia",
+   "region": "Oceania",
+   "when": "10 Apr 1996",
+   "type": "wind",
+   "what": "During Tropical Cyclone Olivia on 10 April 1996, an automated anemometer on Barrow Island recorded a three-second wind gust of 408 km/h. In 2010 the World Meteorological Organization confirmed it as the fastest non-tornado wind gust ever measured on Earth, breaking Mount Washington's 62-year-old record by 36 km/h.",
+   "why": "Meteorologists think the extraordinary burst came from a tiny, fierce mesovortex spinning inside the cyclone's eyewall, adding its own rotational speed to the storm's already violent winds as it crossed the exposed island.",
+   "tags": [
+    "wind",
+    "cyclone",
+    "record",
+    "gust"
+   ],
+   "wiki": "Cyclone Olivia",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Olivia_Apr_10_1996_1123Z.png"
+  },
+  {
+   "name": "Commonwealth Bay katabatic winds",
+   "where": "Adélie Land, Antarctica",
+   "region": "Antarctica",
+   "when": "Ongoing (studied 1912 to 1913)",
+   "type": "wind",
+   "what": "Commonwealth Bay is the windiest place at sea level on Earth. Douglas Mawson's 1912 to 1913 expedition at Cape Denison measured an annual average wind speed of about 70 km/h, with gusts regularly blasting past 240 km/h and occasionally nearing 300 km/h; his men leaned at 45 degrees into the gale just to walk.",
+   "why": "Freezing, heavy air forms over the high Antarctic interior and pours downhill toward the coast under gravity. The terrain above Commonwealth Bay funnels this river of air into a narrow chute, accelerating it like water down a spillway.",
+   "tags": [
+    "wind",
+    "katabatic",
+    "polar",
+    "record"
+   ],
+   "wiki": "Commonwealth Bay",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/F._Bickerton_looking_out_over_seas_near_Commonwealth_Bay.jpg/960px-F._Bickerton_looking_out_over_seas_near_Commonwealth_Bay.jpg"
+  },
+  {
+   "name": "Mount Washington summit",
+   "where": "New Hampshire, USA",
+   "region": "Americas",
+   "when": "Ongoing (record 12 Apr 1934)",
+   "type": "wind",
+   "what": "Though only 1,917 metres high, Mount Washington has some of the foulest weather on the planet. On 12 April 1934 observers clocked a wind gust of 372 km/h, the world surface record for six decades; hurricane-force winds blow on more than 100 days a year, and the observatory building is anchored to bedrock with heavy steel chains.",
+   "why": "Three major North American storm tracks converge right over the White Mountains. As fast westerly winds squeeze up and over the steep ridge, the Venturi effect accelerates them sharply across the bare summit.",
+   "tags": [
+    "wind",
+    "mountain",
+    "record",
+    "storms"
+   ],
+   "wiki": "Mount Washington",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/White_Mountains_12_30_09_81.jpg/960px-White_Mountains_12_30_09_81.jpg"
+  },
+  {
+   "name": "The Roaring Forties and Furious Fifties",
+   "where": "Southern Ocean (40 to 60 degrees south)",
+   "region": "Worldwide",
+   "when": "Ongoing (year-round)",
+   "type": "wind",
+   "what": "Between 40 and 60 degrees south latitude, relentless westerly gales circle the globe, driving routine 10- to 15-metre swells and storms that earned sailors' nicknames: the Roaring Forties, Furious Fifties and Screaming Sixties. Sub-Antarctic islands such as Kerguelen and South Georgia face gale-force winds for much of the year, and Cape Horn became a graveyard of sailing ships.",
+   "why": "Unlike the Northern Hemisphere, where continents break up wind systems, the Southern Ocean forms an almost unbroken ring of water around Antarctica. With nothing to slow them down, storms and waves build across thousands of kilometres of open sea.",
+   "tags": [
+    "wind",
+    "ocean",
+    "waves",
+    "westerlies"
+   ],
+   "wiki": "Roaring Forties",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/42/FMIB_36792_Coup_de_Vent_d%27Ouest%2C_au_Sud_de_l%27Australie_%284_September_1895%29.jpeg"
+  },
+  {
+   "name": "The Bora of the Adriatic",
+   "where": "Croatia, Slovenia and northeastern Italy",
+   "region": "Europe",
+   "when": "Autumn and winter",
+   "type": "wind",
+   "what": "The Bora is a violent, freezing wind that drops suddenly onto the sunny Adriatic coast, often under a clear blue sky. Gusts regularly top 200 km/h, with a Croatian record of 304 km/h measured on the Maslenica Bridge in December 1998. It coats coastal towns in thick rime ice from blown sea spray, closes motorways and flips heavy lorries.",
+   "why": "Cold, dense winter air builds up over the inland Dinaric Alps and spills through low mountain passes toward the warmer, lower-pressure Adriatic Sea. Funnelling through gaps such as Senj turns the flow into a roaring downslope jet.",
+   "tags": [
+    "wind",
+    "downslope",
+    "europe",
+    "ice-spray"
+   ],
+   "wiki": "Bora (wind)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Nin_%28bura%29.jpg/960px-Nin_%28bura%29.jpg"
+  },
+  {
+   "name": "The 120-day wind of Sistan",
+   "where": "Sistan Basin, Iran and Afghanistan",
+   "region": "South & West Asia",
+   "when": "Late May to September",
+   "type": "wind",
+   "what": "Known locally as Bad-e Sad-o-Bist Ruz, this blistering northwesterly wind blows almost without pause for four straight months every summer, regularly topping 100 km/h and scouring the desert with choking dust. Over millennia it has carved streamlined rock ridges called yardangs across the basin. More than a thousand years ago, Persian engineers harnessed its steady direction to invent the world's oldest vertical-axis windmills.",
+   "why": "A steep pressure gap forms every summer between high pressure over the Hindu Kush mountains and a fierce thermal low over the deserts of Pakistan and Iran. The valley between the mountains acts as a natural wind tunnel.",
+   "tags": [
+    "wind",
+    "seasonal",
+    "dust",
+    "windmills"
+   ],
+   "wiki": "Wind of 120 days",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Dasht-e_Lut_Dust_Storm_Iran_TMO_2010023_lrg.jpg/960px-Dasht-e_Lut_Dust_Storm_Iran_TMO_2010023_lrg.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Dasht-e_Lut_Dust_Storm_Iran_TMO_2010023_lrg.jpg"
+  },
+  {
+   "name": "Spearfish 2-minute temperature jump",
+   "where": "South Dakota, USA",
+   "region": "Americas",
+   "when": "22 Jan 1943",
+   "type": "swings",
+   "what": "At 7:30 am on 22 January 1943 in Spearfish, the temperature stood at -20 C; two minutes later it was +7 C, a 27 C leap that remains the fastest verified temperature rise in history. Within two hours it reached +12 C, then plunged back to -20 C in just 27 minutes. The sudden shock cracked plate-glass shop windows and instantly frosted car windscreens, stranding drivers in the street.",
+   "why": "A warm, dry Chinook wind flowing down the Black Hills collided with a shallow pool of frigid Arctic air sitting in town. As the sharp boundary between the two air masses sloshed back and forth over Spearfish, the town swung from deep winter to spring and back in a morning.",
+   "tags": [
+    "swing",
+    "chinook",
+    "record",
+    "rapid"
+   ],
+   "wiki": "Spearfish, South Dakota",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Spearfish_historic_commercial_district%2C_Lawrence_County%2C_SD.jpg/960px-Spearfish_historic_commercial_district%2C_Lawrence_County%2C_SD.jpg"
+  },
+  {
+   "name": "Verkhoyansk 105 C annual range",
+   "where": "Sakha Republic, Siberia, Russia",
+   "region": "East Asia",
+   "when": "Ongoing (records Feb 1892 and 20 Jun 2020)",
+   "type": "swings",
+   "what": "Sitting north of the Arctic Circle, Verkhoyansk endures the widest verified temperature range of any town on Earth: 105.8 C between extremes. It hit -67.8 C in February 1892 and soared to +38.0 C on 20 June 2020, the highest temperature ever confirmed inside the Arctic Circle. Residents live through deep permafrost winters and mosquito-filled tropical afternoons in the same year.",
+   "why": "Deep inside Eurasia, far from any ocean that could buffer the seasons, the land heats rapidly under near-24-hour summer sun and cools brutally during the dark winter. A stubborn high-pressure heat dome pushed the June 2020 spike far past normal summer warmth.",
+   "tags": [
+    "swing",
+    "arctic",
+    "record",
+    "continental"
+   ],
+   "wiki": "Verkhoyansk",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Werchojansk_K%C3%A4ltepoldenkmal_II.JPG/960px-Werchojansk_K%C3%A4ltepoldenkmal_II.JPG"
+  },
+  {
+   "name": "Snow in the Sahara at Aïn Séfra",
+   "where": "Naâma Province, Algeria",
+   "region": "Africa",
+   "when": "Rare winters (1979, 2016, 2018, 2021, 2022)",
+   "type": "swings",
+   "what": "Nicknamed the Gateway to the Sahara, the Algerian town of Aïn Séfra has woken to white blankets of snow over its orange sand dunes at least five times since 1979, including a 40 cm fall in January 2018. Children sledged down desert dunes for a day before the sun melted every trace away. After the 1979 fall, it did not snow again there for 37 years.",
+   "why": "Aïn Séfra sits about 1,000 metres above sea level in the Atlas Mountains on the Sahara's northern rim. When high pressure over Europe pushes a rare tongue of cold, moist Mediterranean air south across the mountains, it falls as desert snow.",
+   "tags": [
+    "snow",
+    "sahara",
+    "anomaly",
+    "desert"
+   ],
+   "wiki": "Aïn Séfra",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Snow_In_the_Sahara_%2831418781870%29.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Snow_In_the_Sahara_(31418781870).jpg"
+  },
+  {
+   "name": "Tórshavn's sunless, seasonless climate",
+   "where": "Faroe Islands, North Atlantic",
+   "region": "Europe",
+   "when": "Ongoing",
+   "type": "swings",
+   "what": "Tórshavn is one of the cloudiest capitals on Earth, averaging only about 840 hours of sunshine a year (roughly two hours a day) and rain on more than 210 days. Stranger still is how flat its seasons are: despite sitting at 62 degrees north, winters average a mild 3 to 4 C while summers barely reach 11 C. Locals joke that if you dislike the weather, wait five minutes.",
+   "why": "The warm North Atlantic Drift bathes the islands all winter, preventing deep freezes, while cold surrounding ocean water caps summer warmth. Constant Atlantic low-pressure systems wrap the steep volcanic hills in fog and drizzle.",
+   "tags": [
+    "clouds",
+    "sunshine",
+    "maritime",
+    "mild"
+   ],
+   "wiki": "Tórshavn",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Is03002-Torshavn.jpg/960px-Is03002-Torshavn.jpg"
+  },
+  {
+   "name": "Svalbard's rapid Arctic warming",
+   "where": "Spitsbergen, Norway",
+   "region": "Europe",
+   "when": "1970s to ongoing",
+   "type": "swings",
+   "what": "The Arctic archipelago of Svalbard is warming six to seven times faster than the global average, turning a high-polar desert into a place of midwinter rainstorms. In July 2020 Longyearbyen hit 21.7 C, a record for the islands, while winter rain now freezes into hard ice crusts that starve reindeer by locking away their moss. In 2016 meltwater even flooded the entrance tunnel of the Global Seed Vault.",
+   "why": "As sea ice retreats around the Barents Sea, dark open ocean absorbs far more heat than white ice did, warming the air above it. Warmer Atlantic currents pushing further north amplify the shift.",
+   "tags": [
+    "arctic",
+    "warming",
+    "rain-on-snow",
+    "anomaly"
+   ],
+   "wiki": "Svalbard",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b2/W_W_Svalbard_LandSat7_21.14475E_78.71545N.png"
+  },
+  {
+   "name": "Vivian record hailstone",
+   "where": "South Dakota, USA",
+   "region": "Americas",
+   "when": "23 Jul 2010",
+   "type": "records",
+   "what": "On 23 July 2010, a supercell thunderstorm dropped a jagged chunk of ice onto Vivian, South Dakota, measuring 20.3 cm across and weighing 0.88 kg, wider than a bowling ball and the largest officially verified hailstone in the United States. The heaviest hailstone ever reported worldwide was a 1.02 kg stone in Gopalganj, Bangladesh, in April 1986, though its documentation is less complete than Vivian's.",
+   "why": "An unusually violent rotating updraft inside the supercell held the freezing stone aloft for many minutes, letting it sweep repeatedly through supercooled water droplets and grow layer by layer until gravity finally won.",
+   "tags": [
+    "hail",
+    "record",
+    "supercell",
+    "storm"
+   ],
+   "wiki": "Vivian, South Dakota",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Downtown_Vivian_South_Dakota_12-01-2010.jpg/960px-Downtown_Vivian_South_Dakota_12-01-2010.jpg"
+  },
+  {
+   "name": "Super Typhoon Tip",
+   "where": "Western Pacific (near Micronesia, Philippines and Japan)",
+   "region": "Southeast Asia",
+   "when": "12 Oct 1979",
+   "type": "records",
+   "what": "Super Typhoon Tip is both the largest and most intense tropical cyclone ever recorded. On 12 October 1979, reconnaissance aircraft measured its central sea-level pressure at 870 hPa, the lowest ever logged on Earth, with one-minute sustained winds estimated at 305 km/h. Its gale-force wind field stretched 2,220 km across, nearly half the width of the continental United States.",
+   "why": "Tip formed over unusually warm, deep western Pacific waters with almost no wind shear to tear it apart. A favourable upper-level outflow channel let the storm grow unhindered for days before weakening ahead of landfall in Japan.",
+   "tags": [
+    "typhoon",
+    "pressure",
+    "record",
+    "pacific"
+   ],
+   "wiki": "Typhoon Tip",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Tip_1979-10-12_0533Z.png/960px-Tip_1979-10-12_0533Z.png"
+  },
+  {
+   "name": "Megaflash lightning",
+   "where": "Southern USA and La Plata Basin (Argentina, Uruguay, Brazil)",
+   "region": "Americas",
+   "when": "2020 (verified 2022)",
+   "type": "records",
+   "what": "New geostationary lightning mappers revealed single lightning bolts far larger than meteorologists once thought possible. In April 2020, one horizontal flash streaked 768 km across Texas, Louisiana and Mississippi, roughly the distance from London to Hamburg; two months later, a single flash over Uruguay and northern Argentina lasted 17.1 seconds.",
+   "why": "Vast, flat storm complexes called mesoscale convective systems build wide, electrically charged cloud layers across the Great Plains and the La Plata Basin. Once a discharge begins, it can race through hundreds of kilometres of primed cloud like a lit fuse.",
+   "tags": [
+    "lightning",
+    "record",
+    "satellite",
+    "megaflash"
+   ],
+   "wiki": "Lightning",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg/960px-Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg"
+  },
+  {
+   "name": "Bogor, the thunderstorm capital",
+   "where": "West Java, Indonesia",
+   "region": "Southeast Asia",
+   "when": "Ongoing",
+   "type": "records",
+   "what": "Known in Indonesia as Kota Hujan (the City of Rain), Bogor sits in one of the most thunder-prone regions on Earth, with colonial-era records famously claiming 322 thunderstorm days in a single year (1916 to 1919 average). Modern gauges still count well over 200 to 300 storm days a year, with heavy afternoon downpours and thunder rolling off the nearby volcanoes almost like clockwork.",
+   "why": "Bogor lies just inland from warm equatorial seas at the foot of Mount Salak and Mount Gede. Every afternoon, moist sea breezes climb the volcanic slopes, triggering tall, electrically charged thunderheads before sunset.",
+   "tags": [
+    "thunder",
+    "rain",
+    "equatorial",
+    "volcano"
+   ],
+   "wiki": "Bogor",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Istana_presiden_republik_Indonesia_di_Bogor.jpg/960px-Istana_presiden_republik_Indonesia_di_Bogor.jpg"
+  }
+ ],
+ "patterns": {
+  "intro": "Almost every climate extreme on Earth comes from the same handful of physical traps: mountains, basins, ocean currents and the absence of water. Once you see the machinery, extreme weather stops looking random.",
+  "sections": [
+   {
+    "h": "The forces behind these extremes",
+    "items": [
+     {
+      "b": "Walls make both floods and deserts",
+      "t": "A single mountain range creates opposite extremes on its two sides. The Himalayas and Khasi Hills dump 11,870 mm on Mawsynram while starving Central Asia, and the Andes drench Tutunendo while leaving the Atacama bone-dry."
+     },
+     {
+      "b": "Basins trap whatever arrives",
+      "t": "Low bowls hold heat or cold like a pot holds soup. Death Valley, Dallol and Turpan sit below sea level and bake, while Oymyakon's ringed valley traps heavy winter air until it drops below -67 C."
+     },
+     {
+      "b": "Water is the great thermostat",
+      "t": "Oceans smooth out temperature swings, and distance from them unleashes extremes. Tórshavn barely moves 8 C between winter and summer, while inland Verkhoyansk swings more than 105 C, and draining the Aral Sea immediately made its shores hotter in summer and colder in winter."
+     },
+     {
+      "b": "Gravity turns cold air into a weapon",
+      "t": "Cold air is dense and slides downhill like water. Funnelling it through mountain gaps or off ice sheets produces the 300 km/h katabatic gales of Commonwealth Bay, the dry scouring winds of the McMurdo Dry Valleys and the Adriatic Bora."
+     },
+     {
+      "b": "Sharp boundaries create sudden violence",
+      "t": "The wildest single-day events happen where two very different air masses collide. Spearfish jumped 27 C in two minutes along a Chinook front, and warm seas meeting freezing Siberian air bury Aomori under 8 metres of snow."
+     },
+     {
+      "b": "Heat plus moisture is worse than heat alone",
+      "t": "Dry desert air feels brutal, yet human bodies can survive 50 C if sweat evaporates. Where hot air sits over warm water, as in Jacobabad and the Persian Gulf, wet-bulb limits turn lower air temperatures lethal."
+     }
+    ]
+   },
+   {
+    "h": "How to invent a believable climate extreme for a fictional world",
+    "items": [
+     {
+      "b": "Draw the mountain and the sea first",
+      "t": "Before naming a desert or a rainforest, decide which way the prevailing wind blows and where the ridge sits. One windward cliff gives you a Mawsynram; the leeward valley behind it gives you an Atacama."
+     },
+     {
+      "b": "Give it a calendar and a clock",
+      "t": "Real extremes have schedules: the 120-day wind of Sistan blows from late May to September, and Bogor's storms hit every afternoon. A fictional hazard that arrives on a reliable timetable shapes how people build, travel and farm."
+     },
+     {
+      "b": "Show the human workarounds",
+      "t": "Extremes leave physical traces on daily life: Turpan's underground karez tunnels, Coober Pedy's dugouts, Mawsynram's living root bridges and Mount Washington's chained observatory. Invent one practical adaptation and the climate immediately feels lived-in."
+     },
+     {
+      "b": "Include one disputed or freak number",
+      "t": "Real climate records argue with themselves: Death Valley's 1913 reading, Oymyakon's monument figure, Lloró's sparse gauges. Let local chroniclers and visiting scholars disagree over the worst storm on record."
+     },
+     {
+      "b": "Combine two ordinary mechanisms",
+      "t": "You do not need magic to make a place unforgettable. Pair a below-sea-level salt basin with a warm inland sea for lethal wet-bulb summers, or put a cold current next to a high plateau for a fog desert where rain never falls."
+     },
+     {
+      "b": "Let humans break a local climate by accident",
+      "t": "The Aral Sea proves that diverting two rivers can manufacture a new desert and shift regional seasons within one lifetime. A ruined canal or drained marsh gives a fictional world a climate extreme with a political history."
+     }
+    ]
+   }
+  ]
+ }
+}

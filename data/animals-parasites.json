@@ -15,7 +15,9 @@
     "mimicry",
     "deception",
     "extreme-body"
-   ]
+   ],
+   "wiki": "Leucochloridium paradoxum",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Leucochloridium_paradoxum.jpg/960px-Leucochloridium_paradoxum.jpg"
   },
   {
    "name": "Toxoplasma",
@@ -28,7 +30,9 @@
     "mind-control",
     "zombie",
     "death"
-   ]
+   ],
+   "wiki": "Toxoplasma gondii",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/39/Toxoplasma_gondii_tachy.jpg"
   },
   {
    "name": "Lancet liver fluke",
@@ -41,7 +45,9 @@
     "mind-control",
     "zombie",
     "sacrifice"
-   ]
+   ],
+   "wiki": "Dicrocoelium dendriticum",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Dicrocoelium-adult-fresh.jpg/960px-Dicrocoelium-adult-fresh.jpg"
   },
   {
    "name": "Killifish brain fluke",
@@ -54,7 +60,8 @@
     "mind-control",
     "zombie",
     "death"
-   ]
+   ],
+   "wiki": "Euhaplorchis"
   },
   {
    "name": "Hairworm",
@@ -68,7 +75,10 @@
     "zombie",
     "death",
     "extreme-body"
-   ]
+   ],
+   "wiki": "Spinochordodes tellinii",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Horsehair_Worm_%2814629048952%29.jpg/960px-Horsehair_Worm_%2814629048952%29.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Horsehair_Worm_(14629048952).jpg"
   },
   {
    "name": "Emerald jewel wasp",
@@ -82,7 +92,10 @@
     "zombie",
     "cruelty",
     "hunting"
-   ]
+   ],
+   "wiki": "Emerald cockroach wasp",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Ampulex_compressa.jpg/960px-Ampulex_compressa.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Ampulex_compressa.jpg"
   },
   {
    "name": "Bodyguard caterpillar wasp",
@@ -95,7 +108,9 @@
     "mind-control",
     "zombie",
     "sacrifice"
-   ]
+   ],
+   "wiki": "Glyptapanteles",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Glyptapanteles.png/960px-Glyptapanteles.png"
   },
   {
    "name": "Ladybird zombie wasp",
@@ -108,7 +123,9 @@
     "mind-control",
     "zombie",
     "body-snatching"
-   ]
+   ],
+   "wiki": "Dinocampus",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Dinocampus_coccinellae.jpg/960px-Dinocampus_coccinellae.jpg"
   },
   {
    "name": "Spider-web hijacking wasp",
@@ -121,7 +138,9 @@
     "mind-control",
     "zombie",
     "cruelty"
-   ]
+   ],
+   "wiki": "Hymenoepimecis argyraphaga",
+   "noimg": true
   },
   {
    "name": "Tongue-eating louse",
@@ -134,7 +153,9 @@
     "body-snatching",
     "extreme-body",
     "theft"
-   ]
+   ],
+   "wiki": "Cymothoa exigua",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Cymothoa_exigua_parassita_Lithognathus_mormyrus.JPG/960px-Cymothoa_exigua_parassita_Lithognathus_mormyrus.JPG"
   },
   {
    "name": "Crab castrator barnacle",
@@ -148,7 +169,9 @@
     "body-snatching",
     "mind-control",
     "extreme-body"
-   ]
+   ],
+   "wiki": "Sacculina carcini",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Sacculina_carcini.jpg/960px-Sacculina_carcini.jpg"
   },
   {
    "name": "Common cuckoo",
@@ -162,7 +185,9 @@
     "mimicry",
     "cruelty",
     "death"
-   ]
+   ],
+   "wiki": "Common cuckoo",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Cuckoo_%2851169010335%29.jpg/960px-Cuckoo_%2851169010335%29.jpg"
   },
   {
    "name": "Brown-headed cowbird",
@@ -175,7 +200,9 @@
     "cruelty",
     "theft",
     "deception"
-   ]
+   ],
+   "wiki": "Brown-headed cowbird",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Brown-headed_cowbird_male_%2871126%29.jpg/960px-Brown-headed_cowbird_male_%2871126%29.jpg"
   },
   {
    "name": "Greater honeyguide",
@@ -189,7 +216,10 @@
     "death",
     "extreme-body",
     "cooperation"
-   ]
+   ],
+   "wiki": "Greater honeyguide",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Greater_Honeyguide_%28Indicator_indicator%29_%2845663851145%29%2C_crop.jpg/960px-Greater_Honeyguide_%28Indicator_indicator%29_%2845663851145%29%2C_crop.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Greater_Honeyguide_(Indicator_indicator)_(45663851145),_crop.jpg"
   },
   {
    "name": "Slave-making ant",
@@ -202,7 +232,9 @@
     "slavery",
     "theft",
     "deception"
-   ]
+   ],
+   "wiki": "Temnothorax americanus",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Protomognathus_americanus_casent0003235_profile_1.jpg/960px-Protomognathus_americanus_casent0003235_profile_1.jpg"
   },
   {
    "name": "Alcon and mountain Alcon blue",
@@ -215,7 +247,9 @@
     "mimicry",
     "deception",
     "theft"
-   ]
+   ],
+   "wiki": "Phengaris alcon",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Glaucopsyche_alcon-01_%28xndr%29.jpg/960px-Glaucopsyche_alcon-01_%28xndr%29.jpg"
   },
   {
    "name": "Magnificent frigatebird",
@@ -227,7 +261,9 @@
    "tags": [
     "theft",
     "cruelty"
-   ]
+   ],
+   "wiki": "Magnificent frigatebird",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Fregata_magnificens_-Galapagos%2C_Ecuador_-male-8_%281%29.jpg/960px-Fregata_magnificens_-Galapagos%2C_Ecuador_-male-8_%281%29.jpg"
   },
   {
    "name": "Pearlfish",
@@ -240,7 +276,10 @@
     "body-snatching",
     "theft",
     "extreme-body"
-   ]
+   ],
+   "wiki": "Pearlfish",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Pearlfish_preserved_emerging_from_anus_of_sea_cucumber.jpg/960px-Pearlfish_preserved_emerging_from_anus_of_sea_cucumber.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Pearlfish_preserved_emerging_from_anus_of_sea_cucumber.jpg"
   },
   {
    "name": "Candiru",
@@ -252,7 +291,9 @@
    "tags": [
     "extreme-body",
     "theft"
-   ]
+   ],
+   "wiki": "Candiru (fish)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Candiru_catfishes_in_Brazil.jpg/960px-Candiru_catfishes_in_Brazil.jpg"
   },
   {
    "name": "Guinea worm",
@@ -265,7 +306,9 @@
     "mind-control",
     "extreme-body",
     "cruelty"
-   ]
+   ],
+   "wiki": "Dracunculus medinensis",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/02/Dracunculus_medinensis_larvae.jpg"
   },
   {
    "name": "African eye worm",
@@ -276,7 +319,9 @@
    "why": "Timing larvae to the vector's feeding hours raises the odds of being picked up. The eye crossings are a side effect of the adults' constant travel.",
    "tags": [
     "extreme-body"
-   ]
+   ],
+   "wiki": "Loa loa",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Loa_loa_in_blood_Giemsa_stain.jpg/960px-Loa_loa_in_blood_Giemsa_stain.jpg"
   },
   {
    "name": "Human botfly",
@@ -289,7 +334,9 @@
     "body-snatching",
     "extreme-body",
     "deception"
-   ]
+   ],
+   "wiki": "Dermatobia hominis",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b6/D._hominis_adult_female.png"
   },
   {
    "name": "Blood fluke",
@@ -302,7 +349,9 @@
     "sex",
     "mimicry",
     "extreme-body"
-   ]
+   ],
+   "wiki": "Schistosoma",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/75/Schistosoma_mansoni.jpg"
   },
   {
    "name": "Wandering brain tapeworm",
@@ -314,7 +363,9 @@
    "tags": [
     "extreme-body",
     "body-snatching"
-   ]
+   ],
+   "wiki": "Spirometra erinaceieuropaei",
+   "noimg": true
   },
   {
    "name": "Salmon jellyfish parasite",
@@ -325,7 +376,9 @@
    "why": "Inside a host, many organs and genes become unnecessary. Extreme parasitic life can strip away even features thought basic to all animals.",
    "tags": [
     "extreme-body"
-   ]
+   ],
+   "wiki": "Henneguya zschokkei",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Henneguya_zschokkei.jpg"
   },
   {
    "name": "Extra-leg frog fluke",
@@ -337,7 +390,10 @@
    "tags": [
     "extreme-body",
     "death"
-   ]
+   ],
+   "wiki": "Ribeiroia ondatrae",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/P._regilla_with_parasite-induced_limb_malformation.png/960px-P._regilla_with_parasite-induced_limb_malformation.png",
+   "src": "https://commons.wikimedia.org/wiki/File:P._regilla_with_parasite-induced_limb_malformation.png"
   },
   {
    "name": "Ant-decapitating fly",
@@ -350,7 +406,9 @@
     "body-snatching",
     "death",
     "cruelty"
-   ]
+   ],
+   "wiki": "Pseudacteon",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Phorid_fly2.jpg"
   },
   {
    "name": "Twisted-wing parasite",
@@ -364,7 +422,9 @@
     "castration",
     "sex",
     "body-snatching"
-   ]
+   ],
+   "wiki": "Xenos vesparum",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Xenos_vesparum.jpg"
   },
   {
    "name": "Tree-top disease virus",
@@ -377,7 +437,9 @@
     "mind-control",
     "zombie",
     "death"
-   ]
+   ],
+   "wiki": "Lymantria dispar multicapsid nuclear polyhedrosis virus",
+   "noimg": true
   },
   {
    "name": "Duck spiny-headed worm",
@@ -390,7 +452,8 @@
     "mind-control",
     "zombie",
     "death"
-   ]
+   ],
+   "wiki": "Polymorphus paradoxus"
   },
   {
    "name": "Wolbachia",
@@ -404,7 +467,9 @@
     "sex",
     "death",
     "body-snatching"
-   ]
+   ],
+   "wiki": "Wolbachia",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Wolbachia.png/960px-Wolbachia.png"
   },
   {
    "name": "Russian-doll fish fluke",
@@ -416,7 +481,9 @@
    "tags": [
     "extreme-body",
     "sex"
-   ]
+   ],
+   "wiki": "Gyrodactylus",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Parasite180107-fig10_-_Monogenea_of_Tilapia_in_China_-_Gyrodactylus_sp.png/960px-Parasite180107-fig10_-_Monogenea_of_Tilapia_in_China_-_Gyrodactylus_sp.png"
   },
   {
    "name": "Deep-sea anglerfish",
@@ -429,7 +496,9 @@
     "sex",
     "extreme-body",
     "body-snatching"
-   ]
+   ],
+   "wiki": "Ceratioidei",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Ceratioidea_from_Northeastern_Brazil.jpg"
   },
   {
    "name": "Cuckoo catfish",
@@ -442,7 +511,9 @@
     "deception",
     "cannibalism",
     "theft"
-   ]
+   ],
+   "wiki": "Synodontis multipunctatus",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Synodontis-multipunctatus.jpg/960px-Synodontis-multipunctatus.jpg"
   },
   {
    "name": "Malaria parasite",
@@ -454,7 +525,9 @@
    "tags": [
     "mind-control",
     "deception"
-   ]
+   ],
+   "wiki": "Plasmodium falciparum",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Plasmodium_falciparum_01.png"
   }
  ],
  "patterns": {

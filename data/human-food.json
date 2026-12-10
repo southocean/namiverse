@@ -43,7 +43,14 @@
    "type": "ferment",
    "what": "Pecorino sheep's milk cheese deliberately left open so cheese flies (Piophila casei) lay eggs inside it. Thousands of translucent maggots hatch and digest the fats into a soft, weeping paste that burns the tongue. The larvae can leap up to 15 cm when disturbed, so eaters shield their eyes or wrap the cheese tightly in flatbread.",
    "why": "Shepherds turned fly-infested wheels into a prized delicacy rather than wasting scarce food. Commercial sale is banned under European Union hygiene laws, and eating dead larvae is considered unsafe, so it survives through family production and black-market trade.",
-   "tags": ["cheese", "insects", "banned", "fermented"]
+   "tags": [
+    "cheese",
+    "insects",
+    "banned",
+    "fermented"
+   ],
+   "wiki": "Casu martzu",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Casu_Marzu_cheese.jpg/960px-Casu_Marzu_cheese.jpg"
   },
   {
    "name": "Hákarl",
@@ -53,7 +60,14 @@
    "type": "ferment",
    "what": "Meat from the Greenland shark (Somniosus microcephalus), which is poisonous when fresh because its flesh is packed with urea and trimethylamine oxide. Producers bury chunks in gravelly pits weighted with stones for 6 to 12 weeks to press out the toxic fluids, then hang strips in airy drying sheds for 4 to 5 months. The finished cubes smell strongly of ammonia and are usually chased with Brennivín schnapps.",
    "why": "Greenland sharks live in freezing Arctic waters and use urea as natural antifreeze, leaving coastal Icelanders with an abundant catch they could not eat raw. Fermentation made it edible through long winters, and it survives today as a marker of Icelandic heritage.",
-   "tags": ["shark", "toxic", "fermented", "arctic"]
+   "tags": [
+    "shark",
+    "toxic",
+    "fermented",
+    "arctic"
+   ],
+   "wiki": "Hákarl",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Hakarl_near_Bjarnah%C3%B6fn_in_Iceland.JPG/960px-Hakarl_near_Bjarnah%C3%B6fn_in_Iceland.JPG"
   },
   {
    "name": "Surströmming",
@@ -63,7 +77,14 @@
    "type": "ferment",
    "what": "Baltic herring caught in spring, lightly salted just enough to stop outright rot, and sealed into metal tins while still fermenting. Gas builds up until the cans bulge outward, releasing hydrogen sulphide, butyric acid and propionic acid when punctured. Swedes normally open the tin submerged in a bucket of water outdoors, and several airlines ban it from flights because pressurised tins can burst.",
    "why": "Salt was expensive in 16th century northern Sweden, so coastal communities used minimal brine and let lactic acid fermentation preserve the catch instead. It remains a regional staple eaten on flatbread with potatoes, sour cream and chopped onion.",
-   "tags": ["herring", "smell", "fermented", "banned"]
+   "tags": [
+    "herring",
+    "smell",
+    "fermented",
+    "banned"
+   ],
+   "wiki": "Surströmming",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Surstr%C3%B6mming.jpg/960px-Surstr%C3%B6mming.jpg"
   },
   {
    "name": "Kiviak",
@@ -73,7 +94,13 @@
    "type": "ferment",
    "what": "Up to 500 whole little auks, small Arctic seabirds, stuffed raw with feathers and beaks intact into a hollowed-out seal skin. The skin is sewn shut, coated in seal fat to keep out air and flies, and weighted under rocks for 3 to 18 months until the birds ferment into a soft, pungent paste. Eaters peel back the feathers outdoors and eat the meat raw; a botched batch can carry lethal botulism, as in a 2013 outbreak in Siorapaluk that killed two people.",
    "why": "In the far north, where fresh plants cannot grow for most of the year, fermenting summer seabirds provided vital calories and vitamins through the dark winter. It is still served at weddings, birthdays and winter gatherings.",
-   "tags": ["seabirds", "arctic", "fermented", "botulism"]
+   "tags": [
+    "seabirds",
+    "arctic",
+    "fermented",
+    "botulism"
+   ],
+   "wiki": "Kiviak"
   },
   {
    "name": "Igunaq",
@@ -83,7 +110,14 @@
    "type": "ferment",
    "what": "Walrus, seal or whale meat and blubber cut into slabs, sewn into skin pouches or buried in gravel pits in summer, left to ferment through autumn and frozen solid by winter. The ageing breaks down tough fibres and gives the meat a sharp, cheesy tang eaten raw in thin slices. Warmer Arctic summers have increased the danger of botulism when pits fail to stay cool enough.",
    "why": "Traditional Arctic hunters had no fuel to cook large marine mammals and needed a way to preserve vitamin C and fat without salt. Igunaq kept communities alive through winter and remains a valued traditional food.",
-   "tags": ["walrus", "arctic", "fermented", "botulism"]
+   "tags": [
+    "walrus",
+    "arctic",
+    "fermented",
+    "botulism"
+   ],
+   "wiki": "Igunaq",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Walrus_meat_1_1999-04-01.jpg/960px-Walrus_meat_1_1999-04-01.jpg"
   },
   {
    "name": "Chicha de jora (chewed maize beer)",
@@ -93,7 +127,14 @@
    "type": "ferment",
    "what": "A cloudy, mildly alcoholic maize beer traditionally started by women chewing toasted corn flour and spitting the moistened balls into warm water. Enzymes in human saliva (amylase) break down corn starch into simple sugars that wild yeasts can ferment over several days. Most modern chicha uses malted sprouted grain instead, though chewed batches are still made in some rural Andean villages.",
    "why": "Before European grain malting arrived, saliva was the fastest biochemical tool available to turn dry maize into alcohol. The Inca empire brewed it in huge quantities for state feasts and poured the first drops on the ground for Pachamama, Mother Earth.",
-   "tags": ["beer", "saliva", "maize", "andean"]
+   "tags": [
+    "beer",
+    "saliva",
+    "maize",
+    "andean"
+   ],
+   "wiki": "Chicha de jora",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Chicha_de_jora_en_vaso.JPG/960px-Chicha_de_jora_en_vaso.JPG"
   },
   {
    "name": "Fugu licensing",
@@ -103,7 +144,14 @@
    "type": "danger",
    "what": "Pufferfish (Takifugu) carry tetrodotoxin in their liver, ovaries, skin and intestines, a nerve poison more than 1,000 times deadlier than cyanide with no known antidote. To serve it in Japan, chefs must apprentice for years and pass strict prefectural exams that include identifying species and filleting a fish cleanly in 20 minutes. Selling fugu liver has been banned nationwide since 1984, yet amateur home cooks still account for most of Japan's few dozen poisonings each year.",
    "why": "Diners prize the delicate, chewy sashimi and the faint tingling sensation some claim comes from trace toxin, though regulated fillets should contain none. Strict state licensing turned a notorious killer into a tightly controlled winter luxury.",
-   "tags": ["fish", "poison", "licensed", "sashimi"]
+   "tags": [
+    "fish",
+    "poison",
+    "licensed",
+    "sashimi"
+   ],
+   "wiki": "Fugu",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/25/Fugu_in_Tank.jpg"
   },
   {
    "name": "Sannakji (live octopus)",
@@ -113,7 +161,14 @@
    "type": "danger",
    "what": "Small long-arm octopus (Octopus minor) chopped into pieces and served immediately with sesame oil while the tentacles still writhe across the plate. Because much of an octopus's nervous system sits in its arms, the suction cups stay active even after death and can latch onto the throat. Health reports attribute roughly 3 to 6 choking deaths a year in South Korea to sannakji, especially when eaten quickly with alcohol.",
    "why": "Korean coastal cuisine values extreme freshness and crisp, chewy texture above all. Diners are warned to chew every piece thoroughly rather than swallowing it whole.",
-   "tags": ["octopus", "live", "choking", "raw"]
+   "tags": [
+    "octopus",
+    "live",
+    "choking",
+    "raw"
+   ],
+   "wiki": "San-nakji",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Korean.cuisine-Sannakji.hoe-01.jpg/960px-Korean.cuisine-Sannakji.hoe-01.jpg"
   },
   {
    "name": "Koi pla",
@@ -123,7 +178,14 @@
    "type": "danger",
    "what": "A cheap, sharp-tasting salad made from finely minced raw freshwater fish tossed with lime juice, herbs, chilli and toasted rice powder. Freshwater fish from Mekong tributaries often carry microscopic liver flukes (Opisthorchis viverrini) that survive lime juice and lodge in the human bile ducts for decades. Chronic infection triggers bile-duct cancer, giving northeastern Thailand the highest rate of the disease on Earth and contributing to an estimated 20,000 deaths a year.",
    "why": "Raw fish salad is fast, affordable and deeply rooted in Isan food culture, where many older villagers reject cooked versions as tasteless. Public health campaigns have spent years trying to persuade families to heat the fish first.",
-   "tags": ["fish", "raw", "parasites", "cancer"]
+   "tags": [
+    "fish",
+    "raw",
+    "parasites",
+    "cancer"
+   ],
+   "wiki": "Koi (dish)",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/c6/%E0%B8%81%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B9%80%E0%B8%99%E0%B8%B7%E0%B9%89%E0%B8%AD_koi_neua_%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B9%88%E0%B8%AB%E0%B9%8C%E0%B8%A5%E0%B8%B2%E0%B8%9A%E0%B8%81%E0%B9%89%E0%B8%AD%E0%B8%A2_%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99.jpg"
   },
   {
    "name": "Unripe ackee",
@@ -133,7 +195,14 @@
    "type": "danger",
    "what": "Jamaica's national fruit (Blighia sapida) has glossy black seeds and creamy yellow arils, but before the pod splits open naturally on the tree it contains high levels of hypoglycin A. Eating unripe ackee causes Jamaican vomiting sickness, which crashes blood sugar levels and can lead to seizures, coma and death within hours. The United States banned imports of canned ackee for decades until strict toxin testing began in 2000.",
    "why": "Brought from West Africa during the transatlantic slave trade in the 18th century, ackee became a cheap, filling staple paired with salted cod. Careful harvesting of only naturally opened pods makes the ripe arils completely safe.",
-   "tags": ["fruit", "poison", "staple", "banned"]
+   "tags": [
+    "fruit",
+    "poison",
+    "staple",
+    "banned"
+   ],
+   "wiki": "Ackee",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Ackee_001.jpg/960px-Ackee_001.jpg"
   },
   {
    "name": "Bitter cassava",
@@ -143,7 +212,14 @@
    "type": "danger",
    "what": "Raw bitter cassava roots (Manihot esculenta) are loaded with cyanogenic glycosides that release lethal hydrogen cyanide in the human gut. Amazonian peoples perfected a multi-day detoxification sequence: grating the root, pressing out the poisonous juice in woven cylindrical tubes called tipiti, fermenting the mash and roasting it dry on clay griddles. Shortcuts during famines or displacement still cause konzo, a permanent paralysis of the legs documented across parts of central Africa as well.",
    "why": "Bitter varieties resist pests and drought far better than sweet cassava, and yield high calories in poor tropical soils. Indigenous food chemistry turned a deadly tuber into a global staple feeding hundreds of millions.",
-   "tags": ["root", "cyanide", "staple", "chemistry"]
+   "tags": [
+    "root",
+    "cyanide",
+    "staple",
+    "chemistry"
+   ],
+   "wiki": "Cassava",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Manihot_esculenta_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-090.jpg"
   },
   {
    "name": "Giant African bullfrog (Omufuma)",
@@ -153,7 +229,14 @@
    "type": "danger",
    "what": "A heavy seasonal delicacy made from the giant African bullfrog (Pyxicephalus adspersus), eaten whole except for the intestines. Young frogs and those caught before mating carry a toxin that can trigger painful urination and acute kidney failure, known locally as oshikatali. Traditional cooks line the pot with wood from the omuwongo tree to neutralise the poison, though doctors say safety actually depends on eating only mature frogs after breeding.",
    "why": "When seasonal rains flood the dry northern plains, bullfrogs emerge in large numbers and provide a rich source of protein. Local rules about when the frog is safe to hunt reflect generations of trial and error.",
-   "tags": ["frog", "poison", "seasonal", "kidney"]
+   "tags": [
+    "frog",
+    "poison",
+    "seasonal",
+    "kidney"
+   ],
+   "wiki": "African bullfrog",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Pyxicephalus_adspersus_2zz.jpg/960px-Pyxicephalus_adspersus_2zz.jpg"
   },
   {
    "name": "Extreme chilli eating contests",
@@ -163,7 +246,13 @@
    "type": "danger",
    "what": "Competitors eat whole superhot chillies bred far beyond wild heat: India's Bhut Jolokia at roughly 1 million Scoville Heat Units, the Carolina Reaper at 1.6 million, and Pepper X, certified in 2023 at 2.69 million. Contestants cannot drink milk or vomit until the round ends, enduring cramps, streaming eyes and temporary disorientation. Documented hospital cases from extreme chilli challenges include torn oesophaguses from violent retching and thunderclap headaches caused by constricted brain arteries.",
    "why": "Chillies evolved capsaicin to deter mammals from eating their seeds, triggering pain receptors without causing actual burns. Humans turned that false alarm into a spectator sport of endurance and bragging rights.",
-   "tags": ["chilli", "pain", "contest", "endurance"]
+   "tags": [
+    "chilli",
+    "pain",
+    "contest",
+    "endurance"
+   ],
+   "noimg": true
   },
   {
    "name": "The Hindu cow taboo",
@@ -173,7 +262,14 @@
    "type": "taboo",
    "what": "Across much of Hinduism, the cow is revered as gau mata (mother cow), and eating beef is strictly avoided by most observant Hindus. Cow slaughter is banned or heavily restricted in 20 of India's 28 states, with prison sentences reaching up to 10 years or life in states such as Gujarat. Nepal constitutionally declares the cow its national animal and bans its slaughter nationwide.",
    "why": "Historians trace the taboo to both economic value in agrarian villages, where a live cow gave milk, dung fuel and oxen for ploughing, and the rise of ahimsa (non-violence). Today it functions as a powerful religious and political identity marker.",
-   "tags": ["beef", "religion", "law", "sacred"]
+   "tags": [
+    "beef",
+    "religion",
+    "law",
+    "sacred"
+   ],
+   "wiki": "Cattle in religion and mythology",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cow_and_its_calf.jpg/960px-Cow_and_its_calf.jpg"
   },
   {
    "name": "Kosher and halal pork taboos",
@@ -183,7 +279,14 @@
    "type": "taboo",
    "what": "Both Jewish dietary law (kashrut, grounded in Leviticus 11) and Islamic law (halal, grounded in the Quran) completely forbid eating pork or any product derived from pigs. Observant kashrut goes further, barring shellfish and forbidding meat and dairy from touching, which leads observant households to keep separate sets of dishes, pots and sometimes sinks. Together, these rules shape the daily shopping, slaughterhouses and kitchens of roughly two billion people.",
    "why": "Scholars still debate how the pig ban began, citing the high water cost of raising pigs in dry Middle Eastern climates, parasite risks, or a deliberate boundary separating Israelites from pork-eating neighbours. Whatever the origin, the taboo outlasted ancient ecology to become a lasting badge of belonging.",
-   "tags": ["pork", "religion", "purity", "identity"]
+   "tags": [
+    "pork",
+    "religion",
+    "purity",
+    "identity"
+   ],
+   "wiki": "Religious restrictions on the consumption of pork",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sow_and_five_piglets.jpg/960px-Sow_and_five_piglets.jpg"
   },
   {
    "name": "Jain root-vegetable taboo",
@@ -193,7 +296,14 @@
    "type": "taboo",
    "what": "Strict followers of Jainism abstain not only from meat, fish, eggs and honey, but also from underground crops such as potatoes, onions, garlic, carrots and radishes. Pulling up a root kills the entire plant and disturbs countless microscopic organisms living in the soil. Many devout Jains also filter drinking water through cloth and finish eating before sunset so they do not accidentally swallow insects in the dark.",
    "why": "The diet follows ahimsa, non-violence toward all living beings, pushed to its logical limit. Major Indian restaurant chains and airlines offer dedicated Jain menus with no root vegetables.",
-   "tags": ["vegetarian", "religion", "nonviolence", "roots"]
+   "tags": [
+    "vegetarian",
+    "religion",
+    "nonviolence",
+    "roots"
+   ],
+   "wiki": "Jain vegetarianism",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Jain_Vegetarianism_Illustration.jpg"
   },
   {
    "name": "Durian bans",
@@ -203,7 +313,14 @@
    "type": "taboo",
    "what": "The spiky durian fruit (Durio zibethinus) releases more than 40 volatile sulphur and ester compounds, smelling of rotting onions and turpentine to outsiders while tasting like rich, sweet custard to fans. Because the odour clings to carpets and air-conditioning ducts for days, Singapore's MRT trains, many Southeast Asian hotels and several airlines post red prohibition signs banning it. Carrying durian on Singapore's rail network can draw fines of up to S$500.",
    "why": "Few foods divide people so sharply that an entire region treats a beloved local harvest like hazardous cargo in public spaces. Sealed plastic containers and roadside eating stalls let fans enjoy it without triggering complaints.",
-   "tags": ["fruit", "smell", "banned", "fines"]
+   "tags": [
+    "fruit",
+    "smell",
+    "banned",
+    "fines"
+   ],
+   "wiki": "Durian",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Durian_in_black.jpg/960px-Durian_in_black.jpg"
   },
   {
    "name": "Māori tapu food rules",
@@ -213,7 +330,14 @@
    "type": "taboo",
    "what": "Under traditional Māori tikanga (customary law), cooked food is noa (ordinary and everyday) while the human head, hair, burial grounds and certain objects are tapu (sacred and restricted). Because cooked food neutralises tapu, it is strictly forbidden to sit on a table where food is served, pass food over someone's head, place hats or combs on kitchen counters, or wash tea towels alongside clothing. Breaking these rules causes deep offence even in modern homes, schools and workplaces across New Zealand.",
    "why": "The separation kept spiritual power and everyday physical needs in balance, while also functioning as practical public hygiene. It remains one of the most widely respected customary rules in Oceania.",
-   "tags": ["sacred", "etiquette", "purity", "custom"]
+   "tags": [
+    "sacred",
+    "etiquette",
+    "purity",
+    "custom"
+   ],
+   "wiki": "Tapu (Polynesian culture)",
+   "noimg": true
   },
   {
    "name": "Fore mortuary cannibalism and kuru",
@@ -223,7 +347,14 @@
    "type": "ritual",
    "what": "For generations, the Fore people cooked and ate their dead relatives at funerals so the deceased's spirit would stay within the family rather than rotting in the ground. Men mostly ate muscle while women and children ate the brains, unwittingly spreading a fatal, incurable prion disease called kuru ('trembling'). Between 1957 and 2005, kuru killed more than 2,700 people, mostly women, before ending after the practice stopped; studying it led to Nobel Prizes for Carleton Gajdusek in 1976 and Stanley Prusiner in 1997.",
    "why": "Far from being an act of hostility, Fore endocannibalism was an expression of grief and love. Australian colonial bans and growing awareness of the illness ended the funerals, though kuru's long incubation period meant cases still appeared decades later.",
-   "tags": ["cannibalism", "funeral", "prions", "disease"]
+   "tags": [
+    "cannibalism",
+    "funeral",
+    "prions",
+    "disease"
+   ],
+   "wiki": "Kuru (disease)",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Fore_child_in_advanced_kuru_stage.png"
   },
   {
    "name": "Ortolan bunting",
@@ -233,7 +364,14 @@
    "type": "ritual",
    "what": "A tiny migratory songbird weighing around 20 grams, traditionally netted in autumn, kept in darkness to gorge on millet until doubled in size, drowned in Armagnac brandy and roasted whole. Diners drape a large white napkin over their heads and eat the entire bird in one mouthful, spitting out only the largest bones. Eating ortolan has been banned across France and the European Union since 1999 due to collapsing wild populations, though secret dinners still occur.",
    "why": "Gourmets say the napkin traps the bird's intense aroma; a famous legend claims it hides the gluttony from God, though historians doubt that was the real reason. Former French president François Mitterrand reportedly ate two at his final New Year's Eve feast in 1995.",
-   "tags": ["bird", "banned", "napkin", "luxury"]
+   "tags": [
+    "bird",
+    "banned",
+    "napkin",
+    "luxury"
+   ],
+   "wiki": "Ortolan bunting",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Ortolan_bunting_in_Sierra_de_Guara%2C_Aragon%2C_Spain.jpg/960px-Ortolan_bunting_in_Sierra_de_Guara%2C_Aragon%2C_Spain.jpg"
   },
   {
    "name": "Japanese tea ceremony (Chanoyu)",
@@ -243,7 +381,14 @@
    "type": "ritual",
    "what": "A formal gathering built around whisking powdered matcha green tea, where a full chaji meal and tea session can last four hours. Guests crawl through a tiny doorway (nijiriguchi) roughly 60 cm square that forced samurai to leave their swords outside and bow on equal terms with merchants. Every gesture is choreographed: wiping the scoop, folding a silk cloth, and rotating the shared bowl twice so nobody drinks from its decorative front.",
    "why": "Tea master Sen no Rikyū shaped the ceremony in the late 1500s around Zen principles of harmony, respect, purity and stillness. Turning a simple hot drink into an exact physical discipline created a quiet refuge from court politics and war.",
-   "tags": ["tea", "zen", "etiquette", "ceremony"]
+   "tags": [
+    "tea",
+    "zen",
+    "etiquette",
+    "ceremony"
+   ],
+   "wiki": "Japanese tea ceremony",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Chado.svg/960px-Chado.svg.png"
   },
   {
    "name": "Ethiopian coffee ceremony (Buna)",
@@ -253,7 +398,14 @@
    "type": "ritual",
    "what": "A host washes green coffee beans, roasts them over charcoal in a flat pan, carries the smoking pan around the room so guests breathe the aroma, pounds the beans by hand and brews them in a black clay jebena pot. Coffee is poured from a height in a steady stream into tiny handleless cups through three mandatory rounds: abol, tona and baraka (blessing). The ceremony takes one to two hours, with frankincense burning and popcorn or toasted barley served alongside.",
    "why": "Ethiopia is the native home of Coffea arabica, and the ceremony anchors hospitality, neighbourhood gossip and dispute resolution. Leaving before the third cup is seen as rejecting the host's blessing.",
-   "tags": ["coffee", "hospitality", "ceremony", "social"]
+   "tags": [
+    "coffee",
+    "hospitality",
+    "ceremony",
+    "social"
+   ],
+   "wiki": "Coffee ceremony of Ethiopia and Eritrea",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Ethcofcerm.jpg"
   },
   {
    "name": "Kava ceremony (Yaqona)",
@@ -263,7 +415,13 @@
    "type": "ritual",
    "what": "A muddy, peppery drink brewed from the crushed root of Piper methysticum, traditionally chewed by young people and spat into a carved wooden bowl (tanoa) before being strained with water, though pounding or grinding is now standard. It numbs the tongue and brings a calm, heavy relaxation without the aggression of alcohol. In formal sevusevu ceremonies, participants clap once with cupped hands before draining a coconut shell in one gulp and clap three times afterwards.",
    "why": "Across the Pacific, kava serves as a diplomatic lubricant for welcoming guests, sealing marriages, installing chiefs and settling feuds. Its sedative chemistry encourages slow talk and consensus.",
-   "tags": ["root", "drink", "diplomacy", "ceremony"]
+   "tags": [
+    "root",
+    "drink",
+    "diplomacy",
+    "ceremony"
+   ],
+   "wiki": "Kava culture"
   },
   {
    "name": "Sikh langar",
@@ -273,7 +431,14 @@
    "type": "ritual",
    "what": "Every Sikh gurdwara operates a free community kitchen serving hot vegetarian meals to anyone who walks in, regardless of faith, caste or wealth. All diners sit side by side on the floor in straight rows (pangat) so kings and labourers eat at the exact same level. At the Golden Temple in Amritsar, volunteers cook and serve 50,000 to 100,000 free meals every day, rising past 150,000 on major holidays.",
    "why": "Established by Guru Nanak and formalised by Guru Amar Das in the 16th century to directly challenge India's rigid caste divisions around shared food. The meal is strictly vegetarian so that visitors of almost any religious background can eat together.",
-   "tags": ["free", "equality", "religion", "scale"]
+   "tags": [
+    "free",
+    "equality",
+    "religion",
+    "scale"
+   ],
+   "wiki": "Langar (Sikhism)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Langar.jpg/960px-Langar.jpg"
   },
   {
    "name": "Kopi luwak (civet coffee)",
@@ -283,7 +448,14 @@
    "type": "extravagance",
    "what": "Coffee cherries eaten by Asian palm civets (Paradoxurus hermaphroditus), partially fermented by digestive enzymes in the animal's gut, collected from its droppings, washed and roasted. Sold to luxury buyers for up to $100 a cup or $600 per kg, it is marketed as smoother and less bitter than ordinary coffee. Boom demand has shifted much of the supply from wild forest foraging to cramped battery cages where civets are force-fed cherries, drawing strong animal welfare protests.",
    "why": "Local accounts say Dutch colonial planters in Java forbade Indonesian workers from harvesting coffee for themselves, so workers collected undigested beans from civet dung instead. Once outsiders discovered the story, a poor worker's workaround turned into a status symbol.",
-   "tags": ["coffee", "dung", "luxury", "welfare"]
+   "tags": [
+    "coffee",
+    "dung",
+    "luxury",
+    "welfare"
+   ],
+   "wiki": "Kopi luwak",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Kopi_luwak_090910-0075_lamb.JPG"
   },
   {
    "name": "Edible bird's nest",
@@ -293,7 +465,14 @@
    "type": "extravagance",
    "what": "Cup-shaped nests built almost entirely from the hardened saliva of cave swiftlets (Aerodramus), scraped from sheer limestone caves in Borneo and Thailand or farmed in purpose-built concrete nesting houses. Cleaned of feathers by hand with tweezers and simmered with rock sugar into a pale, gelatinous soup, top-grade nests sell for $2,000 to $10,000 per kg. Collectors climbing bamboo ladders up 60 metre cave walls still suffer fatal falls.",
    "why": "Chinese banquet culture and traditional medicine have prized the nests for centuries for purported skin and respiratory benefits, though modern clinical evidence remains limited. Their near-tasteless texture means the prestige lies in the danger and labour behind each bowl.",
-   "tags": ["saliva", "soup", "luxury", "danger"]
+   "tags": [
+    "saliva",
+    "soup",
+    "luxury",
+    "danger"
+   ],
+   "wiki": "Edible bird's nest",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/16/Edible-birds-nest-bowl-shape.png"
   },
   {
    "name": "Saffron",
@@ -303,7 +482,14 @@
    "type": "extravagance",
    "what": "The dried crimson stigmas of the Crocus sativus flower, which blooms for only two weeks each autumn and must be picked by hand at dawn before the sun wilts the petals. Each flower holds just three delicate threads, meaning it takes roughly 150,000 flowers and hundreds of hours of hand labour to produce a single kg. Retail prices reach $2,000 to $10,000 per kg, making it the world's most expensive spice by weight and a frequent target for counterfeit dyes.",
    "why": "Cultivated for more than 3,000 years, with Iran now producing around 85% to 90% of the global supply. A tiny pinch stains an entire pot of rice bright gold, turning the spice into a visible emblem of celebration.",
-   "tags": ["spice", "flowers", "labour", "luxury"]
+   "tags": [
+    "spice",
+    "flowers",
+    "labour",
+    "luxury"
+   ],
+   "wiki": "Saffron",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Saffron_-_premium_spice.jpg/960px-Saffron_-_premium_spice.jpg"
   },
   {
    "name": "Edible gold leaf",
@@ -313,7 +499,14 @@
    "type": "extravagance",
    "what": "Pure 24-carat gold hammered into sheets roughly 0.1 micrometres thick, laid onto Indian festive sweets (vark), floated in Japanese sake, or wrapped around $1,000 restaurant steaks in Dubai and New York. Because pure gold is chemically inert, it has zero taste, aroma or nutritional value and passes through the human digestive tract completely unchanged.",
    "why": "Food that adds no flavour and exists purely to be photographed or admired is the purest form of conspicuous consumption. In South Asia and East Asia, tiny amounts also carry older associations with festivity and good fortune.",
-   "tags": ["gold", "tasteless", "luxury", "display"]
+   "tags": [
+    "gold",
+    "tasteless",
+    "luxury",
+    "display"
+   ],
+   "wiki": "Edible gold",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Golden_cake.jpg/960px-Golden_cake.jpg"
   },
   {
    "name": "Beluga caviar",
@@ -323,7 +516,14 @@
    "type": "extravagance",
    "what": "The salted, unfertilised eggs of the beluga sturgeon (Huso huso), a giant fish that can live 100 years and takes 15 to 20 years to reach maturity before producing roe. Top-grade pale Almas caviar sells for $7,000 to $25,000 per kg and is traditionally eaten with mother-of-pearl spoons because metal can taint the flavour. Overfishing and poaching pushed wild beluga to the edge of extinction, leading to strict international CITES bans on wild exports and a shift to slow, expensive aquaculture.",
    "why": "Once cheap enough in 19th century Russia and America to be given away in bars to make drinkers thirsty, caviar became a royal and aristocratic symbol as sturgeon numbers crashed. Scarcity multiplied its price tenfold.",
-   "tags": ["fish", "roe", "endangered", "luxury"]
+   "tags": [
+    "fish",
+    "roe",
+    "endangered",
+    "luxury"
+   ],
+   "wiki": "Beluga caviar",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Caviar_and_spoon.jpg/960px-Caviar_and_spoon.jpg"
   },
   {
    "name": "Geophagy (eating clay)",
@@ -333,7 +533,13 @@
    "type": "unlikely",
    "what": "The deliberate eating of baked white kaolin clay or termite-mound earth, known as calabash chalk, nzu in Nigeria, shile in Ghana or odowa in Kenya. Sold in open markets in neat blocks or sticks, surveys find that 20% to 50% of pregnant women in parts of sub-Saharan Africa eat it regularly, and the habit also appears in parts of the American South and Southeast Asia. While clay can bind gut toxins and soothe morning sickness, tested market samples often contain dangerous levels of lead and arsenic.",
    "why": "Anthropologists and doctors point to a mix of mineral cravings, nausea relief and cultural habit passed down among women. Many animals practise geophagy too, suggesting an ancient biological instinct.",
-   "tags": ["clay", "soil", "pregnancy", "markets"]
+   "tags": [
+    "clay",
+    "soil",
+    "pregnancy",
+    "markets"
+   ],
+   "wiki": "Geophagia"
   },
   {
    "name": "Maasai blood and milk",
@@ -343,7 +549,14 @@
    "type": "unlikely",
    "what": "Fresh cow's milk mixed with raw blood drawn from a living cow's neck. Herders tie a strap around the animal's throat to raise the jugular vein, shoot a specially blocked arrow to make a small puncture, collect a gourd of blood and seal the cut with dung and ash so the cow heals. Today it is reserved mostly for ceremonies, elders, new mothers and warriors rather than daily meals.",
    "why": "Cattle are living wealth and the centre of Maasai life, so slaughtering an animal just for meat is rare. Tapping a small amount of blood gave nomadic herders iron, salt and protein without shrinking the herd.",
-   "tags": ["blood", "milk", "pastoral", "live"]
+   "tags": [
+    "blood",
+    "milk",
+    "pastoral",
+    "live"
+   ],
+   "wiki": "Maasai people",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Maasai_tribe.jpg/960px-Maasai_tribe.jpg"
   },
   {
    "name": "Kungu (lake fly cakes)",
@@ -353,7 +566,14 @@
    "type": "unlikely",
    "what": "Dense, dark patties pressed from hundreds of thousands of tiny lake midges (Chaoborus edulis) and fried or dried for storage. Several times a year, trillions of flies hatch at once and rise over the lakes in towering black clouds that look like smoke from miles away. Villagers swing baskets or oiled pots through the swarms, compressing the catch into cakes that pack far more protein per gram than beef.",
    "why": "Explorer David Livingstone recorded eating kungu in 1861 and compared its taste to caviar. Turning a brief seasonal nuisance into storable protein makes full use of a wild ecological boom.",
-   "tags": ["insects", "swarms", "protein", "seasonal"]
+   "tags": [
+    "insects",
+    "swarms",
+    "protein",
+    "seasonal"
+   ],
+   "wiki": "Kunga cake",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Lake_flies%2C_Lake_Malawi_%282499202894%29.jpg/960px-Lake_flies%2C_Lake_Malawi_%282499202894%29.jpg"
   },
   {
    "name": "Tongzi dan (virgin boy eggs)",
@@ -363,7 +583,14 @@
    "type": "unlikely",
    "what": "Chicken eggs boiled in the collected urine of prepubescent boys, usually under ten years old, gathered from buckets placed in local primary school toilets. Once the eggs harden, street vendors crack the shells and simmer them in fresh urine for nearly a full day until the whites turn pale gold and salty. In 2008, Dongyang city officially listed the dish as local intangible cultural heritage.",
    "why": "Locals credit the spring snack with preventing summer heatstroke, easing joint pain and boosting circulation, though medical doctors find no scientific evidence for those claims. Its survival shows how strongly local tradition can override outsider disgust.",
-   "tags": ["eggs", "urine", "heritage", "spring"]
+   "tags": [
+    "eggs",
+    "urine",
+    "heritage",
+    "spring"
+   ],
+   "wiki": "Virgin boy egg",
+   "noimg": true
   },
   {
    "name": "Balut",
@@ -373,7 +600,14 @@
    "type": "unlikely",
    "what": "A fertilised duck egg incubated for 14 to 21 days so the embryo develops a visible beak, tiny feathers and soft bones, then boiled and eaten warm from the shell. Eaters crack the top, sip the savoury broth inside, add salt, chilli or vinegar, and scoop out the yolk and crunchy embryo. Sold by street vendors at night for less than a dollar, it is an everyday snack rather than a stunt.",
    "why": "Incubated eggs likely spread from southern China to Southeast Asia centuries ago as a cheap, high-protein street food that keeps well in warm climates. Local folklore also treats balut as a late-night stamina booster.",
-   "tags": ["egg", "embryo", "street food", "protein"]
+   "tags": [
+    "egg",
+    "embryo",
+    "street food",
+    "protein"
+   ],
+   "wiki": "Balut (food)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/The_Balut.jpg/960px-The_Balut.jpg"
   },
   {
    "name": "Snake wine (Rượu rắn)",
@@ -383,7 +617,14 @@
    "type": "unlikely",
    "what": "Whole venomous snakes, such as cobras, kraits or vipers, dropped alive into large glass jars of rice wine or high-proof grain alcohol and steeped for months. Ethanol breaks down the venom's protein molecules so the drink is normally safe to swallow, though rare documented cases exist of dormant snakes surviving in poorly sealed jars and biting the person who opened them. Scorpions, geckos and herbs are often steeped alongside the snake.",
    "why": "Recorded in China since the Western Zhou dynasty (1046 to 771 BCE), snake wine is drunk in small shots in traditional medicine for vitality, hair loss and joint pain. The coiled predator inside the bottle doubles as proof of potency.",
-   "tags": ["snake", "alcohol", "venom", "medicine"]
+   "tags": [
+    "snake",
+    "alcohol",
+    "venom",
+    "medicine"
+   ],
+   "wiki": "Snake wine",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Ruou_thuoc_1.jpg/960px-Ruou_thuoc_1.jpg"
   },
   {
    "name": "Palolo worm feast",
@@ -393,7 +634,14 @@
    "type": "unlikely",
    "what": "Once or twice a year, on a night predicted by the lunar calendar, the reproductive tail segments of deep-reef marine worms (Palola viridis) break off and swarm to the ocean surface in millions. Islanders wade into the surf with torches and nets for a single frantic night before the worms disintegrate at sunrise. Eaten raw straight from the net or fried with onions and butter, the oily green strings are nicknamed the caviar of the Pacific.",
    "why": "The worms appear so briefly and reliably that communities build feasts and family reunions around the exact moon phase. Extreme scarcity turns a marine worm into one of Oceania's most prized delicacies.",
-   "tags": ["worms", "lunar", "seasonal", "delicacy"]
+   "tags": [
+    "worms",
+    "lunar",
+    "seasonal",
+    "delicacy"
+   ],
+   "wiki": "Palola viridis",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Palolo00.jpg"
   }
  ],
  "patterns": {

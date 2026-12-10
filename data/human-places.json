@@ -1,0 +1,721 @@
+{
+ "category": "places",
+ "title": "Places people live",
+ "intro": "Humans have settled underground, on reed mats, inside active volcano craters and at altitudes where the air holds half its normal oxygen. These edge cases show what it takes to turn an impossible spot into a home: a resource worth the hardship, a threat worth hiding from, or simply nowhere cheaper to go.",
+ "types": {
+  "underground": {
+   "l": "Underground and rock-cut",
+   "c": "#9a4b24",
+   "d": "Homes dug into sandstone, volcanic tuff, clay or cliff overhangs to escape desert heat or raiders: Coober Pedy, Matmata, Derinkuyu, Setenil de las Bodegas."
+  },
+  "cold": {
+   "l": "High and cold",
+   "c": "#1d5fa7",
+   "d": "Settlements above the oxygen line or locked in permafrost where ordinary pipes, engines and graves fail: La Rinconada, Oymyakon, Longyearbyen, McMurdo Station."
+  },
+  "water": {
+   "l": "On water and stilts",
+   "c": "#0f7c6c",
+   "d": "Towns built on woven reeds, tidal flats, lagoons or coral reefs where boats replace roads: Uros islands, Ganvie, Kampong Ayer, Bajau stilt villages."
+  },
+  "remote": {
+   "l": "Cut off and remote",
+   "c": "#6d3fa0",
+   "d": "Islands, canyons and rainforest canopies days from the nearest city or closed to outsiders: Tristan da Cunha, North Sentinel Island, Korowai treehouses, Supai."
+  },
+  "crowded": {
+   "l": "Packed to the limit",
+   "c": "#c62828",
+   "d": "Places where land is so scarce or rent so high that people live in cages, net cafes, tombs or tiny coral islands: Kowloon Walled City, Hong Kong cage homes, Dharavi, Cairo's City of the Dead."
+  },
+  "odd": {
+   "l": "Odd towns and experiments",
+   "c": "#a65a00",
+   "d": "Settlements with one building, one resident, no government or a planned utopia: Whittier, Monowi, Slab City, Freetown Christiania."
+  }
+ },
+ "entries": [
+  {
+   "name": "Coober Pedy",
+   "where": "South Australia, Australia",
+   "region": "Oceania",
+   "when": "Since 1915, ongoing",
+   "type": "underground",
+   "what": "Roughly half of this desert town's 1,600 residents live in 'dugouts' carved into sandstone hills. Summer temperatures pass 45 C above ground, while the underground homes stay at a steady 23 C all year without air conditioning. The town also has underground churches, hotels, a bookshop and a bar.",
+   "why": "Opals were found here in 1915, and soldiers returning from the trenches of the First World War knew how to dig shelters out of the heat. It remains one of the world's main sources of gem-quality opal.",
+   "tags": [
+    "underground",
+    "mining",
+    "desert",
+    "heat"
+   ],
+   "wiki": "Coober Pedy",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Coober_Pedy_-_panoramio_%284%29.jpg/960px-Coober_Pedy_-_panoramio_%284%29.jpg"
+  },
+  {
+   "name": "Matmata",
+   "where": "Southern Tunisia, Amazigh people",
+   "region": "Africa",
+   "when": "Centuries old, ongoing",
+   "type": "underground",
+   "what": "Families dug wide circular pits up to 10 metres deep into soft sandstone, then tunnelled rooms off the sunken courtyard. The earth walls keep interiors cool in desert summers and warm on cold nights. One former home became a hotel and doubled as Luke Skywalker's childhood home in Star Wars (1977).",
+   "why": "Pit dwellings offered shelter from both fierce desert sun and raiding tribes, as they were nearly invisible from a distance. Heavy rains in 1969 collapsed many homes, and most residents moved to a surface town built nearby, though a small number still live underground.",
+   "tags": [
+    "underground",
+    "desert",
+    "amazigh",
+    "pit houses"
+   ],
+   "wiki": "Matmata, Tunisia",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Matmata_landscape.jpg/960px-Matmata_landscape.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Matmata_landscape.jpg"
+  },
+  {
+   "name": "Derinkuyu",
+   "where": "Cappadocia, Turkey",
+   "region": "South & West Asia",
+   "when": "8th century BCE to 1923",
+   "type": "underground",
+   "what": "Carved into soft volcanic rock, this subterranean city descends 18 levels to a depth of about 85 metres. At its peak it could shelter up to 20,000 people along with livestock, wine presses, stables, chapels and a school, all ventilated by deep air shafts and sealed by heavy rolling stone doors. It was rediscovered in 1963 when a resident knocked down a basement wall and found a tunnel.",
+   "why": "Local people carved and expanded the tunnels over centuries to hide from invading armies, from early Phrygian and Byzantine conflicts to raids during the Arab-Byzantine wars. Cappadocian Greeks used it as a refuge until the 1923 population exchange with Greece.",
+   "tags": [
+    "underground",
+    "refuge",
+    "volcanic rock",
+    "historic"
+   ],
+   "wiki": "Derinkuyu underground city",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Derinkuyu_Underground_City_9831_Nevit.jpg/960px-Derinkuyu_Underground_City_9831_Nevit.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City_9831_Nevit.jpg"
+  },
+  {
+   "name": "Setenil de las Bodegas",
+   "where": "Andalusia, Spain",
+   "region": "Europe",
+   "when": "Medieval to ongoing",
+   "type": "underground",
+   "what": "About 2,600 people live in whitewashed houses built directly beneath a massive basalt cliff overhang carved by the Rio Trejo. Whole streets have solid rock as their ceiling, so residents only had to build front and side walls to enclose their homes. The rock acts as natural insulation against southern Spain's summer heat.",
+   "why": "The gorge was easily defended and provided ready-made shelter, with a medieval fortress sitting on the cliff above. The town's name recalls seven sieges ('septem nihil') before Christian forces finally took it from Moorish rulers in 1484.",
+   "tags": [
+    "cliff",
+    "rock-cut",
+    "white town",
+    "medieval"
+   ],
+   "wiki": "Setenil de las Bodegas",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Setenil_de_las_Bodegas_-_Wallpaper.jpg/960px-Setenil_de_las_Bodegas_-_Wallpaper.jpg"
+  },
+  {
+   "name": "Kandovan",
+   "where": "East Azerbaijan, Iran",
+   "region": "South & West Asia",
+   "when": "At least 700 years, ongoing",
+   "type": "underground",
+   "what": "Around 600 to 700 people live inside cone-shaped volcanic rock formations, some carved into two to four storeys with windows, staircases and modern plumbing. Unlike Cappadocia's similar cones, which are mostly empty or hotels, Kandovan remains a working village. Thick stone walls keep the rooms warm through snowy mountain winters.",
+   "why": "Local tradition says the first settlers fled Mongol invasions in the 13th century and hollowed out the volcanic ash cones of Mount Sahand for safety. The village survives today on farming, honey and visitors drawn to its mineral springs.",
+   "tags": [
+    "volcanic rock",
+    "village",
+    "mountain",
+    "cave homes"
+   ],
+   "wiki": "Kandovan, East Azerbaijan",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Kandavan_village.jpg/960px-Kandavan_village.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Kandavan_village.jpg"
+  },
+  {
+   "name": "Yaodong cave dwellings",
+   "where": "Loess Plateau, northern China",
+   "region": "East Asia",
+   "when": "Over 2,000 years, ongoing",
+   "type": "underground",
+   "what": "Millions of people across Shaanxi, Shanxi and Henan have lived in arched homes dug into cliffs of packed yellow wind-blown silt called loess, or in sunken square courtyards ('dikengyuan') cut straight into flat farmland. Historical estimates put the yaodong population at 30 to 40 million, though urbanisation has reduced that number sharply. A well-built yaodong needs almost no timber and stays comfortable in both freezing winters and hot summers.",
+   "why": "The Loess Plateau has few trees for building but deep, stable soil that can be carved with hand tools without collapsing. The style endured for millennia because it was cheap, warm and easy to repair.",
+   "tags": [
+    "underground",
+    "earth-sheltered",
+    "loess",
+    "rural"
+   ],
+   "wiki": "Yaodong",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Cave_houses_shanxi_6.jpg/960px-Cave_houses_shanxi_6.jpg"
+  },
+  {
+   "name": "La Rinconada",
+   "where": "Puno, Peru",
+   "region": "Americas",
+   "when": "Mid 20th century to ongoing",
+   "type": "cold",
+   "what": "Perched at 5,100 metres beside an Andean glacier, La Rinconada is the highest permanent settlement on Earth. Between 30,000 and 50,000 people live in corrugated metal shacks with no running water, no sewage system and air holding roughly half the oxygen found at sea level. Many miners work under the 'cachorreo' system: 30 days unpaid for the mine, followed by one day to keep whatever gold ore they can carry out.",
+   "why": "Gold in the frozen mountain drew tens of thousands of informal miners, especially after gold prices climbed in the 2000s. Despite chronic mountain sickness and mercury pollution, the chance of a lucky day keeps the city growing.",
+   "tags": [
+    "high altitude",
+    "mining",
+    "gold",
+    "extreme"
+   ],
+   "wiki": "La Rinconada, Peru",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Rinconadapuno.JPG/960px-Rinconadapuno.JPG"
+  },
+  {
+   "name": "Oymyakon",
+   "where": "Sakha Republic, Russia",
+   "region": "East Asia",
+   "when": "1920s to ongoing",
+   "type": "cold",
+   "what": "This Siberian village of about 500 people is widely considered the coldest permanently inhabited place on Earth, with winter averages near minus 45 C. The official weather station record is minus 67.7 C in 1933, while a village monument claims minus 71.2 C in 1924, a figure climatologists dispute. Residents leave car engines running outside so they do not freeze solid, rely largely on outdoor toilets because pipes burst, and thaw frozen ground with bonfires for days before digging a grave.",
+   "why": "It began as a seasonal stopping point for reindeer herders near a thermal spring that did not freeze. In the 1920s and 1930s the Soviet government settled nomads there permanently, and families remain to raise horses, cattle and reindeer.",
+   "tags": [
+    "coldest",
+    "permafrost",
+    "siberia",
+    "village"
+   ],
+   "wiki": "Oymyakon",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Oymyakon_-_190228_DSC_5642.jpg/960px-Oymyakon_-_190228_DSC_5642.jpg"
+  },
+  {
+   "name": "Longyearbyen",
+   "where": "Svalbard, Norway",
+   "region": "Europe",
+   "when": "Since 1906, ongoing",
+   "type": "cold",
+   "what": "At 78 degrees north, this Arctic town of about 2,500 people experiences four months of polar night and requires anyone leaving the town limits to carry a rifle against polar bears. Because bodies do not decompose in the permafrost, burial in the local cemetery stopped in 1950; scientists even recovered intact 1918 flu virus from graves in 1998. People who are seriously ill or close to giving birth are flown to mainland Norway, giving rise to the saying that dying there is illegal.",
+   "why": "Founded in 1906 by American businessman John Munro Longyear as a coal-mining camp, it is now a hub for Arctic science, tourism and the Global Seed Vault. Under the 1920 Svalbard Treaty, citizens of signatory nations can live and work there without a visa, provided they can support themselves.",
+   "tags": [
+    "arctic",
+    "permafrost",
+    "polar bears",
+    "treaty"
+   ],
+   "wiki": "Longyearbyen",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Longyearbyen-spisshus-2022.jpg/960px-Longyearbyen-spisshus-2022.jpg"
+  },
+  {
+   "name": "McMurdo Station",
+   "where": "Ross Island, Antarctica",
+   "region": "Worldwide",
+   "when": "Since 1955, ongoing",
+   "type": "cold",
+   "what": "Antarctica's largest settlement houses up to 1,200 scientists, mechanics, cooks and pilots during the southern summer, dropping to around 150 to 250 in the dark winter. Built on bare volcanic rock beside sea ice, it runs like a small industrial town with a harbour, ice runways, a chapel, a bowling alley, a coffee house and the continent's only ATM. Every piece of food, fuel and equipment arrives by ship or military cargo plane from New Zealand.",
+   "why": "The United States established the base in 1955 for the International Geophysical Year and kept it as the main logistics hub for Antarctic research, including supply flights to the South Pole.",
+   "tags": [
+    "antarctica",
+    "science",
+    "seasonal",
+    "isolated"
+   ],
+   "wiki": "McMurdo Station",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/McMurdo_Station_From_The_Top_Of_Observation_Hill.jpg/960px-McMurdo_Station_From_The_Top_Of_Observation_Hill.jpg"
+  },
+  {
+   "name": "Alert",
+   "where": "Nunavut, Canada",
+   "region": "Americas",
+   "when": "Since 1950, ongoing",
+   "type": "cold",
+   "what": "Sitting at 82.5 degrees north, just 817 kilometres from the North Pole, Alert is the northernmost permanently inhabited place on Earth. About 55 rotating military personnel and weather staff live there year-round in heated buildings linked by enclosed walkways, enduring four months of total darkness and temperatures that drop below minus 40 C. There are no civilian residents, no roads and no trees, only gravel, ice and a runway.",
+   "why": "Built in 1950 as a joint Canadian-American weather station and later expanded into a Cold War signals intelligence post, it still monitors Arctic weather, greenhouse gases and northern airspace.",
+   "tags": [
+    "arctic",
+    "northernmost",
+    "military",
+    "weather"
+   ],
+   "wiki": "Alert, Nunavut",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/NOAA_-_Alert_observatory.jpg/960px-NOAA_-_Alert_observatory.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:NOAA_-_Alert_observatory.jpg"
+  },
+  {
+   "name": "Uros floating islands",
+   "where": "Lake Titicaca, Peru, Uros people",
+   "region": "Americas",
+   "when": "Centuries old, ongoing",
+   "type": "water",
+   "what": "Between 1,200 and 2,000 Uros people live on roughly 120 artificial islands hand-woven from totora reeds, floating at 3,812 metres above sea level. Each island is anchored by eucalyptus stakes and ropes, and residents must lay fresh reeds on top every two to three weeks as the submerged bottom rots away. Houses, boats, watchtowers and even a floating school are built from the same reeds.",
+   "why": "The Uros built mobile islands centuries ago to escape aggressive neighbours, first the Colla and later the expanding Inca Empire. Today fishing, reed crafts and day-trip tourism keep the floating community alive.",
+   "tags": [
+    "floating",
+    "reeds",
+    "lake",
+    "indigenous"
+   ],
+   "wiki": "Uros",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Reed_Islands_of_Lake_Titicaca.jpg/960px-Reed_Islands_of_Lake_Titicaca.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Reed_Islands_of_Lake_Titicaca.jpg"
+  },
+  {
+   "name": "Ganvie",
+   "where": "Lake Nokoue, Benin, Tofinu people",
+   "region": "Africa",
+   "when": "16th to 17th century to ongoing",
+   "type": "water",
+   "what": "Around 20,000 to 30,000 people live in wooden and bamboo houses raised on teak stilts in the middle of a shallow lagoon, four kilometres from the nearest shore. Dugout canoes serve as cars, school buses and floating market stalls, while residents farm fish in fenced underwater pens called 'acadjas'. Only a tiny patch of artificial dry land exists for a school and cemetery.",
+   "why": "The Tofinu people fled onto the lake in the 16th and 17th centuries to escape slave raiders from the Kingdom of Dahomey, whose religious beliefs forbade their warriors from fighting over water. The name Ganvie means 'we survived'.",
+   "tags": [
+    "stilt village",
+    "lagoon",
+    "refuge",
+    "canoes"
+   ],
+   "wiki": "Ganvie",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Ganvi%C3%A9_fishing_village_on_stilts_in_Benin_%2810282059623%29_%282%29.jpg/960px-Ganvi%C3%A9_fishing_village_on_stilts_in_Benin_%2810282059623%29_%282%29.jpg"
+  },
+  {
+   "name": "Makoko",
+   "where": "Lagos, Nigeria",
+   "region": "Africa",
+   "when": "19th century to ongoing",
+   "type": "water",
+   "what": "A vast informal stilt city stretches across Lagos Lagoon, home to an estimated 85,000 to over 200,000 people, though no official census has ever counted everyone. Thousands of timber shacks stand over dark tidal water linked by narrow canals jammed with wooden canoes selling fish, fuel and drinking water. There is no state plumbing, mains water or rubbish collection, and residents rely on local chiefs and informal networks to run daily life.",
+   "why": "It began in the 19th century as a small fishing village for Egun migrants from Benin and swelled as Lagos grew into Africa's largest city. Despite eviction threats and demolitions, cheap rent and proximity to city jobs keep it packed.",
+   "tags": [
+    "stilt city",
+    "lagoon",
+    "informal",
+    "fishing"
+   ],
+   "wiki": "Makoko",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Okoh_collins_photography_landscape_shots_all_over_Nigeria.jpg/960px-Okoh_collins_photography_landscape_shots_all_over_Nigeria.jpg"
+  },
+  {
+   "name": "Bajau stilt villages",
+   "where": "Sabah, Malaysia and Sulu-Sulawesi seas, Sama-Bajau people",
+   "region": "Southeast Asia",
+   "when": "Centuries old, ongoing",
+   "type": "water",
+   "what": "Sama-Bajau sea nomads live in timber houses on stilts over shallow coral reefs or aboard wooden houseboats called 'lepa-lepa', rarely setting foot on land except to trade fish or bury their dead. Divers hunt reef fish and sea cucumbers on a single breath, spending hours underwater each day. A 2018 genetic study found that Bajau people have spleens roughly 50 percent larger than neighbouring land communities, allowing them to store more oxygen-rich red blood cells.",
+   "why": "Generations of maritime trade and fishing across the waters between Malaysia, Indonesia and the Philippines created a culture built entirely around the sea. Many Bajau remain stateless today, caught between modern maritime borders.",
+   "tags": [
+    "sea nomads",
+    "stilt village",
+    "diving",
+    "stateless"
+   ],
+   "wiki": "Sama-Bajau",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Semporna_Sabah_Malaysia_Igal-Dancer-01.jpg/960px-Semporna_Sabah_Malaysia_Igal-Dancer-01.jpg"
+  },
+  {
+   "name": "Kampong Ayer",
+   "where": "Bandar Seri Begawan, Brunei",
+   "region": "Southeast Asia",
+   "when": "Over 600 years, ongoing",
+   "type": "water",
+   "what": "The world's largest stilt settlement spreads across the Brunei River in a network of water villages linked by more than 30 kilometres of wooden walkways. Around 10,000 to 13,000 people still live there, down from about 30,000 in the late 20th century, with stilt mosques, schools, clinics, a police station and a fire brigade on the water. Water taxis zip between houses equipped with air conditioning, satellite TV and mains electricity.",
+   "why": "Antonio Pigafetta, chronicler of Magellan's voyage, described the settlement in 1521 as a floating city of 25,000 families and called it the 'Venice of the East'. People stayed on the river for cooler breezes, easy boat transport and tight community ties, even after modern housing opened on land.",
+   "tags": [
+    "stilt city",
+    "river",
+    "historic",
+    "water taxis"
+   ],
+   "wiki": "Kampong Ayer",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Kampong_Ayer_Brunei_Darussalam.jpg/960px-Kampong_Ayer_Brunei_Darussalam.jpg"
+  },
+  {
+   "name": "Venice",
+   "where": "Veneto, Italy",
+   "region": "Europe",
+   "when": "5th century to ongoing",
+   "type": "water",
+   "what": "Built across 118 marshy lagoon islands linked by more than 400 bridges, Venice stands on millions of alder and oak tree trunks driven into the mud centuries ago. Sealed in oxygen-free silt, the wood hardened rather than rotted, supporting stone palaces and churches with no cars anywhere in the historic centre. Today about 49,000 permanent residents remain, outnumbered every year by 20 to 30 million visitors as the city fights flooding with the giant MOSE sea barriers.",
+   "why": "Refugees from mainland Roman cities fled into the shallow, hard-to-navigate lagoon in the 5th and 6th centuries to escape Lombard and Hun invasions. Safe from land armies, it grew into a maritime empire.",
+   "tags": [
+    "lagoon",
+    "canals",
+    "car-free",
+    "historic"
+   ],
+   "wiki": "Venice",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Venezia_aerial_view.jpg/960px-Venezia_aerial_view.jpg"
+  },
+  {
+   "name": "Tristan da Cunha",
+   "where": "South Atlantic Ocean, British Overseas Territory",
+   "region": "Africa",
+   "when": "Since 1816, ongoing",
+   "type": "remote",
+   "what": "The most remote inhabited archipelago on Earth lies 2,400 kilometres from South Africa, its nearest mainland neighbour. About 230 to 250 residents live in a single village, Edinburgh of the Seven Seas, sharing just nine family surnames and farming potatoes on communal land. There is no airport; reaching the island takes a six-day voyage by fishing or supply ship from Cape Town, roughly nine times a year.",
+   "why": "Britain garrisoned the island in 1816 to prevent anyone from rescuing Napoleon from St Helena, and a Scottish corporal, William Glass, stayed behind with his family. Even after a 1961 volcanic eruption forced the entire population to evacuate to England, almost everyone voted to return two years later.",
+   "tags": [
+    "most remote",
+    "island",
+    "no airport",
+    "volcano"
+   ],
+   "wiki": "Tristan da Cunha",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Flag_of_Tristan_da_Cunha.svg/960px-Flag_of_Tristan_da_Cunha.svg.png"
+  },
+  {
+   "name": "North Sentinel Island",
+   "where": "Andaman Islands, India, Sentinelese people",
+   "region": "South & West Asia",
+   "when": "Prehistoric to ongoing",
+   "type": "remote",
+   "what": "This forested island of 60 square kilometres in the Bay of Bengal is home to the Sentinelese, one of the last uncontacted peoples on Earth. Nobody knows their exact population, with rough estimates ranging from a few dozen to a few hundred, and almost nothing is known of their language. They hunt, fish and gather from the forest, and have repeatedly met approaching boats and helicopters with arrows and spears.",
+   "why": "Unlike neighbouring Andamanese tribes, who suffered catastrophic population collapses from imported diseases after British colonisation, the Sentinelese stayed isolated. India enforces a five-nautical-mile exclusion zone around the island to respect their refusal of contact and protect them from pathogens.",
+   "tags": [
+    "uncontacted",
+    "island",
+    "exclusion zone",
+    "indigenous"
+   ],
+   "wiki": "North Sentinel Island",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/02/Gallery-1491391768-north-sentinel-island.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Gallery-1491391768-north-sentinel-island.jpg"
+  },
+  {
+   "name": "Korowai treehouses",
+   "where": "South Papua, Indonesia, Korowai people",
+   "region": "Southeast Asia",
+   "when": "Centuries old, ongoing",
+   "type": "remote",
+   "what": "In dense lowland rainforest, Korowai families traditionally built bark and sago-palm houses perched 8 to 35 metres off the ground in the tops of ironwood and banyan trees. Residents, dogs and firewood went up and down notched tree-trunk ladders, with fire pits suspended on clay-lined hearths. Today most Korowai live in ground villages near rivers, though forest treehouses are still built; some extreme 40-metre structures filmed by foreign TV crews were later revealed to have been commissioned for the cameras.",
+   "why": "High perches offered protection from rival clan raids, lowland floods, mosquitoes and 'khakhua', malevolent spirits believed to stalk the forest floor at night.",
+   "tags": [
+    "treehouses",
+    "rainforest",
+    "indigenous",
+    "height"
+   ],
+   "wiki": "Korowai people",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Korowai_Treehouse_5.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Korowai_Treehouse_5.jpg"
+  },
+  {
+   "name": "Palmerston Island",
+   "where": "Cook Islands",
+   "region": "Oceania",
+   "when": "Since 1863, ongoing",
+   "type": "remote",
+   "what": "About 35 to 60 people live on a tiny coral atoll of 2.1 square kilometres, 500 kilometres northwest of Rarotonga, with no airport and no harbour deep enough for large ships. Almost everyone on the island is descended from a single English ship's carpenter, William Marsters, who settled there in 1863 with three Polynesian wives. The island is divided into three family zones named after his wives, and supply boats arrive only a few times a year.",
+   "why": "Marsters arrived as a caretaker for a coconut-oil trader, never left, and declared himself owner of the atoll. His descendants speak a distinctive blend of Cook Islands Maori and 19th-century Gloucestershire English, and fish parrotfish to trade with passing yachts.",
+   "tags": [
+    "atoll",
+    "remote",
+    "one family",
+    "no airport"
+   ],
+   "wiki": "Palmerston Island",
+   "noimg": true
+  },
+  {
+   "name": "Aogashima",
+   "where": "Izu Islands, Japan",
+   "region": "East Asia",
+   "when": "Centuries old, ongoing",
+   "type": "remote",
+   "what": "Roughly 160 people live inside the steep outer caldera of an active double volcano rising straight out of the Philippine Sea, 358 kilometres south of Tokyo. A smaller volcanic cone sits in the middle of the crater, where residents use natural geothermal steam vents to cook eggs, sweet potatoes and sea salt. Reaching the island requires either a nine-seat daily helicopter or a ferry that frequently cancels when waves slam the tiny cliffside port.",
+   "why": "A massive eruption in 1785 killed about half of the island's 327 residents and forced survivors to flee to nearby Hachijojima. Fifty years later, descendants returned to resettle the fertile volcanic soil.",
+   "tags": [
+    "volcano",
+    "caldera",
+    "island",
+    "geothermal"
+   ],
+   "wiki": "Aogashima",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/%E9%9D%92%E3%83%B6%E5%B3%B6.jpg/960px-%E9%9D%92%E3%83%B6%E5%B3%B6.jpg"
+  },
+  {
+   "name": "Supai",
+   "where": "Arizona, USA, Havasupai Tribe",
+   "region": "Americas",
+   "when": "Centuries old, ongoing",
+   "type": "remote",
+   "what": "Tucked at the bottom of a side gorge of the Grand Canyon, this village of about 200 Havasupai residents has no roads and no cars. Everything from groceries to building supplies arrives by helicopter or on foot down a steep 13-kilometre trail. It is the only place left in the United States where the postal service still delivers mail by mule train.",
+   "why": "The Havasupai ('people of the blue-green waters') have farmed the canyon floor for centuries, relying on turquoise spring-fed waterfalls in an otherwise arid desert. Tourism to the waterfalls provides the main income alongside cattle and farming.",
+   "tags": [
+    "canyon",
+    "no roads",
+    "mule mail",
+    "indigenous"
+   ],
+   "wiki": "Supai, Arizona",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/SupaiNondenomBibleChurch.jpg/960px-SupaiNondenomBibleChurch.jpg"
+  },
+  {
+   "name": "Kowloon Walled City",
+   "where": "Hong Kong",
+   "region": "East Asia",
+   "when": "1940s to 1994 (demolished)",
+   "type": "crowded",
+   "what": "Before its demolition in 1993 and 1994, this ungoverned enclave packed between 33,000 and 50,000 people into just 2.6 hectares, a density above 1.2 million people per square kilometre and the highest ever recorded. Over 300 concrete towers grew together without architects or building codes, blocking sunlight from the narrow alleys below while planes skimmed the rooftops toward Kai Tak airport. Inside were thousands of flats, unlicensed dentists, noodle workshops, schools and rooftop playgrounds.",
+   "why": "A 19th-century Chinese military fort fell into a legal grey zone after Britain leased the surrounding New Territories in 1898. Neither Britain nor China enforced its laws there, turning it into a refuge for postwar migrants and triad gangs until both governments agreed to clear it and build a park.",
+   "tags": [
+    "densest",
+    "enclave",
+    "ungoverned",
+    "demolished"
+   ],
+   "wiki": "Kowloon Walled City",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Kowloon_Walled_City_-_1989_Aerial.jpg/960px-Kowloon_Walled_City_-_1989_Aerial.jpg"
+  },
+  {
+   "name": "Hong Kong cage homes",
+   "where": "Hong Kong",
+   "region": "East Asia",
+   "when": "1950s to ongoing",
+   "type": "crowded",
+   "what": "In one of the world's most expensive property markets, more than 200,000 people live in subdivided flats, including wire-mesh 'cage homes' stacked two or three high and 1.5-square-metre plywood 'coffin cubicles'. Residents sleep, eat and store all their belongings inside a space too small to stretch their legs, sharing a single toilet and sink with up to 20 neighbours. Even a wire cage or plywood box can cost several hundred US dollars a month.",
+   "why": "Cage beds first appeared in the 1950s for single migrant workers, but soaring rents and multi-year waiting lists for public housing have kept subdivided units alive for elderly pensioners and low-wage workers.",
+   "tags": [
+    "micro-housing",
+    "rent",
+    "urban",
+    "crowded"
+   ],
+   "wiki": "Bedspace apartment",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/A_market_street_in_mong_kok.jpg/960px-A_market_street_in_mong_kok.jpg"
+  },
+  {
+   "name": "Tokyo net cafe and capsule homes",
+   "where": "Tokyo, Japan",
+   "region": "East Asia",
+   "when": "2000s to ongoing",
+   "type": "crowded",
+   "what": "Alongside Japan's famous stacked sleeping pods in capsule hotels (invented in Osaka in 1979), thousands of working poor live full-time inside 24-hour internet cafes. Known as 'net cafe refugees', they sleep in 2-square-metre cubicles with a computer, reclining chair or flat mat, shared showers and lockers, paying nightly rates. A 2018 Tokyo metropolitan government survey estimated around 4,000 people slept in the city's net cafes on any given night, most of them employed on temporary contracts.",
+   "why": "Renting a standard flat in Tokyo requires hefty upfront key money, deposits and a guarantor, locking out irregular and gig workers. Net cafes offer an instant address-free roof with no paperwork.",
+   "tags": [
+    "micro-housing",
+    "urban",
+    "working poor",
+    "capsules"
+   ],
+   "wiki": "Net café refugee",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/02/Internet_cafe_in_Japan_3.jpg"
+  },
+  {
+   "name": "Dharavi",
+   "where": "Mumbai, India",
+   "region": "South & West Asia",
+   "when": "Late 19th century to ongoing",
+   "type": "crowded",
+   "what": "Between 700,000 and 1 million people live and work inside 2.4 square kilometres of narrow lanes and stacked brick rooms in the heart of Mumbai. Far from a stagnant slum, Dharavi holds thousands of tiny workshops recycling much of the city's plastic, stitching garments, tanning leather and firing pottery, with annual economic output often estimated around 1 billion US dollars. Families frequently sleep on the same floors where goods are sorted and sewn by day.",
+   "why": "Colonial authorities pushed tanneries, potters and migrant workers to what was then a marshy edge of Bombay in the late 1800s. As the city expanded around it, Dharavi became prime central land where cheap labour and tight trade networks keep business thriving.",
+   "tags": [
+    "informal city",
+    "industry",
+    "recycling",
+    "dense"
+   ],
+   "wiki": "Dharavi",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Dharavi_India.jpg/960px-Dharavi_India.jpg"
+  },
+  {
+   "name": "City of the Dead",
+   "where": "Cairo, Egypt",
+   "region": "Africa",
+   "when": "Centuries old, ongoing",
+   "type": "crowded",
+   "what": "Al-Qarafa is a 6.4-kilometre-long Islamic necropolis dating back to the 7th century where hundreds of thousands of living Cairo residents make their homes among the graves. Population estimates vary widely, from 500,000 to over a million, living inside walled family tomb courtyards and multi-room mausoleums wired with electricity and water. It functions like any working neighbourhood, with bakeries, workshops, schools and post offices set between marble cenotaphs.",
+   "why": "Tomb caretakers and Sufi orders lived in the cemetery for centuries, and 20th-century housing shortages, rural migration and the 1992 Cairo earthquake pushed waves of poor families into empty family tombs. Recent highway projects have demolished parts of the historic necropolis.",
+   "tags": [
+    "cemetery",
+    "urban",
+    "housing shortage",
+    "historic"
+   ],
+   "wiki": "City of the Dead (Cairo)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Wiki_city_of_the_dead_DSCF0114_Edit.jpg/960px-Wiki_city_of_the_dead_DSCF0114_Edit.jpg"
+  },
+  {
+   "name": "Santa Cruz del Islote",
+   "where": "Bolivar, Colombia",
+   "region": "Americas",
+   "when": "Mid 19th century to ongoing",
+   "type": "crowded",
+   "what": "This tiny artificial coral island off Colombia's Caribbean coast covers just 0.012 square kilometres, roughly the size of two football pitches, yet holds around 90 to 115 houses packed shoulder to shoulder. Popular articles often claim 1,200 residents, though censuses and local counts put the true number closer to 500 to 800, still making it one of the most densely populated islands on Earth. There are no cars, no police station and no room for a cemetery, so the dead are buried on a nearby island.",
+   "why": "Fishermen from nearby Baru discovered in the 1860s that the coral shoal was free of mosquitoes, and gradually expanded it with coral stone, shells and rubble to build a permanent fishing base.",
+   "tags": [
+    "island",
+    "dense",
+    "coral",
+    "mosquito-free"
+   ],
+   "wiki": "Santa Cruz del Islote",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Santa_Cruz_del_Islote_view.JPG/960px-Santa_Cruz_del_Islote_view.JPG"
+  },
+  {
+   "name": "Whittier",
+   "where": "Alaska, USA",
+   "region": "Americas",
+   "when": "Since 1956, ongoing",
+   "type": "odd",
+   "what": "Almost the entire town of about 260 people lives under one roof inside Begich Towers, a 14-storey Cold War concrete block. The building contains apartments, the post office, a grocery store, a clinic, a police station and a basement church, with an underground tunnel to the school so children avoid winter gales and 6 metres of annual snow. The town is reached by sea or through a 4-kilometre single-lane road-and-rail tunnel that switches traffic direction every 30 minutes and closes at night.",
+   "why": "The US Army built the port and towers in the 1950s as an ice-free supply base hidden from Soviet bombers. When the military left in 1960, civilian dockworkers and fishermen simply moved into the giant barracks.",
+   "tags": [
+    "one building",
+    "cold war",
+    "tunnel",
+    "snow"
+   ],
+   "wiki": "Whittier, Alaska",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Whittier%2C_Alaska_aerial_view_2026.jpg/960px-Whittier%2C_Alaska_aerial_view_2026.jpg"
+  },
+  {
+   "name": "Monowi",
+   "where": "Nebraska, USA",
+   "region": "Americas",
+   "when": "Population 1 since 2004, ongoing",
+   "type": "odd",
+   "what": "Monowi is the only incorporated municipality in the United States with a population of one. Since her husband Rudy died in 2004, Elsie Eiler has been the sole resident, serving as mayor, town clerk, treasurer, bartender at the Monowi Tavern and librarian of a 5,000-book library left in Rudy's memory. Every year she approves her own liquor licence and pays about 500 US dollars in municipal taxes to herself to keep the town's four streetlights on and water running.",
+   "why": "A railway boom town of about 150 people in the 1930s, Monowi emptied out as small family farms consolidated and young people left for cities. Eiler stayed because it was home, and travellers now detour for miles to eat at her tavern.",
+   "tags": [
+    "population one",
+    "ghost town",
+    "rural",
+    "america"
+   ],
+   "wiki": "Monowi, Nebraska",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Population_sign%2C_Monowi%2C_Nebraska%2C_USA.jpg/960px-Population_sign%2C_Monowi%2C_Nebraska%2C_USA.jpg"
+  },
+  {
+   "name": "Slab City",
+   "where": "California, USA",
+   "region": "Americas",
+   "when": "1960s to ongoing",
+   "type": "odd",
+   "what": "Built on the concrete foundations of a demolished Second World War Marine base in the Sonoran Desert, this squatter settlement calls itself 'The Last Free Place'. There is no mains water, electricity, sewage, rubbish collection or local government; residents rely on solar panels, generators and water tanks. Around 150 people endure summers above 45 C, while several thousand winter nomads, retirees, drifters and artists roll in each autumn, alongside landmarks like Salvation Mountain.",
+   "why": "After Camp Dunlap was dismantled in 1956, the state of California took over the empty slabs and left them unmanaged. RV travellers looking for free winter camping moved in during the 1960s, followed by people priced out of conventional housing.",
+   "tags": [
+    "off-grid",
+    "squatters",
+    "desert",
+    "no government"
+   ],
+   "wiki": "Slab City, California",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Slab_City_Welcome.jpg/960px-Slab_City_Welcome.jpg"
+  },
+  {
+   "name": "Arcosanti",
+   "where": "Arizona, USA",
+   "region": "Americas",
+   "when": "Since 1970, ongoing",
+   "type": "odd",
+   "what": "Rising out of the high desert 110 kilometres north of Phoenix, this cluster of concrete vaults, amphitheatres and greenhouses was designed to house 5,000 people in a compact, car-free 'arcology' blending architecture and ecology. More than half a century later, less than 5 percent of the original plan has been built, and only about 50 to 80 residents and workshop students live there. Much of the project is funded by casting and selling bronze and ceramic windbells on site.",
+   "why": "Italian-American architect Paolo Soleri founded it in 1970 as a living protest against American suburban sprawl. Though it never reached its planned size, it survives as an architectural experiment and workshop community.",
+   "tags": [
+    "utopia",
+    "architecture",
+    "desert",
+    "unfinished"
+   ],
+   "wiki": "Arcosanti",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Arcosanti_Cliff_View.png/960px-Arcosanti_Cliff_View.png"
+  },
+  {
+   "name": "Freetown Christiania",
+   "where": "Copenhagen, Denmark",
+   "region": "Europe",
+   "when": "Since 1971, ongoing",
+   "type": "odd",
+   "what": "About 900 people live in this self-proclaimed autonomous neighbourhood covering 34 hectares of former military barracks in central Copenhagen. Cars are banned, homes are hand-built or adapted from old gunpowder magazines, and decisions are made by consensus meetings rather than landlords. For decades it was famous for open cannabis stalls along Pusher Street, until residents themselves dug up the cobblestones in April 2024 to shut the market down after gang shootings.",
+   "why": "Squatters broke through the fence of an abandoned army base in 1971 seeking affordable homes and a playground for their children. The Danish government tolerated it as a 'social experiment', and in 2012 residents formed a foundation to buy most of the land.",
+   "tags": [
+    "autonomous",
+    "squatters",
+    "car-free",
+    "commune"
+   ],
+   "wiki": "Freetown Christiania",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Freetown_Christiania_-_main_entrance.jpg/960px-Freetown_Christiania_-_main_entrance.jpg"
+  },
+  {
+   "name": "Hashima Island (Gunkanjima)",
+   "where": "Nagasaki, Japan",
+   "region": "East Asia",
+   "when": "1887 to 1974 (abandoned)",
+   "type": "odd",
+   "what": "Nicknamed 'Battleship Island' for its high concrete seawalls, this 6.3-hectare rock off Nagasaki housed 5,259 people at its 1959 peak, making it one of the densest towns on Earth. Mitsubishi built Japan's first large reinforced-concrete apartment blocks here, linked by narrow corridors alongside a school, hospital, cinema, swimming pool and rooftop gardens, with no natural greenery. When the undersea coal mine closed in 1974, every resident left within months, leaving a crumbling concrete ghost city.",
+   "why": "Rich coal seams ran deep beneath the seabed, fuelling Japan's rapid industrialisation. During the Second World War, forced labourers from Korea and China worked in the mines under harsh conditions, a history that became a point of dispute when the island gained UNESCO World Heritage status in 2015.",
+   "tags": [
+    "ghost town",
+    "concrete",
+    "mining",
+    "island"
+   ],
+   "wiki": "Hashima Island",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Battle-Ship_Island_Nagasaki_Japan.jpg/960px-Battle-Ship_Island_Nagasaki_Japan.jpg"
+  },
+  {
+   "name": "Neft Dashlari (Oil Rocks)",
+   "where": "Caspian Sea, Azerbaijan",
+   "region": "South & West Asia",
+   "when": "Since 1949, ongoing",
+   "type": "odd",
+   "what": "Standing 42 kilometres out in the Caspian Sea, this industrial town was built entirely on steel trestles and artificial islands formed by deliberately sinking seven ships, including the world's first oil tanker, the Zoroaster. At its Soviet peak, around 5,000 workers lived in multi-storey flats connected by more than 300 kilometres of elevated roadways, complete with a cinema, a library, a bakery, a football pitch and a park made with soil shipped from shore. About 2,000 rotating oil workers still live there, though many old bridges have collapsed into the sea.",
+   "why": "Soviet engineers constructed the world's first offshore oil platform town in 1949 to tap massive oil fields beneath the Caspian seabed. It continues pumping oil more than 75 years later, even as rust eats away at its outer streets.",
+   "tags": [
+    "offshore",
+    "oil",
+    "sunken ships",
+    "industrial"
+   ],
+   "wiki": "Neft Daşları",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Oil_Rocks_monuments.jpg/960px-Oil_Rocks_monuments.jpg"
+  }
+ ],
+ "patterns": {
+  "intro": "Nobody moves into a permafrost pit, a coral shoal or a cemetery on a whim. Extreme settlements almost always follow the same small set of pressures, and once built, they reshape the bodies, laws and habits of the people inside them.",
+  "sections": [
+   {
+    "h": "The forces behind extreme settlements",
+    "items": [
+     {
+      "b": "A prize worth the misery",
+      "t": "Gold at 5,100 metres (La Rinconada), opals in 45 C heat (Coober Pedy), coal under the sea (Hashima) and oil 42 kilometres offshore (Neft Dashlari). When a resource pays enough, people will live almost anywhere."
+     },
+     {
+      "b": "Hiding from someone worse",
+      "t": "Raiders, armies and slavers pushed whole communities into places enemies could not follow: lagoons (Ganvie, Venice), reed islands (Uros), deep tunnels (Derinkuyu) and treetops (Korowai)."
+     },
+     {
+      "b": "Nowhere cheaper to go",
+      "t": "When a booming city prices out the poor, people turn leftover space into homes: Cairo's tombs (City of the Dead), Lagos's lagoon (Makoko), Hong Kong's wire cages and Tokyo's 24-hour net cafes."
+     },
+     {
+      "b": "Legal grey zones and leftover bases",
+      "t": "Abandoned military sites and fuzzy borders breed odd towns: Whittier's army tower, Slab City's Marine slabs, Christiania's barracks, Longyearbyen's visa-free treaty and Kowloon Walled City's ungoverned enclave."
+     },
+     {
+      "b": "Infrastructure dictates daily life",
+      "t": "When pipes freeze (Oymyakon), roads do not exist (Supai, Tristan da Cunha) or ground rots away (Uros), ordinary tasks like delivering post, burying the dead or shopping turn into major collective rituals."
+     },
+     {
+      "b": "People stay long after the reason fades",
+      "t": "Tristan da Cunha's islanders voted to return after a volcano drove them out; Monowi's last resident stayed after the town emptied; Kampong Ayer's families stayed on the river long after dry land got modern housing."
+     }
+    ]
+   },
+   {
+    "h": "How to invent a believable extreme settlement for a fictional world",
+    "items": [
+     {
+      "b": "Pick one harsh constraint and one payoff",
+      "t": "Decide what tries to kill residents (heat, altitude, tide, monsters) and what keeps them there anyway (a rare mineral, safety from an empire, zero rent, a sacred site)."
+     },
+     {
+      "b": "Break three ordinary things",
+      "t": "Ask what happens to water, rubbish and dead bodies. Real extremes get their texture from mundane failures: thawed graves in Oymyakon, banned burials in Longyearbyen, off-island cemeteries in Santa Cruz del Islote."
+     },
+     {
+      "b": "Let the architecture solve the climate",
+      "t": "Before adding decoration, show the survival trick: rock overhangs for shade, stilts for tides, a single tunnelled building for blizzards, or sunken courtyards to hold cool air."
+     },
+     {
+      "b": "Give it a weird supply line",
+      "t": "How do groceries, fuel and news arrive? A mule train, a single-lane reversing tunnel, a ship nine times a year or a floating market immediately makes a settlement feel real."
+     },
+     {
+      "b": "Add a leftover history",
+      "t": "The best odd towns are repurposed: a Cold War barracks, a ruined fort, a sunken tanker, a medieval refuge. Repurposed places carry scars and awkward layouts that a brand-new design never has."
+     },
+     {
+      "b": "Include who wants to leave and who stays",
+      "t": "No extreme town is unanimous. Show the teenagers leaving for the mainland, the elders who refuse to abandon the only home they know, and the outsiders who show up to gawk or profit."
+     }
+    ]
+   }
+  ]
+ }
+}

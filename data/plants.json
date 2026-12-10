@@ -3,192 +3,549 @@
  "title": "Plants",
  "intro": "Rooted in place with no muscles and no brains, plants have solved survival through chemistry, traps, theft and sheer patience. Every entry is real and documented; where scientists still argue, the text says so.",
  "entries": [
-  {"name": "Venus flytrap", "latin": "Dionaea muscipula", "where": "Nutrient-poor coastal bogs of North and South Carolina, USA",
+  {
+   "name": "Venus flytrap",
+   "latin": "Dionaea muscipula",
+   "where": "Nutrient-poor coastal bogs of North and South Carolina, USA",
    "behavior": "A carnivore that counts to five before turning on its stomach.",
    "detail": "Each hinged leaf carries sensitive trigger hairs. One touch does nothing, but a second touch within about 20 seconds snaps the trap shut in roughly a tenth of a second. As the trapped insect struggles, three more touches tell the leaf to seal tightly and flood the chamber with digestive enzymes. The trap reopens days later as a dry husk.",
    "why": "Snapping shut costs energy, so counting prevents false alarms from raindrops or blowing grit. Waiting for five touches confirms the catch is alive and worth digesting.",
-   "tags": ["carnivory", "movement", "senses"]},
-  {"name": "Bladderwort", "latin": "Utricularia (genus)", "where": "Lakes, bogs and wet soils worldwide",
+   "tags": [
+    "carnivory",
+    "movement",
+    "senses"
+   ],
+   "wiki": "Venus flytrap",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Venus_Flytrap_showing_trigger_hairs.jpg/960px-Venus_Flytrap_showing_trigger_hairs.jpg"
+  },
+  {
+   "name": "Bladderwort",
+   "latin": "Utricularia (genus)",
+   "where": "Lakes, bogs and wet soils worldwide",
    "behavior": "The fastest predator in the plant kingdom sucks prey in under a millisecond.",
    "detail": "These rootless aquatic plants grow tiny hollow bladders a few millimetres wide. The plant pumps water out of each bladder to build a partial vacuum inside. When a water flea or tiny larva brushes a trigger hair, the trapdoor swings open and sucks the prey inside in less than a millisecond, then slams shut again. The whole bladder resets in about 15 to 30 minutes.",
    "why": "In nutrient-poor water, tiny crustaceans provide nitrogen and phosphorus. Using stored suction pressure lets the plant move far faster than any living growth could.",
-   "tags": ["carnivory", "movement"]},
-  {"name": "Giant pitcher plant", "latin": "Nepenthes rajah", "where": "Mountain slopes of Mount Kinabalu, Borneo",
+   "tags": [
+    "carnivory",
+    "movement"
+   ],
+   "wiki": "Utricularia",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Utricularia_vulgaris_Sturm63.jpg"
+  },
+  {
+   "name": "Giant pitcher plant",
+   "latin": "Nepenthes rajah",
+   "where": "Mountain slopes of Mount Kinabalu, Borneo",
    "behavior": "A huge pitcher plant that works as a toilet for mountain mammals.",
    "detail": "Its pitchers can hold up to 3.5 litres of water and occasionally drown rats or frogs. Yet its main diet is not insects at all. Its lid secretes sweet nectar positioned so that mountain treeshrews and summit rats straddle the rim to lick it, dropping nutrient-rich faeces straight into the bowl. The rim is just the right width for a treeshrew's body.",
    "why": "High on misty mountain slopes, insects are scarce. Trading nectar for mammal droppings brings in far more nitrogen than hunting bugs alone.",
-   "tags": ["carnivory", "symbiosis", "extreme-body"]},
-  {"name": "Cobra lily", "latin": "Darlingtonia californica", "where": "Cold mountain bogs of northern California and Oregon, USA",
+   "tags": [
+    "carnivory",
+    "symbiosis",
+    "extreme-body"
+   ],
+   "wiki": "Nepenthes rajah",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Nepenthes_rajah.png/960px-Nepenthes_rajah.png"
+  },
+  {
+   "name": "Cobra lily",
+   "latin": "Darlingtonia californica",
+   "where": "Cold mountain bogs of northern California and Oregon, USA",
    "behavior": "Traps insects using fake windows and lets bacteria do the digesting.",
    "detail": "Its tubular leaves curve into a hooded dome with a forked tongue dripping nectar. Once an insect crawls inside, translucent patches on the dome look like bright exits to the sky, so the prey flies against them until it drops into the slippery tube. Downward-pointing hairs block any climb back out. Unlike most pitcher plants, it makes no digestive enzymes of its own and relies on bacteria and midge larvae to break prey down.",
    "why": "False windows turn an insect's instinct to fly towards light into a trap. Outsourcing digestion to microbes saves the plant from making expensive enzymes in cold water.",
-   "tags": ["carnivory", "deception"]},
-  {"name": "Catapult sundew", "latin": "Drosera glanduligera", "where": "Southern Australia",
+   "tags": [
+    "carnivory",
+    "deception"
+   ],
+   "wiki": "Darlingtonia californica",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Darlingtonia_californica_ne1.JPG/960px-Darlingtonia_californica_ne1.JPG"
+  },
+  {
+   "name": "Catapult sundew",
+   "latin": "Drosera glanduligera",
+   "where": "Southern Australia",
    "behavior": "Flings walking insects onto its own glue trap in a blink of an eye.",
    "detail": "Most sundews wait for insects to get stuck on glistening drops of mucilage, then curl slowly over them. This small Australian sundew adds outer snap-tentacles that bend sharply when touched, catapulting prey onto the sticky inner tentacles in about 75 milliseconds. Once the insect lands in the centre, glue-tipped hairs pin it down and digest it. Each snap-tentacle fires only once.",
    "why": "Fast-walking insects can escape ordinary sticky leaves. Launching them into the middle of the trap turns a slow glue pad into an ambush weapon.",
-   "tags": ["carnivory", "movement"]},
-  {"name": "Rafflesia", "latin": "Rafflesia arnoldii", "where": "Rainforests of Sumatra and Borneo",
+   "tags": [
+    "carnivory",
+    "movement"
+   ],
+   "wiki": "Drosera glanduligera",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Drummond_reserve_drosera.jpg/960px-Drummond_reserve_drosera.jpg"
+  },
+  {
+   "name": "Rafflesia",
+   "latin": "Rafflesia arnoldii",
+   "where": "Rainforests of Sumatra and Borneo",
    "behavior": "The world's largest single flower has no roots, stems or leaves and smells like a rotting corpse.",
    "detail": "For most of its life, Rafflesia exists only as microscopic threads hidden inside tropical Tetrastigma vines. When ready to breed, it bursts through the host bark as a cabbage-sized bud that opens into a mottled red flower up to a metre wide and 10 kilograms heavy. It gives off the stench of decaying meat to lure carrion flies, which carry pollen to another bloom. The flower rots away within a week.",
    "why": "Stealing all its food and water from a host vine lets it abandon green leaves completely. A giant stinking bloom is hard for flies to miss in dense jungle.",
-   "tags": ["parasite", "deception", "extreme-body"]},
-  {"name": "Jackal food", "latin": "Hydnora africana", "where": "Arid regions of southern Africa",
+   "tags": [
+    "parasite",
+    "deception",
+    "extreme-body"
+   ],
+   "wiki": "Rafflesia arnoldii",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Rafflesia_arnoldii%2C_Sumatra.jpg/960px-Rafflesia_arnoldii%2C_Sumatra.jpg"
+  },
+  {
+   "name": "Jackal food",
+   "latin": "Hydnora africana",
+   "where": "Arid regions of southern Africa",
    "behavior": "An underground parasite that looks like a fungus and imprisons beetles in a stinking chamber.",
    "detail": "This leafless, rootless plant lives entirely underground attached to the roots of Euphorbia shrubs. Only its fleshy brown and orange flower pushes above the soil, smelling strongly of dung and rot. Dung and carrion beetles crawl in and are held captive by stiff inward-pointing bristles. Days later, once the anthers release pollen over the trapped insects, the flower relaxes and lets them go.",
    "why": "Holding beetles prisoner guarantees they leave dusted in pollen rather than leaving empty-handed. Living underground shields the parasite from desert heat.",
-   "tags": ["parasite", "deception"]},
-  {"name": "Dodder", "latin": "Cuscuta pentagona and relatives", "where": "Fields and scrublands worldwide",
+   "tags": [
+    "parasite",
+    "deception"
+   ],
+   "wiki": "Hydnora africana",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/d6/HydnoraAfricanaKarasburgDistrictNamibia2002Musselman.jpg"
+  },
+  {
+   "name": "Dodder",
+   "latin": "Cuscuta pentagona and relatives",
+   "where": "Fields and scrublands worldwide",
    "behavior": "A leafless vine that sniffs out its favourite victims before stabbing them.",
    "detail": "A newly sprouted dodder seedling has no roots and only a few days of stored food. Lab tests in 2006 showed it tracks airborne chemicals from nearby plants, growing towards preferred hosts like tomatoes while steering away from wheat. Once it touches a host stem, it coils around it and drives tiny suckers called haustoria into the plumbing to drain water and sugar. Its own base then withers away.",
    "why": "Without green leaves to make food, picking the right host quickly is a matter of life or death. Smelling victims in the air lets a blind vine hunt.",
-   "tags": ["parasite", "senses", "movement"]},
-  {"name": "Strangler fig", "latin": "Ficus (various species)", "where": "Tropical rainforests worldwide",
+   "tags": [
+    "parasite",
+    "senses",
+    "movement"
+   ],
+   "wiki": "Cuscuta",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Dodder_%28Cuscuta%29_fruit.jpg/960px-Dodder_%28Cuscuta%29_fruit.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Dodder_(Cuscuta)_fruit.jpg"
+  },
+  {
+   "name": "Strangler fig",
+   "latin": "Ficus (various species)",
+   "where": "Tropical rainforests worldwide",
    "behavior": "Starts high in a tree's branches and slowly builds a woody cage that kills its host.",
    "detail": "A bird or bat drops a fig seed in the mossy fork of a tall canopy tree. The seedling sends long aerial roots down to the forest floor, where they thicken and fuse into a lattice around the host trunk. Over decades, the fig's crown spreads over the host and steals its light while its roots compete for soil. Eventually the host tree dies and rots away, leaving a hollow tower of fig roots.",
    "why": "It is not a true sap parasite, but a thief of height and sunlight. Starting in the canopy skips the deadly race from the dark forest floor.",
-   "tags": ["architecture", "parasite", "survival"]},
-  {"name": "Ghost pipe", "latin": "Monotropa uniflora", "where": "Shady temperate forests of North America and Asia",
+   "tags": [
+    "architecture",
+    "parasite",
+    "survival"
+   ],
+   "wiki": "Strangler fig",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Ficus_Strangler_Fig_Aerial_Roots_Wall_at_Garden_of_the_Groves_Botanical_Garden_in_Grand_Bahama.jpg/960px-Ficus_Strangler_Fig_Aerial_Roots_Wall_at_Garden_of_the_Groves_Botanical_Garden_in_Grand_Bahama.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Ficus_Strangler_Fig_Aerial_Roots_Wall_at_Garden_of_the_Groves_Botanical_Garden_in_Grand_Bahama.jpg"
+  },
+  {
+   "name": "Ghost pipe",
+   "latin": "Monotropa uniflora",
+   "where": "Shady temperate forests of North America and Asia",
    "behavior": "A pure white plant that steals sunlight indirectly from trees through underground fungi.",
    "detail": "Ghost pipe has no chlorophyll, so its waxy stems and drooping flowers are ghostly white or pale pink. It grows in deep shade where green plants struggle, tapping into underground mycorrhizal fungi that trade minerals for sugars with beech and pine trees. By hijacking the fungal threads, the plant siphons off tree sugars without giving anything back. It turns black once pollinated.",
    "why": "Stealing from the forest's fungal network lets it thrive in near-darkness. Scientists call this lifestyle mycoheterotrophy.",
-   "tags": ["parasite", "symbiosis"]},
-  {"name": "Corpse flower", "latin": "Amorphophallus titanum", "where": "Rainforests of Sumatra, Indonesia",
+   "tags": [
+    "parasite",
+    "symbiosis"
+   ],
+   "wiki": "Monotropa uniflora",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Monotropa_uniflora_in_Penwood_State_Park_3%2C_2009-07-03.jpg/960px-Monotropa_uniflora_in_Penwood_State_Park_3%2C_2009-07-03.jpg"
+  },
+  {
+   "name": "Corpse flower",
+   "latin": "Amorphophallus titanum",
+   "where": "Rainforests of Sumatra, Indonesia",
    "behavior": "Heats itself to human body temperature to broadcast the smell of rotting flesh.",
    "detail": "Its towering flower spike can reach 3 metres tall, making it the largest unbranched flowering structure on Earth. It blooms rarely, sometimes only once in several years, and stays open for just a day or two. During the peak of blooming, the central spike warms itself to around 36 C, turning sulphur-rich chemicals into a rising plume of carrion stench. Flesh flies and carrion beetles flock in from across the forest.",
    "why": "Warmth acts like a chimney, lifting the smell above the damp jungle floor. The heat also makes the flower feel like a fresh carcass to visiting insects.",
-   "tags": ["deception", "extreme-body"]},
-  {"name": "Ophrys orchids", "latin": "Ophrys (genus)", "where": "Grasslands of Europe and the Mediterranean",
+   "tags": [
+    "deception",
+    "extreme-body"
+   ],
+   "wiki": "Amorphophallus titanum",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Amorphophallus_titanum_in_bloom_JdP_20220419T1709.jpg/960px-Amorphophallus_titanum_in_bloom_JdP_20220419T1709.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Amorphophallus_titanum_in_bloom_JdP_20220419T1709.jpg"
+  },
+  {
+   "name": "Ophrys orchids",
+   "latin": "Ophrys (genus)",
+   "where": "Grasslands of Europe and the Mediterranean",
    "behavior": "Orchids that disguise themselves as female bees so males try to mate with them.",
    "detail": "Each species in this genus shapes its lower petal to copy the colour, markings and fuzzy texture of a specific female bee or wasp. Even more importantly, the flower releases a chemical match for that female's sex pheromone. Male insects land and try to mate with the petal, picking up sticky pollen sacs on their heads or backs. When they fall for the trick on a second orchid, they pollinate it.",
    "why": "The orchid offers no nectar at all, saving energy by exploiting the strongest urge a male insect has. Because each orchid targets one species, pollen is rarely wasted on the wrong flower.",
-   "tags": ["deception", "mimicry"]},
-  {"name": "Boquila vine", "latin": "Boquila trifoliolata", "where": "Temperate rainforests of Chile and Argentina",
+   "tags": [
+    "deception",
+    "mimicry"
+   ],
+   "wiki": "Ophrys",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/48/OphrysApifera.jpg"
+  },
+  {
+   "name": "Boquila vine",
+   "latin": "Boquila trifoliolata",
+   "where": "Temperate rainforests of Chile and Argentina",
    "behavior": "A climbing vine that reshapes its leaves to copy whatever tree it touches.",
    "detail": "First documented in 2014, this vine alters its leaf size, shape, colour and vein pattern to match its host tree. A single vine climbing across two different trees can grow two completely different leaf types along the same stem. Plants that mimic hosts suffer far less damage from leaf-eating insects. How it senses the host is still disputed: ideas include airborne scents, microbes and a controversial 2022 claim that it can copy plastic leaves using simple plant vision.",
    "why": "Blending into a tough or unpalatable host hides the vine from herbivores. It is the only known plant able to imitate multiple host species at will.",
-   "tags": ["mimicry", "senses", "deception"]},
-  {"name": "Living stones", "latin": "Lithops (genus)", "where": "Arid deserts of Namibia and South Africa",
+   "tags": [
+    "mimicry",
+    "senses",
+    "deception"
+   ],
+   "wiki": "Boquila",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Boquila_trifoliolata_%28Parque_Nacional_Puyehue%2C_Chili%29_1.jpg/960px-Boquila_trifoliolata_%28Parque_Nacional_Puyehue%2C_Chili%29_1.jpg"
+  },
+  {
+   "name": "Living stones",
+   "latin": "Lithops (genus)",
+   "where": "Arid deserts of Namibia and South Africa",
    "behavior": "Desert plants disguised as pebbles that collect sunlight through underground windows.",
    "detail": "Each plant consists of a single pair of thick, mottled leaves sitting almost flush with the gravel. To grazing animals, they are nearly impossible to tell apart from surrounding stones until a daisy-like flower splits the top open after rain. Most of the plant body stays buried beneath the soil to escape desert heat. Translucent patches on the flat leaf tips act like skylights, channelling sunlight down to green tissue underground.",
    "why": "In bare deserts, anything green is quickly eaten. Camouflage protects the plant from grazers while the underground body cuts water loss.",
-   "tags": ["mimicry", "survival", "extreme-body"]},
-  {"name": "Sensitive plant", "latin": "Mimosa pudica", "where": "Native to Central and South America, now widespread in the tropics",
+   "tags": [
+    "mimicry",
+    "survival",
+    "extreme-body"
+   ],
+   "wiki": "Lithops",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Lithops_2.jpg/960px-Lithops_2.jpg"
+  },
+  {
+   "name": "Sensitive plant",
+   "latin": "Mimosa pudica",
+   "where": "Native to Central and South America, now widespread in the tropics",
    "behavior": "Folds its leaves in seconds when touched and may learn to ignore false alarms.",
    "detail": "Brush a leaf and its paired leaflets snap shut one after another, while the whole stalk droops within seconds. The motion is driven by sudden water loss in swollen hinge cells at the base of each leaflet. In a 2014 study, researchers dropped potted plants repeatedly without harming them, and the plants stopped folding and remembered to ignore drops for weeks. Whether that counts as true memory or simple physical habituation is still debated.",
    "why": "Folding makes the plant look smaller, exposes hidden thorns and startles grazing insects. Ignoring harmless vibrations saves energy when the wind blows.",
-   "tags": ["movement", "senses", "defence"]},
-  {"name": "Sandbox tree", "latin": "Hura crepitans", "where": "Tropical Americas",
+   "tags": [
+    "movement",
+    "senses",
+    "defence"
+   ],
+   "wiki": "Mimosa pudica",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Mimosa_pudica_in_September_month.jpg/960px-Mimosa_pudica_in_September_month.jpg"
+  },
+  {
+   "name": "Sandbox tree",
+   "latin": "Hura crepitans",
+   "where": "Tropical Americas",
    "behavior": "Known as the dynamite tree, it is covered in spines, oozes blinding sap and fires exploding seeds.",
    "detail": "Its grey trunk is studded with dark conical spikes that earned it the nickname monkey no-climb. Its milky sap blisters skin and can cause temporary blindness if it reaches the eyes. Its pumpkin-shaped woody fruits dry under intense tension until they split with a crack like a gunshot, flinging flat seeds at up to 70 metres per second and over 40 metres away.",
    "why": "Spines and toxic sap deter climbing animals, while explosive pods scatter seeds far from the parent's shade. Every part of the tree is built for hostility.",
-   "tags": ["explosion", "poison", "defence"]},
-  {"name": "Squirting cucumber", "latin": "Ecballium elaterium", "where": "Dry rocky ground around the Mediterranean",
+   "tags": [
+    "explosion",
+    "poison",
+    "defence"
+   ],
+   "wiki": "Hura crepitans",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Hura_crepitans_%28fruit%29.jpg/960px-Hura_crepitans_%28fruit%29.jpg"
+  },
+  {
+   "name": "Squirting cucumber",
+   "latin": "Ecballium elaterium",
+   "where": "Dry rocky ground around the Mediterranean",
    "behavior": "Fires a pressurised jet of slimy seeds several metres at the slightest touch.",
    "detail": "As the small hairy green fruit ripens, it pumps itself full of bitter juice until internal pressure reaches several atmospheres. At the lightest brush from an animal or a gust of wind, the fruit pops off its stalk like a cork. The elastic wall contracts and blasts a stream of seeds and mucilage up to 6 to 10 metres away at speeds around 10 to 20 metres per second. The juice is also toxic if swallowed.",
    "why": "Jet propulsion scatters seeds beyond the parent plant without needing wind or animals to eat the fruit. The whole mechanism runs on plain water pressure.",
-   "tags": ["explosion", "movement"]},
-  {"name": "Eucalyptus", "latin": "Eucalyptus (genus)", "where": "Australia",
+   "tags": [
+    "explosion",
+    "movement"
+   ],
+   "wiki": "Ecballium",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Squirting_Cucumber_%2815796509091%29.jpg/960px-Squirting_Cucumber_%2815796509091%29.jpg"
+  },
+  {
+   "name": "Eucalyptus",
+   "latin": "Eucalyptus (genus)",
+   "where": "Australia",
    "behavior": "Trees that fuel wildfires to wipe out their rivals and then sprout from the ashes.",
    "detail": "Many eucalyptus species shed long strips of dry bark that carry flames into the treetops. Their leaves are packed with flammable oils that vaporise in bushfire heat and ignite in explosive fireballs. Yet the trees rarely die: dormant buds hidden under thick bark and woody tubers underground burst into fresh green shoots weeks after a blaze. Their woody seed capsules also open in the heat.",
    "why": "Fire clears away slower-growing rainforest competitors and leaves nutrient-rich ash. Over millions of years, eucalyptus turned a disaster into an ecological weapon.",
-   "tags": ["fire", "survival"]},
-  {"name": "Giant sequoia", "latin": "Sequoiadendron giganteum", "where": "Western slopes of the Sierra Nevada, California, USA",
+   "tags": [
+    "fire",
+    "survival"
+   ],
+   "wiki": "Eucalyptus",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Eucalyptus_tereticornis_flowers%2C_capsules%2C_buds_and_foliage.jpeg/960px-Eucalyptus_tereticornis_flowers%2C_capsules%2C_buds_and_foliage.jpeg"
+  },
+  {
+   "name": "Giant sequoia",
+   "latin": "Sequoiadendron giganteum",
+   "where": "Western slopes of the Sierra Nevada, California, USA",
    "behavior": "Towering 3,000-year-old trees that need forest fires to have children.",
    "detail": "The largest trees on Earth by volume, giant sequoias can exceed 80 metres tall and live over 3,000 years. Their fibrous, tannin-rich bark grows up to 60 centimetres thick and resists ordinary ground fires. Their cones can hang closed on branches for twenty years until the rising heat of a wildfire dries them out and opens the scales, raining tiny seeds onto sunlit ash. Modern megafires, however, can burn hot enough to kill even these giants.",
    "why": "Seedlings cannot grow in deep shade or thick leaf litter. Low-intensity fire clears the forest floor and opens the cones at the exact same moment.",
-   "tags": ["fire", "ancient", "extreme-body"]},
-  {"name": "Telegraph plant", "latin": "Codariocalyx motorius", "where": "Tropical Asia",
+   "tags": [
+    "fire",
+    "ancient",
+    "extreme-body"
+   ],
+   "wiki": "Sequoiadendron giganteum",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Grizzly_Giant_Mariposa_Grove.jpg/960px-Grizzly_Giant_Mariposa_Grove.jpg"
+  },
+  {
+   "name": "Telegraph plant",
+   "latin": "Codariocalyx motorius",
+   "where": "Tropical Asia",
    "behavior": "A shrub whose tiny side leaflets visibly rotate in jerks every few minutes.",
    "detail": "Alongside each large leaf sit two tiny lateral leaflets that move continuously in elliptical loops, completing a cycle every two to five minutes in warm sunlight. It is one of the very few plants whose routine movement can be watched in real time with the naked eye, earning it a place in Charles Darwin's 1880 book on plant motion. Popular stories claim it dances to music, though scientists find strong vibrations rather than melodies trigger only minor shifts.",
    "why": "Researchers think the circling leaflets act like light sensors to help the plant angle its larger leaves towards sunbeams. Like mimosa, it moves by pumping water in and out of hinge cells.",
-   "tags": ["movement", "senses"]},
-  {"name": "Gympie-gympie", "latin": "Dendrocnide moroides", "where": "Rainforests of northeastern Australia and Indonesia",
+   "tags": [
+    "movement",
+    "senses"
+   ],
+   "wiki": "Codariocalyx motorius",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/70/Thozhukanni.JPG"
+  },
+  {
+   "name": "Gympie-gympie",
+   "latin": "Dendrocnide moroides",
+   "where": "Rainforests of northeastern Australia and Indonesia",
    "behavior": "A stinging tree whose microscopic glass needles cause agony that can last for months.",
    "detail": "Its heart-shaped leaves and stems are coated in hollow silica hairs that snap off in skin like tiny hypodermic needles. In 2020, scientists discovered the hairs inject a new class of neurotoxins, named gympietides, that lock pain receptors in the open position. Victims describe feeling burned with acid and electrocuted at the same time, with pain flaring up again in cold water weeks or months later. Dried leaves stored in museums can still sting decades after being picked.",
    "why": "The toxins act much like spider or cone-snail venom, even though they evolved independently in a plant. Curiously, some native marsupials and beetles can still eat the leaves.",
-   "tags": ["poison", "defence"]},
-  {"name": "Manchineel", "latin": "Hippomane mancinella", "where": "Coastal beaches of the Caribbean, Florida and Central America",
+   "tags": [
+    "poison",
+    "defence"
+   ],
+   "wiki": "Dendrocnide moroides",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Dendrocnide_moroides_foliage_SF20326.jpg/960px-Dendrocnide_moroides_foliage_SF20326.jpg"
+  },
+  {
+   "name": "Manchineel",
+   "latin": "Hippomane mancinella",
+   "where": "Coastal beaches of the Caribbean, Florida and Central America",
    "behavior": "A beach tree so toxic that sheltering beneath it in the rain can blister your skin.",
    "detail": "Spanish explorers called its sweet-smelling green fruit the little apple of death, because a single bite causes severe blistering of the mouth and throat. Its milky white sap contains phorbol and other fierce irritants that burn skin on contact. Rainwater dripping off its leaves picks up enough sap to raise blisters on anyone standing underneath. Burning the wood produces acrid smoke that can cause temporary blindness.",
    "why": "Heavy chemical defences protect the tree from grazers along exposed sandy coasts. Many Caribbean beaches now paint red warning bands around its trunks.",
-   "tags": ["poison", "defence"]},
-  {"name": "Bullhorn acacia", "latin": "Vachellia cornigera", "where": "Central America and Mexico",
+   "tags": [
+    "poison",
+    "defence"
+   ],
+   "wiki": "Manchineel",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Hippomane_mancinella_%28fruit%29.jpg/960px-Hippomane_mancinella_%28fruit%29.jpg"
+  },
+  {
+   "name": "Bullhorn acacia",
+   "latin": "Vachellia cornigera",
+   "where": "Central America and Mexico",
    "behavior": "A tree that pays a private army of stinging ants with housing and groceries.",
    "detail": "The tree grows large paired hollow thorns shaped like bull horns, which colonies of Pseudomyrmex ants chew open and use as nests. In return, the tree feeds the ants sweet nectar from leaf glands and protein-rich nodules called Beltian bodies at its leaf tips. When a deer, insect or human brushes the tree, ants swarm out biting and stinging. The ants also patrol the ground around the trunk, chewing away any rival vines or seedlings.",
    "why": "Hiring bodyguards replaces expensive chemical poisons. Without its ants, a bullhorn acacia is quickly eaten or overgrown by neighbours.",
-   "tags": ["symbiosis", "defence", "architecture"]},
-  {"name": "Wild tobacco", "latin": "Nicotiana attenuata", "where": "Deserts of western North America",
+   "tags": [
+    "symbiosis",
+    "defence",
+    "architecture"
+   ],
+   "wiki": "Vachellia cornigera",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Acacia_ants_in_bullhorn_acacia_thorn.jpg/960px-Acacia_ants_in_bullhorn_acacia_thorn.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Acacia_ants_in_bullhorn_acacia_thorn.jpg"
+  },
+  {
+   "name": "Wild tobacco",
+   "latin": "Nicotiana attenuata",
+   "where": "Deserts of western North America",
    "behavior": "Tastes caterpillar spit, calls in insect mercenaries and switches pollinators to escape pests.",
    "detail": "When a hornworm caterpillar chews its leaves, the plant recognises fatty acid chemicals in the insect's saliva. Within hours it releases airborne distress scents that attract predatory big-eyed bugs to hunt and eat the caterpillars. Because hornworms are the larvae of night-flying hawkmoths that normally pollinate the plant, badly attacked plants can even shift their blooms from night to morning, changing scent and shape to attract hummingbirds instead.",
    "why": "Nicotine alone does not stop hornworms, which have evolved resistance to it. Calling in predators and firing the moth pollinator breaks the pest's grip.",
-   "tags": ["communication", "defence", "poison"]},
-  {"name": "Pando", "latin": "Populus tremuloides", "where": "Fishlake National Forest, Utah, USA",
+   "tags": [
+    "communication",
+    "defence",
+    "poison"
+   ],
+   "wiki": "Nicotiana attenuata",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Nicotiana_attenuata_flower-8-30-05.jpg/960px-Nicotiana_attenuata_flower-8-30-05.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Nicotiana_attenuata_flower-8-30-05.jpg"
+  },
+  {
+   "name": "Pando",
+   "latin": "Populus tremuloides",
+   "where": "Fishlake National Forest, Utah, USA",
    "behavior": "A forest of 47,000 trees that is actually a single male organism.",
    "detail": "Covering 43 hectares and weighing an estimated 6,000 tonnes, Pando is a grove of quaking aspens linked by one massive underground root system. Every trunk is genetically identical, sprouting as a clone from the shared roots as older stems die. Its exact age is hard to measure and remains debated: a 2024 genetic study estimated it is roughly 16,000 to 80,000 years old. Today, heavy browsing by deer and elk threatens its young shoots.",
    "why": "Clonal growth makes the organism nearly immune to the death of any single trunk. Fire or storms can level the forest above ground while the roots wait safely underneath.",
-   "tags": ["ancient", "extreme-body", "survival"]},
-  {"name": "Great Basin bristlecone pine", "latin": "Pinus longaeva", "where": "High dry mountains of California, Nevada and Utah, USA",
+   "tags": [
+    "ancient",
+    "extreme-body",
+    "survival"
+   ],
+   "wiki": "Pando (tree)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/FallPando02.jpg/960px-FallPando02.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:FallPando02.jpg"
+  },
+  {
+   "name": "Great Basin bristlecone pine",
+   "latin": "Pinus longaeva",
+   "where": "High dry mountains of California, Nevada and Utah, USA",
    "behavior": "Twisted mountain pines that live for more than 5,000 years.",
    "detail": "The oldest known individual non-clonal trees on Earth grow on windswept dolomite ridges over 3,000 metres up. A tree named Methuselah in California's White Mountains is over 4,850 years old, and another sampled pine in the same range reached over 5,060 years. They survive by letting most of their trunk die into bare, sculpted wood while a narrow strip of living bark keeps feeding a small crown of needles. Their dense, resin-packed wood resists rot and beetles for centuries even after death.",
    "why": "Harsh, cold, dry rock keeps fast-growing rivals, fungi and fires away. Growing painfully slowly turns out to be the surest path to extreme age.",
-   "tags": ["ancient", "survival"]},
-  {"name": "Welwitschia", "latin": "Welwitschia mirabilis", "where": "Namib Desert of Namibia and Angola",
+   "tags": [
+    "ancient",
+    "survival"
+   ],
+   "wiki": "Pinus longaeva",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Big_bristlecone_pine_Pinus_longaeva.jpg/960px-Big_bristlecone_pine_Pinus_longaeva.jpg"
+  },
+  {
+   "name": "Welwitschia",
+   "latin": "Welwitschia mirabilis",
+   "where": "Namib Desert of Namibia and Angola",
    "behavior": "Grows only two leaves in a lifetime that can last 2,000 years.",
    "detail": "This bizarre desert conifer produces two permanent strap-like leaves as a seedling and never drops them. The leaves grow endlessly from the base while the wind shreds their tips into a tangled heap of ribbons several metres wide. Some specimens are estimated by radiocarbon dating to be 1,000 to 2,000 years old. With almost no rain, the plant drinks coastal fog that rolls inland from the Atlantic, absorbing droplets through thousands of pores on its leaves.",
    "why": "Keeping one slow-growing pair of leaves avoids the water cost of building new foliage each season. Its deep taproot and fog-catching leaves suit one of the oldest deserts on Earth.",
-   "tags": ["ancient", "extreme-body", "survival"]},
-  {"name": "Judean date palm", "latin": "Phoenix dactylifera", "where": "Grown in Israel from ancient seeds found at Masada and Qumran",
+   "tags": [
+    "ancient",
+    "extreme-body",
+    "survival"
+   ],
+   "wiki": "Welwitschia",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Welwitschia_mirabilis%282%29.jpg/960px-Welwitschia_mirabilis%282%29.jpg"
+  },
+  {
+   "name": "Judean date palm",
+   "latin": "Phoenix dactylifera",
+   "where": "Grown in Israel from ancient seeds found at Masada and Qumran",
    "behavior": "A palm tree revived from a 2,000-year-old seed excavated from a desert fortress.",
    "detail": "In 2005, scientists in Israel soaked and planted a date seed dug up decades earlier from Herod's fortress at Masada, radiocarbon-dated to roughly 2,000 years ago. To wide surprise, it sprouted into a healthy male palm named Methuselah. Six more ancient seeds from nearby caves were later germinated, including a female named Hannah. In 2020, Methuselah's pollen fertilised Hannah, producing edible dates from a historic lineage that had vanished centuries ago.",
    "why": "Dry desert caves kept the seed embryos sealed in stasis without rotting. It is the oldest tree seed ever confirmed to germinate into a reproducing adult.",
-   "tags": ["ancient", "survival"]},
-  {"name": "Resurrection plant", "latin": "Selaginella lepidophylla", "where": "Chihuahuan Desert of Mexico and the southwestern USA",
+   "tags": [
+    "ancient",
+    "survival"
+   ],
+   "wiki": "Judean date palm",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Methuselah-Ketura-2018-10.jpg/960px-Methuselah-Ketura-2018-10.jpg"
+  },
+  {
+   "name": "Resurrection plant",
+   "latin": "Selaginella lepidophylla",
+   "where": "Chihuahuan Desert of Mexico and the southwestern USA",
    "behavior": "Dries into a dead-looking brown ball for years and turns green hours after rain.",
    "detail": "Technically a spikemoss rather than a flowering plant, it can lose about 95 per cent of its water during drought. Its stems curl tightly inward into a dry brown fist that can blow across the desert and sit lifeless for years. Within hours of touching water, the fronds uncurl, turn bright green and restart photosynthesis. Its cells survive drying by packing themselves with a sugar called trehalose that prevents membranes from shattering.",
    "why": "Instead of fighting drought with deep roots or thick skins, it simply pauses life until rain returns. Curling inward shields its inner cells from blistering sun while it waits.",
-   "tags": ["survival", "movement"]},
-  {"name": "Dragon's blood tree", "latin": "Dracaena cinnabari", "where": "Socotra Island, Yemen",
+   "tags": [
+    "survival",
+    "movement"
+   ],
+   "wiki": "Selaginella lepidophylla",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Selaginella_lepidophylla_%28resurrection_plant%29_%28Mexico%29_2_%2849748124712%29.jpg/960px-Selaginella_lepidophylla_%28resurrection_plant%29_%28Mexico%29_2_%2849748124712%29.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Selaginella_lepidophylla_(resurrection_plant)_(Mexico)_2_(49748124712).jpg"
+  },
+  {
+   "name": "Dragon's blood tree",
+   "latin": "Dracaena cinnabari",
+   "where": "Socotra Island, Yemen",
    "behavior": "An umbrella-shaped tree that combs drinking water out of mist and bleeds dark red sap.",
    "detail": "Found only on the remote island of Socotra, this tree grows a dense, upturned mushroom crown atop a stout trunk. Its stiff, spiky leaves trap moisture from passing mountain fog and channel droplets down the branches straight to its own roots. At the same time, the wide canopy casts deep shade over the soil below, cutting evaporation for itself and its seedlings. When wounded, the bark oozes a crimson resin used for centuries as dye, varnish and medicine.",
    "why": "On arid rocky plateaus, rain is rare but mist is frequent. Its architecture turns the whole tree into a self-shading fog collector.",
-   "tags": ["architecture", "survival", "extreme-body"]},
-  {"name": "Beach evening primrose", "latin": "Oenothera drummondii", "where": "Coastal dunes of the Americas and the Mediterranean",
+   "tags": [
+    "architecture",
+    "survival",
+    "extreme-body"
+   ],
+   "wiki": "Dracaena cinnabari",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Dragonblood_tree_in_Socotra_2.jpg/960px-Dragonblood_tree_in_Socotra_2.jpg"
+  },
+  {
+   "name": "Beach evening primrose",
+   "latin": "Oenothera drummondii",
+   "where": "Coastal dunes of the Americas and the Mediterranean",
    "behavior": "Listens for buzzing bees and sweetens its nectar in three minutes.",
    "detail": "In a 2019 study, researchers played recorded bee wingbeats to these yellow coastal flowers and measured what happened inside. The bowl-shaped petals vibrated like tiny ears in response to the low hum of flying bees. Within three minutes of hearing the buzz, the flowers raised the sugar concentration of their nectar by about 20 per cent. Flowers exposed to higher-pitched sounds or silence did not respond.",
    "why": "Making rich nectar costs energy and attracts ants or microbes if left sitting around. Hearing a pollinator arrive lets the flower sweeten its offer only when a customer is at the door.",
-   "tags": ["senses", "communication"]},
-  {"name": "Thale cress", "latin": "Arabidopsis thaliana", "where": "Roadsides and fields across Europe, Asia and North America",
+   "tags": [
+    "senses",
+    "communication"
+   ],
+   "wiki": "Oenothera drummondii",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Oenthera_drummondii_Currumbin_Creek_Estuary_Palm_Beach_Gold_Coast_Queensland_1980s_IMG_0068.jpg/960px-Oenthera_drummondii_Currumbin_Creek_Estuary_Palm_Beach_Gold_Coast_Queensland_1980s_IMG_0068.jpg"
+  },
+  {
+   "name": "Thale cress",
+   "latin": "Arabidopsis thaliana",
+   "where": "Roadsides and fields across Europe, Asia and North America",
    "behavior": "Feels the vibrations of a chewing caterpillar and arms its leaves with poison.",
    "detail": "This small mustard weed is the lab rat of plant science. In a 2014 experiment, researchers recorded the tiny vibrations made by cabbage white caterpillars chewing leaves and played them back to untouched plants. The plants responded by pumping up bitter mustard oils and defensive chemicals before any insect ever bit them. When played recordings of wind or mating leafhoppers, the plants stayed calm.",
    "why": "Telling a chewing predator apart from the wind lets the plant prepare defences early without wasting energy on false alarms. Plants do not have ears, yet they can read mechanical vibrations.",
-   "tags": ["senses", "defence"]},
-  {"name": "Sagebrush", "latin": "Artemisia tridentata", "where": "Dry steppes of western North America",
+   "tags": [
+    "senses",
+    "defence"
+   ],
+   "wiki": "Arabidopsis thaliana",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Arabidopsis_thaliana.jpg"
+  },
+  {
+   "name": "Sagebrush",
+   "latin": "Artemisia tridentata",
+   "where": "Dry steppes of western North America",
    "behavior": "Shouts chemical warnings on the wind and warns its own relatives best.",
    "detail": "When insects or deer chew a sagebrush bush, damaged leaves release a puff of airborne volatile chemicals. Downwind bushes pick up the chemical plume and boost their own defensive compounds before the grazers reach them, suffering much less damage as a result. Long-term field experiments showed that genetically identical or closely related bushes respond far more strongly to each other's warnings than to unrelated strangers.",
    "why": "A warning helps nearby plants survive, which only makes evolutionary sense if the neighbours share your genes or are parts of the same bush. Plants have their own dialect of kin recognition.",
-   "tags": ["communication", "defence", "senses"]}
+   "tags": [
+    "communication",
+    "defence",
+    "senses"
+   ],
+   "wiki": "Artemisia tridentata",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/df/Sagebrushsjc.jpg"
+  }
  ],
  "patterns": {
   "intro": "Plant extremes look strange because we expect living things to solve problems by moving. Take away legs, muscles and brains, and evolution pushes life into chemistry, water pressure, mimicry and deep time.",
   "sections": [
-   {"h": "The forces behind plant extremes",
+   {
+    "h": "The forces behind plant extremes",
     "items": [
-     {"b": "Being rooted forces chemistry", "t": "A plant cannot run from a grazer or chase a meal, so it turns to poisons, glues and airborne warnings. Gympie-gympie needles, manchineel sap and sagebrush alarm plumes are all weapons built for a fighter that never leaves the ground."},
-     {"b": "Poor soil breeds hunters and thieves", "t": "Bogs, deserts and dark forest floors starve plants of nitrogen or light. Venus flytraps and bladderworts eat animals for fertiliser, while rafflesia, dodder and ghost pipes steal food from other plants or fungi."},
-     {"b": "Water pressure replaces muscle", "t": "Without nerves or muscles, plants move by shifting water between cells or drying tissues under tension. That simple plumbing powers everything from mimosa leaflets folding in seconds to sandbox tree pods exploding like rifles."},
-     {"b": "Pollinators are easy to hack", "t": "Plants need animals to carry pollen, and some skip the cost of nectar by faking something more urgent. Corpse flowers mimic rotting meat, and Ophrys orchids mimic female bees so well that males try to mate with them."},
-     {"b": "Outsourcing beats doing it yourself", "t": "When a job is expensive, plants hire partners. Bullhorn acacias pay ants with thorns and food to act as bodyguards, giant pitcher plants let treeshrews use them as toilets, and wild tobacco calls in predatory bugs when caterpillars bite."},
-     {"b": "Slowness and modularity beat death", "t": "Plants do not have a single vital heart or brain, so they can let parts die, clone themselves or pause for millennia. Bristlecone pines survive on a sliver of live bark, Pando replaces its trunks from one root system, and a Judean date seed waited 2,000 years for water."}
-    ]},
-   {"h": "How to invent a believable extreme plant",
+     {
+      "b": "Being rooted forces chemistry",
+      "t": "A plant cannot run from a grazer or chase a meal, so it turns to poisons, glues and airborne warnings. Gympie-gympie needles, manchineel sap and sagebrush alarm plumes are all weapons built for a fighter that never leaves the ground."
+     },
+     {
+      "b": "Poor soil breeds hunters and thieves",
+      "t": "Bogs, deserts and dark forest floors starve plants of nitrogen or light. Venus flytraps and bladderworts eat animals for fertiliser, while rafflesia, dodder and ghost pipes steal food from other plants or fungi."
+     },
+     {
+      "b": "Water pressure replaces muscle",
+      "t": "Without nerves or muscles, plants move by shifting water between cells or drying tissues under tension. That simple plumbing powers everything from mimosa leaflets folding in seconds to sandbox tree pods exploding like rifles."
+     },
+     {
+      "b": "Pollinators are easy to hack",
+      "t": "Plants need animals to carry pollen, and some skip the cost of nectar by faking something more urgent. Corpse flowers mimic rotting meat, and Ophrys orchids mimic female bees so well that males try to mate with them."
+     },
+     {
+      "b": "Outsourcing beats doing it yourself",
+      "t": "When a job is expensive, plants hire partners. Bullhorn acacias pay ants with thorns and food to act as bodyguards, giant pitcher plants let treeshrews use them as toilets, and wild tobacco calls in predatory bugs when caterpillars bite."
+     },
+     {
+      "b": "Slowness and modularity beat death",
+      "t": "Plants do not have a single vital heart or brain, so they can let parts die, clone themselves or pause for millennia. Bristlecone pines survive on a sliver of live bark, Pando replaces its trunks from one root system, and a Judean date seed waited 2,000 years for water."
+     }
+    ]
+   },
+   {
+    "h": "How to invent a believable extreme plant",
     "items": [
-     {"b": "Start with what is missing", "t": "Pick one scarce resource in your world, such as water, nitrogen, sunlight or safe ground. Real plant extremes almost always solve a specific shortage rather than showing off for no reason."},
-     {"b": "Give it a mechanical or chemical trick", "t": "Avoid giving a fictional plant human-like muscles or eyes. Let it act through sap pressure, drying springs, sticky resin, heat or airborne scents, and its behaviour will feel grounded in real botany."},
-     {"b": "Make it exploit a local animal", "t": "Decide which creature in your setting is common and predictable, then let the plant hijack its appetite, fear or mating instinct. A plant that mimics a local predator's scent or a prey animal's call fits straight into an ecosystem."},
-     {"b": "Build a trade-off into the superpower", "t": "Every extreme strategy has a price. Carnivores grow slowly, parasites lose their own leaves and die if their host dies, and fire-lovers need regular blazes to clear out rivals."},
-     {"b": "Stretch time to inhuman scales", "t": "Plants win by outlasting animals. A fictional plant that blooms once a century, sleeps dry for decades, or slowly replaces a whole forest through underground roots feels alien without breaking any rule of biology."}
-    ]}
+     {
+      "b": "Start with what is missing",
+      "t": "Pick one scarce resource in your world, such as water, nitrogen, sunlight or safe ground. Real plant extremes almost always solve a specific shortage rather than showing off for no reason."
+     },
+     {
+      "b": "Give it a mechanical or chemical trick",
+      "t": "Avoid giving a fictional plant human-like muscles or eyes. Let it act through sap pressure, drying springs, sticky resin, heat or airborne scents, and its behaviour will feel grounded in real botany."
+     },
+     {
+      "b": "Make it exploit a local animal",
+      "t": "Decide which creature in your setting is common and predictable, then let the plant hijack its appetite, fear or mating instinct. A plant that mimics a local predator's scent or a prey animal's call fits straight into an ecosystem."
+     },
+     {
+      "b": "Build a trade-off into the superpower",
+      "t": "Every extreme strategy has a price. Carnivores grow slowly, parasites lose their own leaves and die if their host dies, and fire-lovers need regular blazes to clear out rivals."
+     },
+     {
+      "b": "Stretch time to inhuman scales",
+      "t": "Plants win by outlasting animals. A fictional plant that blooms once a century, sleeps dry for decades, or slowly replaces a whole forest through underground roots feels alien without breaking any rule of biology."
+     }
+    ]
+   }
   ]
  }
 }

@@ -1,0 +1,532 @@
+{
+  "festivals.json": {
+    "La Tomatina": {
+      "wiki": "La Tomatina",
+      "commons": "La Tomatina Bunol tomatoes"
+    },
+    "El Colacho (baby jumping)": {
+      "wiki": "Baby jumping",
+      "commons": "El Colacho baby jumping"
+    },
+    "Las Fallas": {
+      "wiki": "Fallas",
+      "commons": "Las Fallas Valencia sculpture"
+    },
+    "Els Enfarinats": {
+      "wiki": "Els Enfarinats",
+      "commons": "Els Enfarinats Ibi flour"
+    },
+    "Batalla del Vino": {
+      "wiki": "Haro Wine Festival",
+      "commons": "Batalla del Vino Haro"
+    },
+    "Near-death festival": {
+      "wiki": null,
+      "commons": "Santa Marta de Ribarteme coffin"
+    },
+    "Cascamorras": {
+      "wiki": "Cascamorras",
+      "commons": "Cascamorras Guadix Baza"
+    },
+    "Running of the bulls": {
+      "wiki": "Running of the bulls",
+      "commons": "Running of the bulls Pamplona"
+    },
+    "Cooper's Hill cheese rolling": {
+      "wiki": "Cooper's Hill Cheese-Rolling and Wake",
+      "commons": "Coopers Hill cheese rolling"
+    },
+    "Up Helly Aa": {
+      "wiki": "Up Helly Aa",
+      "commons": "Up Helly Aa Lerwick"
+    },
+    "Ottery tar barrels": {
+      "wiki": "Ottery St Mary",
+      "commons": "Ottery St Mary tar barrels"
+    },
+    "The Burryman": {
+      "wiki": "The Burryman",
+      "commons": "Burryman South Queensferry"
+    },
+    "Haxey Hood": {
+      "wiki": "Haxey Hood",
+      "commons": "Haxey Hood scrum"
+    },
+    "Ashbourne Shrovetide football": {
+      "wiki": "Royal Shrovetide Football",
+      "commons": "Ashbourne Shrovetide Football"
+    },
+    "Gurning championship": {
+      "wiki": "Gurn",
+      "commons": "Egremont Crab Fair gurning"
+    },
+    "Bog snorkelling": {
+      "wiki": "Bog snorkelling",
+      "commons": "Bog snorkelling Llanwrtyd Wells"
+    },
+    "Lewes Bonfire Night": {
+      "wiki": "Lewes Bonfire",
+      "commons": "Lewes Bonfire Night"
+    },
+    "Wife carrying": {
+      "wiki": "Wife-carrying",
+      "commons": "Wife carrying Sonkajarvi"
+    },
+    "Air guitar world championship": {
+      "wiki": "Air Guitar World Championships",
+      "commons": "Air Guitar World Championships Oulu"
+    },
+    "Battle of the Oranges": {
+      "wiki": "Battle of the Oranges",
+      "commons": "Battle of the Oranges Ivrea"
+    },
+    "Palio di Siena": {
+      "wiki": "Palio di Siena",
+      "commons": "Palio di Siena horse race"
+    },
+    "Calcio Storico": {
+      "wiki": "Calcio storico fiorentino",
+      "commons": "Calcio Storico Florence"
+    },
+    "Corsa dei Ceri": {
+      "wiki": "Saint Ubaldo Day",
+      "commons": "Corsa dei Ceri Gubbio"
+    },
+    "Busójárás": {
+      "wiki": "Busójárás",
+      "commons": "Busojaras Mohacs masks"
+    },
+    "Kukeri (Surva)": {
+      "wiki": "Kukeri",
+      "commons": "Kukeri Surva Pernik"
+    },
+    "Krampus runs": {
+      "wiki": "Krampus",
+      "commons": "Krampuslauf Krampus run"
+    },
+    "Carnival of Binche": {
+      "wiki": "Carnival of Binche",
+      "commons": "Carnival of Binche Gilles"
+    },
+    "Kattenstoet (cat parade)": {
+      "wiki": "Kattenstoet",
+      "commons": "Kattenstoet Ypres cat parade"
+    },
+    "Morgestraich": {
+      "wiki": "Basel Carnival",
+      "commons": "Morgestraich Basel Fasnacht lantern"
+    },
+    "Sechseläuten": {
+      "wiki": "Sechseläuten",
+      "commons": "Sechselauten Boogg Zurich"
+    },
+    "Rouketopolemos (rocket war)": {
+      "wiki": "Rouketopolemos",
+      "commons": "Rouketopolemos Vrontados Chios"
+    },
+    "Flour war": {
+      "wiki": "Galaxidi",
+      "commons": "Galaxidi flour war"
+    },
+    "São João": {
+      "wiki": "Festa de São João do Porto",
+      "commons": "Sao Joao Porto festival"
+    },
+    "Festa dos Tabuleiros": {
+      "wiki": "Festa dos Tabuleiros",
+      "commons": "Festa dos Tabuleiros Tomar"
+    },
+    "Śmigus-dyngus": {
+      "wiki": "Śmigus-dyngus",
+      "commons": "Smigus-dyngus Easter Monday water"
+    },
+    "Maslenitsa": {
+      "wiki": "Maslenitsa",
+      "commons": "Maslenitsa effigy Russia"
+    },
+    "Elfstedentocht": {
+      "wiki": "Elfstedentocht",
+      "commons": "Elfstedentocht skating Friesland"
+    },
+    "Þorrablót": {
+      "wiki": "Þorrablót",
+      "commons": "Thorrablot Icelandic food"
+    },
+    "Surströmming premiere": {
+      "wiki": "Surströmming",
+      "commons": "Surstromming fermented herring"
+    },
+    "Puck Fair": {
+      "wiki": "Puck Fair",
+      "commons": "Puck Fair Killorglin goat"
+    },
+    "Fête des Lumières": {
+      "wiki": "Festival of Lights (Lyon)",
+      "commons": "Fete des Lumieres Lyon"
+    },
+    "Fête du Citron": {
+      "wiki": "Fête du Citron",
+      "commons": "Fete du Citron Menton"
+    },
+    "Oktoberfest": {
+      "wiki": "Oktoberfest",
+      "commons": "Oktoberfest Munich beer tent"
+    },
+    "Kırkpınar oil wrestling": {
+      "wiki": "Kırkpınar",
+      "commons": "Kirkpinar oil wrestling Edirne"
+    },
+    "Oberammergau Passion Play": {
+      "wiki": "Oberammergau Passion Play",
+      "commons": "Oberammergau Passion Play"
+    },
+    "Noche de Rábanos": {
+      "wiki": "Night of the Radishes",
+      "commons": "Noche de Rabanos Oaxaca"
+    },
+    "Tultepec pyrotechnic festival": {
+      "wiki": "Tultepec",
+      "commons": "Tultepec fireworks bull torito"
+    },
+    "Day of the Dead parade": {
+      "wiki": "Day of the Dead Parade",
+      "commons": "Day of the Dead parade Mexico City"
+    },
+    "Danza de los Voladores": {
+      "wiki": "Danza de los Voladores",
+      "commons": "Danza de los Voladores Papantla"
+    },
+    "Giant kites of Sumpango": {
+      "wiki": "Sumpango, Sacatepéquez",
+      "commons": "Sumpango giant kites Guatemala"
+    },
+    "Tinku": {
+      "wiki": "Tinku",
+      "commons": "Tinku festival Bolivia"
+    },
+    "Fiesta de las Ñatitas": {
+      "wiki": "Ñatitas",
+      "commons": "Natitas skulls La Paz"
+    },
+    "Takanakuy": {
+      "wiki": "Takanakuy",
+      "commons": "Takanakuy Chumbivilcas Peru"
+    },
+    "Inti Raymi": {
+      "wiki": "Inti Raymi",
+      "commons": "Inti Raymi Cusco"
+    },
+    "Boi-Bumbá": {
+      "wiki": "Parintins Folklore Festival",
+      "commons": "Parintins Boi-Bumba festival"
+    },
+    "Parrandas": {
+      "wiki": "Parrandas",
+      "commons": "Parrandas Remedios Cuba"
+    },
+    "Año Viejo": {
+      "wiki": "Burning of the Old Year",
+      "commons": "Ano Viejo effigy Ecuador"
+    },
+    "Groundhog Day": {
+      "wiki": "Groundhog Day",
+      "commons": "Punxsutawney Phil Groundhog Day"
+    },
+    "Burning Man": {
+      "wiki": "Burning Man",
+      "commons": "Burning Man Nevada effigy"
+    },
+    "Nathan's hot dog contest": {
+      "wiki": "Nathan's Hot Dog Eating Contest",
+      "commons": "Nathans Hot Dog Eating Contest"
+    },
+    "Frozen Dead Guy Days": {
+      "wiki": "Frozen Dead Guy Days",
+      "commons": "Frozen Dead Guy Days coffin race"
+    },
+    "Mike the Headless Chicken": {
+      "wiki": "Mike the Headless Chicken",
+      "commons": "Mike the Headless Chicken Fruita"
+    },
+    "Bathtub race": {
+      "wiki": "Bathtub racing",
+      "commons": "Nanaimo bathtub race"
+    },
+    "Fèt Gede": {
+      "wiki": "Gede lwa",
+      "commons": "Fet Gede Vodou Haiti"
+    },
+    "Hadaka Matsuri": {
+      "wiki": "Hadaka Matsuri",
+      "commons": "Hadaka Matsuri Saidaiji"
+    },
+    "Hōnen Matsuri": {
+      "wiki": "Hōnensai",
+      "commons": "Honen Matsuri Komaki"
+    },
+    "Nakizumo (crying sumo)": {
+      "wiki": "Naki Sumo Crying Baby Festival",
+      "commons": "Naki Sumo crying baby"
+    },
+    "Onbashira": {
+      "wiki": "Onbashira",
+      "commons": "Onbashira Suwa festival"
+    },
+    "Namahage": {
+      "wiki": "Namahage",
+      "commons": "Namahage Oga Japan"
+    },
+    "Danjiri Matsuri": {
+      "wiki": "Danjiri Matsuri",
+      "commons": "Danjiri Matsuri Kishiwada"
+    },
+    "Nozawa fire festival": {
+      "wiki": "Nozawaonsen, Nagano",
+      "commons": "Nozawa Onsen Dosojin fire festival"
+    },
+    "Kanto Matsuri": {
+      "wiki": "Akita Kantō",
+      "commons": "Akita Kanto Matsuri lanterns"
+    },
+    "Omizutori": {
+      "wiki": "Omizutori",
+      "commons": "Omizutori Todai-ji Nara"
+    },
+    "Sapporo Snow Festival": {
+      "wiki": "Sapporo Snow Festival",
+      "commons": "Sapporo Snow Festival sculpture"
+    },
+    "Boryeong Mud Festival": {
+      "wiki": "Boryeong Mud Festival",
+      "commons": "Boryeong Mud Festival"
+    },
+    "Hwacheon ice festival": {
+      "wiki": "Hwacheon Sancheoneo Ice Festival",
+      "commons": "Hwacheon Sancheoneo Ice Festival"
+    },
+    "Jindo sea parting": {
+      "wiki": "Jindo Sea Parting",
+      "commons": "Jindo Sea Parting Korea"
+    },
+    "Pingxi sky lanterns": {
+      "wiki": "Pingxi Sky Lantern Festival",
+      "commons": "Pingxi sky lanterns Taiwan"
+    },
+    "Yanshui beehive fireworks": {
+      "wiki": "Yanshui Beehive Fireworks Festival",
+      "commons": "Yanshui Beehive Fireworks Taiwan"
+    },
+    "Bombing Master Handan": {
+      "wiki": "Bombing of Master Handan Festival",
+      "commons": "Bombing Master Handan Taitung"
+    },
+    "Ghost grappling": {
+      "wiki": null,
+      "commons": "Toucheng ghost grappling Qianggu"
+    },
+    "Burning the King Boat": {
+      "wiki": "Donggang King Boat Festival",
+      "commons": "Donggang King Boat Festival"
+    },
+    "Cheung Chau bun festival": {
+      "wiki": "Cheung Chau Bun Festival",
+      "commons": "Cheung Chau Bun Festival"
+    },
+    "Dai water splashing": {
+      "wiki": "Water-Sprinkling Festival",
+      "commons": "Dai Water Sprinkling Festival Xishuangbanna"
+    },
+    "Songkran": {
+      "wiki": "Songkran (Thailand)",
+      "commons": "Songkran Thailand water fight"
+    },
+    "Phi Ta Khon": {
+      "wiki": "Phi Ta Khon",
+      "commons": "Phi Ta Khon Dan Sai"
+    },
+    "Monkey Buffet": {
+      "wiki": "Monkey Buffet Festival",
+      "commons": "Monkey Buffet Festival Lopburi"
+    },
+    "Bun Bang Fai rocket festival": {
+      "wiki": "Rocket Festival",
+      "commons": "Bun Bang Fai Yasothon"
+    },
+    "Phuket Vegetarian Festival": {
+      "wiki": "Nine Emperor Gods Festival",
+      "commons": "Phuket Vegetarian Festival"
+    },
+    "Yi Peng": {
+      "wiki": "Yi Peng",
+      "commons": "Yi Peng Chiang Mai lanterns"
+    },
+    "Taunggyi balloon festival": {
+      "wiki": "Tazaungdaing festival",
+      "commons": "Taunggyi hot air balloon festival"
+    },
+    "Pasola": {
+      "wiki": "Pasola",
+      "commons": "Pasola Sumba horsemen"
+    },
+    "Ma'nene": {
+      "wiki": "Ma'nene",
+      "commons": "Ma'nene Toraja ritual"
+    },
+    "Ogoh-ogoh": {
+      "wiki": "Ogoh-ogoh",
+      "commons": "Ogoh-ogoh Bali parade"
+    },
+    "Kasada": {
+      "wiki": "Yadnya Kasada",
+      "commons": "Yadnya Kasada Mount Bromo"
+    },
+    "Perang Pandan": {
+      "wiki": "Perang pandan",
+      "commons": "Perang Pandan Tenganan Bali"
+    },
+    "Thaipusam": {
+      "wiki": "Thaipusam",
+      "commons": "Thaipusam Batu Caves kavadi"
+    },
+    "Pahiyas": {
+      "wiki": "Pahiyas Festival",
+      "commons": "Pahiyas Festival Lucban"
+    },
+    "MassKara": {
+      "wiki": "MassKara Festival",
+      "commons": "MassKara Festival Bacolod"
+    },
+    "Moriones": {
+      "wiki": "Moriones Festival",
+      "commons": "Moriones Festival Marinduque"
+    },
+    "Chém lợn": {
+      "wiki": null,
+      "commons": "Nem Thuong festival Vietnam"
+    },
+    "Lathmar Holi": {
+      "wiki": "Lathmar Holi",
+      "commons": "Lathmar Holi Barsana"
+    },
+    "Gotmar Mela": {
+      "wiki": "Gotmar Mela",
+      "commons": "Gotmar Mela Pandhurna"
+    },
+    "Kumbh Mela": {
+      "wiki": "Kumbh Mela",
+      "commons": "Kumbh Mela India bathing"
+    },
+    "Thrissur Pooram": {
+      "wiki": "Thrissur Pooram",
+      "commons": "Thrissur Pooram elephants"
+    },
+    "Hornbill Festival": {
+      "wiki": "Hornbill Festival",
+      "commons": "Hornbill Festival Nagaland"
+    },
+    "Kambala": {
+      "wiki": "Kambala",
+      "commons": "Kambala buffalo race Karnataka"
+    },
+    "Gai Jatra": {
+      "wiki": "Gai Jatra",
+      "commons": "Gai Jatra Kathmandu"
+    },
+    "Kukur Tihar": {
+      "wiki": "Kukur Tihar",
+      "commons": "Kukur Tihar Nepal dog"
+    },
+    "Bisket Jatra": {
+      "wiki": "Bisket Jatra",
+      "commons": "Bisket Jatra Bhaktapur"
+    },
+    "Chaharshanbe Suri": {
+      "wiki": "Chaharshanbe Suri",
+      "commons": "Chaharshanbe Suri bonfire Iran"
+    },
+    "Buzkashi": {
+      "wiki": "Buzkashi",
+      "commons": "Buzkashi horsemen Afghanistan"
+    },
+    "Camel wrestling": {
+      "wiki": "Camel wrestling",
+      "commons": "Camel wrestling Selcuk Turkey"
+    },
+    "Hamar bull jumping": {
+      "wiki": "Hamar people",
+      "commons": "Hamar bull jumping Ethiopia"
+    },
+    "Argungu Fishing Festival": {
+      "wiki": "Argungu Fishing Festival",
+      "commons": "Argungu Fishing Festival Nigeria"
+    },
+    "Crépissage of Djenné": {
+      "wiki": "Great Mosque of Djenné",
+      "commons": "Great Mosque of Djenne crepissage"
+    },
+    "Gerewol": {
+      "wiki": "Guérewol",
+      "commons": "Gerewol Wodaabe Niger"
+    },
+    "Imilchil marriage festival": {
+      "wiki": "Imilchil",
+      "commons": "Imilchil marriage festival Morocco"
+    },
+    "Sun festival": {
+      "wiki": "Abu Simbel",
+      "commons": "Abu Simbel sun festival"
+    },
+    "Kuomboka": {
+      "wiki": "Kuomboka",
+      "commons": "Kuomboka royal barge Zambia"
+    },
+    "Famadihana": {
+      "wiki": "Famadihana",
+      "commons": "Famadihana Madagascar"
+    },
+    "Mwaka Kogwa": {
+      "wiki": "Mwaka Kogwa",
+      "commons": "Mwaka Kogwa Zanzibar"
+    },
+    "Aboakyer": {
+      "wiki": "Aboakyer festival",
+      "commons": "Aboakyer festival Winneba Ghana"
+    },
+    "Voodoo Day": {
+      "wiki": "Vodun Days",
+      "commons": "Vodun festival Ouidah Benin"
+    },
+    "Nagol land diving": {
+      "wiki": "Land diving",
+      "commons": "Land diving Pentecost Island"
+    },
+    "Henley-on-Todd": {
+      "wiki": "Henley-on-Todd Regatta",
+      "commons": "Henley-on-Todd Regatta Alice Springs"
+    },
+    "Beer Can Regatta": {
+      "wiki": "Darwin Beer Can Regatta",
+      "commons": "Darwin Beer Can Regatta"
+    },
+    "Parkes Elvis Festival": {
+      "wiki": "Parkes Elvis Festival",
+      "commons": "Parkes Elvis Festival"
+    },
+    "Cockroach races": {
+      "wiki": "Cockroach racing",
+      "commons": "Cockroach racing Brisbane"
+    },
+    "Goroka Show": {
+      "wiki": "Goroka Show",
+      "commons": "Goroka Show Papua New Guinea"
+    },
+    "Tapati Rapa Nui": {
+      "wiki": "Tapati",
+      "commons": "Tapati Rapa Nui Easter Island"
+    },
+    "Antarctic Midwinter": {
+      "wiki": "Midwinter Day",
+      "commons": "Antarctic Midwinter Day"
+    }
+  }
+}

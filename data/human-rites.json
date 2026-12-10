@@ -1,7 +1,7 @@
 {
  "category": "rites",
- "title": "Rites of passage",
- "intro": "Every human society has to solve the same problems: how to welcome a baby, turn a child into an adult, match couples and decide who belongs to whom. Most places use quiet ceremonies, but some push those transitions to startling extremes of pain, secrecy, endurance or social reinvention. These edge cases show just how far culture can stretch biology and family life.",
+ "title": "Rites of passage and celebrations",
+ "intro": "Every human society has to solve the same problems: how to welcome a baby, turn a child into an adult, match couples and decide who belongs to whom. Most places use quiet ceremonies, but some push those transitions to startling extremes of pain, secrecy, endurance or social reinvention. These edge cases show just how far culture can stretch biology and family life. Alongside the ordeals sit the happier milestones: birthdays, graduations, weddings and long lives, celebrated in ways that only make sense in one place.",
  "types": {
   "birth": {
    "l": "Birth and naming",
@@ -32,6 +32,16 @@
    "l": "Family and kinship",
    "c": "#5a4b81",
    "d": "Radical ways to organise households, paternity and inheritance: Mosuo walking marriage, Nyinba fraternal polyandry, Nuer woman-to-woman marriage and Japanese adult son-in-law adoption (Mukoyōshi)."
+  },
+  "age": {
+   "l": "Birthdays and old age",
+   "c": "#c05621",
+   "d": "Birthdays, milestone ages and long life celebrated as personal victories: Korean doljabi, the Danish cinnamon dousing, kanreki at 60 in red, the thousand-full-moons rite at 80."
+  },
+  "achieve": {
+   "l": "School, work and achievement",
+   "c": "#15803d",
+   "d": "Exams, graduations, apprenticeships and honours turned into public spectacle: Norway's russ buses, Finnish doctoral swords, gaokao send-offs, the journeyman's three-year walk."
   }
  },
  "entries": [
@@ -43,7 +53,15 @@
    "type": "birth",
    "what": "For the first 105 days of life, or 210 days in villages that follow a full Balinese Pawukon year, a baby's feet must never touch the bare earth. Relatives pass the infant from arm to arm until the Nyabutan ceremony lowers the child onto soil beside offerings and a silver bracelet. Only then is the baby considered settled in the human world.",
    "why": "Balinese Hindu belief holds that newborns are still close to the divine realm, whereas the earth is associated with lower spirits. Keeping the child elevated protects that purity until the soul is safely anchored.",
-   "tags": ["birth", "taboo", "hindu", "infancy"]
+   "tags": [
+    "birth",
+    "taboo",
+    "hindu",
+    "infancy"
+   ],
+   "wiki": "Balinese Hinduism",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/BALI%2C_INDONESIA_-_JULY_4%2C_2018_Balinese_children_on_a_traditional_ceremony._Baby_with_father._%2845085975702%29.jpg/960px-BALI%2C_INDONESIA_-_JULY_4%2C_2018_Balinese_children_on_a_traditional_ceremony._Baby_with_father._%2845085975702%29.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:BALI,_INDONESIA_-_JULY_4,_2018_Balinese_children_on_a_traditional_ceremony._Baby_with_father._(45085975702).jpg"
   },
   {
    "name": "Couvade (male sympathetic labour)",
@@ -53,7 +71,14 @@
    "type": "birth",
    "what": "Before and after his wife gives birth, the father takes to a hammock or bed, fasts, avoids sharp tools and sometimes groans through mock labour pains while the mother returns to daily chores. Ancient writers such as Strabo and Diodorus Siculus recorded it around the Mediterranean, and ethnographers later documented it across South American peoples such as the Kalinago and in parts of the Basque Country into the 19th century.",
    "why": "Anthropologists link couvade to a belief that a father's physical actions can spiritually harm a newborn, as well as a public way to claim paternity. Sharing the restrictions of birth binds the father visibly to the child's survival.",
-   "tags": ["birth", "fatherhood", "taboo", "cross-cultural"]
+   "tags": [
+    "birth",
+    "fatherhood",
+    "taboo",
+    "cross-cultural"
+   ],
+   "wiki": "Couvade",
+   "noimg": true
   },
   {
    "name": "Protective ugly names (Nergui)",
@@ -63,7 +88,13 @@
    "type": "birth",
    "what": "Parents who have lost earlier children give a newborn an unappealing or evasive name such as Nergui ('No Name'), Khün Bish ('Not a Human'), Khen Bish ('Nobody') or Muunokhoi ('Bad Dog'). In some families a young boy is also dressed as a girl or given a single earring to disguise him further. Such names still appear on modern Mongolian identity cards and passports.",
    "why": "Traditional belief warned that jealous spirits hunt prized, healthy infants, especially sons. Calling a baby worthless tricks spirits into passing the household by.",
-   "tags": ["naming", "spirits", "infancy", "protection"]
+   "tags": [
+    "naming",
+    "spirits",
+    "infancy",
+    "protection"
+   ],
+   "wiki": "Mongolian names"
   },
   {
    "name": "Shrine baby tossing",
@@ -73,7 +104,13 @@
    "type": "birth",
    "what": "Infants under two years old were dropped from the roof of a shrine, roughly 9 to 15 metres high, onto a taut cloth sheet held by men below. Once caught, the child was passed quickly through the crowd back to its mother. Local accounts trace the custom at shrines such as Baba Umer Dargah in Solapur back several centuries, though Indian child-welfare authorities moved to ban it from 2009 onwards.",
    "why": "Parents who had prayed for a child at the shrine believed the drop granted good health, courage and long life. Both Hindu and Muslim neighbours took part, treating it as a shared local blessing.",
-   "tags": ["birth", "blessing", "shrine", "banned"]
+   "tags": [
+    "birth",
+    "blessing",
+    "shrine",
+    "banned"
+   ],
+   "wiki": "Baba Umer Dargah"
   },
   {
    "name": "Atiq (reincarnation naming)",
@@ -83,7 +120,14 @@
    "type": "birth",
    "what": "A newborn receives the atiq, the name and spiritual identity, of a recently deceased relative or respected elder, regardless of sex. If a girl inherits her late grandfather's name, relatives may address her as 'father' or 'grandfather', and in older practice she might wear boys' clothing and learn hunting skills until puberty.",
    "why": "Inuit cosmology treats a name as a living soul that carries character, memory and kinship ties across generations. Naming a child after the dead eases grief and keeps the elder's social place alive inside the family.",
-   "tags": ["naming", "ancestors", "kinship", "gender"]
+   "tags": [
+    "naming",
+    "ancestors",
+    "kinship",
+    "gender"
+   ],
+   "wiki": "Inuit religion",
+   "noimg": true
   },
   {
    "name": "Maasai spitting blessing",
@@ -93,7 +137,14 @@
    "type": "birth",
    "what": "When elders meet a newborn, they spit directly on the baby's head and chest while calling the child 'bad' or 'ugly'. Open praise is strictly avoided, and a Maasai father also spits on his daughter's head and breasts to bless her when she leaves home as a bride.",
    "why": "In Maasai etiquette, saliva carries reverence and good fortune, whereas compliments are thought to invite envy and misfortune. Insulting a baby while spitting on it acts as a spiritual shield during the fragile first months of life.",
-   "tags": ["birth", "blessing", "taboo", "pastoralist"]
+   "tags": [
+    "birth",
+    "blessing",
+    "taboo",
+    "pastoralist"
+   ],
+   "wiki": "Maasai people",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Maasai_tribe.jpg/960px-Maasai_tribe.jpg"
   },
   {
    "name": "Sambia flute initiation",
@@ -103,7 +154,13 @@
    "type": "coming",
    "what": "Between ages seven and ten, Sambia boys were separated from their mothers and moved into a men's clubhouse for a six-stage initiation lasting over a decade. Elders bled the boys' noses with sharp cane grass to purge female influence and required ritualised oral ingestion of older youths' semen, which they believed boys could not generate naturally.",
    "why": "Anthropologist Gilbert Herdt documented the system in the 1970s as a warrior society's theory of biology: masculinity was viewed as a finite substance transferred from older men to boys. Once married in their twenties, men shifted to exclusively heterosexual lives; schooling and missionary contact largely ended the rite.",
-   "tags": ["coming-of-age", "secrecy", "warrior", "anthropology"]
+   "tags": [
+    "coming-of-age",
+    "secrecy",
+    "warrior",
+    "anthropology"
+   ],
+   "wiki": "Simbari people"
   },
   {
    "name": "Mepandes (tooth filing)",
@@ -113,7 +170,14 @@
    "type": "coming",
    "what": "Teenagers and young adults lie on a decorated pavilion while a priest files down their six upper front teeth with a metal rasp until the pointed canines are flat. The tooth dust is gathered in a yellow coconut and buried at the family shrine. Families often combine several cousins in one ceremony to share the high cost of feasts and priests.",
    "why": "Sharp canines are linked to animals and to sad ripu, the six inner enemies of lust, greed, anger, intoxication, confusion and jealousy. Flattening the teeth marks the shift from unruly youth to a self-controlled adult and is required before marriage or cremation.",
-   "tags": ["coming-of-age", "body-modification", "hindu", "teeth"]
+   "tags": [
+    "coming-of-age",
+    "body-modification",
+    "hindu",
+    "teeth"
+   ],
+   "wiki": "Human tooth sharpening",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/20/Ota_Benga_1904.jpg"
   },
   {
    "name": "Na'ii'ees (Apache Sunrise Dance)",
@@ -123,7 +187,13 @@
    "type": "coming",
    "what": "Over four days after a girl's first menstruation, she runs east at dawn, dances for hours in heavy beaded buckskin and is massaged by a godmother to mould her body into that of Changing Woman, a central deity. Throughout the rite she must drink through a hollow reed or bone tube and use a wooden scratching stick instead of her fingernails.",
    "why": "During the four days the girl is believed to hold sacred healing power, and sick relatives come to be blessed by her touch. Preparing the feasts and gifts can take years and cost tens of thousands of dollars, binding extended families together around her adulthood.",
-   "tags": ["coming-of-age", "endurance", "ceremony", "matrilineal"]
+   "tags": [
+    "coming-of-age",
+    "endurance",
+    "ceremony",
+    "matrilineal"
+   ],
+   "wiki": "Western Apache people"
   },
   {
    "name": "Agoge and Krypteia",
@@ -133,7 +203,13 @@
    "type": "coming",
    "what": "At age seven, Spartan citizen boys entered the agoge, a state-run barracks system where they went barefoot, wore a single cloak all year and were deliberately underfed so they would learn to steal food without getting caught. According to Plutarch and Aristotle, select youths were later sent into the Krypteia, hiding in the hills with only a dagger to ambush and kill enslaved Helots at night.",
    "why": "Spartan citizens were heavily outnumbered by the enslaved Helots who worked their estates. Historians debate how much later Greek writers exaggerated the brutality, but the system clearly aimed to produce obedient soldiers and keep the Helots in fear.",
-   "tags": ["coming-of-age", "military", "ancient", "endurance"]
+   "tags": [
+    "coming-of-age",
+    "military",
+    "ancient",
+    "endurance"
+   ],
+   "wiki": "Agoge"
   },
   {
    "name": "Ulwaluko (bush school)",
@@ -143,7 +219,14 @@
    "type": "coming",
    "what": "Teenage boys leave their homes for three to four weeks in winter or summer, living in temporary grass lodges in the bush after ritual circumcision without anaesthetic. Painted in white clay, they use a secret vocabulary (isihlonipho), eat restricted foods and burn their lodges behind them before returning in new blankets as men.",
    "why": "Without completing Ulwaluko, a Xhosa man traditionally cannot marry, inherit property or speak in community councils. Botched operations at illegal initiation schools cause dozens of deaths each year, prompting South African regulation while elders guard the rite's secrecy.",
-   "tags": ["coming-of-age", "seclusion", "secrecy", "endurance"]
+   "tags": [
+    "coming-of-age",
+    "seclusion",
+    "secrecy",
+    "endurance"
+   ],
+   "wiki": "Ulwaluko",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Abakwetha_in_the_forest.jpg/960px-Abakwetha_in_the_forest.jpg"
   },
   {
    "name": "Tucandeira (bullet ant gloves)",
@@ -153,7 +236,14 @@
    "type": "ordeal",
    "what": "Boys as young as twelve push their hands into woven palm gloves lined with dozens of sedated Paraponera clavata bullet ants, whose sting ranks at the top of the Schmidt pain index. Initiates must endure the stings for about ten minutes while dancing, and repeat the ordeal up to 20 times over several months or years before being recognised as warriors.",
    "why": "The Sateré-Mawé say a man who cannot withstand extreme pain without crying cannot lead or defend his people. The neurotoxin causes shaking, temporary paralysis and hallucinations for up to 24 hours, turning shared agony into proof of self-command.",
-   "tags": ["ordeal", "pain", "venom", "warrior"]
+   "tags": [
+    "ordeal",
+    "pain",
+    "venom",
+    "warrior"
+   ],
+   "wiki": "Paraponera clavata",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Paraponera_clavata.jpg/960px-Paraponera_clavata.jpg"
   },
   {
    "name": "Sepik crocodile scarification",
@@ -163,7 +253,14 @@
    "type": "ordeal",
    "what": "Young men are secluded inside the haus tambaran (spirit house) for weeks while elders slice hundreds of short cuts across their backs, chests and shoulders with bamboo blades or razors. Clay and tree oil are rubbed into the bleeding wounds so they heal into raised keloid ridges that resemble crocodile scales.",
    "why": "Sepik origin stories hold that humans descended from ancestral crocodiles that crawled out of the river. Enduring the cuts without flinching symbolically allows the crocodile spirit to swallow the boy and release him as a man.",
-   "tags": ["ordeal", "scarification", "pain", "ancestors"]
+   "tags": [
+    "ordeal",
+    "scarification",
+    "pain",
+    "ancestors"
+   ],
+   "wiki": "Scarification",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/African_scarification_in_the_early_1940s_%28detailed%29.jpg/960px-African_scarification_in_the_early_1940s_%28detailed%29.jpg"
   },
   {
    "name": "Sharo (Fulani flogging test)",
@@ -173,7 +270,13 @@
    "type": "ordeal",
    "what": "Two young men stand bare-chested in a crowded ring while one strikes the other across the torso with a flexible hardwood cane, often drawing blood and leaving permanent scars. The recipient must smile, sing or gaze calmly into a small mirror without wincing, and later returns the blows in a reverse match.",
    "why": "Fulani herders prize pulaaku, a code of stoicism, modesty and emotional self-control. Surviving Sharo in front of the camp proves a youth can handle hardship and earns him the right to marry.",
-   "tags": ["ordeal", "pain", "stoicism", "pastoralist"]
+   "tags": [
+    "ordeal",
+    "pain",
+    "stoicism",
+    "pastoralist"
+   ],
+   "wiki": "Sharo Festival"
   },
   {
    "name": "O-Kee-Pa (Mandan suspension ordeal)",
@@ -183,7 +286,14 @@
    "type": "ordeal",
    "what": "Recorded in 1832 by the painter George Catlin, this four-day summer rite culminated in fasting youths having wooden skewers driven through the skin of their chests or backs and being hoisted off the lodge floor by rawhide cords until they fainted. Some then dragged heavy buffalo skulls tethered to their legs around the village plaza until the skewers tore loose.",
    "why": "The ordeal sought spiritual visions, proved a young man's fitness as a warrior and asked the spirits to renew the buffalo herds. The 1837 smallpox epidemic and later US government bans on Indigenous rites ended the traditional ceremony by the late 1880s.",
-   "tags": ["ordeal", "suspension", "pain", "historical"]
+   "tags": [
+    "ordeal",
+    "suspension",
+    "pain",
+    "historical"
+   ],
+   "wiki": "Okipa",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Okipa_ceremony_by_Catlin._Plate_11._The_fasters_suspended_in_midair_%28cropped%29.jpg/960px-Okipa_ceremony_by_Catlin._Plate_11._The_fasters_suspended_in_midair_%28cropped%29.jpg"
   },
   {
    "name": "Mensur (academic fencing scars)",
@@ -193,7 +303,14 @@
    "type": "ordeal",
    "what": "Members of traditional Studentenverbindungen fight with sharp, unpointed steel blades (Schläger) from a fixed stance, forbidden to step back or flinch from cuts aimed at the face and scalp. Only the eyes, throat and torso are padded, so a clean strike leaves a permanent cheek scar known as a Schmiss.",
    "why": "Unlike duels over personal honour, Mensur is treated as a character test proving composure under steel. Once a visible badge of elite status in Imperial Germany, it was banned under the Nazis and briefly after 1945, and is still practised by roughly 400 fraternities today.",
-   "tags": ["ordeal", "scarification", "fencing", "fraternity"]
+   "tags": [
+    "ordeal",
+    "scarification",
+    "fencing",
+    "fraternity"
+   ],
+   "wiki": "Academic fencing",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/66/M%C3%BChlberg_-_Auf_die_Mensur.jpg"
   },
   {
    "name": "Sennichi Kaihōgyō (marathon monks)",
@@ -203,7 +320,14 @@
    "type": "ordeal",
    "what": "Over seven years, a monk walks 30 to 84 kilometres a day along mountain trails in straw sandals, carrying a knife and a hemp rope to end his own life if he fails to finish. In the fifth year comes Dōiri: nine consecutive days without food, water or sleep, chanting mantras upright and rinsing his mouth without swallowing.",
    "why": "Started in the 9th century by the monk Sōō, the ordeal seeks enlightenment within a single living body. Only about 46 men have completed the full thousand-day cycle since 1885, earning the title of a 'living Buddha'.",
-   "tags": ["ordeal", "endurance", "monastic", "fasting"]
+   "tags": [
+    "ordeal",
+    "endurance",
+    "monastic",
+    "fasting"
+   ],
+   "wiki": "Kaihōgyō",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Sanjusangendo_Thousand-armed_Kannon.JPG/960px-Sanjusangendo_Thousand-armed_Kannon.JPG"
   },
   {
    "name": "Bomena (night hunting)",
@@ -213,7 +337,13 @@
    "type": "courtship",
    "what": "Unmarried men walked to a young woman's village after dark, climbed through her bedroom window and whispered to see if she would let them stay until dawn. If she refused, he left quietly; if her parents caught him inside at sunrise, he was expected to marry her or work for her family.",
    "why": "In steep mountain valleys with few roads, night visits let young people choose partners without formal arranged matches. Rural electrification, mobile phones and legal concerns over consent have made the practice rare since the 2000s.",
-   "tags": ["courtship", "night-visit", "mountain", "declining"]
+   "tags": [
+    "courtship",
+    "night-visit",
+    "mountain",
+    "declining"
+   ],
+   "wiki": "Bomena"
   },
   {
    "name": "Bundling (clothed courtship in bed)",
@@ -223,7 +353,13 @@
    "type": "courtship",
    "what": "A courting couple were tucked into the same bed together fully clothed, sometimes wrapped in separate sacks or divided by a wooden 'bundling board' down the middle of the mattress. Parents slept nearby while the pair talked through the night.",
    "why": "In freezing farmhouses where firewood and candles were precious, bed was the only warm place to spend an evening. It gave rural couples privacy to test compatibility before marriage, though ministers repeatedly condemned it when premarital pregnancies rose.",
-   "tags": ["courtship", "historical", "rural", "winter"]
+   "tags": [
+    "courtship",
+    "historical",
+    "rural",
+    "winter"
+   ],
+   "wiki": "Bundling (tradition)"
   },
   {
    "name": "Kreung love huts",
@@ -233,7 +369,14 @@
    "type": "courtship",
    "what": "When a Kreung girl reaches around 15, her father builds her a small bamboo hut on stilts beside the family house where she may invite boys to spend the night. She can host different suitors over months or years, talking or sleeping with them, until she chooses one to marry.",
    "why": "Kreung elders say letting a daughter test partners on her own terms produces happier, lasting marriages and almost no divorce. If she becomes pregnant before choosing, the child is welcomed and raised by whichever husband she later picks.",
-   "tags": ["courtship", "autonomy", "village", "indigenous"]
+   "tags": [
+    "courtship",
+    "autonomy",
+    "village",
+    "indigenous"
+   ],
+   "wiki": "Kreung people",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Kreung_cabins_of_unmarried.jpg"
   },
   {
    "name": "Pov Pob (ball-tossing courtship)",
@@ -243,7 +386,14 @@
    "type": "courtship",
    "what": "Lines of unmarried boys and girls stand facing each other and toss a cloth ball back and forth while singing improvised rhyming couplets. Dropping the ball carries a forfeit: the player must sing a verse or hand over a piece of jewellery or clothing, which is later redeemed with another song.",
    "why": "Hmong clan rules strictly forbid marrying anyone with the same surname, forcing youths to look beyond their own village. The New Year ball game gathers distant clans in one field so young people can flirt publicly while showing off wit and charm.",
-   "tags": ["courtship", "game", "new-year", "clan"]
+   "tags": [
+    "courtship",
+    "game",
+    "new-year",
+    "clan"
+   ],
+   "wiki": "Hmong customs and culture",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/HmongHighSchoolStudentsDance1.jpg/960px-HmongHighSchoolStudentsDance1.jpg"
   },
   {
    "name": "Kickapoo whistled courtship",
@@ -253,7 +403,13 @@
    "type": "courtship",
    "what": "At dusk, young Kickapoo men stand outside the village, cup their hands over their mouths and whistle coded messages to the girls they are courting inside their lodges. The whistles mirror the exact pitch, rhythm and vowel cadence of spoken Kickapoo, letting couples arrange meetings in full earshot of the community without anyone identifying the caller's voice.",
    "why": "Traditional Kickapoo etiquette barred unmarried men from speaking openly to a girl at her parents' home. Whistled speech offered a discreet channel that only fluent speakers of the local dialect could decode.",
-   "tags": ["courtship", "language", "whistling", "secrecy"]
+   "tags": [
+    "courtship",
+    "language",
+    "whistling",
+    "secrecy"
+   ],
+   "wiki": "Kickapoo whistled speech"
   },
   {
    "name": "Tidong three-day bathroom ban",
@@ -263,7 +419,14 @@
    "type": "marriage",
    "what": "Right after the wedding ceremony, the bride and groom are forbidden from leaving their house or using the toilet for three full days and nights. Relatives watch over the couple and feed them only tiny rations of food and water to help them endure the 72 hours.",
    "why": "Tidong tradition warns that breaking the rule brings bad luck, a failed marriage, infertility or the early death of children. Once the three days pass, the couple bathe and resume normal life; most modern Tidong families have shortened or dropped the custom.",
-   "tags": ["marriage", "taboo", "endurance", "luck"]
+   "tags": [
+    "marriage",
+    "taboo",
+    "endurance",
+    "luck"
+   ],
+   "wiki": "Tidung people",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Traditional_marriage_attire_of_Tidung_people.jpg"
   },
   {
    "name": "Minghun (Chinese ghost marriage)",
@@ -273,7 +436,13 @@
    "type": "marriage",
    "what": "Families arrange a formal wedding for someone who died unmarried, pairing them either with another dead person whose bones are reburied beside them, or with a living spouse who marries a paper effigy or ancestral tablet. In Taiwan, a family may leave a red envelope with cash and a lock of hair on the road; the passer-by who picks it up is invited to become the dead woman's husband.",
    "why": "Traditional ancestor worship holds that an unmarried spirit lacks a proper place on the family altar and may become a restless ghost. Although banned in mainland China since 1949, underground brokers in rural Shaanxi and Shanxi have still been prosecuted for selling female corpses for thousands of pounds.",
-   "tags": ["marriage", "death", "ancestors", "illegal"]
+   "tags": [
+    "marriage",
+    "death",
+    "ancestors",
+    "illegal"
+   ],
+   "wiki": "Chinese ghost marriage"
   },
   {
    "name": "Kujia (Tujia weeping marriage)",
@@ -283,7 +452,14 @@
    "type": "marriage",
    "what": "For up to a month before her wedding, a Tujia bride weeps aloud for an hour each evening, later joined by her mother, grandmother, sisters and aunts in rehearsed crying songs. The lyrics curse the matchmaker, thank her parents and mourn leaving home, and a bride who cannot weep convincingly is teased as uncultured.",
    "why": "Historically, arranged marriages meant a daughter left her birth village permanently for a stranger's household. Ritual weeping turned private grief into a valued vocal art that showed filial loyalty and let women voice anger without breaking decorum.",
-   "tags": ["marriage", "performance", "song", "grief"]
+   "tags": [
+    "marriage",
+    "performance",
+    "song",
+    "grief"
+   ],
+   "wiki": "Tujia people",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Tujia_women.jpg/960px-Tujia_women.jpg"
   },
   {
    "name": "Moorish divorce celebration",
@@ -293,7 +469,14 @@
    "type": "marriage",
    "what": "When a woman's marriage ends in Mauritania, her female relatives and friends throw a lively party with drumming, poetry and dancing to celebrate her return to single life. Far from carrying disgrace, a divorced woman is often seen as more experienced and desirable, and many women marry and divorce several times.",
    "why": "Rooted in nomadic traditions with strong ties to the mother's family, Moorish society gives women reliable backing from their birth kin. A public party advertises that the woman is free again and strips away the stigma attached to divorce elsewhere.",
-   "tags": ["divorce", "celebration", "women", "nomadic"]
+   "tags": [
+    "divorce",
+    "celebration",
+    "women",
+    "nomadic"
+   ],
+   "wiki": "Women in Mauritania",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Mauritanian_women.jpg/960px-Mauritanian_women.jpg"
   },
   {
    "name": "Blackening the bride and groom",
@@ -303,7 +486,13 @@
    "type": "marriage",
    "what": "Days before the wedding, friends ambush the bride, the groom or both, tie them up and cover them in a foul mix of treacle, soot, flour, rotten eggs, fish guts and feathers. The soaked couple are then paraded through town on the back of a lorry while banging pots and pans.",
    "why": "Recorded since at least the early 19th century, the custom may have evolved from an older pre-wedding foot-washing rite that turned into rough practical joking, though its exact origin is disputed. Locals say surviving the public mess proves a couple can weather whatever married life brings.",
-   "tags": ["marriage", "humiliation", "prank", "community"]
+   "tags": [
+    "marriage",
+    "humiliation",
+    "prank",
+    "community"
+   ],
+   "wiki": "Blackening (Scottish wedding custom)"
   },
   {
    "name": "Kumbh Vivah (marrying a tree or pot)",
@@ -313,7 +502,14 @@
    "type": "marriage",
    "what": "A bride or groom whose horoscope shows Mangal Dosha (an unlucky alignment of Mars) first goes through a full Hindu wedding ceremony with a banana tree, a peepal tree, an earthen pot or a silver idol. Immediately afterwards, the tree is chopped down or the pot is smashed, symbolically ending that first marriage so the person can safely wed a human partner.",
    "why": "Astrologers warn that a Manglik spouse's first partner will suffer misfortune or early death. Marrying a disposable stand-in absorbs the astrological curse without cancelling an arranged match.",
-   "tags": ["marriage", "astrology", "hindu", "ritual"]
+   "tags": [
+    "marriage",
+    "astrology",
+    "hindu",
+    "ritual"
+   ],
+   "wiki": "Tree marriage",
+   "noimg": true
   },
   {
    "name": "Tiwi prenatal betrothal",
@@ -323,7 +519,14 @@
    "type": "marriage",
    "what": "Historically, Tiwi girls were promised in marriage at birth, or even before they were born, to much older men, while older widows remarried immediately at their husband's graveside, often to younger men. Anthropologists C. W. M. Hart and Arnold Pilling documented in the 1920s that every female was legally married from infancy until death.",
    "why": "Tiwi belief held that spirits impregnated women only if they had a husband, so an unmarried female was a social impossibility. Senior men used infant betrothals and widow remarriages to build lifelong political alliances and secure food from younger wives.",
-   "tags": ["marriage", "alliance", "historical", "indigenous"]
+   "tags": [
+    "marriage",
+    "alliance",
+    "historical",
+    "indigenous"
+   ],
+   "wiki": "Tiwi people",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/MRF-D_25_3-_Marines_take_part_in_Tiwi_Culture_Festival_%289202804%29.jpg/960px-MRF-D_25_3-_Marines_take_part_in_Tiwi_Culture_Festival_%289202804%29.jpg"
   },
   {
    "name": "Tisese (Mosuo walking marriage)",
@@ -333,7 +536,14 @@
    "type": "kinship",
    "what": "Mosuo men and women do not wed or share a home as spouses; instead, a man walks to his partner's house at night and returns to his mother's household before sunrise. Children belong strictly to the mother's clan and are raised by their mother, grandmother and maternal uncles, while fathers have no legal or financial duty to them.",
    "why": "Matrilineal households keep land, labour and inheritance undivided under a senior woman (dabu) instead of splitting farms among sons. Because partnerships rest on affection rather than property, either person can end a walking marriage simply by refusing to open the door.",
-   "tags": ["kinship", "matrilineal", "marriage", "household"]
+   "tags": [
+    "kinship",
+    "matrilineal",
+    "marriage",
+    "household"
+   ],
+   "wiki": "Mosuo",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Mosuo_girl_weaver_in_Old_town_Lijiang.JPG/960px-Mosuo_girl_weaver_in_Old_town_Lijiang.JPG"
   },
   {
    "name": "Nyinba fraternal polyandry",
@@ -343,7 +553,13 @@
    "type": "kinship",
    "what": "Two, three or even four brothers marry a single wife together in one wedding and share one house, farm and herd. The eldest brother holds formal authority, while all brothers share sexual access and raise the children together, who often know their biological father but treat all of the brothers as dads.",
    "why": "High-altitude Himalayan valleys hold very little arable soil; if brothers married separately and divided the family plot, each share would be too small to feed a household. Polyandry keeps the estate intact and pools male labour for farming, herding and long-distance salt trade.",
-   "tags": ["kinship", "polyandry", "land", "himalaya"]
+   "tags": [
+    "kinship",
+    "polyandry",
+    "land",
+    "himalaya"
+   ],
+   "wiki": "Polyandry"
   },
   {
    "name": "Partible paternity",
@@ -353,7 +569,13 @@
    "type": "kinship",
    "what": "Several lowland South American peoples believe a foetus is formed cumulatively from the semen of more than one man during pregnancy. An expectant mother names a primary husband and one or more secondary fathers, each of whom brings her meat and fish and later helps raise the child.",
    "why": "Anthropologist Stephen Beckerman's study of 822 Barí pregnancies found that children with a secondary father were significantly more likely to reach age 15 than those with only one. Sharing paternity works as a food-security and childcare safety net where hunters can die young.",
-   "tags": ["kinship", "paternity", "survival", "amazon"]
+   "tags": [
+    "kinship",
+    "paternity",
+    "survival",
+    "amazon"
+   ],
+   "wiki": "Partible paternity"
   },
   {
    "name": "Nuer woman-to-woman marriage",
@@ -363,7 +585,14 @@
    "type": "kinship",
    "what": "A wealthy or barren Nuer woman can pay bridewealth in cattle to marry another woman, becoming her legal 'husband' within the clan. The female husband chooses a male relative or friend to father children with her wife, and those children carry the female husband's lineage name and inherit her cattle.",
    "why": "Documented by E. E. Evans-Pritchard in the 1930s, the custom solves the crisis of dying without heirs in a patrilineal society. Because legal fatherhood is defined by who pays the cattle rather than biology, a childless woman can secure her own lineage and old-age care.",
-   "tags": ["kinship", "lineage", "cattle", "inheritance"]
+   "tags": [
+    "kinship",
+    "lineage",
+    "cattle",
+    "inheritance"
+   ],
+   "wiki": "Nuer people",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/21/Le_Tour_du_monde-05-p385.jpg"
   },
   {
    "name": "Burrnesha (Albanian sworn virgins)",
@@ -373,7 +602,14 @@
    "type": "kinship",
    "what": "Under the traditional Kanun law code, a woman could swear a lifelong vow of celibacy before twelve village elders, cut her hair, wear men's clothes and take a male name. From that day she was treated legally and socially as a man, allowed to inherit land, carry a rifle, smoke, drink raki and head her household.",
    "why": "In mountain clans depleted by blood feuds, a household with no surviving men risked losing its land and standing. Becoming a burrnesha also offered an honourable exit from an unwanted arranged marriage without sparking a vendetta; only a handful of elderly sworn virgins remain alive.",
-   "tags": ["kinship", "gender", "vow", "inheritance"]
+   "tags": [
+    "kinship",
+    "gender",
+    "vow",
+    "inheritance"
+   ],
+   "wiki": "Balkan sworn virgins",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/28/Durham_2532.jpg"
   },
   {
    "name": "Trobriand maternal-uncle kinship",
@@ -383,7 +619,13 @@
    "type": "kinship",
    "what": "Documented by Bronisław Malinowski in the 1910s, Trobriand Islanders traditionally denied that men played any biological role in conception, teaching that an ancestral spirit (baloma) entered the mother's womb. Because a father was regarded as an outsider to his children's clan, a boy inherited land, magic and rank from his mother's brother, while his biological father acted as an affectionate playmate with no legal authority.",
    "why": "Strict matrilineal descent keeps clan property inside the mother's bloodline and separates discipline from affection. Modern schooling has changed biological beliefs, but the maternal uncle's legal and ceremonial role still shapes island life.",
-   "tags": ["kinship", "matrilineal", "ancestors", "inheritance"]
+   "tags": [
+    "kinship",
+    "matrilineal",
+    "ancestors",
+    "inheritance"
+   ],
+   "wiki": "Trobriand people"
   },
   {
    "name": "Mukoyōshi (adult son-in-law adoption)",
@@ -393,7 +635,611 @@
    "type": "kinship",
    "what": "More than 90 per cent of legal adoptions in Japan, tens of thousands each year, are of adult men in their 20s and 30s rather than children. A family with no sons, or with an unsuited son, adopts a daughter's husband or a promising manager as their legal heir so he takes their surname and inherits the family business.",
    "why": "Keeping a firm or estate inside the family name matters more than strict bloodline. Major companies such as Suzuki, Kikkoman and centuries-old inns have relied on mukoyōshi to pass leadership to capable outsiders without losing family continuity.",
-   "tags": ["kinship", "adoption", "business", "inheritance"]
+   "tags": [
+    "kinship",
+    "adoption",
+    "business",
+    "inheritance"
+   ],
+   "wiki": "Japanese adult adoption",
+   "noimg": true
+  },
+  {
+   "name": "Doljabi (first-birthday object grab)",
+   "where": "South Korea (Koreans)",
+   "region": "East Asia",
+   "when": "Ongoing",
+   "type": "birth",
+   "what": "At a baby's first birthday banquet (Doljanchi), the child sits before a table lined with symbolic objects: thread for long life, cash for wealth, a calligraphy brush for scholarship, plus modern additions like a microphone or stethoscope. Whichever item the one-year-old grabs first is cheered as a forecast of their future career or fortune. Wealthy families host hundreds of guests in hotel ballrooms and dress the baby in custom silk hanbok.",
+   "why": "When infant mortality was high, surviving 365 days was a major family triumph. Today the banquet has shrunk in some households to a family dinner, while in others it remains a lavish photo-shoot showcase.",
+   "tags": [
+    "baby",
+    "birthday",
+    "fortune",
+    "banquet"
+   ],
+   "wiki": "Doljanchi",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Dol.jpg/960px-Dol.jpg"
+  },
+  {
+   "name": "Bairi Yan (hundred-day banquet)",
+   "where": "China and Taiwan (Han Chinese)",
+   "region": "East Asia",
+   "when": "Ongoing",
+   "type": "birth",
+   "what": "Families wait 100 days after birth to throw a formal feast where relatives gift red envelopes of cash, engraved gold lock pendants (changming suo) and cloth scraps from 100 households stitched into a patchwork quilt. In wealthy Chinese cities, five-star hotel banquets for a three-month-old can rival wedding receptions in size and cost. Some families also turn the baby's first shaved hair into a keepsake calligraphy brush.",
+   "why": "Reaching 100 days symbolically wishes the infant 100 years of life and historically marked the point when a newborn was judged likely to survive. Gathering scraps from 100 families was meant to pool the community's good luck around one child.",
+   "tags": [
+    "baby",
+    "banquet",
+    "gold",
+    "luck"
+   ],
+   "wiki": "Red egg and ginger party"
+  },
+  {
+   "name": "Kpodziemo (Ga outdooring)",
+   "where": "Accra, Ghana (Ga people)",
+   "region": "Africa",
+   "when": "Ongoing",
+   "type": "birth",
+   "what": "A newborn is kept strictly indoors for seven days and brought outside at dawn on the eighth day to meet the sky and the clan. An elder lifts the baby three times towards the sky, lowers it to the earth, and touches drops of water and local gin (akpeteshie) to its tongue while telling it to speak the truth and know water from alcohol. The child then receives its lineage name before hours of drumming, feasting and cash gifts.",
+   "why": "Traditional Ga belief held that a baby who died within a week was a spirit visitor who chose not to stay. Waiting until the eighth day confirmed the infant had joined the living world before investing it with a family name.",
+   "tags": [
+    "baby",
+    "naming",
+    "dawn",
+    "blessing"
+   ],
+   "wiki": "Outdooring",
+   "noimg": true
+  },
+  {
+   "name": "Mundan (first head-shaving)",
+   "where": "India (Hindu communities)",
+   "region": "South & West Asia",
+   "when": "Ongoing",
+   "type": "birth",
+   "what": "Between a child's first and third birthday, families travel to a sacred river such as the Ganges at Haridwar or Varanasi, or a major temple like Tirupati, where a barber shaves the toddler's head bald while priests chant Vedic hymns. A small tuft (shikha) is sometimes left on the crown, turmeric and sandalwood paste are smeared on the scalp, and the hair is offered to the river or shrine. Relatives then hold a celebratory feast.",
+   "why": "Hindu texts (the Grihya Sutras) list Mundan among the 16 samskaras, or life rites, intended to clear away past-life impurities and promote strong health. Tirupati temple alone collects hundreds of tonnes of shaved hair each year from pilgrims of all ages.",
+   "tags": [
+    "baby",
+    "hair",
+    "hindu",
+    "pilgrimage"
+   ],
+   "wiki": "Head shaving in Hinduism",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a8/An_Indian_woman%27s_head_shaving_as_an_act_of_Hindu_religious_devotion.jpg"
+  },
+  {
+   "name": "Rutuchikuy (Andean first haircut)",
+   "where": "Peru and Bolivia (Quechua and Aymara)",
+   "region": "Americas",
+   "when": "Ongoing",
+   "type": "birth",
+   "what": "A toddler's hair is left uncut until age two or three, then plaited into dozens of tiny braids tied with coloured ribbons. At a lively party, guests queue to snip off one braid each with scissors and place cash on a tray beside the child, with chosen godparents (padrinos) expected to cut the first lock and make the largest gift. The collected money starts the child's savings or buys livestock.",
+   "why": "Recorded by Spanish chroniclers in the 16th century as an Inca naming rite, Rutuchikuy survives across the Andes as a practical way to crowdsource a child's future fund while tying extended relatives to their upbringing.",
+   "tags": [
+    "baby",
+    "hair",
+    "money",
+    "godparents"
+   ]
+  },
+  {
+   "name": "Hawaiian Baby Lūʻau",
+   "where": "Hawaii, USA (Native Hawaiians and locals)",
+   "region": "Oceania",
+   "when": "Ongoing",
+   "type": "birth",
+   "what": "A child's first birthday is celebrated with a wedding-scale feast for 100 to 500 guests, featuring a whole pig roasted underground in an imu pit, live music, hula dancing and towering cash leis draped around the toddler. Working families routinely save for years and spend tens of thousands of dollars on a single one-year-old's party. Guests often bring envelopes of money to help offset the bill.",
+   "why": "In old Hawaii, high infant mortality meant surviving the first year called for a grand royal or family feast (ʻahaʻaina). The custom expanded across Hawaii's diverse communities into one of the most extravagant first-birthday traditions in the world.",
+   "tags": [
+    "baby",
+    "feast",
+    "birthday",
+    "polynesia"
+   ],
+   "wiki": "Lūʻau",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Robert_Louis_Stevenson_at_Royal_Luau%2C_1889_%28PP-98-12-004%29_%28mono%29.jpg/960px-Robert_Louis_Stevenson_at_Royal_Luau%2C_1889_%28PP-98-12-004%29_%28mono%29.jpg"
+  },
+  {
+   "name": "Danish cinnamon and pepper dousing",
+   "where": "Denmark (Danes)",
+   "region": "Europe",
+   "when": "Ongoing",
+   "type": "age",
+   "what": "If a Dane is still unmarried on their 25th birthday, friends tie them to a lamppost or chair, soak them with water and bury them in kilograms of ground cinnamon. Anyone still single at 30 faces ground black pepper instead, plus a giant metal pepper mill welded out of oil drums left on their front lawn. Victims are usually handed goggles and dust masks before the ambush begins.",
+   "why": "The custom dates back to 16th-century Danish spice salesmen called pebersvende ('pepper bachelors'), who travelled constantly and rarely wed. What began as teasing unmarried 30-year-olds grew into a messy 25th-birthday warm-up.",
+   "tags": [
+    "birthday",
+    "single",
+    "prank",
+    "spices"
+   ],
+   "noimg": true
+  },
+  {
+   "name": "Sockenkranz and Domtreppenfegen",
+   "where": "Northern Germany (Germans)",
+   "region": "Europe",
+   "when": "Ongoing",
+   "type": "age",
+   "what": "Unmarried 25-year-olds wake to find a Sockenkranz, a garland of stuffed socks strung across their street or garden with a bottle of schnapps tied between every few socks. At 30, unmarried men in Bremen and northern towns must sweep the cathedral or town hall steps in costume while friends scatter bottle caps, until a willing stranger kisses them free; unmarried 30-year-old women polish door handles (Klinkenputzen) under the same rule.",
+   "why": "The sock garland puns on the German phrase 'alte Socke' (old sock), while Bremen's step-sweeping began around 1890 as a public joke about bachelors who had not yet learned to keep house. It turns marital teasing into a cheerful street spectacle.",
+   "tags": [
+    "birthday",
+    "single",
+    "prank",
+    "street"
+   ]
+  },
+  {
+   "name": "Abraham and Sarah at 50",
+   "where": "Netherlands (Dutch)",
+   "region": "Europe",
+   "when": "Ongoing",
+   "type": "age",
+   "what": "On the night before a Dutch person's 50th birthday, friends and relatives secretly erect a life-size stuffed dummy or giant inflatable doll in their front garden: an 'Abraham' for a man, a 'Sarah' for a woman. Banners around the figure mock their wrinkles, grey hair and past blunders, while bakeries sell spiced bread figures of Abraham and Sarah to slice up at the party.",
+   "why": "The custom borrows a line from the Gospel of John (8:57), where sceptics ask Jesus, 'You are not yet fifty years old, and have you seen Abraham?' Turning 50 means you have finally 'seen Abraham', turning a biblical quote into nationwide lawn-based teasing.",
+   "tags": [
+    "birthday",
+    "50th",
+    "prank",
+    "effigy"
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/IBM-schaaktoernooi%2C_8e_ronde_Donner_jarig_%2850_jaar%29_met_dochter_en_pop_van_Abra%2C_Bestanddeelnr_929-2571.jpg/960px-IBM-schaaktoernooi%2C_8e_ronde_Donner_jarig_%2850_jaar%29_met_dochter_en_pop_van_Abra%2C_Bestanddeelnr_929-2571.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:IBM-schaaktoernooi,_8e_ronde_Donner_jarig_(50_jaar)_met_dochter_en_pop_van_Abra,_Bestanddeelnr_929-2571.jpg"
+  },
+  {
+   "name": "Quinceañera",
+   "where": "Mexico and Latin America (Latino communities)",
+   "region": "Americas",
+   "when": "Ongoing",
+   "type": "age",
+   "what": "When a girl turns 15, families stage a wedding-scale celebration with a Catholic thanksgiving mass, a sweeping ballgown, a choreographed waltz with 14 male escorts (chambelanes) and the ritual swap from flat shoes to high heels. In 2016, a video invitation to Rubí Ibarra García's quinceañera in rural San Luis Potosí went viral and drew about 30,000 strangers to a village of 200 people. Big-city parties can cost £15,000 to £40,000 or more.",
+   "why": "Its exact origins are debated, blending Spanish court debutante balls with Mesoamerican coming-of-age customs. Families often recruit sponsors (padrinos) to pay for the dress, cake or band so the whole network shares the cost.",
+   "tags": [
+    "birthday",
+    "15th",
+    "ball",
+    "sponsors"
+   ],
+   "wiki": "Quinceañera",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/NO_son_quincea%C3%B1eras_%284459533840%29.jpg/960px-NO_son_quincea%C3%B1eras_%284459533840%29.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:NO_son_quincea%C3%B1eras_(4459533840).jpg"
+  },
+  {
+   "name": "Seijin no Hi (Coming of Age Day)",
+   "where": "Japan (Japanese)",
+   "region": "East Asia",
+   "when": "Second Mon of Jan",
+   "type": "age",
+   "what": "Every January, young people who have turned 20 gather at city halls for official ceremonies, even though Japan lowered the legal age of adulthood to 18 in 2022. Young women wear long-sleeved silk furisode kimonos that can cost or rent for thousands of pounds, while in Kitakyushu groups of 20-year-olds commission flamboyant hand-dyed kimonos, towering hairstyles and samurai-style hakama for a famously rowdy street parade.",
+   "why": "The modern ceremony began in 1946 in Warabi, Saitama, to lift post-war youth morale, and became a national holiday in 1948, echoing older samurai coming-of-age rites. Today it is both a civic welcome and a booming kimono-industry showcase.",
+   "tags": [
+    "birthday",
+    "20th",
+    "kimono",
+    "holiday"
+   ],
+   "wiki": "Coming of Age Day",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Young_ladies_at_Harajuku.jpg/960px-Young_ladies_at_Harajuku.jpg"
+  },
+  {
+   "name": "Filipino Debut (18th birthday gala)",
+   "where": "Philippines (Filipinos)",
+   "region": "Southeast Asia",
+   "when": "Ongoing",
+   "type": "age",
+   "what": "A young woman's 18th birthday is staged as a formal ballroom gala built around the number 18: 18 Roses (18 men who each dance with her), 18 Candles (18 women who give speeches), 18 Treasures (gifts) and sometimes 18 Blue Bills (1,000-peso notes). Families rent hotel ballrooms, hire event stylists and shoot pre-debut photo albums that rival luxury weddings.",
+   "why": "Adapted from Spanish-era aristocratic debutante balls, the Debut spread into a mainstream family milestone across the Philippines and its diaspora. It celebrates a daughter's entry into adulthood while gathering relatives who helped raise her.",
+   "tags": [
+    "birthday",
+    "18th",
+    "ball",
+    "dance"
+   ],
+   "wiki": "Philippine debut"
+  },
+  {
+   "name": "Russefeiring (graduation party buses)",
+   "where": "Norway (Norwegian school leavers)",
+   "region": "Europe",
+   "when": "Late Apr to 17 May",
+   "type": "achieve",
+   "what": "For three weeks before final exams, 18- and 19-year-old high-school leavers wear coloured dungarees, ride custom party buses fitted with nightclub sound systems and complete dares (russeknuter) to tie trinkets to their caps, such as sitting under a desk for a whole lesson or eating a raw onion. Wealthy student syndicates spend up to 2 million Norwegian kroner (around £150,000) converting a single bus and commissioning custom pop songs.",
+   "why": "The custom began in 1905 with red caps worn by Oslo students celebrating university admission. It happens before exams because the cap was originally awarded on Constitution Day (17 May), long before final exam dates shifted to late May.",
+   "tags": [
+    "graduation",
+    "buses",
+    "dares",
+    "youth"
+   ],
+   "wiki": "Russefeiring",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Russ_i_tog.jpg"
+  },
+  {
+   "name": "Promootio (doctoral sword and top hat)",
+   "where": "Finland (Finnish universities)",
+   "region": "Europe",
+   "when": "Ongoing",
+   "type": "achieve",
+   "what": "At Finland's formal Promootio conferment ceremony, new PhD graduates receive a black silk top hat and a real steel civilian sword, which they sharpen on a spinning grindstone at a dinner the night before while champagne is poured over the blade. Graduates dress in white-tie evening wear and buy their own sword and hat, often spending more than €1,000 together. The celebrations stretch over three days with parades, church services and a ball.",
+   "why": "First held at the Royal Academy of Turku in 1643, the ceremony survives as one of Europe's grandest academic pageants. The sword symbolises the scholar's lifelong duty to defend truth, justice and academic freedom with reason rather than violence.",
+   "tags": [
+    "graduation",
+    "phd",
+    "sword",
+    "academic"
+   ],
+   "wiki": "Doctoral hat",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Finnish_doctoral_hat.JPG/960px-Finnish_doctoral_hat.JPG"
+  },
+  {
+   "name": "Studenten (graduation lorry parades)",
+   "where": "Sweden (Swedish upper-secondary graduates)",
+   "region": "Europe",
+   "when": "Early Jun",
+   "type": "achieve",
+   "what": "On graduation day, students sprint out of their school doors (utspring) in white peaked caps while families wait holding giant cardboard signs printed with the graduate's baby photos and hang stuffed animals around their necks. Afterwards, entire classes climb onto open flatbed lorries draped in birch branches and cheeky banners, blasting music and spraying beer through town centres.",
+   "why": "The white studentmössa cap appeared in the 1840s as a badge for passing the tough university entrance exam. Although that exam was abolished in 1968, the street spectacle grew louder every decade.",
+   "tags": [
+    "graduation",
+    "parade",
+    "lorries",
+    "caps"
+   ],
+   "wiki": "Studentexamen",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/C._J._Stefan_Ridderstedt%2C_Lars_Ridderstedt_%26_Lars_Ridderstedt_II_1968.jpg/960px-C._J._Stefan_Ridderstedt%2C_Lars_Ridderstedt_%26_Lars_Ridderstedt_II_1968.jpg"
+  },
+  {
+   "name": "Gaokao exam send-offs",
+   "where": "China (Chinese high-school students)",
+   "region": "East Asia",
+   "when": "Early Jun",
+   "type": "achieve",
+   "what": "Before China's gruelling two- to three-day national university entrance exam (sat by more than 13 million students in 2024), schools stage military-style pep rallies with drum corps, red flags and chanting crowds. At famous cram schools such as Maotanchang in Anhui province, tens of thousands of locals line the road to cheer convoys of exam buses led by drivers surnamed Ma (for 'instant success'), while mothers wait outside exam halls in qipao dresses (symbolising 'victory at the first flag').",
+   "why": "Because a single Gaokao score largely decides a student's university and career prospects, families treat exam week like a decisive battle. The send-offs blend modern academic pressure with imperial civil-service exam superstitions over a thousand years old.",
+   "tags": [
+    "exams",
+    "school",
+    "convoy",
+    "luck"
+   ],
+   "wiki": "Gaokao",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/2021%E9%99%95%E8%A5%BF%E9%AB%98%E8%80%83%E5%87%86%E8%80%83%E8%AF%81%E6%AD%A3%E9%9D%A2.jpg/960px-2021%E9%99%95%E8%A5%BF%E9%AB%98%E8%80%83%E5%87%86%E8%80%83%E8%AF%81%E6%AD%A3%E9%9D%A2.jpg"
+  },
+  {
+   "name": "Ula lole (graduation lolly and cash leis)",
+   "where": "Samoa, Tonga and New Zealand (Pacific Islander communities)",
+   "region": "Oceania",
+   "when": "Ongoing",
+   "type": "achieve",
+   "what": "At high-school and university graduations across Polynesia, New Zealand and the US Pacific coast, relatives pile dozens of thick garlands around a graduate's neck until their chin disappears. Alongside fragrant flowers, families weave ula lole (lolly leis) from wrapped sweets and crisp banknotes folded into origami fans, sometimes carrying hundreds or thousands of dollars in cash.",
+   "why": "Pacific Islander families treat a diploma as a collective victory paid for by the whole extended family (aiga). Piling leis onto the graduate visibly shares the pride while giving practical cash support for the next chapter.",
+   "tags": [
+    "graduation",
+    "leis",
+    "money",
+    "polynesia"
+   ],
+   "wiki": "Lei (garland)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Lei_pikake.jpg/960px-Lei_pikake.jpg"
+  },
+  {
+   "name": "La Recibida (graduation egg-and-flour ambush)",
+   "where": "Argentina (Argentine university graduates)",
+   "region": "Americas",
+   "when": "Ongoing",
+   "type": "achieve",
+   "what": "The moment an Argentine university student passes their final exam and steps outside the faculty doors, friends and relatives ambush them with raw eggs, flour, ketchup, vinegar, shaving foam and confetti. They cut up the graduate's clothes and parade them in the back of a pick-up truck holding a painted cardboard frame announcing their new degree. Several universities now designate outdoor 'mess zones' and urge students to donate food instead of throwing it.",
+   "why": "Its exact origin is uncertain, though it became widespread in the late 20th century as a wild release after years of tough oral exams in Argentina's free public university system, where dropout rates are high.",
+   "tags": [
+    "graduation",
+    "prank",
+    "mess",
+    "university"
+   ]
+  },
+  {
+   "name": "Nigerian money spraying",
+   "where": "Nigeria (Yoruba, Igbo and other Nigerian communities)",
+   "region": "Africa",
+   "when": "Ongoing",
+   "type": "marriage",
+   "what": "At Nigerian weddings, guests queue to press or shower crisp banknotes onto the dancing bride and groom's foreheads while attendants sweep heaps of cash off the floor into sacks. At lavish Lagos receptions, guests have used motorised money guns to fire naira notes into the air, prompting Nigeria's Central Bank to crack down on 'naira abuse' in 2024 with arrests and fines for stepping on or defacing currency.",
+   "why": "Spraying grew from West African traditions of public generosity and praise-singing, visibly blessing the couple's new household while displaying the guests' own standing. Even with bank crackdowns, the custom remains the emotional peak of most receptions.",
+   "tags": [
+    "wedding",
+    "money",
+    "dance",
+    "status"
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Traditional_wedding_19.jpg/960px-Traditional_wedding_19.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Traditional_wedding_19.jpg"
+  },
+  {
+   "name": "Indian Big Fat Wedding and Baraat",
+   "where": "India (Indian communities)",
+   "region": "South & West Asia",
+   "when": "Ongoing",
+   "type": "marriage",
+   "what": "Multi-day Indian weddings routinely host 500 to 2,000 guests across three to five days of henna nights, choreographed sangeet dance shows and feasts, kicked off by the baraat, a loud street procession where the groom arrives on a decorated white mare, a vintage car or even a helicopter behind brass bands. At the extreme end, the 2024 wedding of Anant Ambani and Radhika Merchant in Mumbai involved months of pre-wedding events and cost an estimated £470 million (about $600 million), with private concerts by Rihanna and Justin Bieber.",
+   "why": "Marriage in India links two extended families and social networks rather than just two people. India's wedding industry is estimated at over $130 billion a year, with families often spending several years' income to uphold family honour.",
+   "tags": [
+    "wedding",
+    "procession",
+    "luxury",
+    "feast"
+   ],
+   "wiki": "Baraat",
+   "noimg": true
+  },
+  {
+   "name": "Mexican Tornaboda and La Víbora de la Mar",
+   "where": "Mexico (Mexicans)",
+   "region": "Americas",
+   "when": "Ongoing",
+   "type": "marriage",
+   "what": "Traditional Mexican weddings stretch across two or three days, funded by a team of sponsors (padrinos) who each cover a specific item such as the rings, lasso, music or cake. At the reception, guests form a fast human chain called La Víbora de la Mar (the sea snake) that sprints under a bridge made by the bride and groom standing on chairs, trying to knock the couple over, before everyone returns the next day for the tornaboda, an after-party serving spicy chilaquiles to cure hangovers.",
+   "why": "Splitting costs among padrinos lets working-class families host hundreds of guests for days without going bankrupt. The extended schedule turns a wedding into a neighbourhood-wide investment in the couple's new life.",
+   "tags": [
+    "wedding",
+    "sponsors",
+    "dance",
+    "multi-day"
+   ]
+  },
+  {
+   "name": "Indonesian mass Resepsi",
+   "where": "Java and Sumatra, Indonesia (Javanese, Sundanese and Minangkabau)",
+   "region": "Southeast Asia",
+   "when": "Ongoing",
+   "type": "marriage",
+   "what": "An Indonesian wedding reception works like a rolling conveyor belt of hospitality where 1,000 to 3,000 guests file past the bride and groom seated on a flower-covered throne (pelaminan), shake hands, drop cash envelopes into a locked box and eat from buffet stalls. Families close off entire neighbourhood streets under giant tents for two days, and in Minangkabau weddings the bride balances a gilded horn-shaped headdress (suntiang) weighing up to 5 kilograms.",
+   "why": "Inviting every neighbour, colleague and distant relative honours gotong royong (mutual community aid). The cash envelopes (amplop) act as an informal crowd-funding system that helps hosts recover the cost of feeding a whole district.",
+   "tags": [
+    "wedding",
+    "crowd",
+    "money",
+    "hospitality"
+   ],
+   "noimg": true
+  },
+  {
+   "name": "Moroccan seven-outfit Amariya wedding",
+   "where": "Morocco (Moroccans)",
+   "region": "Africa",
+   "when": "Ongoing",
+   "type": "marriage",
+   "what": "A traditional Moroccan wedding can run for several days and peaks in an all-night reception where the bride changes into as many as seven hand-embroidered caftans representing different Moroccan regions, guided by a professional wedding dresser (negafa). At the climax, both bride and groom are hoisted high above the dance floor on gilded palanquins (amariya) by chanting bearers while guests ululate and shower them with rose petals until dawn.",
+   "why": "Carrying the couple like monarchs draws on centuries-old Andalusian, Amazigh (Berber) and Arab court customs. It treats the newlyweds as king and queen for one night before ordinary married life begins.",
+   "tags": [
+    "wedding",
+    "costume",
+    "palanquin",
+    "all-night"
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/24/Mari%C3%A9e_en_lebssa_Fessia_sur_Amariya.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Mari%C3%A9e_en_lebssa_Fessia_sur_Amariya.jpg"
+  },
+  {
+   "name": "Golden and Diamond Wedding Anniversaries",
+   "where": "Europe and worldwide (global custom)",
+   "region": "Worldwide",
+   "when": "19th century to ongoing",
+   "type": "marriage",
+   "what": "Couples who reach 25, 50 or 60 years of marriage receive tiered milestone honours: silver at 25, gold at 50 and diamond at 60. In the United Kingdom and Commonwealth realms, the reigning monarch sends personalised congratulatory cards for 60th, 65th and 70th wedding anniversaries, and every year after that. In 1937, American jewellers standardised the modern year-by-year gift list from paper (1st) to gold (50th).",
+   "why": "The idea began in medieval German-speaking lands, where husbands crowned wives with a silver wreath at 25 years and a gold wreath at 50 when surviving either milestone was rare. Queen Victoria's 1897 Diamond Jubilee cemented 'diamond' as the 60-year emblem.",
+   "tags": [
+    "anniversary",
+    "marriage",
+    "gold",
+    "royal"
+   ],
+   "wiki": "Wedding anniversary",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/65/Fifty_years_since_our_wedding_day-George_Hare.jpg"
+  },
+  {
+   "name": "Auf der Walz (journeyman's three-year road trip)",
+   "where": "Germany, Austria and Switzerland (traditional craft guilds)",
+   "region": "Europe",
+   "when": "Middle Ages to ongoing",
+   "type": "achieve",
+   "what": "When an apprentice carpenter, stonemason or blacksmith finishes training, they celebrate by setting off on the Walz: dressed in black corduroy flared trousers, a waistcoat and a wide-brimmed hat, they must travel for three years and one day without coming within 50 kilometres of home. They carry no mobile phone, spend no money on transport or lodging, and climb over their town's boundary sign before burying a bottle of schnapps to dig up on their return.",
+   "why": "Surviving since the medieval guild era, roughly 500 to 600 Wandergesellen still roam Europe each year. The journey proves independence, spreads regional craft techniques and marks the shift from apprentice to seasoned tradesperson.",
+   "tags": [
+    "work",
+    "guild",
+    "travel",
+    "craft"
+   ],
+   "wiki": "Wandering journeyman",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Zwei_wandernde_Gesellen%2C_2006.jpg/960px-Zwei_wandernde_Gesellen%2C_2006.jpg"
+  },
+  {
+   "name": "Daruma eye-painting",
+   "where": "Japan (Japanese)",
+   "region": "East Asia",
+   "when": "Ongoing",
+   "type": "achieve",
+   "what": "When someone launches a business, runs for office or aims for a major career target, they buy a hollow papier-mâché Daruma doll with two blank white eyes and paint in the left pupil while making their pledge. Once the goal is won, such as an election victory or a company milestone, they hold a celebratory gathering to paint in the second eye before cameras and colleagues, then return the doll to a temple for a New Year bonfire.",
+   "why": "Modelled on Bodhidharma, the founder of Zen Buddhism who legend says meditated for nine years, the weighted doll always rights itself when knocked over. Painting the eyes turns private ambition into a public countdown.",
+   "tags": [
+    "work",
+    "goal",
+    "politics",
+    "luck"
+   ],
+   "wiki": "Daruma doll",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Daruma_doll%2C_cut_out%2C_03.jpg/960px-Daruma_doll%2C_cut_out%2C_03.jpg"
+  },
+  {
+   "name": "Crossing the Line (Shellback ceremony)",
+   "where": "Oceans worldwide (navies and merchant sailors)",
+   "region": "Worldwide",
+   "when": "17th century to ongoing",
+   "type": "achieve",
+   "what": "When a ship crosses the Equator, sailors who have never crossed before ('pollywogs') are put on mock trial before 'King Neptune' and his court of veterans ('shellbacks'), smeared with kitchen slop, dunked in seawater and made to kiss a greased belly before receiving a Shellback certificate. Modern navies ban physical hazing, keeping it as a messy, voluntary badge for a sailor's career record.",
+   "why": "Documented on European sailing ships since at least the 1600s, the ritual broke up months of boredom in the windless doldrums and tested whether new crew members could keep their humour under shipboard discipline.",
+   "tags": [
+    "work",
+    "sailors",
+    "equator",
+    "ceremony"
+   ],
+   "wiki": "Line-crossing ceremony",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Line-crossing_ceremony_aboard_M%C3%A9duse-Jules_de_Caudin-IMG_4783-cropped.JPG/960px-Line-crossing_ceremony_aboard_M%C3%A9duse-Jules_de_Caudin-IMG_4783-cropped.JPG"
+  },
+  {
+   "name": "The Australian Shoey",
+   "where": "Australia (Australian athletes and motorsport)",
+   "region": "Oceania",
+   "when": "2010s to ongoing",
+   "type": "achieve",
+   "what": "To celebrate a major sporting win or personal triumph, the victor pulls off their own sweaty racing boot or shoe, pours champagne or beer into it and drinks it dry in front of cheering crowds. Formula 1 driver Daniel Ricciardo made it famous globally on the 2016 German Grand Prix podium, even convincing fellow drivers, team bosses and actor Patrick Stewart to drink from his boot.",
+   "why": "Drinking from a slipper was a 19th-century European toast to a lady's luck, but the modern Australian shoey emerged among Gold Coast surfers and fishermen in the 2000s before MotoGP rider Jack Miller and Ricciardo turned it into Australia's signature victory ritual.",
+   "tags": [
+    "sport",
+    "victory",
+    "drinking",
+    "modern"
+   ],
+   "wiki": "Drinking from shoes",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Broc_Feeney_celebrating_his_Supercars_title_on_the_podium_with_Kai_Allen_and_Cooper_Murray_-_15.jpg/960px-Broc_Feeney_celebrating_his_Supercars_title_on_the_podium_with_Kai_Allen_and_Cooper_Murray_-_15.jpg"
+  },
+  {
+   "name": "Freedom of the City of London (sheep drive)",
+   "where": "London, England (Freemen of the City)",
+   "region": "Europe",
+   "when": "1237 to ongoing",
+   "type": "achieve",
+   "what": "People granted the Freedom of the City of London for public service, guild membership or achievement receive a parchment certificate that historically carried the right to drive sheep toll-free across London Bridge. Every autumn, hundreds of Freemen still exercise the ceremonial right by herding a flock of live sheep across Southwark Bridge or London Bridge in woollen caps to raise money for charity.",
+   "why": "First recorded in 1237, the Freedom originally gave medieval tradespeople the legal right to run a business inside the City walls. Today it survives as a civic honour awarded to citizens, diplomats and figures from Florence Nightingale to Nelson Mandela.",
+   "tags": [
+    "work",
+    "honour",
+    "civic",
+    "sheep"
+   ],
+   "wiki": "Freedom of the City of London",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Southwark_Bridge_%2C_Sheep_Drive_2026_-_geograph.org.uk_-_8415708.jpg/960px-Southwark_Bridge_%2C_Sheep_Drive_2026_-_geograph.org.uk_-_8415708.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Southwark_Bridge_,_Sheep_Drive_2026_-_geograph.org.uk_-_8415708.jpg"
+  },
+  {
+   "name": "Igbo Ozo and chieftaincy title-taking",
+   "where": "Southeastern Nigeria (Igbo)",
+   "region": "Africa",
+   "when": "Ongoing",
+   "type": "achieve",
+   "what": "When an Igbo man or woman achieves major financial success and community standing, they can celebrate by taking an Ozo or chieftaincy title, hosting multi-day feasts for the whole town and paying entry dues to the council of titled elders. Initiates receive a red cap (okpu mmee), eagle feathers, an ivory tusk trumpet and a new praise name, but only after passing a public character vetting to confirm their wealth was earned honestly.",
+   "why": "Unlike hereditary nobility, Igbo title-taking rewards personal lifetime achievement while redistributing a wealthy person's surplus back into the community through feasting, music and guild fees.",
+   "tags": [
+    "work",
+    "status",
+    "feast",
+    "achievement"
+   ],
+   "wiki": "Nze na Ozo",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Igbo_ancestral_shrine_Onica_Olona.jpg/960px-Igbo_ancestral_shrine_Onica_Olona.jpg"
+  },
+  {
+   "name": "Kanreki (60th birthday in red)",
+   "where": "Japan (Japanese)",
+   "region": "East Asia",
+   "when": "Ongoing",
+   "type": "age",
+   "what": "On their 60th birthday, a Japanese person is dressed by their family in a bright red sleeveless vest (chanchanko), a matching red cap and a red cushion for a formal banquet. Later milestones carry their own colours: purple for 70 (koki) and 77 (kiju), gold or yellow for 80 (sanju) and 88 (beiju), and white for 99 (hakuju).",
+   "why": "In the traditional sexagenary calendar of ten heavenly stems and twelve zodiac animals, 60 years completes one full cycle and returns a person to their birth sign. Wearing red, a colour traditionally worn by babies to ward off illness, celebrates being symbolically reborn for a second life.",
+   "tags": [
+    "old-age",
+    "60th",
+    "rebirth",
+    "colour"
+   ]
+  },
+  {
+   "name": "Hwangap (60th birthday banquet)",
+   "where": "South Korea (Koreans)",
+   "region": "East Asia",
+   "when": "Ongoing",
+   "type": "age",
+   "what": "Historically, turning 60 was the grandest party of a Korean's life: children and grandchildren bowed to the floor before a towering table stacked with fruit, rice cakes and sweets, pouring wine and singing to honour the elder. As South Korean life expectancy rose past 83, many families shifted the major feast to the 70th birthday (Chilsun) or replaced the banquet with an overseas family holiday.",
+   "why": "Like Japan's Kanreki, Hwangap marks completing the 60-year zodiac cycle. In pre-modern Korea, average life expectancy sat well below 50, making a 60th birthday a rare triumph over famine and disease.",
+   "tags": [
+    "old-age",
+    "60th",
+    "banquet",
+    "family"
+   ],
+   "wiki": "Hwangap",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Korea_60th_birthday_table.jpg/960px-Korea_60th_birthday_table.jpg"
+  },
+  {
+   "name": "British Royal 100th Birthday Telegram",
+   "where": "United Kingdom and Commonwealth realms (British and Commonwealth citizens)",
+   "region": "Europe",
+   "when": "1917 to ongoing",
+   "type": "age",
+   "what": "Every British and Commonwealth citizen who reaches 100 receives a personalised birthday card from the reigning monarch, with another card at 105 and every single year after that. King George V started the tradition in 1917, sending just 24 telegrams that first year; by the 2020s, Buckingham Palace's Anniversaries Office was dispatching over 15,000 centenarian cards a year as the UK's centenarian population passed 15,000.",
+   "why": "What began as a rare royal salute to extraordinary survival has grown into a full-time palace postal operation. For many families, the framed card from the King or Queen is the proudest centrepiece of a 100th birthday party.",
+   "tags": [
+    "old-age",
+    "100th",
+    "royal",
+    "letter"
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Queen_Birthday_Card_1.jpg/960px-Queen_Birthday_Card_1.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Queen_Birthday_Card_1.jpg"
+  },
+  {
+   "name": "Janku (Chariot of Old Age)",
+   "where": "Kathmandu Valley, Nepal (Newar people)",
+   "region": "South & West Asia",
+   "when": "Ongoing",
+   "type": "age",
+   "what": "When a Newar elder reaches 77 years, 7 months and 7 days old (Bhim Ratharohan), relatives dress them like a living deity, place them inside a decorated wooden chariot and pull them through the streets behind brass bands and dancing neighbours. A second Janku at 88 years, 8 months and 8 days (Deva Ratharohan) lifts the elder in a palanquin through an upper-storey window so their feet never touch the ground, and anyone reaching 99 years, 9 months and 9 days (Maha Ratharohan) is revered as a living god.",
+   "why": "Newar Hindu and Buddhist belief treats extreme old age as a spiritual ascent rather than a decline. Parading the elder turns a frail relative into a source of public blessing for the entire neighbourhood.",
+   "tags": [
+    "old-age",
+    "chariot",
+    "deity",
+    "parade"
+   ],
+   "wiki": "Janku",
+   "noimg": true
+  },
+  {
+   "name": "Sahasra Chandra Darshanam (thousand full moons)",
+   "where": "Southern India (Tamil, Telugu and Kannada Hindu communities)",
+   "region": "South & West Asia",
+   "when": "Ongoing",
+   "type": "age",
+   "what": "When a person reaches roughly 80 years and 8 months old, they have lived through 1,000 full moons, a milestone celebrated with Sahasra Chandra Darshanam ('sight of a thousand moons'). Priests perform Vedic fire rituals, bathe the elder in sacred water poured through a sieve from brass or gold pots, and host a multi-day feast where the couple often re-enact their wedding vows while younger relatives queue to touch their feet for blessings.",
+   "why": "Traditional Indian astronomy measures a blessed lifespan by lunar cycles as well as solar years. Crossing 1,000 full moons marks a rare threshold of wisdom, survival and good fortune.",
+   "tags": [
+    "old-age",
+    "80th",
+    "lunar",
+    "hindu"
+   ]
+  },
+  {
+   "name": "Mừng Thọ (Longevity Celebration)",
+   "where": "Vietnam (Vietnamese)",
+   "region": "Southeast Asia",
+   "when": "Lunar New Year (Tết)",
+   "type": "age",
+   "what": "During Lunar New Year, Vietnamese families honour elders reaching 70, 80, 90 or 100 in a formal Mừng Thọ ceremony at the village communal house or family home. Elders wear silk robes (typically red for 70 and 80, yellow for 90 and above), receive official longevity certificates from local officials and sit on decorated chairs while descendants bow, present red envelopes of lucky money and recite poems praising their long life.",
+   "why": "Rooted in Confucian filial piety and royal court decrees dating back to the Lê and Nguyễn dynasties, the ceremony publicly elevates the oldest residents to honoured elders every spring.",
+   "tags": [
+    "old-age",
+    "new-year",
+    "robes",
+    "filial"
+   ],
+   "noimg": true
   }
  ],
  "patterns": {
@@ -425,6 +1271,35 @@
      {
       "b": "Workarounds for taboo and fate",
       "t": "When a spiritual rule blocks normal life, ritual supplies a loophole. Indian Kumbh Vivah marries off a bad horoscope to a tree, and Chinese ghost marriage gives an unmarried dead relative a seat on the family altar."
+     }
+    ]
+   },
+   {
+    "h": "Why people celebrate personal milestones",
+    "items": [
+     {
+      "b": "Surviving the dangerous ends of life",
+      "t": "Before modern medicine, surviving infancy or reaching 60 was rare. Korean Doljabi, Chinese Bairi Yan, Hawaiian Baby Lūʻau, Japanese Kanreki and Nepali Janku all began as loud sighs of relief at beating the odds."
+     },
+     {
+      "b": "Crowdsourcing the big bill",
+      "t": "Lavish milestones are too expensive for one nuclear family, so cultures build in shared funding: Mexican padrinos, Andean Rutuchikuy haircut cash, Indonesian wedding envelopes (amplop) and Samoan graduation cash leis all spread the cost across the network."
+     },
+     {
+      "b": "Affectionate humiliation as a boundary",
+      "t": "Messy pranks mark a threshold you cannot miss. Danish cinnamon dousing, German cathedral step-sweeping, Dutch Abraham dolls, Argentine egg ambushes and Crossing the Line all use licensed teasing to prove you belong."
+     },
+     {
+      "b": "Visible status and family honour",
+      "t": "A personal win reflects on the whole clan. Indian Baraat processions, Nigerian money spraying, Igbo Ozo titles and Norwegian graduation party buses turn private achievement into a public display of standing."
+     },
+     {
+      "b": "Borrowing royal and civic symbols",
+      "t": "For one day, an ordinary person is crowned: Moroccan brides ride on palanquins, Finnish PhDs carry steel swords, Newar elders ride in temple chariots and British centenarians receive a card from the monarch."
+     },
+     {
+      "b": "Milestones drift as lifespans change",
+      "t": "When life gets longer or laws shift, celebrations move with them. South Korea's 60th-birthday Hwangap has largely shifted to 70, Japan's Seijin no Hi stayed at 20 even after adulthood dropped to 18, and Buckingham Palace went from 24 centenarian telegrams in 1917 to over 15,000 a year."
      }
     ]
    },

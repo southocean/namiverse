@@ -1,0 +1,902 @@
+{
+  "human-body.json": {
+    "Kayan neck rings": {
+      "wiki": "Neck ring",
+      "commons": "Kayan woman neck rings"
+    },
+    "Mursi and Suri lip plates": {
+      "wiki": "Lip plate",
+      "commons": "Mursi woman lip plate"
+    },
+    "Chinese foot binding": {
+      "wiki": "Foot binding",
+      "commons": "Chinese foot binding"
+    },
+    "Artificial cranial shaping": {
+      "wiki": "Artificial cranial deformation",
+      "commons": "Artificial cranial deformation skull"
+    },
+    "Māori tā moko": {
+      "wiki": "Tā moko",
+      "commons": "Maori ta moko portrait"
+    },
+    "Balinese tooth filing (Metatah)": {
+      "wiki": null,
+      "commons": "Balinese tooth filing ceremony"
+    },
+    "Apatani nose plugs (Yaping Hullo)": {
+      "wiki": "Apatani people",
+      "commons": "Apatani woman nose plugs"
+    },
+    "Leblouh (force-feeding)": {
+      "wiki": "Leblouh",
+      "commons": "Leblouh Mauritania"
+    },
+    "Ohaguro (teeth blackening)": {
+      "wiki": "Ohaguro",
+      "commons": "Ohaguro black teeth Japan"
+    },
+    "Yaeba (double tooth)": {
+      "wiki": "Yaeba",
+      "commons": "Yaeba Japanese teeth"
+    },
+    "Venetian ceruse (lead makeup)": {
+      "wiki": "Venetian ceruse",
+      "commons": "Venetian ceruse portrait"
+    },
+    "Qajar unibrow and moustache ideal": {
+      "wiki": null,
+      "commons": "Qajar woman portrait unibrow"
+    },
+    "Himba otjize paste": {
+      "wiki": "Otjize",
+      "commons": "Himba woman otjize"
+    },
+    "Mentawai teeth sharpening": {
+      "wiki": "Human tooth sharpening",
+      "commons": "Mentawai woman sharpened teeth"
+    },
+    "Tight-laced corsets": {
+      "wiki": "Tightlacing",
+      "commons": "Victorian tightlacing corset"
+    },
+    "Venetian chopines": {
+      "wiki": "Chopine",
+      "commons": "Venetian chopine platform shoe"
+    },
+    "Steel-cage crinolines": {
+      "wiki": "Crinoline",
+      "commons": "Victorian cage crinoline"
+    },
+    "Miao silver regalia": {
+      "wiki": "Miao people",
+      "commons": "Miao woman silver headdress"
+    },
+    "Mexican pointy boots (Botas picudas)": {
+      "wiki": "Mexican pointy boots",
+      "commons": "Mexican pointy boots"
+    },
+    "Huli wigmen": {
+      "wiki": "Huli people",
+      "commons": "Huli wigman Papua New Guinea"
+    },
+    "La SAPE (Sapeurs)": {
+      "wiki": "La Sape",
+      "commons": "Sapeurs Congo Brazzaville"
+    },
+    "Rarámuri (Tarahumara) ultrarunners": {
+      "wiki": "Rarámuri",
+      "commons": "Raramuri runner Tarahumara"
+    },
+    "Wim Hof cold endurance": {
+      "wiki": "Wim Hof",
+      "commons": "Wim Hof ice bath"
+    },
+    "Competitive freediving breath-hold": {
+      "wiki": "Freediving",
+      "commons": "Freediving underwater apnea"
+    },
+    "Amar Bharati's raised arm": {
+      "wiki": "Amar Bharati",
+      "commons": "Amar Bharati sadhu arm"
+    },
+    "Pillar saints (Stylites)": {
+      "wiki": "Stylite",
+      "commons": "Simeon Stylites pillar"
+    },
+    "Bajau sea nomads' enlarged spleens": {
+      "wiki": "Sama-Bajau",
+      "commons": "Bajau diver underwater"
+    },
+    "Sherpa and Tibetan altitude genes": {
+      "wiki": "Sherpa people",
+      "commons": "Sherpa Himalayas Nepal"
+    },
+    "Andean high-altitude lungs and blood": {
+      "wiki": "High-altitude adaptation in humans",
+      "commons": "Quechua Aymara Altiplano Andes"
+    },
+    "Jeju Haenyeo cold-water divers": {
+      "wiki": "Haenyeo",
+      "commons": "Jeju Haenyeo women divers"
+    },
+    "Inuit cold-and-fat metabolism": {
+      "wiki": "Inuit",
+      "commons": "Inuit Greenland Arctic"
+    },
+    "Moken underwater vision": {
+      "wiki": "Moken",
+      "commons": "Moken sea nomads Andaman"
+    }
+  },
+  "human-arts.json": {
+    "As Slow As Possible (ORGAN²/ASLSP)": {
+      "wiki": "As Slow as Possible",
+      "commons": "St Burchardi organ Halberstadt"
+    },
+    "Vexations": {
+      "wiki": "Vexations",
+      "commons": "Erik Satie Vexations score"
+    },
+    "Bulgarian women's choirs": {
+      "wiki": "Bulgarian State Television Female Vocal Choir",
+      "commons": "Bulgarian folk choir women"
+    },
+    "Le Palais Idéal": {
+      "wiki": "Ferdinand Cheval",
+      "commons": "Palais Ideal Ferdinand Cheval"
+    },
+    "Degenerate Art (Entartete Kunst)": {
+      "wiki": "Degenerate Art exhibition",
+      "commons": "Entartete Kunst exhibition 1937"
+    },
+    "Roentgenizdat (bone music)": {
+      "wiki": "Ribs (recordings)",
+      "commons": "Roentgenizdat bone music record"
+    },
+    "Tuvan throat singing (Khoomei)": {
+      "wiki": "Tuvan throat singing",
+      "commons": "Tuvan throat singing Khoomei"
+    },
+    "Ise Grand Shrine (Shikinen Sengu)": {
+      "wiki": "Ise Grand Shrine",
+      "commons": "Ise Grand Shrine Naiku"
+    },
+    "Noh theatre": {
+      "wiki": "Noh",
+      "commons": "Noh theatre mask performance"
+    },
+    "Butoh": {
+      "wiki": "Butoh",
+      "commons": "Butoh dance performance"
+    },
+    "Naxi ancient music (Dongjing)": {
+      "wiki": "Dongjing",
+      "commons": "Naxi ancient music Lijiang"
+    },
+    "Inuit katajjaq (throat singing)": {
+      "wiki": "Inuit throat singing",
+      "commons": "Inuit throat singing katajjaq"
+    },
+    "Henry Darger's Realms of the Unreal": {
+      "wiki": "Henry Darger",
+      "commons": "Henry Darger artwork"
+    },
+    "Watts Towers": {
+      "wiki": "Watts Towers",
+      "commons": "Watts Towers Los Angeles"
+    },
+    "One Year Performances (Tehching Hsieh)": {
+      "wiki": "Tehching Hsieh",
+      "commons": "Tehching Hsieh performance"
+    },
+    "The Artist Is Present": {
+      "wiki": "Marina Abramović",
+      "commons": "Marina Abramovic MoMA 2010"
+    },
+    "Chilean arpilleras": {
+      "wiki": "Arpilleras",
+      "commons": "Chilean arpillera textile"
+    },
+    "Nazca Lines": {
+      "wiki": "Nazca Lines",
+      "commons": "Nazca Lines aerial Peru"
+    },
+    "Ramnagar Ramlila": {
+      "wiki": "Ramlila",
+      "commons": "Ramnagar Ramlila Varanasi"
+    },
+    "Tibetan sand mandalas": {
+      "wiki": "Sand mandala",
+      "commons": "Tibetan sand mandala monks"
+    },
+    "Kathakali": {
+      "wiki": "Kathakali",
+      "commons": "Kathakali dancer Kerala"
+    },
+    "Kailasa Temple at Ellora": {
+      "wiki": "Kailasa Temple, Ellora",
+      "commons": "Kailasa Temple Ellora"
+    },
+    "Whirling Dervishes (Sema)": {
+      "wiki": "Mevlevi Order",
+      "commons": "Whirling Dervishes Konya Sema"
+    },
+    "Javanese and Balinese Gamelan": {
+      "wiki": "Gamelan",
+      "commons": "Gamelan orchestra Java Bali"
+    },
+    "Kecak (monkey chant)": {
+      "wiki": "Kecak",
+      "commons": "Kecak dance Bali Uluwatu"
+    },
+    "Wayang Kulit (all-night shadow puppetry)": {
+      "wiki": "Wayang kulit",
+      "commons": "Wayang kulit shadow puppet"
+    },
+    "Angkor Wat bas-reliefs": {
+      "wiki": "Angkor Wat",
+      "commons": "Angkor Wat bas relief"
+    },
+    "Lalibela's rock-hewn churches": {
+      "wiki": "Rock-Hewn Churches, Lalibela",
+      "commons": "Bete Giyorgis Lalibela Ethiopia"
+    },
+    "West African talking drums (Dùndún)": {
+      "wiki": "Talking drum",
+      "commons": "West African talking drum"
+    },
+    "Aka and BaAka forest polyphony": {
+      "wiki": "Aka people",
+      "commons": "Aka Pygmy singers forest"
+    },
+    "Ndebele house painting": {
+      "wiki": "Ndebele house painting",
+      "commons": "Ndebele painted house South Africa"
+    },
+    "Dogon Dama masquerade": {
+      "wiki": "Dogon people",
+      "commons": "Dogon masked dancers Mali"
+    },
+    "Māori Whakairo and Wharenui": {
+      "wiki": "Wharenui",
+      "commons": "Maori wharenui carved meeting house"
+    },
+    "Aboriginal Australian rock art": {
+      "wiki": "Indigenous Australian art",
+      "commons": "Aboriginal rock art Kakadu"
+    },
+    "Didgeridoo (Yidaki) circular breathing": {
+      "wiki": "Didgeridoo",
+      "commons": "Didgeridoo player Australia"
+    },
+    "Nan Madol": {
+      "wiki": "Nan Madol",
+      "commons": "Nan Madol Pohnpei basalt"
+    }
+  },
+  "human-belief.json": {
+    "Theyyam": {
+      "wiki": "Theyyam",
+      "commons": "Theyyam Kerala fire dance"
+    },
+    "Zar spirit possession": {
+      "wiki": "Zār",
+      "commons": "Zar spirit possession ceremony"
+    },
+    "Appalachian snake handling": {
+      "wiki": "Snake handling in Christianity",
+      "commons": "Appalachian snake handling church"
+    },
+    "Candomble orixa possession": {
+      "wiki": "Candomblé",
+      "commons": "Candomble ceremony Bahia Brazil"
+    },
+    "Anastenaria firewalking": {
+      "wiki": "Anastenaria",
+      "commons": "Anastenaria Nestinarstvo firewalking"
+    },
+    "Kuda Lumping": {
+      "wiki": "Kuda Lumping",
+      "commons": "Kuda Lumping dance Java"
+    },
+    "John Frum movement": {
+      "wiki": "John Frum",
+      "commons": "John Frum Tanna Vanuatu"
+    },
+    "Prince Philip Movement": {
+      "wiki": "Prince Philip movement",
+      "commons": "Prince Philip movement Tanna"
+    },
+    "Heaven's Gate": {
+      "wiki": "Heaven's Gate (religious group)",
+      "commons": "Heavens Gate Rancho Santa Fe"
+    },
+    "Aum Shinrikyo": {
+      "wiki": "Aum Shinrikyo",
+      "commons": "Aum Shinrikyo Tokyo subway"
+    },
+    "Cao Dai": {
+      "wiki": "Caodaism",
+      "commons": "Cao Dai temple Tay Ninh"
+    },
+    "Raelism": {
+      "wiki": "Raëlism",
+      "commons": "Raelism movement"
+    },
+    "Tetraphobia": {
+      "wiki": "Tetraphobia",
+      "commons": "Elevator missing fourth floor"
+    },
+    "South Korean fan death": {
+      "wiki": "Fan death",
+      "commons": "Korean electric fan timer"
+    },
+    "Kuchisake-onna panic": {
+      "wiki": "Kuchisake-onna",
+      "commons": "Kuchisake-onna Japan"
+    },
+    "Koro (genital retraction panic)": {
+      "wiki": "Koro (disease)",
+      "commons": "Koro genital retraction syndrome"
+    },
+    "Evil eye (Nazar)": {
+      "wiki": "Evil eye",
+      "commons": "Nazar evil eye amulet"
+    },
+    "Triskaidekaphobia": {
+      "wiki": "Triskaidekaphobia",
+      "commons": "Elevator missing 13th floor"
+    },
+    "Mount Kailash kora": {
+      "wiki": "Mount Kailash",
+      "commons": "Mount Kailash Tibet pilgrims"
+    },
+    "San Pedro Cutud crucifixions": {
+      "wiki": "San Pedro Cutud Lenten Rites",
+      "commons": "San Pedro Cutud crucifixion"
+    },
+    "Croagh Patrick barefoot climb": {
+      "wiki": "Croagh Patrick",
+      "commons": "Croagh Patrick pilgrimage Ireland"
+    },
+    "Sabarimala austerity pilgrimage": {
+      "wiki": "Sabarimala Temple",
+      "commons": "Sabarimala pilgrims Kerala"
+    },
+    "Gambaga witch camps": {
+      "wiki": "Gambaga Witch camp",
+      "commons": "Gambaga witch camp Ghana"
+    },
+    "Akodessewa Fetish Market": {
+      "wiki": "Akodessawa Fetish Market",
+      "commons": "Akodessewa Fetish Market Lome"
+    },
+    "Zangbeto nightwatchmen": {
+      "wiki": "Zangbeto",
+      "commons": "Zangbeto Benin vodun"
+    },
+    "Sanguma sorcery hunts": {
+      "wiki": null,
+      "commons": "Papua New Guinea Highlands village"
+    },
+    "Kurdaitcha bone pointing": {
+      "wiki": "Kurdaitcha",
+      "commons": "Kurdaitcha bone pointing Australia"
+    },
+    "Icelandic Galdrastafir": {
+      "wiki": "Icelandic magical staves",
+      "commons": "Icelandic magical staves Galdrastafir"
+    },
+    "Dayan witch-hunting": {
+      "wiki": null,
+      "commons": "Rural village Jharkhand India"
+    },
+    "Santa Muerte devotion": {
+      "wiki": "Santa Muerte",
+      "commons": "Santa Muerte altar Mexico"
+    },
+    "Aghori ascetics": {
+      "wiki": "Aghori",
+      "commons": "Aghori sadhu Varanasi"
+    },
+    "Romanian strigoi exhumations": {
+      "wiki": "Strigoi",
+      "commons": "Romanian rural cemetery Oltenia"
+    },
+    "Kuman Thong": {
+      "wiki": "Kuman Thong",
+      "commons": "Kuman Thong Thailand shrine"
+    }
+  },
+  "human-society.json": {
+    "Medieval animal trials": {
+      "wiki": "Animal trial",
+      "commons": "Medieval animal trial sow"
+    },
+    "Inuit song duels": {
+      "wiki": "Inuit music",
+      "commons": "Inuit drum dance Greenland"
+    },
+    "Trial by ordeal": {
+      "wiki": "Trial by ordeal",
+      "commons": "Medieval trial by ordeal"
+    },
+    "Sassywood poison ordeal": {
+      "wiki": "Sassywood",
+      "commons": "Erythrophleum suaveolens bark"
+    },
+    "Xeer customary law": {
+      "wiki": "Xeer",
+      "commons": "Somali elders meeting tree"
+    },
+    "Nine familial exterminations": {
+      "wiki": "Nine familial exterminations",
+      "commons": "Ming dynasty imperial court"
+    },
+    "Rai stones of Yap": {
+      "wiki": "Rai stones",
+      "commons": "Yap stone money Rai"
+    },
+    "Kula ring": {
+      "wiki": "Kula ring",
+      "commons": "Kula ring Trobriand shells"
+    },
+    "Potlatch": {
+      "wiki": "Potlatch",
+      "commons": "Potlatch Pacific Northwest ceremony"
+    },
+    "Tulip mania": {
+      "wiki": "Tulip mania",
+      "commons": "Semper Augustus tulip painting"
+    },
+    "Cowrie shell currency": {
+      "wiki": "Shell money",
+      "commons": "Cowrie shell money"
+    },
+    "Hawala informal banking": {
+      "wiki": "Hawala",
+      "commons": "Hawala money transfer shop"
+    },
+    "Silbo Gomero": {
+      "wiki": "Silbo Gomero",
+      "commons": "Silbo Gomero La Gomera"
+    },
+    "Piraha language": {
+      "wiki": "Pirahã language",
+      "commons": "Piraha people Amazon Brazil"
+    },
+    "Martha's Vineyard Sign Language": {
+      "wiki": "Martha's Vineyard Sign Language",
+      "commons": "Chilmark Marthas Vineyard historic"
+    },
+    "Guugu Yimithirr compass speech": {
+      "wiki": "Guugu Yimithirr language",
+      "commons": "Hope Vale Queensland Australia"
+    },
+    "Nushu women's script": {
+      "wiki": "Nüshu",
+      "commons": "Nushu script fan Hunan"
+    },
+    "Pashtunwali": {
+      "wiki": "Pashtunwali",
+      "commons": "Pashtun jirga elders"
+    },
+    "Sankin-kotai (alternate attendance)": {
+      "wiki": "Sankin-kōtai",
+      "commons": "Daimyo procession sankin kotai"
+    },
+    "Adat Minangkabau": {
+      "wiki": "Minangkabau culture",
+      "commons": "Minangkabau Rumah Gadang Sumatra"
+    },
+    "Bishnoi 29 rules": {
+      "wiki": "Bishnoi",
+      "commons": "Bishnoi Rajasthan Khejarli"
+    },
+    "Dancing plague of 1518": {
+      "wiki": "Dancing plague of 1518",
+      "commons": "Dancing plague 1518 engraving"
+    },
+    "Tanganyika laughter epidemic": {
+      "wiki": "Tanganyika laughter epidemic",
+      "commons": "Kashasha Tanzania school"
+    },
+    "The Great Stork Derby": {
+      "wiki": "Great Stork Derby",
+      "commons": "Charles Vance Millar Toronto"
+    },
+    "Toilet paper panic of 1973": {
+      "wiki": null,
+      "commons": "Empty supermarket shelves toilet paper"
+    },
+    "1995 Hindu milk miracle": {
+      "wiki": "Ganesha drinking milk miracle",
+      "commons": "Ganesha statue milk offering"
+    },
+    "Venetian Doge election": {
+      "wiki": "Doge of Venice",
+      "commons": "Doge of Venice Great Council"
+    },
+    "Haudenosaunee Great Law of Peace": {
+      "wiki": "Great Law of Peace",
+      "commons": "Haudenosaunee wampum belt"
+    },
+    "Gadaa age-grade democracy": {
+      "wiki": "Gadaa",
+      "commons": "Oromo Gadaa assembly Ethiopia"
+    },
+    "Subak water temples": {
+      "wiki": "Subak (irrigation)",
+      "commons": "Subak rice terraces Bali"
+    },
+    "Zomia stateless highlands": {
+      "wiki": "Zomia",
+      "commons": "Southeast Asia highland terraces"
+    },
+    "Yakuza yubitsume": {
+      "wiki": "Yubitsume",
+      "commons": "Yubitsume yakuza"
+    },
+    "Pirate articles": {
+      "wiki": "Pirate code",
+      "commons": "Bartholomew Roberts pirate articles"
+    },
+    "Ching Shih's pirate fleet": {
+      "wiki": "Zheng Yi Sao",
+      "commons": "Zheng Yi Sao Chinese pirate"
+    },
+    "Thuggee": {
+      "wiki": "Thuggee",
+      "commons": "Thuggee India 19th century"
+    },
+    "Ned Kelly's armour": {
+      "wiki": "Armour of the Kelly gang",
+      "commons": "Ned Kelly armour Melbourne"
+    },
+    "Victor Lustig sells the Eiffel Tower": {
+      "wiki": "Victor Lustig",
+      "commons": "Victor Lustig mugshot Eiffel Tower"
+    },
+    "1911 Mona Lisa theft": {
+      "wiki": "Vincenzo Peruggia",
+      "commons": "Mona Lisa empty wall Louvre 1911"
+    },
+    "D. B. Cooper hijacking": {
+      "wiki": "D. B. Cooper",
+      "commons": "D B Cooper FBI sketch"
+    },
+    "Antwerp diamond heist": {
+      "wiki": "Antwerp diamond heist",
+      "commons": "Antwerp Diamond Centre Hoveniersstraat"
+    },
+    "Banco Central Fortaleza tunnel": {
+      "wiki": "Banco Central burglary at Fortaleza",
+      "commons": "Banco Central Fortaleza Brazil"
+    },
+    "Isabella Stewart Gardner Museum theft": {
+      "wiki": "Isabella Stewart Gardner Museum theft",
+      "commons": "Isabella Stewart Gardner empty frames"
+    },
+    "Vory v zakone tattoos": {
+      "wiki": "Russian criminal tattoos",
+      "commons": "Russian prison tattoos"
+    },
+    "Prison commodity currencies": {
+      "wiki": "Prison economy",
+      "commons": "Instant ramen packets cigarettes"
+    },
+    "San Pedro prison": {
+      "wiki": "San Pedro prison",
+      "commons": "San Pedro prison La Paz"
+    },
+    "Mafia omerta": {
+      "wiki": "Omertà",
+      "commons": "Maxi Trial Palermo Sicily"
+    },
+    "Prohibition bootleggers": {
+      "wiki": "Prohibition in the United States",
+      "commons": "Prohibition bootleggers illegal alcohol"
+    },
+    "South African Numbers Gangs": {
+      "wiki": "Numbers Gang",
+      "commons": "Pollsmoor Prison South Africa"
+    },
+    "The Great Train Robbery": {
+      "wiki": "Great Train Robbery (1963)",
+      "commons": "Bridego Bridge Great Train Robbery"
+    }
+  },
+  "human-places.json": {
+    "Coober Pedy": {
+      "wiki": "Coober Pedy",
+      "commons": "Coober Pedy underground dugout"
+    },
+    "Matmata": {
+      "wiki": "Matmata, Tunisia",
+      "commons": "Matmata Tunisia underground homes"
+    },
+    "Derinkuyu": {
+      "wiki": "Derinkuyu underground city",
+      "commons": "Derinkuyu underground city Cappadocia"
+    },
+    "Setenil de las Bodegas": {
+      "wiki": "Setenil de las Bodegas",
+      "commons": "Setenil de las Bodegas cliff"
+    },
+    "Kandovan": {
+      "wiki": "Kandovan, East Azerbaijan",
+      "commons": "Kandovan rock village Iran"
+    },
+    "Yaodong cave dwellings": {
+      "wiki": "Yaodong",
+      "commons": "Yaodong cave dwellings Loess Plateau"
+    },
+    "La Rinconada": {
+      "wiki": "La Rinconada, Peru",
+      "commons": "La Rinconada Peru glacier"
+    },
+    "Oymyakon": {
+      "wiki": "Oymyakon",
+      "commons": "Oymyakon Siberia winter"
+    },
+    "Longyearbyen": {
+      "wiki": "Longyearbyen",
+      "commons": "Longyearbyen Svalbard houses"
+    },
+    "McMurdo Station": {
+      "wiki": "McMurdo Station",
+      "commons": "McMurdo Station Antarctica"
+    },
+    "Alert": {
+      "wiki": "Alert, Nunavut",
+      "commons": "CFS Alert Nunavut Canada"
+    },
+    "Uros floating islands": {
+      "wiki": "Uros",
+      "commons": "Uros floating reed islands Titicaca"
+    },
+    "Ganvie": {
+      "wiki": "Ganvie",
+      "commons": "Ganvie stilt village Benin"
+    },
+    "Makoko": {
+      "wiki": "Makoko",
+      "commons": "Makoko stilt village Lagos"
+    },
+    "Bajau stilt villages": {
+      "wiki": "Sama-Bajau",
+      "commons": "Bajau stilt village Sabah"
+    },
+    "Kampong Ayer": {
+      "wiki": "Kampong Ayer",
+      "commons": "Kampong Ayer Brunei"
+    },
+    "Venice": {
+      "wiki": "Venice",
+      "commons": "Venice lagoon canals aerial"
+    },
+    "Tristan da Cunha": {
+      "wiki": "Tristan da Cunha",
+      "commons": "Edinburgh of the Seven Seas"
+    },
+    "North Sentinel Island": {
+      "wiki": "North Sentinel Island",
+      "commons": "North Sentinel Island aerial"
+    },
+    "Korowai treehouses": {
+      "wiki": "Korowai people",
+      "commons": "Korowai treehouse Papua"
+    },
+    "Palmerston Island": {
+      "wiki": "Palmerston Island",
+      "commons": "Palmerston Island Cook Islands"
+    },
+    "Aogashima": {
+      "wiki": "Aogashima",
+      "commons": "Aogashima volcanic island Japan"
+    },
+    "Supai": {
+      "wiki": "Supai, Arizona",
+      "commons": "Supai Arizona Havasu Canyon"
+    },
+    "Kowloon Walled City": {
+      "wiki": "Kowloon Walled City",
+      "commons": "Kowloon Walled City Hong Kong"
+    },
+    "Hong Kong cage homes": {
+      "wiki": "Bedspace apartment",
+      "commons": "Hong Kong cage home subdivided"
+    },
+    "Tokyo net cafe and capsule homes": {
+      "wiki": "Net cafe refugee",
+      "commons": "Capsule hotel Tokyo Japan"
+    },
+    "Dharavi": {
+      "wiki": "Dharavi",
+      "commons": "Dharavi Mumbai aerial"
+    },
+    "City of the Dead": {
+      "wiki": "City of the Dead (Cairo)",
+      "commons": "City of the Dead Cairo"
+    },
+    "Santa Cruz del Islote": {
+      "wiki": "Santa Cruz del Islote",
+      "commons": "Santa Cruz del Islote Colombia"
+    },
+    "Whittier": {
+      "wiki": "Whittier, Alaska",
+      "commons": "Begich Towers Whittier Alaska"
+    },
+    "Monowi": {
+      "wiki": "Monowi, Nebraska",
+      "commons": "Monowi Nebraska population sign"
+    },
+    "Slab City": {
+      "wiki": "Slab City, California",
+      "commons": "Slab City California desert"
+    },
+    "Arcosanti": {
+      "wiki": "Arcosanti",
+      "commons": "Arcosanti Arizona architecture"
+    },
+    "Freetown Christiania": {
+      "wiki": "Freetown Christiania",
+      "commons": "Freetown Christiania Copenhagen"
+    },
+    "Hashima Island (Gunkanjima)": {
+      "wiki": "Hashima Island",
+      "commons": "Hashima Island Gunkanjima Nagasaki"
+    },
+    "Neft Dashlari (Oil Rocks)": {
+      "wiki": "Neft Daşları",
+      "commons": "Neft Dashlari Oil Rocks Caspian"
+    }
+  },
+  "human-war.json": {
+    "Anglo-Zanzibar War": {
+      "wiki": "Anglo-Zanzibar War",
+      "commons": "Anglo-Zanzibar War palace 1896"
+    },
+    "Dahomey Amazons (Agojie)": {
+      "wiki": "Dahomey Amazons",
+      "commons": "Dahomey Amazons Agojie"
+    },
+    "Kpinga throwing knife": {
+      "wiki": "Kpinga",
+      "commons": "Kpinga Azande throwing knife"
+    },
+    "Operation Bertram": {
+      "wiki": "Operation Bertram",
+      "commons": "Operation Bertram dummy tank"
+    },
+    "The Toyota War": {
+      "wiki": "Toyota War",
+      "commons": "Toyota War Chad technical"
+    },
+    "Aztec Flower Wars": {
+      "wiki": "Flower war",
+      "commons": "Aztec warrior macuahuitl codex"
+    },
+    "The Pig War": {
+      "wiki": "Pig War (1859)",
+      "commons": "San Juan Island English Camp"
+    },
+    "Bat bombs (Project X-Ray)": {
+      "wiki": "Bat bomb",
+      "commons": "Bat bomb incendiary WW2"
+    },
+    "Project Pigeon": {
+      "wiki": "Project Pigeon",
+      "commons": "Project Pigeon B F Skinner"
+    },
+    "Project Habakkuk": {
+      "wiki": "Project Habakkuk",
+      "commons": "Project Habakkuk pykrete"
+    },
+    "Ghost Army": {
+      "wiki": "Ghost Army",
+      "commons": "Ghost Army inflatable tank"
+    },
+    "Hiroo Onoda": {
+      "wiki": "Hiroo Onoda",
+      "commons": "Hiroo Onoda surrender 1974"
+    },
+    "Hwacha": {
+      "wiki": "Hwacha",
+      "commons": "Hwacha Korean rocket launcher"
+    },
+    "Fire-oxen of Qi": {
+      "wiki": "Tian Dan",
+      "commons": "Tian Dan fire oxen"
+    },
+    "Fu-Go balloon bombs": {
+      "wiki": "Fu-Go balloon bomb",
+      "commons": "Fu-Go Japanese balloon bomb"
+    },
+    "Empty Fort Strategy": {
+      "wiki": "Empty Fort Strategy",
+      "commons": "Zhuge Liang Empty Fort Strategy"
+    },
+    "Cu Chi tunnels": {
+      "wiki": "Củ Chi tunnels",
+      "commons": "Cu Chi tunnels Vietnam"
+    },
+    "Sumpit (Borneo blowpipe)": {
+      "wiki": "Sumpitan",
+      "commons": "Dayak blowpipe sumpitan Borneo"
+    },
+    "Stakes of the Bach Dang River": {
+      "wiki": "Battle of Bạch Đằng (1288)",
+      "commons": "Bach Dang river wooden stakes"
+    },
+    "Urumi whip sword": {
+      "wiki": "Urumi",
+      "commons": "Urumi sword Kalaripayattu"
+    },
+    "Gurkhas and the kukri": {
+      "wiki": "Gurkha",
+      "commons": "Gurkha soldier kukri"
+    },
+    "Indian war elephants": {
+      "wiki": "War elephant",
+      "commons": "Indian war elephant armour"
+    },
+    "The Hashashin": {
+      "wiki": "Order of Assassins",
+      "commons": "Alamut Castle Iran"
+    },
+    "Dardanelles Gun": {
+      "wiki": "Dardanelles Gun",
+      "commons": "Dardanelles Gun Fort Nelson"
+    },
+    "The Great Emu War": {
+      "wiki": "Emu War",
+      "commons": "Emu War Australia 1932"
+    },
+    "Gilbertese shark-tooth weapons": {
+      "wiki": "Tebutje",
+      "commons": "Kiribati shark tooth sword armour"
+    },
+    "Battle of Gate Pa": {
+      "wiki": "Battle of Gate Pā",
+      "commons": "Battle of Gate Pa Tauranga"
+    },
+    "Three Hundred and Thirty-Five Years' War": {
+      "wiki": "Three Hundred and Thirty-Five Years' War",
+      "commons": "Isles of Scilly Garrison"
+    },
+    "Christmas Truce of 1914": {
+      "wiki": "Christmas truce",
+      "commons": "Christmas truce 1914 soldiers"
+    },
+    "Greek fire": {
+      "wiki": "Greek fire",
+      "commons": "Greek fire Madrid Skylitzes"
+    },
+    "The Bulgarian umbrella": {
+      "wiki": "Bulgarian umbrella",
+      "commons": "Georgi Markov Waterloo Bridge"
+    },
+    "Schwerer Gustav": {
+      "wiki": "Schwerer Gustav",
+      "commons": "Schwerer Gustav railway gun"
+    },
+    "Tsar Bomba": {
+      "wiki": "Tsar Bomba",
+      "commons": "Tsar Bomba mushroom cloud"
+    },
+    "Night Witches (588th Night Bomber Regiment)": {
+      "wiki": "Night Witches",
+      "commons": "Night Witches Polikarpov Po-2"
+    },
+    "Operation Mincemeat": {
+      "wiki": "Operation Mincemeat",
+      "commons": "Operation Mincemeat William Martin"
+    },
+    "Soviet anti-tank dogs": {
+      "wiki": "Anti-tank dog",
+      "commons": "Soviet anti-tank dog WW2"
+    }
+  }
+}

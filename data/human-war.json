@@ -1,0 +1,678 @@
+{
+ "category": "war",
+ "title": "Weapons and war",
+ "intro": "War pushes people to invent things nobody would build in peacetime, from iceberg aircraft carriers to poisoned umbrellas and armies of inflatable tanks. These extremes show what happens when desperation, geography, pride and bad luck collide.",
+ "types": {
+  "weapons": {
+   "l": "Strange weapons",
+   "c": "#c42828",
+   "d": "Unusual tools built to kill or defend in specific places: Greek fire, the urumi whip sword, Gilbertese shark-tooth blades and the Bulgarian umbrella."
+  },
+  "projects": {
+   "l": "Wild war projects",
+   "c": "#4b4e6d",
+   "d": "Oversized or eccentric wartime inventions pushed to the edge of engineering: Project Habakkuk, Schwerer Gustav, the Tsar Bomba and Fu-Go balloon bombs."
+  },
+  "wars": {
+   "l": "Strange wars",
+   "c": "#2641b0",
+   "d": "Conflicts shaped by bizarre triggers, lengths or rules: the 38-minute Anglo-Zanzibar War, the 335-Year War, the Pig War and the Aztec Flower Wars."
+  },
+  "warriors": {
+   "l": "Soldiers and warriors",
+   "c": "#177a56",
+   "d": "Fighters whose training, endurance or identity broke every normal rule: the Night Witches, the Dahomey Amazons, Hiroo Onoda and the Gurkhas."
+  },
+  "deception": {
+   "l": "Tricks and deception",
+   "c": "#8a2878",
+   "d": "Battles won by illusion, traps and misdirection rather than brute force: Operation Mincemeat, the Ghost Army, the Cu Chi tunnels and the Bach Dang river stakes."
+  },
+  "animals": {
+   "l": "Animals at war",
+   "c": "#b85300",
+   "d": "Creatures drafted into combat or fought as enemies: Indian war elephants, bat bombs, Project Pigeon, Soviet anti-tank dogs and the Great Emu War."
+  }
+ },
+ "entries": [
+  {
+   "name": "Anglo-Zanzibar War",
+   "where": "Zanzibar, Tanzania",
+   "region": "Africa",
+   "when": "27 Aug 1896",
+   "type": "wars",
+   "what": "The shortest recorded war in history lasted between 38 and 45 minutes. Five Royal Navy warships opened fire on Sultan Khalid bin Barghash's palace at 9:02 am, sinking his armed yacht and shattering his defences. Around 500 Zanzibari defenders were killed or wounded, while only one British sailor was injured.",
+   "why": "Britain had made Zanzibar a protectorate in 1890 and insisted on approving each new sultan. Khalid seized the throne without permission and barricaded himself inside with about 2,800 men, misjudging British willingness to shell the palace.",
+   "tags": [
+    "shortest",
+    "naval",
+    "colonial"
+   ],
+   "wiki": "Anglo-Zanzibar War",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b7/AngloZanzibarWar.jpg"
+  },
+  {
+   "name": "Dahomey Amazons (Agojie)",
+   "where": "Kingdom of Dahomey, now Benin",
+   "region": "Africa",
+   "when": "17th to late 19th century",
+   "type": "warriors",
+   "what": "An all-female military corps of up to 6,000 soldiers, known locally as the Agojie or Mino ('our mothers'). Recruits trained with machetes, muskets and bare-handed combat, and were forbidden to marry or have children while serving. French troops who fought them in the 1890s noted their discipline and ferocity in close combat.",
+   "why": "They likely began as royal elephant hunters or palace guards before King Ghezo expanded them into a regular army unit in the early 1800s. Dahomey had lost many men in regional wars and the slave trade, so arming women kept the kingdom's forces strong.",
+   "tags": [
+    "all-female",
+    "elite",
+    "regiment"
+   ],
+   "wiki": "Dahomey Amazons",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/67/Dahomey_amazon2.jpg"
+  },
+  {
+   "name": "Kpinga throwing knife",
+   "where": "Azande people, Central Africa",
+   "region": "Africa",
+   "when": "19th century",
+   "type": "weapons",
+   "what": "A multi-bladed iron throwing weapon about 55 centimetres long with three or four curved blades jutting out at different angles. Thrown spinning through the air, it was shaped to hook around a rival's shield or slice limbs no matter how it landed. Warriors carried three or four strapped behind their shields for close fighting.",
+   "why": "Iron was scarce and valuable, so the kpinga served as both a weapon and a badge of rank for elite Azande warriors. Smiths forged each one by hand, and chiefs sometimes used them as currency in marriage payments.",
+   "tags": [
+    "bladed",
+    "thrown",
+    "status"
+   ],
+   "wiki": "Mambele",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f0/COLLECTIE_TROPENMUSEUM_Werpmes_praalwapen_en_statussymbool_TMnr_5633-55.jpg"
+  },
+  {
+   "name": "Operation Bertram",
+   "where": "Western Desert, Egypt",
+   "region": "Africa",
+   "when": "Oct 1942",
+   "type": "deception",
+   "what": "Before the Second Battle of El Alamein, British camouflage teams built a fake army in the south from wooden frames, canvas and hessian. Hundreds of real tanks in the north were disguised as supply trucks, while a dummy water pipeline and 600 fake vehicles sat miles away to draw German eyes. The ruse convinced Axis intelligence that the main attack would come from the south and days later than it did.",
+   "why": "Flat, open desert offered almost no cover to hide 200,000 soldiers and 1,000 tanks. British command put film director Geoffrey Barkas in charge of a unit of artists, carpenters and stage magicians to mask the real build-up.",
+   "tags": [
+    "camouflage",
+    "ww2",
+    "dummy"
+   ],
+   "wiki": "Operation Bertram",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/IWM-HU-59574_Constructing_a_Dummy_Tank_1942.jpg/960px-IWM-HU-59574_Constructing_a_Dummy_Tank_1942.jpg"
+  },
+  {
+   "name": "The Toyota War",
+   "where": "Northern Chad",
+   "region": "Africa",
+   "when": "Dec 1986 to Sep 1987",
+   "type": "wars",
+   "what": "Chadian forces routed a heavily armoured Libyan army of 300 tanks using about 400 unarmoured Toyota Hilux and Land Cruiser pickup trucks fitted with anti-tank missiles and machine guns. Racing across open desert at up to 100 kilometres per hour, the light trucks often crossed minefields without triggering heavy anti-tank fuses and swarmed slow tanks at close range. Chad lost about 1,000 men while inflicting roughly 7,500 Libyan casualties and destroying or capturing about 1.5 billion dollars of Soviet-made gear.",
+   "why": "Chad had no tanks or air force to match Muammar Gaddafi's occupying army, so France supplied Milan missiles and pickup trucks. The campaign proved that fast, cheap civilian vehicles could outmanoeuvre heavy armour in open terrain.",
+   "tags": [
+    "pickups",
+    "desert",
+    "asymmetric"
+   ],
+   "wiki": "Toyota War",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/EUFOR_-_Tchad_%283%29.jpg/960px-EUFOR_-_Tchad_%283%29.jpg"
+  },
+  {
+   "name": "Aztec Flower Wars",
+   "where": "Central Mexico, Aztec Triple Alliance and Tlaxcala",
+   "region": "Americas",
+   "when": "1450s to 1519",
+   "type": "wars",
+   "what": "Pre-arranged ritual battles fought by agreement between the Aztec Triple Alliance and neighbouring states such as Tlaxcala and Huexotzinco. The goal was not to conquer land or kill on the field, but to capture live warriors for human sacrifice. Noble fighters wore feathered armour and swung obsidian-edged wooden clubs built to wound rather than kill outright.",
+   "why": "Aztec chronicles say the wars began after a severe famine in the 1450s to supply sacrifices and appease the gods. Historians also view them as a way to train troops, bleed rivals without costly sieges and display imperial power.",
+   "tags": [
+    "ritual",
+    "captives",
+    "pre-arranged"
+   ],
+   "wiki": "Flower war",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Aztec_Warriors_%28Florentine_Codex%29.jpg/960px-Aztec_Warriors_%28Florentine_Codex%29.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Aztec_Warriors_(Florentine_Codex).jpg"
+  },
+  {
+   "name": "The Pig War",
+   "where": "San Juan Island, USA and British North America",
+   "region": "Americas",
+   "when": "1859",
+   "type": "wars",
+   "what": "A four-month military standoff between the United States and Britain sparked when an American farmer shot a British-owned pig rooting in his potato patch. Both sides escalated until 461 American troops with 14 cannons faced five British warships carrying 2,140 men and 70 guns. Neither side fired a shot, leaving the pig as the only casualty.",
+   "why": "An 1846 border treaty had left ownership of San Juan Island unclear, so both countries claimed it. Senior officers refused to start a full war over a pig, and Kaiser Wilhelm I of Germany arbitrated the island to the United States in 1872.",
+   "tags": [
+    "bloodless",
+    "border",
+    "standoff"
+   ],
+   "wiki": "Pig War (1859)",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3b/San_Juan_Island_NHP_Eng_Camp.JPG",
+   "src": "https://commons.wikimedia.org/wiki/File:San_Juan_Island_NHP_Eng_Camp.JPG"
+  },
+  {
+   "name": "Bat bombs (Project X-Ray)",
+   "where": "United States",
+   "region": "Americas",
+   "when": "1942 to 1944",
+   "type": "animals",
+   "what": "An American scheme to drop canisters of hibernating Mexican free-tailed bats over Japanese cities, each carrying a 17-gram napalm time bomb glued to its chest. At dawn the bats would wake and roost under the wooden eaves of buildings before the timers ignited. During a 1943 test in New Mexico, escaped bats accidentally burned down an auxiliary air base and a general's car.",
+   "why": "Proposed by Pennsylvania dentist Lytle Adams after the Pearl Harbor attack, the project cost about 2 million dollars and worked in trials. It was cancelled in 1944 because it was moving too slowly compared with the atomic bomb.",
+   "tags": [
+    "incendiary",
+    "ww2",
+    "cancelled"
+   ],
+   "wiki": "Bat bomb",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Bat_Bomb_Canister.jpg/960px-Bat_Bomb_Canister.jpg"
+  },
+  {
+   "name": "Project Pigeon",
+   "where": "United States",
+   "region": "Americas",
+   "when": "1940 to 1944",
+   "type": "animals",
+   "what": "Psychologist B. F. Skinner trained pigeons to steer a gliding bomb by pecking at an image of an enemy ship projected onto a screen inside the nose cone. Three birds sat in harnesses so a majority vote moved the bomb's tail fins. Tests showed the pigeons stayed on target despite loud gunfire and sharp dives, yet military chiefs refused to trust a missile flown by birds.",
+   "why": "Before reliable electronic guidance existed, engineers struggled to make bombs hit moving warships. The US military gave Skinner 25,000 dollars before shelving the idea in 1944, then briefly revived it as Project Orcon in 1948.",
+   "tags": [
+    "guided",
+    "ww2",
+    "experimental"
+   ],
+   "wiki": "Project Pigeon",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/00/Pelic400_B.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Pelic400_B.jpg"
+  },
+  {
+   "name": "Project Habakkuk",
+   "where": "Canada and United Kingdom",
+   "region": "Americas",
+   "when": "1942 to 1943",
+   "type": "projects",
+   "what": "A British-led wartime plan to build an unsinkable aircraft carrier from pykrete, a frozen mix of 86 per cent water and 14 per cent wood pulp that melts slowly and resists bullets. The proposed ship would have been 610 metres long, weighed 2.2 million tonnes and carried refrigeration pipes through its hull. An 18-metre prototype built on Patricia Lake in Alberta took three hot summers to melt completely.",
+   "why": "German U-boats were sinking Allied convoys in the mid-Atlantic gap where land-based planes could not reach, and steel was scarce. The plan was dropped in late 1943 when longer-range aircraft and airfields in the Azores closed the gap more cheaply.",
+   "tags": [
+    "iceberg",
+    "ww2",
+    "prototype"
+   ],
+   "wiki": "Project Habakkuk",
+   "noimg": true
+  },
+  {
+   "name": "Ghost Army",
+   "where": "United States (deployed in Western Europe)",
+   "region": "Americas",
+   "when": "1944 to 1945",
+   "type": "deception",
+   "what": "A 1,100-man US Army unit of artists, sound engineers and designers that staged more than 20 battlefield illusions across France, Belgium and Germany. They inflated rubber tanks, blasted recorded tank engines and marching boots from speakers audible 24 kilometres away, and sent fake radio traffic. One ruse near the Rhine in March 1945 fooled German commanders into thinking two full divisions of 30,000 men were massing there.",
+   "why": "Formed to pull German troops away from real Allied assaults without risking large numbers of soldiers. Its missions stayed classified for more than 40 years, and several members went on to famous civilian careers in art and fashion.",
+   "tags": [
+    "inflatable",
+    "sound",
+    "ww2"
+   ],
+   "wiki": "Ghost Army",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/75/Ghostarmypatch.jpg"
+  },
+  {
+   "name": "Hiroo Onoda",
+   "where": "Lubang Island, Philippines (Imperial Japanese Army)",
+   "region": "East Asia",
+   "when": "1944 to 1974",
+   "type": "warriors",
+   "what": "A Japanese intelligence officer who hid in the Philippine jungle fighting World War II for 29 years after Japan surrendered. Convinced that leaflets announcing peace were Allied tricks, he and three companions raided villages, clashed with police patrols and lived off coconuts and stolen cattle. He only handed over his rifle in March 1974 when his former commander, by then a bookseller, flew in to relieve him in person.",
+   "why": "Onoda had been ordered in 1944 never to surrender or kill himself, and to hold out until Japanese forces returned. Even a 1959 search party and letters from his own family failed to convince him the war had ended.",
+   "tags": [
+    "holdout",
+    "ww2",
+    "jungle"
+   ],
+   "wiki": "Hiroo Onoda",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/61/Hiroo_Onoda_young.jpg"
+  },
+  {
+   "name": "Hwacha",
+   "where": "Joseon Korea",
+   "region": "East Asia",
+   "when": "15th to 16th century",
+   "type": "weapons",
+   "what": "A two-wheeled wooden cart fitted with a honeycomb launcher that fired up to 200 gunpowder-propelled fire arrows in a single volley. The rockets travelled roughly 450 metres and rained burning darts onto packed enemy lines. At the Battle of Haengju in 1593, about 40 hwachas helped roughly 3,000 Korean defenders repel an invading Japanese force of around 30,000.",
+   "why": "Developed in 1409 and refined in 1451 to defend Korea's borders and coasts against much larger armies. Its light wooden frame made it cheap to build and easy to wheel onto hilltops and fortress walls.",
+   "tags": [
+    "rockets",
+    "siege",
+    "gunpowder"
+   ],
+   "wiki": "Hwacha",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Hwacha2.jpg/960px-Hwacha2.jpg"
+  },
+  {
+   "name": "Fire-oxen of Qi",
+   "where": "Shandong, China",
+   "region": "East Asia",
+   "when": "279 BCE",
+   "type": "animals",
+   "what": "Besieged in the city of Jimo by the army of Yan, Qi general Tian Dan gathered more than 1,000 oxen and draped them in red silk painted with dragon patterns. He tied sharp blades to their horns and oil-soaked reeds to their tails, then lit the reeds at night and drove the panicked herd through holes cut in the city wall. Five thousand Qi soldiers charged behind the stampede and routed the Yan camp.",
+   "why": "Recorded by the Han historian Sima Qian, the tactic was a desperate gamble to break a five-year siege when Qi had almost collapsed. Historians note that details such as the painted dragon robes may have grown more dramatic in retelling.",
+   "tags": [
+    "stampede",
+    "siege",
+    "ancient"
+   ],
+   "wiki": "Tian Dan",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/%E7%94%B0%E5%8D%95%E5%BD%A9%E5%83%8F%EF%BC%88%E6%B8%85%E4%BA%BA%E7%BB%98%EF%BC%89.jpg/960px-%E7%94%B0%E5%8D%95%E5%BD%A9%E5%83%8F%EF%BC%88%E6%B8%85%E4%BA%BA%E7%BB%98%EF%BC%89.jpg"
+  },
+  {
+   "name": "Fu-Go balloon bombs",
+   "where": "Japan (launched against North America)",
+   "region": "East Asia",
+   "when": "Nov 1944 to Apr 1945",
+   "type": "projects",
+   "what": "Hydrogen balloons 10 metres wide, made of mulberry paper glued with konjac paste by Japanese schoolgirls, carrying incendiary and explosive bombs. Released into the winter jet stream, they drifted 9,000 kilometres across the Pacific in three days, dropping sandbags automatically whenever they sank too low. Japan launched about 9,300 balloons and roughly 300 reached North America, making them the first intercontinental weapons.",
+   "why": "Japan hoped to spark forest fires and panic on the US mainland in retaliation for the Doolittle Raid on Tokyo. The US kept a strict news blackout so Japan would not know the balloons were landing, though one killed six people on a picnic in Oregon in May 1945.",
+   "tags": [
+    "intercontinental",
+    "ww2",
+    "paper"
+   ],
+   "wiki": "Fu-Go balloon bomb",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Japanese_fire_balloon_Moffett.jpg/960px-Japanese_fire_balloon_Moffett.jpg"
+  },
+  {
+   "name": "Empty Fort Strategy",
+   "where": "China",
+   "region": "East Asia",
+   "when": "2nd to 3rd century CE",
+   "type": "deception",
+   "what": "A battlefield bluff in which an outnumbered commander throws open the city gates, hides his soldiers and acts completely calm to convince the enemy an ambush is waiting inside. The best-known version puts strategist Zhuge Liang on the wall playing a zither before Sima Yi's army, though historians agree that specific scene is fiction. Earlier real records describe generals such as Cao Cao in 195 CE and Zhao Yun in 219 CE using open gates and calm displays to make larger armies retreat.",
+   "why": "When a garrison is too weak to survive a direct assault, psychology is the only weapon left. The bluff only works if the attacker already respects the defender as a cautious rival who would never leave a gate open by accident.",
+   "tags": [
+    "bluff",
+    "psychology",
+    "ancient"
+   ],
+   "wiki": "Empty Fort Strategy",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Ruse_with_an_Empty_City_.jpg/960px-Ruse_with_an_Empty_City_.jpg"
+  },
+  {
+   "name": "Cu Chi tunnels",
+   "where": "Cu Chi district, near Saigon, Vietnam",
+   "region": "Southeast Asia",
+   "when": "1948 to 1975",
+   "type": "deception",
+   "what": "A multi-level underground network stretching roughly 250 kilometres, dug by hand through hard laterite clay with hoes and woven baskets. Narrow passages linked kitchens with smoke-dispersing vents, hospitals, weapon workshops and trapdoors hidden under leaves. An entire US Army base camp was unknowingly built directly on top of one section of the network.",
+   "why": "Begun during the war against France and expanded by the Viet Cong during the Vietnam War to survive heavy American bombing and artillery. Small, specially trained American and Australian soldiers known as 'tunnel rats' had to crawl inside with only a torch and a pistol.",
+   "tags": [
+    "underground",
+    "guerrilla",
+    "traps"
+   ],
+   "wiki": "Củ Chi tunnels",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/C%E1%BB%A7_Chi_tunnels_entrance.JPG/960px-C%E1%BB%A7_Chi_tunnels_entrance.JPG"
+  },
+  {
+   "name": "Sumpit (Borneo blowpipe)",
+   "where": "Dayak peoples, Borneo",
+   "region": "Southeast Asia",
+   "when": "Centuries old to 20th century",
+   "type": "weapons",
+   "what": "A wooden tube up to 2.5 metres long drilled by hand from ironwood, firing silent darts coated in sap from the upas tree, a heart poison that can kill within minutes. Most war blowpipes also had a steel spearhead lashed to the muzzle so the tube doubled as a bayonet in close jungle fighting. During World War II, Dayak fighters used them against Japanese patrols in Borneo.",
+   "why": "Dense rainforest makes long bows awkward to draw and firearms loud and prone to damp. A blowpipe is quiet, accurate up to about 40 metres, and built entirely from forest materials.",
+   "tags": [
+    "poison",
+    "silent",
+    "jungle"
+   ],
+   "wiki": "Sumpitan"
+  },
+  {
+   "name": "Stakes of the Bach Dang River",
+   "where": "Bach Dang River, northern Vietnam",
+   "region": "Southeast Asia",
+   "when": "938 CE and 1288 CE",
+   "type": "deception",
+   "what": "Vietnamese commanders twice destroyed much larger invading fleets by planting thousands of iron-tipped wooden stakes in the riverbed, hidden at high tide. Small local boats lured enemy warships up the estuary and retreated as the tide fell, impaling the heavy hulls on the submerged spikes. Ngo Quyen used the trap in 938 to end 1,000 years of Chinese rule, and Tran Hung Dao repeated it in 1288 to wreck a Mongol fleet of about 400 ships.",
+   "why": "Outnumbered on open water, local leaders turned the dramatic tidal swing of the Red River Delta into a fixed weapon. The trap worked twice, 350 years apart, because invaders did not know the river's shifting depth.",
+   "tags": [
+    "naval",
+    "trap",
+    "tides"
+   ],
+   "wiki": "Battle of Bạch Đằng (1288)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Battle_of_Bach_Dang_river.jpg/960px-Battle_of_Bach_Dang_river.jpg"
+  },
+  {
+   "name": "Urumi whip sword",
+   "where": "Kerala, southern India",
+   "region": "South & West Asia",
+   "when": "At least 2nd century CE to Ongoing",
+   "type": "weapons",
+   "what": "A flexible steel sword with up to 32 thin, razor-sharp blades, each 1.2 to 1.8 metres long, worn coiled around the waist like a belt. Swung in continuous spinning arcs, it can strike several attackers at once, but a single slip slices the user. In the martial art Kalaripayattu, it is taught only to advanced students after years of training.",
+   "why": "Built for close-quarters defence against multiple attackers and easy to hide under clothing. It survives today as a showcase weapon in traditional Kalaripayattu training halls in Kerala.",
+   "tags": [
+    "bladed",
+    "flexible",
+    "martial-art"
+   ],
+   "wiki": "Urumi",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Welding_Urumi.jpg"
+  },
+  {
+   "name": "Gurkhas and the kukri",
+   "where": "Nepal (serving Nepal, Britain and India)",
+   "region": "South & West Asia",
+   "when": "1815 to Ongoing",
+   "type": "warriors",
+   "what": "Nepalese soldiers recruited from hill communities who have fought in the British and Indian armies for over two centuries, earning 26 Victoria Crosses across Gurkha regiments. Their trademark weapon is the kukri, a heavy inward-curving knife about 40 centimetres long that doubles as a camp tool and close-combat blade. In 2010, retired Gurkha Bishnu Shrestha fought off about 40 armed robbers on an Indian train using only his kukri, killing three and wounding eight.",
+   "why": "After Britain struggled to defeat Nepal in the Anglo-Nepalese War of 1814 to 1816, British officers admired their opponents so much that the peace treaty allowed them to recruit Nepalese troops. Selection remains famously tough, including a 5-kilometre uphill run carrying a 25-kilogram basket of rocks.",
+   "tags": [
+    "elite",
+    "bladed",
+    "mountain"
+   ],
+   "wiki": "Gurkha",
+   "noimg": true
+  },
+  {
+   "name": "Indian war elephants",
+   "where": "India (and exported across Eurasia)",
+   "region": "South & West Asia",
+   "when": "1500 BCE to 19th century",
+   "type": "animals",
+   "what": "Asian elephants trained for battle, clad in iron armour and carrying wooden towers filled with archers and spearmen. Ancient Greek accounts claim the Nanda and Maurya empires kept between 3,000 and 9,000 war elephants, some with iron blades strapped to their tusks. Their flaw was panic: fire, loud trumpets or wounds to their trunks could send them trampling back through their own ranks.",
+   "why": "Elephants acted as ancient tanks, smashing fortress gates, breaking infantry lines and terrifying horses that had never smelled them before. Cannon fire eventually ended their frontline use, as gunpowder blasts spooked them too easily.",
+   "tags": [
+    "ancient",
+    "armoured",
+    "shock-troops"
+   ],
+   "wiki": "War elephant",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Hannibal_traverse_le_Rh%C3%B4ne_Henri_Motte_1878.jpg/960px-Hannibal_traverse_le_Rh%C3%B4ne_Henri_Motte_1878.jpg"
+  },
+  {
+   "name": "The Hashashin",
+   "where": "Alamut, Persia (now Iran) and Syria",
+   "region": "South & West Asia",
+   "when": "1090 to 1275",
+   "type": "warriors",
+   "what": "A small Nizari Ismaili sect based in mountain fortresses that checked far larger empires by sending lone killers to stab rival rulers, generals and viziers in public. Operatives sometimes spent months disguised as servants, monks or guards before striking with a dagger, rarely trying to escape. The English word 'assassin' comes from the Arabic nickname 'hashashin', though historians doubt the medieval tale that they were drugged with hashish.",
+   "why": "Outnumbered by the Seljuk Empire and Crusaders, founder Hassan-i Sabbah used targeted killings to paralyse enemy leadership at tiny cost. The order survived for nearly two centuries until Mongol armies destroyed Alamut in 1256.",
+   "tags": [
+    "stealth",
+    "targeted",
+    "fortress"
+   ],
+   "wiki": "Order of Assassins",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/af/Assassination_of_Nizam_al-Mulk.jpg"
+  },
+  {
+   "name": "Dardanelles Gun",
+   "where": "Ottoman Empire, now Turkey",
+   "region": "South & West Asia",
+   "when": "1464 to 1807",
+   "type": "projects",
+   "what": "A 16.8-tonne bronze siege cannon cast in two screw-together halves, measuring 5.2 metres long and firing 300-kilogram stone balls up to 1.6 kilometres. Modelled on the giant bombards that breached Constantinople's walls in 1453, it took hours to cool and reload between shots. It was still in active service 343 years after it was cast, hitting Royal Navy warships in 1807 and killing 28 British sailors.",
+   "why": "Sultan Mehmed II wanted artillery big enough to smash medieval stone fortifications and block ships in narrow straits. Its sheer durability kept it guarding the Dardanelles until it was gifted to Queen Victoria in 1866.",
+   "tags": [
+    "cannon",
+    "siege",
+    "bronze"
+   ],
+   "wiki": "Dardanelles Gun",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Great_Turkish_Bombard_at_Fort_Nelson.JPG/960px-Great_Turkish_Bombard_at_Fort_Nelson.JPG"
+  },
+  {
+   "name": "The Great Emu War",
+   "where": "Campion, Western Australia",
+   "region": "Oceania",
+   "when": "Nov to Dec 1932",
+   "type": "animals",
+   "what": "The Australian government sent Royal Australian Artillery soldiers armed with two Lewis machine guns and 10,000 rounds to cull 20,000 emus eating wheat crops. The flightless birds sprinted at up to 50 kilometres per hour, split into small groups whenever shots rang out, and kept running even after being hit. After a month and 9,860 rounds fired, the army reported only 986 emus killed and withdrew in embarrassment.",
+   "why": "Drought had driven migrating emus onto farms granted to World War I veterans during the Great Depression. Farmers asked the defence minister for military help, turning pest control into a famous fiasco; local bounty hunting later proved far more effective.",
+   "tags": [
+    "birds",
+    "machine-guns",
+    "fiasco"
+   ],
+   "wiki": "Emu War",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/be/Deceased_emu_during_Emu_War.jpg"
+  },
+  {
+   "name": "Gilbertese shark-tooth weapons",
+   "where": "Kiribati (formerly Gilbert Islands)",
+   "region": "Oceania",
+   "when": "18th to 19th century",
+   "type": "weapons",
+   "what": "Swords, tridents and spears up to 4 metres long carved from coconut wood, edged with rows of serrated shark teeth tied on with coconut fibre and human hair. To survive the slashing blades, warriors wore full suits of stiff woven coconut-fibre armour and helmets made from dried, spiky porcupinefish skin. Battles often took the form of formal duels between champions rather than chaotic massacres.",
+   "why": "Low coral atolls had no metal ore and almost no hard stone, so islanders turned ocean predators and palm trees into deadly weapons and armour. Every tooth was drilled with a shell tool and lashed in place so broken teeth could be swapped out.",
+   "tags": [
+    "shark-teeth",
+    "armour",
+    "atoll"
+   ],
+   "wiki": "Tebutje",
+   "noimg": true
+  },
+  {
+   "name": "Battle of Gate Pa",
+   "where": "Tauranga, New Zealand",
+   "region": "Oceania",
+   "when": "29 Apr 1864",
+   "type": "deception",
+   "what": "Roughly 230 Maori defenders built a low earthwork fort (pa) with hidden zig-zag trenches, underground bunkers and decoy walls to face 1,700 British troops and 15 heavy artillery pieces. British guns fired the heaviest bombardment of the New Zealand Wars for eight hours, assuming the fort was flattened, only for unscathed Maori fighters to rise from covered pits and rout the storming party. The Maori slipped away under cover of darkness that night, suffering about 25 casualties to Britain's 111.",
+   "why": "Outgunned by British rifled artillery, Maori engineers developed modern anti-artillery trench warfare decades before World War I. Soft earthworks absorbed explosive shells that would have shattered stone or timber walls.",
+   "tags": [
+    "trenches",
+    "fortress",
+    "outnumbered"
+   ],
+   "wiki": "Battle of Gate Pā",
+   "noimg": true
+  },
+  {
+   "name": "Three Hundred and Thirty-Five Years' War",
+   "where": "Netherlands and Isles of Scilly, United Kingdom",
+   "region": "Europe",
+   "when": "1651 to 1986",
+   "type": "wars",
+   "what": "A state of war between the Netherlands and the Isles of Scilly that lasted 335 years without a single shot fired or casualty recorded. In 1651, during the English Civil War, a Dutch fleet declared war on the Royalist-held islands after privateers raided Dutch shipping, then sailed home when Parliament took Scilly weeks later. Both sides forgot to sign peace until a local historian spotted the oversight and the Dutch ambassador signed a treaty in 1986.",
+   "why": "Historians debate whether the Dutch admiral ever had legal authority to declare war on one small archipelago. Even if the war's legal status was shaky, the 1986 ceremony gave Scilly a famous record and a diplomatic joke.",
+   "tags": [
+    "longest",
+    "bloodless",
+    "forgotten"
+   ],
+   "wiki": "Three Hundred and Thirty Five Years' War",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Isles_of_Scilly_and_the_Netherlands_%28335_Years_War_map%29.svg/960px-Isles_of_Scilly_and_the_Netherlands_%28335_Years_War_map%29.svg.png"
+  },
+  {
+   "name": "Christmas Truce of 1914",
+   "where": "Western Front, Belgium and France",
+   "region": "Europe",
+   "when": "Dec 1914",
+   "type": "wars",
+   "what": "Along scattered stretches of the Western Front in the first winter of World War I, around 100,000 British and German soldiers stopped shooting, climbed out of their trenches and met in no man's land. Enemies swapped tobacco, chocolate and uniform buttons, buried their dead together, sang carols and played impromptu games of football. Higher command on both sides was furious and issued strict orders to stop it happening again.",
+   "why": "Both sides had expected the war to be over by Christmas, and opposing trenches were often less than 50 metres apart in freezing mud. By 1915, heavy losses, poison gas and standing artillery orders made such spontaneous truces almost impossible.",
+   "tags": [
+    "truce",
+    "ww1",
+    "trenches"
+   ],
+   "wiki": "Christmas truce",
+   "img": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/42/Illustrated_London_News_-_Christmas_Truce_1914.jpg/960px-Illustrated_London_News_-_Christmas_Truce_1914.jpg"
+  },
+  {
+   "name": "Greek fire",
+   "where": "Constantinople, Byzantine Empire",
+   "region": "Europe",
+   "when": "c. 672 to 1204",
+   "type": "weapons",
+   "what": "A secret liquid incendiary sprayed from bronze siphons mounted on warships, burning fiercely even on water and sticking to timber and skin. Byzantine chroniclers claimed water only made it burn harder, and that only sand, vinegar or urine could smother it. It destroyed Arab fleets besieging Constantinople in 674 to 678 and 717 to 718, and its exact recipe was guarded so tightly that it remains unknown today.",
+   "why": "Attributed to Kallinikos, a Greek-speaking refugee from Syria, the weapon was likely a pressurised mix of crude oil, pine resin and quicklime or sulphur. Its manufacture was split across separate workshops so no single person knew the whole formula.",
+   "tags": [
+    "incendiary",
+    "naval",
+    "lost-secret"
+   ],
+   "wiki": "Greek fire",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Greekfire-madridskylitzes1.jpg/960px-Greekfire-madridskylitzes1.jpg"
+  },
+  {
+   "name": "The Bulgarian umbrella",
+   "where": "London, United Kingdom (Bulgarian secret police and KGB)",
+   "region": "Europe",
+   "when": "7 Sep 1978",
+   "type": "weapons",
+   "what": "A modified umbrella engineered to fire a 1.5-millimetre platinum-iridium pellet filled with ricin poison, sealed with wax designed to melt at body temperature. Bulgarian dissident writer Georgi Markov felt a sharp sting on the back of his thigh while waiting for a bus on Waterloo Bridge, saw a man pick up an umbrella and apologise, and died four days later. A similar attack on another Bulgarian defector in Paris ten days earlier failed only because his thick sweater stopped the pellet entering deeply.",
+   "why": "Markov had mocked Bulgarian communist leader Todor Zhivkov in BBC World Service broadcasts. British investigators and former Soviet defectors linked the device to KGB workshops in Moscow, though nobody was ever convicted.",
+   "tags": [
+    "poison",
+    "espionage",
+    "cold-war"
+   ],
+   "wiki": "Bulgarian umbrella",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/05/Markov_umbrella.PNG"
+  },
+  {
+   "name": "Schwerer Gustav",
+   "where": "Germany (deployed at Sevastopol, Crimea)",
+   "region": "Europe",
+   "when": "1941 to 1945",
+   "type": "projects",
+   "what": "The largest-calibre rifled artillery piece ever used in combat, a railway gun weighing 1,350 tonnes with an 80-centimetre barrel 32.5 metres long. It fired 7-tonne armour-piercing shells up to 38 kilometres, needed two parallel railway tracks to move, and took roughly 2,000 men and three weeks to assemble. At the 1942 siege of Sevastopol it fired only 48 shells in total, though one destroyed an underground ammunition depot 30 metres beneath the bay.",
+   "why": "Ordered by Adolf Hitler in 1934 to smash France's Maginot Line, it was not finished until after France had already fallen. Too slow, costly and vulnerable to air attack, German troops destroyed it in 1945 to keep it from Allied forces.",
+   "tags": [
+    "railway-gun",
+    "ww2",
+    "giant"
+   ],
+   "wiki": "Schwerer Gustav",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Gesch%C3%BCtzDora2.JPG/960px-Gesch%C3%BCtzDora2.JPG"
+  },
+  {
+   "name": "Tsar Bomba",
+   "where": "Novaya Zemlya, Soviet Union (now Russia)",
+   "region": "Europe",
+   "when": "30 Oct 1961",
+   "type": "projects",
+   "what": "The most powerful nuclear weapon ever detonated, a 27-tonne hydrogen bomb yielding about 50 megatonnes of TNT, roughly 3,300 times the Hiroshima blast. Its mushroom cloud rose 64 kilometres high, its shockwave circled the Earth three times, and window panes shattered in Norway and Finland 900 kilometres away. The Tu-95 bomber that dropped it was painted white to reflect heat and used a giant parachute to give the crew a 50 per cent chance of escaping.",
+   "why": "Soviet leader Nikita Khrushchev ordered the test as a Cold War show of strength, even halving its original 100-megatonne design to cut radioactive fallout. It was far too heavy to fit on any missile and was never built for regular service.",
+   "tags": [
+    "nuclear",
+    "cold-war",
+    "record"
+   ],
+   "wiki": "Tsar Bomba"
+  },
+  {
+   "name": "Night Witches (588th Night Bomber Regiment)",
+   "where": "Soviet Union, Eastern Front",
+   "region": "Europe",
+   "when": "1942 to 1945",
+   "type": "warriors",
+   "what": "An all-female Soviet air regiment that flew more than 23,000 night bombing raids in fragile Polikarpov Po-2 biplanes made of plywood and canvas. The planes were slower than the stall speed of German fighters, flew too low for radar, and carried no parachutes or radios so they could haul more bombs. Nearing a target, pilots cut their engines and glided in silence, leaving only a swooshing sound that led German troops to nickname them 'Nachthexen' (Night Witches).",
+   "why": "Aviation pioneer Marina Raskova persuaded Stalin to form three women's air regiments after thousands of female pilots volunteered in 1941. Flying up to 18 sorties a night in open cockpits, 23 members won the Hero of the Soviet Union title.",
+   "tags": [
+    "all-female",
+    "aviation",
+    "ww2"
+   ],
+   "wiki": "Night Witches",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Po-2.jpg/960px-Po-2.jpg"
+  },
+  {
+   "name": "Operation Mincemeat",
+   "where": "United Kingdom and Spain",
+   "region": "Europe",
+   "when": "Apr to May 1943",
+   "type": "deception",
+   "what": "British intelligence dressed the corpse of Glyndwr Michael, a homeless Welshman who died after eating rat poison, as a Royal Marines officer and floated him off Spain with a briefcase chained to his wrist. Inside were forged letters hinting that the Allies would invade Greece and Sardinia instead of Sicily, backed up by fake love letters, theatre stubs and an overdue bank notice. Spanish officials passed copies to German intelligence, and Hitler moved divisions away from Sicily weeks before the real landing.",
+   "why": "Sicily was the obvious next target after North Africa, so Britain needed a convincing leak that looked like a tragic plane crash. The operation saved thousands of Allied lives and drew on a 1939 memo co-written by future James Bond author Ian Fleming.",
+   "tags": [
+    "espionage",
+    "corpse",
+    "ww2"
+   ],
+   "wiki": "Operation Mincemeat"
+  },
+  {
+   "name": "Soviet anti-tank dogs",
+   "where": "Soviet Union, Eastern Front",
+   "region": "Europe",
+   "when": "1941 to 1942",
+   "type": "animals",
+   "what": "The Red Army trained dogs to run beneath enemy tanks carrying 12-kilogram explosive packs with a wooden lever on top that detonated when it bent against the hull. In combat the scheme often backfired badly: the dogs had been trained on Soviet diesel tanks rather than German petrol ones, so many ran straight towards familiar Soviet tanks instead. Others panicked at gunfire and bolted back into Soviet trenches, forcing soldiers to shoot them.",
+   "why": "Desperate to halt the German tank advance in 1941 with too few anti-tank guns, Soviet commanders adapted a 1930s mine-delivery programme. Soviet claims of 300 German tanks destroyed are widely seen as exaggerated, and the programme was largely dropped by 1942.",
+   "tags": [
+    "dogs",
+    "ww2",
+    "backfired"
+   ],
+   "wiki": "Anti-tank dog",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/47/Dogtrainingschool.jpg"
+  }
+ ],
+ "patterns": {
+  "intro": "Military extremes rarely come from madness alone. They grow out of concrete shortages, local terrain, pride and the frantic scramble for a cheap edge when normal tactics fail.",
+  "sections": [
+   {
+    "h": "The forces behind military extremes",
+    "items": [
+     {
+      "b": "Scarcity breeds invention",
+      "t": "When metal, steel or heavy armour is missing, armies use whatever is at hand: Kiribati warriors built shark-tooth blades and coconut-fibre armour, Chad fought tanks with Toyota pickups, and Britain tested iceberg ships when steel ran short."
+     },
+     {
+      "b": "Terrain beats numbers",
+      "t": "Local knowledge turns landscape into a weapon. Vietnamese commanders twice sank invading fleets on Bach Dang's hidden river stakes, Maori earthworks at Gate Pa shrugged off British cannon, and the Cu Chi tunnels hid an army beneath an enemy base."
+     },
+     {
+      "b": "Cheap tricks outrun big budgets",
+      "t": "Deception costs far less than divisions. Operation Mincemeat shifted German troops with one corpse and a briefcase, while the Ghost Army and Operation Bertram conjured whole armies from canvas, rubber and loudspeakers."
+     },
+     {
+      "b": "Panic and prestige distort design",
+      "t": "Leaders build giant or bizarre weapons to awe rivals or answer emergencies. Schwerer Gustav and the Tsar Bomba were too cumbersome for regular war, while bat bombs and Soviet anti-tank dogs grew out of wartime desperation."
+     },
+     {
+      "b": "Animals never read the manual",
+      "t": "Living weapons bring their own instincts to the field. Indian war elephants stampeded back through friendly lines, Soviet mine dogs preferred the smell of Soviet diesel, and New Mexico's test bats burned down an American base."
+     },
+     {
+      "b": "Rules and accidents bend war's shape",
+      "t": "War is not always total slaughter. Aztec Flower Wars were scheduled to take live captives, the Christmas Truce paused a world war for a day, and forgotten paperwork stretched the Isles of Scilly conflict to 335 years."
+     }
+    ]
+   },
+   {
+    "h": "How to invent a believable war or weapon for a fictional world",
+    "items": [
+     {
+      "b": "Start with a shortage, not a superpower",
+      "t": "Ask what this army lacks: metal, horses, gunpowder, safe roads or manpower. The best strange weapons, like shark-tooth spears, blowpipes or plywood night bombers, are workarounds for something missing."
+     },
+     {
+      "b": "Tie it to one local feature",
+      "t": "Use the place's tides, soil, winds, beasts or plants. A trap that only works during a spring tide, or a balloon weapon riding a winter jet stream, feels rooted in a real map."
+     },
+     {
+      "b": "Give it an embarrassing flaw",
+      "t": "Real extremes almost always backfire in testing or cost too much to move. A giant cannon that needs 2,000 men and two railway tracks, or a whip sword that cuts beginners, feels far more real than a flawless superweapon."
+     },
+     {
+      "b": "Keep the paperwork and politics",
+      "t": "Include the sceptical generals, the rival ministries, the news blackouts and the forgotten treaties. Boring bureaucracy is what makes a pig standoff or a pigeon-guided missile believable."
+     },
+     {
+      "b": "Build a counter-move",
+      "t": "Every extreme tactic provokes a strange reply: heavy bombardment produced Maori bunker trenches, deep tunnels produced 'tunnel rats', and open desert produced inflatable decoy armies."
+     },
+     {
+      "b": "Leave room for legend and doubt",
+      "t": "Real military history is full of disputed numbers, lost formulas like Greek fire and stories improved by poets. Letting two characters argue over whether a bluff really happened makes the history feel lived-in."
+     }
+    ]
+   }
+  ]
+ }
+}

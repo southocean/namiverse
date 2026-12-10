@@ -3,216 +3,622 @@
  "title": "Insects and spiders",
  "intro": "Small bodies, huge numbers and short lives have pushed insects and spiders into behaviours that look like politics, engineering and black magic. Every entry is real and documented; where scientists still argue, the text says so.",
  "entries": [
-  {"name": "Amazon ant", "latin": "Polyergus (genus)", "where": "Temperate forests and grasslands of North America and Europe",
+  {
+   "name": "Amazon ant",
+   "latin": "Polyergus (genus)",
+   "where": "Temperate forests and grasslands of North America and Europe",
    "behavior": "Warrior ants that cannot feed themselves raid other nests for slaves.",
    "detail": "Columns of Polyergus workers storm nests of Formica ants, kill defenders with sickle-shaped jaws, and carry off pupae. The kidnapped young hatch in the raiders' nest and work for them, foraging, building and feeding their captors mouth to mouth. A new Polyergus queen founds a colony by invading a Formica nest and killing its queen.",
    "why": "The jaws that make them perfect soldiers are useless for digging or caring for brood, so they depend completely on captives. The slaves accept their captors because ants learn nestmate scent as they hatch.",
-   "tags": ["slavery", "war", "theft"]},
-  {"name": "Rebel slave ants", "latin": "Temnothorax longispinosus", "where": "Forests of northeastern North America",
+   "tags": [
+    "slavery",
+    "war",
+    "theft"
+   ],
+   "wiki": "Polyergus",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Polyergus_breviceps_casent0005397_head_1.jpg/960px-Polyergus_breviceps_casent0005397_head_1.jpg"
+  },
+  {
+   "name": "Rebel slave ants",
+   "latin": "Temnothorax longispinosus",
+   "where": "Forests of northeastern North America",
    "behavior": "Enslaved ants secretly murder their masters' young.",
    "detail": "These tiny acorn-dwelling ants are kidnapped as pupae by the slave-making ant Protomognathus americanus. Once grown, the enslaved workers often neglect or tear apart the slavemakers' pupae, killing many of them. Some colonies kill most of their masters' developing young.",
    "why": "The rebels gain nothing themselves, since they cannot breed, but their acts weaken the slavemaker colony and so protect nearby nests of their own relatives. It is sabotage that pays off through family.",
-   "tags": ["slavery", "war", "cruelty"]},
-  {"name": "Leafcutter ant", "latin": "Atta (genus)", "where": "Tropical Americas",
+   "tags": [
+    "slavery",
+    "war",
+    "cruelty"
+   ],
+   "wiki": "Temnothorax longispinosus",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Casent0914508_p_1_high.jpg/960px-Casent0914508_p_1_high.jpg"
+  },
+  {
+   "name": "Leafcutter ant",
+   "latin": "Atta (genus)",
+   "where": "Tropical Americas",
    "behavior": "Ants that run underground fungus farms with antibiotics and a waste department.",
    "detail": "Workers cut leaves they never eat and carry them home to feed a fungus that they do eat. They keep antibiotic-making bacteria on their bodies to kill a mould that attacks the crop. Older workers run separate waste dumps and are kept away from the gardens, and a colony can hold millions of ants.",
    "why": "Farming lets them digest tough leaves through a partner. Ants and fungus have farmed together for tens of millions of years, and neither can now survive alone.",
-   "tags": ["farming", "cooperation", "architecture"]},
-  {"name": "Exploding ant", "latin": "Colobopsis explodens", "where": "Rainforest canopy of Borneo",
+   "tags": [
+    "farming",
+    "cooperation",
+    "architecture"
+   ],
+   "wiki": "Leafcutter ant",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Atta_cephalotes-pjt.jpg/960px-Atta_cephalotes-pjt.jpg"
+  },
+  {
+   "name": "Exploding ant",
+   "latin": "Colobopsis explodens",
+   "where": "Rainforest canopy of Borneo",
    "behavior": "When attacked, a worker bursts its own body to spray sticky poison.",
    "detail": "Minor workers have huge glands filled with yellow toxic goo. Faced with an intruder, a worker clenches its abdomen until the body wall tears, splashing the enemy with glue that kills or traps it. The worker always dies.",
    "why": "Workers do not breed, so dying for the colony passes on their genes through the queen. Suicide by explosion, called autothysis, turns a body into a single-use weapon.",
-   "tags": ["sacrifice", "defense"]},
-  {"name": "Army ant", "latin": "Eciton burchellii", "where": "Rainforests of Central and South America",
+   "tags": [
+    "sacrifice",
+    "defense"
+   ],
+   "wiki": "Colobopsis explodens",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Colobopsis_explodens_%2810.3897-zookeys.751.22661%29_Figure_2.jpg/960px-Colobopsis_explodens_%2810.3897-zookeys.751.22661%29_Figure_2.jpg"
+  },
+  {
+   "name": "Army ant",
+   "latin": "Eciton burchellii",
+   "where": "Rainforests of Central and South America",
    "behavior": "Ants build living nests from their own bodies and can march themselves to death.",
    "detail": "Each night, hundreds of thousands of workers link legs and jaws to form a hanging nest called a bivouac, with the queen and brood inside. They also form living bridges over gaps on raids. If a group loses the trail, they can end up following each other in a circle, a death spiral or ant mill, until they die of exhaustion.",
    "why": "Blind army ants follow pheromone trails without a leader, which builds structures with no architect. The same simple rule, follow the ant ahead, becomes fatal when the trail loops back on itself.",
-   "tags": ["architecture", "cooperation", "death"]},
-  {"name": "Honeypot ant", "latin": "Myrmecocystus (genus)", "where": "Deserts of North America",
+   "tags": [
+    "architecture",
+    "cooperation",
+    "death"
+   ],
+   "wiki": "Eciton burchellii",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Eciton_burchellii_-_amantedarmanin_-_32736461.jpeg/960px-Eciton_burchellii_-_amantedarmanin_-_32736461.jpeg"
+  },
+  {
+   "name": "Honeypot ant",
+   "latin": "Myrmecocystus (genus)",
+   "where": "Deserts of North America",
    "behavior": "Some ants become living jars of honey, and rival colonies steal them.",
    "detail": "Special workers called repletes are fed so much nectar that their abdomens swell like grapes. They hang from the nest ceiling for months, giving food back when times are hard. Neighbouring colonies hold ritual display tournaments, and if one colony is much stronger, it raids the other, killing the queen and carrying off repletes and brood.",
    "why": "In the desert, food comes in bursts, so the colony stores it in living bodies. A colony full of honey is also a prize worth fighting for.",
-   "tags": ["extreme-body", "war", "theft"]},
-  {"name": "Funeral ants", "latin": "Pogonomyrmex badius and many other ants", "where": "Ant colonies worldwide",
+   "tags": [
+    "extreme-body",
+    "war",
+    "theft"
+   ],
+   "wiki": "Honeypot ant",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/HoneyAnt.jpg/960px-HoneyAnt.jpg"
+  },
+  {
+   "name": "Funeral ants",
+   "latin": "Pogonomyrmex badius and many other ants",
+   "where": "Ant colonies worldwide",
    "behavior": "A living ant smelling of death gets carried to the graveyard.",
    "detail": "Ants remove their dead to refuse piles or graveyards, a behaviour called necrophoresis. In the 1950s E. O. Wilson dabbed oleic acid, a chemical released by decaying bodies, on living ants. Their nestmates carried them out to the graveyard over and over, even as they struggled.",
    "why": "Ants do not recognise death by stillness but by smell, so a chemical alone decides who is dead. Later work suggests living ants also carry signals that fade at death.",
-   "tags": ["death", "communication"]},
-  {"name": "Matabele ant", "latin": "Megaponera analis", "where": "Sub-Saharan Africa",
+   "tags": [
+    "death",
+    "communication"
+   ],
+   "wiki": "Pogonomyrmex badius",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Pogonomyrmex_badius_casent0103057_profile_1.jpg/960px-Pogonomyrmex_badius_casent0103057_profile_1.jpg"
+  },
+  {
+   "name": "Matabele ant",
+   "latin": "Megaponera analis",
+   "where": "Sub-Saharan Africa",
    "behavior": "Ants carry wounded comrades home and treat their injuries.",
    "detail": "These ants raid termite nests, and fighters often lose legs. Injured ants release a chemical call for help, and nestmates carry them home and lick their wounds with antimicrobial secretions, cutting deaths sharply. Badly injured ants flail and refuse help, so they are left behind.",
    "why": "Rescue is worth it because a lightly hurt worker can keep hunting. The self-triage of the hopeless cases saves effort for those who can recover.",
-   "tags": ["cooperation", "sacrifice"]},
-  {"name": "Self-sealing ant", "latin": "Forelius pusillus", "where": "Brazil",
+   "tags": [
+    "cooperation",
+    "sacrifice"
+   ],
+   "wiki": "Megaponera",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Megaponera_Major_with_termites%2C_crop.jpg/960px-Megaponera_Major_with_termites%2C_crop.jpg"
+  },
+  {
+   "name": "Self-sealing ant",
+   "latin": "Forelius pusillus",
+   "where": "Brazil",
    "behavior": "Each evening, a few workers seal the nest from outside and die.",
    "detail": "At sunset the colony closes its nest entrance with sand. A small number of workers stay outside to finish the job and cover the last hole. They are locked out for the night and usually die before morning.",
    "why": "Hiding the entrance protects the colony from night raiders. Researchers called it pre-emptive self-sacrifice, done before any threat arrives.",
-   "tags": ["sacrifice", "architecture"]},
-  {"name": "Aphid-farming ants", "latin": "Lasius niger and other ants", "where": "Worldwide",
+   "tags": [
+    "sacrifice",
+    "architecture"
+   ],
+   "wiki": "Forelius pusillus",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Forelius_pusillus_casent0173739_profile_1.jpg/960px-Forelius_pusillus_casent0173739_profile_1.jpg"
+  },
+  {
+   "name": "Aphid-farming ants",
+   "latin": "Lasius niger and other ants",
+   "where": "Worldwide",
    "behavior": "Ants keep aphids as livestock and drug them to stop them leaving.",
    "detail": "Ants guard aphids from predators and stroke them to milk sugary honeydew. Studies found that chemicals in ant footprints slow aphids down and make them less likely to walk away. Some ants carry aphid eggs into their nests for winter, and some have been seen biting off aphids' wings.",
    "why": "A herd that stays put is a steady food supply. The relationship is part protection deal, part captivity.",
-   "tags": ["farming", "slavery", "cooperation"]},
-  {"name": "Fungus-growing termite", "latin": "Macrotermes michaelseni", "where": "Southern Africa savannas",
+   "tags": [
+    "farming",
+    "slavery",
+    "cooperation"
+   ],
+   "wiki": "Black garden ant",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Black_Garden_Ant_tending_Citrus_Mealybug_%2816063538972%29.jpg/960px-Black_Garden_Ant_tending_Citrus_Mealybug_%2816063538972%29.jpg"
+  },
+  {
+   "name": "Fungus-growing termite",
+   "latin": "Macrotermes michaelseni",
+   "where": "Southern Africa savannas",
    "behavior": "Blind termites build breathing towers taller than a giraffe.",
    "detail": "Colonies build earth mounds several metres high above an underground nest where they farm Termitomyces fungus. The mound has no chimney opening; instead daily temperature swings drive air through a network of tunnels, letting the nest exhale carbon dioxide like a lung. The Eastgate Centre in Harare used termite mounds as inspiration for its cooling design.",
    "why": "The fungus needs stable conditions, so the termites built a climate system around it. No termite has a plan: each follows simple rules about where to drop soil.",
-   "tags": ["architecture", "farming", "cooperation"]},
-  {"name": "Blue backpack termite", "latin": "Neocapritermes taracua", "where": "French Guiana rainforest",
+   "tags": [
+    "architecture",
+    "farming",
+    "cooperation"
+   ],
+   "wiki": "Macrotermes",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Isoptera_sandias_02.jpg"
+  },
+  {
+   "name": "Blue backpack termite",
+   "latin": "Neocapritermes taracua",
+   "where": "French Guiana rainforest",
    "behavior": "Old workers carry blue explosive backpacks for suicide attacks.",
    "detail": "As workers age, they collect blue crystals containing a copper protein in pouches on their backs. In a fight, an old worker ruptures its body, mixing the crystals with saliva into a toxic goo that kills attackers. The oldest workers, with worn-down jaws, carry the biggest packs.",
    "why": "Workers too old to forage well become weapons instead. The two parts are kept apart until the moment of use, like a binary explosive.",
-   "tags": ["sacrifice", "defense", "war"]},
-  {"name": "Magnetic termite", "latin": "Amitermes meridionalis", "where": "Northern Territory, Australia",
+   "tags": [
+    "sacrifice",
+    "defense",
+    "war"
+   ],
+   "wiki": "Neocapritermes taracua"
+  },
+  {
+   "name": "Magnetic termite",
+   "latin": "Amitermes meridionalis",
+   "where": "Northern Territory, Australia",
    "behavior": "Termites build flat tombstone mounds all facing north to south.",
    "detail": "Fields of thin wedge-shaped mounds up to a few metres high stand like headstones, all aligned roughly north to south. The broad faces catch the morning and evening sun while the thin edge faces the midday heat. Experiments with magnets suggest the termites use the Earth's magnetic field to orient their building.",
    "why": "The alignment keeps the nest from overheating on the floodplain. Orientation is built into the architecture through a sense humans lack.",
-   "tags": ["architecture", "navigation", "senses"]},
-  {"name": "Japanese subterranean termite", "latin": "Reticulitermes speratus", "where": "Japan",
+   "tags": [
+    "architecture",
+    "navigation",
+    "senses"
+   ],
+   "wiki": "Amitermes meridionalis",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Flickr_-_brewbooks_-_Magnetic_Termite_mound_-_Litchfield_National_Park.jpg/960px-Flickr_-_brewbooks_-_Magnetic_Termite_mound_-_Litchfield_National_Park.jpg"
+  },
+  {
+   "name": "Japanese subterranean termite",
+   "latin": "Reticulitermes speratus",
+   "where": "Japan",
    "behavior": "The queen clones herself to replace herself, cutting the king out.",
    "detail": "The queen mates with the king to produce workers and soldiers. But she makes her successor queens by parthenogenesis, without the king's genes. When she dies, her daughters take over and mate with the old king, so her genes stay in the throne while he is kept only as a worker-maker.",
    "why": "It lets the queen pass her full genome to the next royals without inbreeding the workforce. This strategy, called asexual queen succession, was described in 2009.",
-   "tags": ["sex", "immortality"]},
-  {"name": "Honeybee swarm", "latin": "Apis mellifera", "where": "Worldwide",
+   "tags": [
+    "sex",
+    "immortality"
+   ],
+   "wiki": "Reticulitermes speratus",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Reticulitermes_speratus_Colony01.jpg/960px-Reticulitermes_speratus_Colony01.jpg"
+  },
+  {
+   "name": "Honeybee swarm",
+   "latin": "Apis mellifera",
+   "where": "Worldwide",
    "behavior": "A swarm chooses its new home by debate, votes and head-butts.",
    "detail": "When a colony splits, scouts inspect possible homes and return to dance for them, longer dances for better sites. Scouts for rival sites head-butt dancers with a stop signal that dampens the competition. When enough scouts gather at one site, a quorum, the whole swarm takes off for it.",
    "why": "No single bee knows the best site, but the group usually picks it. Researchers compare the process to neurons in a brain making a decision.",
-   "tags": ["communication", "cooperation"]},
-  {"name": "Japanese honeybee", "latin": "Apis cerana japonica", "where": "Japan",
+   "tags": [
+    "communication",
+    "cooperation"
+   ],
+   "wiki": "Swarming (honey bee)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/MelbourneSwarm.JPG/960px-MelbourneSwarm.JPG"
+  },
+  {
+   "name": "Japanese honeybee",
+   "latin": "Apis cerana japonica",
+   "where": "Japan",
    "behavior": "Bees cook an invading hornet alive inside a ball of bodies.",
    "detail": "Giant hornets can wipe out a hive of European bees in hours. Japanese honeybees lure a scout hornet in, then hundreds mob it into a tight ball and vibrate their flight muscles until the core reaches about 46 C. The hornet dies from the heat and carbon dioxide while the bees survive just below their own lethal limit.",
    "why": "The heat ball exploits a tiny gap between the temperature a hornet can stand and what a bee can stand. Bees that join in seem to age faster, a real cost of defending home.",
-   "tags": ["defense", "cooperation", "war"]},
-  {"name": "Honeybee drone", "latin": "Apis mellifera", "where": "Worldwide",
+   "tags": [
+    "defense",
+    "cooperation",
+    "war"
+   ],
+   "wiki": "Apis cerana japonica",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/31/Vespa_simillima_xanthoptera01.jpg"
+  },
+  {
+   "name": "Honeybee drone",
+   "latin": "Apis mellifera",
+   "where": "Worldwide",
    "behavior": "Male bees explode their genitals during mating and die.",
    "detail": "Drones gather in mid-air congregation areas to meet a virgin queen. When a drone mates, his endophallus everts with such force that it ruptures and tears off, and he falls dead. The part left in the queen is removed by the next drone in line.",
    "why": "A drone's only job is mating, so nothing is lost by dying once he succeeds. The queen mates with many drones on a few flights and stores sperm for years.",
-   "tags": ["sex", "sacrifice", "death"]},
-  {"name": "Vulture bee", "latin": "Trigona necrophaga, T. hypogea, T. crassipes", "where": "Tropical Central and South America",
+   "tags": [
+    "sex",
+    "sacrifice",
+    "death"
+   ],
+   "wiki": "Drone (bee)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Drone_bee_%2832-image_macro_stack%29.jpg/960px-Drone_bee_%2832-image_macro_stack%29.jpg"
+  },
+  {
+   "name": "Vulture bee",
+   "latin": "Trigona necrophaga, T. hypogea, T. crassipes",
+   "where": "Tropical Central and South America",
    "behavior": "Bees that eat rotting meat instead of pollen.",
    "detail": "These stingless bees cut flesh from carcasses with toothed jaws and carry it home in their crops. They store it in sealed pots, and it becomes a protein food for their young. They have lost most of the pollen baskets on their legs.",
    "why": "Carrion is a rich protein source that few bees compete for. Their guts host acid-loving bacteria, similar to those of real vultures, that help them handle rot.",
-   "tags": ["extreme-body", "death"]},
-  {"name": "Bombardier beetle", "latin": "Brachinus and Pheropsophus (genera)", "where": "Worldwide except Antarctica",
+   "tags": [
+    "extreme-body",
+    "death"
+   ],
+   "wiki": "Vulture bee",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Trigona_crassipes.jpg/960px-Trigona_crassipes.jpg"
+  },
+  {
+   "name": "Bombardier beetle",
+   "latin": "Brachinus and Pheropsophus (genera)",
+   "where": "Worldwide except Antarctica",
    "behavior": "Fires boiling chemical spray, even from inside a toad's stomach.",
    "detail": "The beetle mixes two stored chemicals with enzymes in a reaction chamber, producing a spray near 100 C that it fires in hundreds of rapid pulses per second. It can aim the jet in almost any direction. A 2018 study found swallowed beetles kept spraying inside toads, and many toads vomited them up alive.",
    "why": "Pulsing lets the chamber cool between bursts so the beetle does not cook itself. The defence works even after the predator wins.",
-   "tags": ["defense", "extreme-body"]},
-  {"name": "Dung beetle", "latin": "Scarabaeus satyrus", "where": "South Africa",
+   "tags": [
+    "defense",
+    "extreme-body"
+   ],
+   "wiki": "Bombardier beetle",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Brachinus_spPCCA20060328-2821B.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Brachinus_spPCCA20060328-2821B.jpg"
+  },
+  {
+   "name": "Dung beetle",
+   "latin": "Scarabaeus satyrus",
+   "where": "South Africa",
    "behavior": "Rolls its dung ball straight by steering with the Milky Way.",
    "detail": "Beetles roll balls of dung away from the crowded pile in a straight line. In 2013, tests in a planetarium showed they could keep straight using only the glow of the Milky Way. They climb on top of the ball and spin in a little dance to take their bearings.",
    "why": "A straight line is the fastest escape from thieves at the dung pile. It was the first animal shown to navigate by the galaxy.",
-   "tags": ["navigation", "senses", "theft"]},
-  {"name": "Australian jewel beetle", "latin": "Julodimorpha bakewelli", "where": "Western Australia",
+   "tags": [
+    "navigation",
+    "senses",
+    "theft"
+   ],
+   "wiki": "Scarabaeus satyrus",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Dung_Beetle_Tanzania_2025.jpg/960px-Dung_Beetle_Tanzania_2025.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Dung_Beetle_Tanzania_2025.jpg"
+  },
+  {
+   "name": "Australian jewel beetle",
+   "latin": "Julodimorpha bakewelli",
+   "where": "Western Australia",
    "behavior": "Males try to mate with discarded beer bottles until they die.",
    "detail": "Males were found trying to mate with brown stubby beer bottles left by roads. The bottles' colour and bumpy glass look like a giant, perfect female. Some males kept trying even while ants ate them alive. The study won an Ig Nobel Prize in 2011.",
    "why": "Males are wired to prefer larger, browner females, so a bottle is a supernormal stimulus that beats the real thing. Bottle makers later changed the design.",
-   "tags": ["courtship", "deception", "death"]},
-  {"name": "Femme fatale firefly", "latin": "Photuris (genus)", "where": "North America",
+   "tags": [
+    "courtship",
+    "deception",
+    "death"
+   ],
+   "wiki": "Julodimorpha bakewelli",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Julodimorpha_bakewelli_452600262.jpg/960px-Julodimorpha_bakewelli_452600262.jpg"
+  },
+  {
+   "name": "Femme fatale firefly",
+   "latin": "Photuris (genus)",
+   "where": "North America",
    "behavior": "A firefly fakes another species' love signal to eat the suitor.",
    "detail": "Male fireflies flash species-specific codes and females answer. Photuris females copy the reply flash of Photinus females, luring in Photinus males and eating them. They also absorb the victims' defensive chemicals and use them to protect themselves.",
    "why": "Mimicking a mating code is a near-perfect lure because males are desperate to answer. The meal brings both food and borrowed armour.",
-   "tags": ["deception", "light", "hunting"]},
-  {"name": "Redback spider", "latin": "Latrodectus hasselti", "where": "Australia",
+   "tags": [
+    "deception",
+    "light",
+    "hunting"
+   ],
+   "wiki": "Photuris",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f1/The_Photuris_firefly.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:The_Photuris_firefly.jpg"
+  },
+  {
+   "name": "Redback spider",
+   "latin": "Latrodectus hasselti",
+   "where": "Australia",
    "behavior": "The male somersaults onto the female's fangs during sex.",
    "detail": "Mid-mating, the tiny male flips his abdomen directly onto the female's mouthparts. She often starts eating him while he keeps mating. Males that are eaten mate longer and fertilise more eggs than males who survive.",
    "why": "Males rarely get a second chance, so a sacrifice that improves paternity is worth it. Being eaten also makes the female less likely to accept another male.",
-   "tags": ["cannibalism", "sex", "sacrifice"]},
-  {"name": "Peacock spider", "latin": "Maratus volans and relatives", "where": "Australia",
+   "tags": [
+    "cannibalism",
+    "sex",
+    "sacrifice"
+   ],
+   "wiki": "Redback spider",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/68/Latrodectus_hasselti_male.png",
+   "src": "https://commons.wikimedia.org/wiki/File:Latrodectus_hasselti_male.png"
+  },
+  {
+   "name": "Peacock spider",
+   "latin": "Maratus volans and relatives",
+   "where": "Australia",
    "behavior": "A tiny spider dances with a rainbow flag, and bad dancers get eaten.",
    "detail": "Males only a few millimetres long raise a brightly coloured flap on their abdomen and wave a pair of legs in a jerky routine. They add drumming vibrations through the ground. A female who is unimpressed may attack or eat the male.",
    "why": "Jumping spiders have sharp colour vision, which allowed visual displays to evolve. Some species have ultra-black patches that make the colours look even brighter.",
-   "tags": ["courtship", "cannibalism", "communication"]},
-  {"name": "Bolas spider", "latin": "Mastophora (genus)", "where": "Americas",
+   "tags": [
+    "courtship",
+    "cannibalism",
+    "communication"
+   ],
+   "wiki": "Maratus volans",
+   "noimg": true
+  },
+  {
+   "name": "Bolas spider",
+   "latin": "Mastophora (genus)",
+   "where": "Americas",
    "behavior": "Fishes for moths with a sticky ball and a fake perfume.",
    "detail": "Instead of a web, it hangs a single silk line ending in a sticky glob. The spider gives off a chemical copy of a female moth's sex pheromone. When a male moth flies in, the spider swings the bolas and catches it, and some species change their scent through the night to target different moths.",
    "why": "It hacks the moth's mating instinct, the one signal males cannot ignore. The spider has replaced a whole web with a single lure and line.",
-   "tags": ["deception", "hunting", "tools"]},
-  {"name": "Diving bell spider", "latin": "Argyroneta aquatica", "where": "Ponds and slow streams of Europe and Asia",
+   "tags": [
+    "deception",
+    "hunting",
+    "tools"
+   ],
+   "wiki": "Bolas spider",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Mastophora_hutchinsoni_%E2%99%80_%2848448404301%29.jpg/960px-Mastophora_hutchinsoni_%E2%99%80_%2848448404301%29.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Mastophora_hutchinsoni_%E2%99%80_(48448404301).jpg"
+  },
+  {
+   "name": "Diving bell spider",
+   "latin": "Argyroneta aquatica",
+   "where": "Ponds and slow streams of Europe and Asia",
    "behavior": "A spider lives under water inside a bubble it builds.",
    "detail": "It spins a silk web among water plants and fills it with air carried down on its hairy body. It lives, eats and mates inside this bubble. The bubble pulls oxygen from the surrounding water like a gill, so the spider may refill it only once a day or less.",
    "why": "The bubble works as a physical gill as long as the spider does not use oxygen too fast. It is the only spider known to live almost entirely under water.",
-   "tags": ["architecture", "extreme-body"]},
-  {"name": "Portia jumping spider", "latin": "Portia fimbriata", "where": "Africa, Asia and Australia",
+   "tags": [
+    "architecture",
+    "extreme-body"
+   ],
+   "wiki": "Diving bell spider",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Argyroneta_aquatica_Paar.jpg/960px-Argyroneta_aquatica_Paar.jpg"
+  },
+  {
+   "name": "Portia jumping spider",
+   "latin": "Portia fimbriata",
+   "where": "Africa, Asia and Australia",
    "behavior": "A spider that plans detours and impersonates prey on other spiders' webs.",
    "detail": "Portia hunts other spiders. It plucks their webs to imitate a trapped insect or a courting male, adjusting the signal by trial and error until the owner comes close. It can also plan long detours to reach prey, even when the prey is out of sight along the way.",
    "why": "Hunting dangerous prey rewards flexible, almost puzzle-solving behaviour. Its tiny brain shows that planning does not require a big one.",
-   "tags": ["deception", "hunting", "mimicry"]},
-  {"name": "Desert spider", "latin": "Stegodyphus lineatus", "where": "Middle East and Mediterranean",
+   "tags": [
+    "deception",
+    "hunting",
+    "mimicry"
+   ],
+   "wiki": "Portia fimbriata",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Portia_fimbriata_1.jpg/960px-Portia_fimbriata_1.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Portia_fimbriata_1.jpg"
+  },
+  {
+   "name": "Desert spider",
+   "latin": "Stegodyphus lineatus",
+   "where": "Middle East and Mediterranean",
    "behavior": "Her babies eat her alive, and her body helps them do it.",
    "detail": "The mother feeds her spiderlings with food she regurgitates. Her own internal tissues begin to break down and liquefy. Then the young climb onto her and eat her completely, a practice called matriphagy.",
    "why": "The mother breeds only once, so turning her body into a final meal gives her young the best start. Spiderlings that eat their mother grow bigger and survive better.",
-   "tags": ["sacrifice", "cannibalism", "parenting"]},
-  {"name": "Trashline orb weaver", "latin": "Cyclosa (genus)", "where": "Worldwide, notably Asia and the Amazon",
+   "tags": [
+    "sacrifice",
+    "cannibalism",
+    "parenting"
+   ],
+   "wiki": "Stegodyphus lineatus",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/8/84/S.lineatus.jpg"
+  },
+  {
+   "name": "Trashline orb weaver",
+   "latin": "Cyclosa (genus)",
+   "where": "Worldwide, notably Asia and the Amazon",
    "behavior": "Builds fake copies of itself from trash to fool predators.",
    "detail": "These spiders decorate their webs with lines of prey remains, egg sacs and debris, and sit in the middle so they blend in. Studies show wasps attack the decoys instead of the spider. In 2012 an unidentified Cyclosa species in Peru was found building larger spider-shaped decoys, complete with legs.",
    "why": "A predator that strikes the wrong target gives the spider time to escape. The Peruvian decoys suggest the trick has gone from camouflage to sculpture.",
-   "tags": ["deception", "architecture", "defense"]},
-  {"name": "Ant-corpse assassin bug", "latin": "Acanthaspis petax", "where": "East Africa",
+   "tags": [
+    "deception",
+    "architecture",
+    "defense"
+   ],
+   "wiki": "Cyclosa",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Cyclosa_octotuberculata.jpg/960px-Cyclosa_octotuberculata.jpg"
+  },
+  {
+   "name": "Ant-corpse assassin bug",
+   "latin": "Acanthaspis petax",
+   "where": "East Africa",
    "behavior": "Wears a backpack made from the corpses of its victims.",
    "detail": "The bug kills ants, sucks them dry, and sticks their empty bodies onto its back with sticky secretions. Some carry piles of up to twenty corpses. Jumping spiders, its main predators, are much less likely to attack bugs wearing these backpacks.",
    "why": "The corpse pile breaks up the bug's outline and may make it smell like ants. Its victims become its armour.",
-   "tags": ["deception", "death", "defense"]},
-  {"name": "European beewolf", "latin": "Philanthus triangulum", "where": "Europe and Africa",
+   "tags": [
+    "deception",
+    "death",
+    "defense"
+   ],
+   "wiki": "Acanthaspis petax",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Acanthaspis_petax_nymph.jpg/960px-Acanthaspis_petax_nymph.jpg"
+  },
+  {
+   "name": "European beewolf",
+   "latin": "Philanthus triangulum",
+   "where": "Europe and Africa",
    "behavior": "A wasp grows antibiotic bacteria in its antennae to protect its children.",
    "detail": "The female paralyses honeybees and stores them in underground cells for her larvae to eat. She cultivates Streptomyces bacteria in special glands in her antennae and smears them on the cell ceiling. The larva weaves the bacteria into its cocoon, where they make a cocktail of antibiotics that stops mould.",
    "why": "Warm, damp burrows full of food are perfect for fungi, so the mother passes on a living medicine. Using several antibiotics together, like human combination therapy, slows resistance.",
-   "tags": ["farming", "parenting"]},
-  {"name": "Fig wasp", "latin": "Agaonidae (family)", "where": "Tropics and subtropics, inside figs",
+   "tags": [
+    "farming",
+    "parenting"
+   ],
+   "wiki": "European beewolf",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Wasp_August_2007-12.jpg/960px-Wasp_August_2007-12.jpg"
+  },
+  {
+   "name": "Fig wasp",
+   "latin": "Agaonidae (family)",
+   "where": "Tropics and subtropics, inside figs",
    "behavior": "Males are born, mate with sisters and die without ever seeing daylight.",
    "detail": "A female squeezes into a fig through a tiny hole, losing her wings, pollinates the flowers inside, lays eggs and dies there. Wingless males hatch first, mate with the females, often their sisters, and chew an exit tunnel. The females fly off carrying pollen, and the males die inside the fig.",
    "why": "Each fig species depends on its own wasp and each wasp on its fig, a partnership tens of millions of years old. Males need nothing but jaws for digging and mating.",
-   "tags": ["sex", "cooperation", "sacrifice"]},
-  {"name": "Alcon blue butterfly", "latin": "Phengaris alcon", "where": "Europe and Asia, wet meadows",
+   "tags": [
+    "sex",
+    "cooperation",
+    "sacrifice"
+   ],
+   "wiki": "Fig wasp",
+   "noimg": true
+  },
+  {
+   "name": "Alcon blue butterfly",
+   "latin": "Phengaris alcon",
+   "where": "Europe and Asia, wet meadows",
    "behavior": "A caterpillar tricks ants into raising it like royalty.",
    "detail": "The caterpillar drops from its food plant and smells like an ant larva, so Myrmica ants carry it into their nest. The ants feed it, sometimes before their own young, and in starving times may kill their own brood to feed it. In some populations the caterpillar even mimics the sounds of an ant queen to gain higher status.",
    "why": "It is a social parasite that hacks the ants' chemical and sound recognition system. The ants have evolved partial defences, and the arms race varies from place to place.",
-   "tags": ["deception", "mimicry", "theft"]},
-  {"name": "Korean water strider", "latin": "Gerris gracilicornis", "where": "Ponds of East Asia",
+   "tags": [
+    "deception",
+    "mimicry",
+    "theft"
+   ],
+   "wiki": "Phengaris alcon",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Glaucopsyche_alcon-01_%28xndr%29.jpg/960px-Glaucopsyche_alcon-01_%28xndr%29.jpg"
+  },
+  {
+   "name": "Korean water strider",
+   "latin": "Gerris gracilicornis",
+   "where": "Ponds of East Asia",
    "behavior": "Males summon predators to scare females into mating.",
    "detail": "A male riding on a female taps the water to make ripples that attract hungry backswimmers. Because the female is on the bottom, she is the one in danger. Females give in to mating faster to stop the dangerous signalling.",
    "why": "Females have a shield that blocks forced mating, so males evolved a threat instead. It is one of the clearest examples of sexual coercion through intimidation.",
-   "tags": ["cruelty", "sex"]},
-  {"name": "Moorland hawker", "latin": "Aeshna juncea", "where": "Northern Europe and Asia",
+   "tags": [
+    "cruelty",
+    "sex"
+   ],
+   "wiki": "Gerris gracilicornis",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Water_strider_Gerris_lacustris.jpg/960px-Water_strider_Gerris_lacustris.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Water_strider_Gerris_lacustris.jpg"
+  },
+  {
+   "name": "Moorland hawker",
+   "latin": "Aeshna juncea",
+   "where": "Northern Europe and Asia",
    "behavior": "Female dragonflies fake sudden death to escape unwanted males.",
    "detail": "When a male chases her, a female may crash to the ground and lie motionless on her back. The male loses interest and flies off, and she recovers and flies away. In one 2017 study, 27 of 31 females tried it.",
    "why": "Repeated mating attempts can damage egg-laying females, so playing dead saves time and energy. It was the first time death-feigning to avoid mates was described in dragonflies.",
-   "tags": ["deception", "sex"]},
-  {"name": "Orchid mantis", "latin": "Hymenopus coronatus", "where": "Southeast Asian rainforests",
+   "tags": [
+    "deception",
+    "sex"
+   ],
+   "wiki": "Common hawker",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Aeshna_juncea_LC0175.jpg/960px-Aeshna_juncea_LC0175.jpg"
+  },
+  {
+   "name": "Orchid mantis",
+   "latin": "Hymenopus coronatus",
+   "where": "Southeast Asian rainforests",
    "behavior": "A predator that looks more like a flower than the flowers do.",
    "detail": "Its legs have petal-shaped lobes and its body is white and pink. Tests in 2014 found that pollinating insects were drawn to the mantis more often than to real flowers. It does not copy any one orchid, but rather a general idea of a flower.",
    "why": "It exploits what pollinators look for, not a specific plant, a trick called aggressive mimicry. Being a better flower than flowers is a supernormal lure.",
-   "tags": ["mimicry", "deception", "hunting"]},
-  {"name": "Desert locust", "latin": "Schistocerca gregaria", "where": "Africa, Middle East and South Asia",
+   "tags": [
+    "mimicry",
+    "deception",
+    "hunting"
+   ],
+   "wiki": "Hymenopus coronatus",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Mantis_Hymenopus_coronatus_6_Luc_Viatour.jpg/960px-Mantis_Hymenopus_coronatus_6_Luc_Viatour.jpg"
+  },
+  {
+   "name": "Desert locust",
+   "latin": "Schistocerca gregaria",
+   "where": "Africa, Middle East and South Asia",
    "behavior": "A shy grasshopper turns into a swarming cannibal army when crowded.",
    "detail": "Alone, desert locusts are green and avoid each other. When crowding makes them touch each other's hind legs, a surge of serotonin switches them into a black and yellow gregarious form that seeks company. Marching bands are partly driven by cannibalism: each locust moves forward to avoid being bitten from behind.",
    "why": "The switch lets one species be both a hermit and a plague depending on conditions. Swarms of billions can travel thousands of kilometres.",
-   "tags": ["cannibalism", "cooperation", "extreme-body"]}
+   "tags": [
+    "cannibalism",
+    "cooperation",
+    "extreme-body"
+   ],
+   "wiki": "Desert locust",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f2/SGR_laying.jpg"
+  }
  ],
  "patterns": {
   "intro": "Insect and spider extremes come from three engines: colonies where individuals stop mattering, senses that can be hacked, and small bodies that make mating a matter of life and death. Give an invented creature one of these engines and its strange habits will feel inevitable.",
   "sections": [
-   {"h": "The superorganism",
+   {
+    "h": "The superorganism",
     "items": [
-     {"b": "Workers are organs, not individuals", "t": "When only the queen breeds, workers pass on genes by serving her, so dying for the colony is normal. Exploding ants, blue backpack termites and self-sealing ants all spend their lives as single-use tools."},
-     {"b": "Simple rules build cathedrals", "t": "No ant or termite holds a plan, yet colonies build mounds with lungs and nests of living bodies. The same rules can kill, as army ants in a death spiral show."},
-     {"b": "Colonies do politics", "t": "Groups vote, wage war and enslave. Honeybee swarms debate with dances and head-butts, honeypot ants hold tournaments, and amazon ants run on stolen labour that sometimes rebels."},
-     {"b": "Farming is old and alien", "t": "Insects invented agriculture long before humans, with crops, livestock and medicine. Leafcutters grow fungus, ants sedate aphid herds, and beewolves keep antibiotic bacteria in their antennae."}
-    ]},
-   {"h": "Hacking the senses",
+     {
+      "b": "Workers are organs, not individuals",
+      "t": "When only the queen breeds, workers pass on genes by serving her, so dying for the colony is normal. Exploding ants, blue backpack termites and self-sealing ants all spend their lives as single-use tools."
+     },
+     {
+      "b": "Simple rules build cathedrals",
+      "t": "No ant or termite holds a plan, yet colonies build mounds with lungs and nests of living bodies. The same rules can kill, as army ants in a death spiral show."
+     },
+     {
+      "b": "Colonies do politics",
+      "t": "Groups vote, wage war and enslave. Honeybee swarms debate with dances and head-butts, honeypot ants hold tournaments, and amazon ants run on stolen labour that sometimes rebels."
+     },
+     {
+      "b": "Farming is old and alien",
+      "t": "Insects invented agriculture long before humans, with crops, livestock and medicine. Leafcutters grow fungus, ants sedate aphid herds, and beewolves keep antibiotic bacteria in their antennae."
+     }
+    ]
+   },
+   {
+    "h": "Hacking the senses",
     "items": [
-     {"b": "Chemistry is identity", "t": "Insects know friend, foe and corpse by smell, so whoever controls the smell controls the truth. A live ant smelling of oleic acid is buried, and an alcon blue caterpillar is raised as a prince."},
-     {"b": "Every signal can be forged", "t": "The most urgent signals are the easiest to exploit. Photuris fireflies fake a love code, bolas spiders fake a moth perfume, and Portia fakes a struggling insect."},
-     {"b": "Supernormal lures beat reality", "t": "An exaggerated fake can outcompete the real thing. Jewel beetles choose beer bottles over females and pollinators prefer the orchid mantis to orchids."},
-     {"b": "Hidden channels exist", "t": "Some animals use senses we lack. Dung beetles steer by the Milky Way and magnetic termites build to the Earth's field."}
-    ]},
-   {"h": "Sex and death at small scale",
+     {
+      "b": "Chemistry is identity",
+      "t": "Insects know friend, foe and corpse by smell, so whoever controls the smell controls the truth. A live ant smelling of oleic acid is buried, and an alcon blue caterpillar is raised as a prince."
+     },
+     {
+      "b": "Every signal can be forged",
+      "t": "The most urgent signals are the easiest to exploit. Photuris fireflies fake a love code, bolas spiders fake a moth perfume, and Portia fakes a struggling insect."
+     },
+     {
+      "b": "Supernormal lures beat reality",
+      "t": "An exaggerated fake can outcompete the real thing. Jewel beetles choose beer bottles over females and pollinators prefer the orchid mantis to orchids."
+     },
+     {
+      "b": "Hidden channels exist",
+      "t": "Some animals use senses we lack. Dung beetles steer by the Milky Way and magnetic termites build to the Earth's field."
+     }
+    ]
+   },
+   {
+    "h": "Sex and death at small scale",
     "items": [
-     {"b": "One chance changes everything", "t": "When a male mates once, his body becomes expendable. Redback males offer themselves to be eaten, drones explode, and fig wasp males die in the dark where they were born."},
-     {"b": "Mothers become food", "t": "Animals that breed once can turn their own bodies into provisions. The Stegodyphus mother liquefies inside so her young can eat her."},
-     {"b": "Conflict between the sexes", "t": "Males and females want different things, and arms races follow. Water strider males summon predators, moorland hawker females fake death, and termite queens clone themselves to cut out the king."},
-     {"b": "Wear your enemies", "t": "Small animals borrow armour from what they kill or meet. The assassin bug wears ant corpses, trashline spiders sculpt decoys, and Photuris fireflies absorb their victims' poison."}
-    ]}
+     {
+      "b": "One chance changes everything",
+      "t": "When a male mates once, his body becomes expendable. Redback males offer themselves to be eaten, drones explode, and fig wasp males die in the dark where they were born."
+     },
+     {
+      "b": "Mothers become food",
+      "t": "Animals that breed once can turn their own bodies into provisions. The Stegodyphus mother liquefies inside so her young can eat her."
+     },
+     {
+      "b": "Conflict between the sexes",
+      "t": "Males and females want different things, and arms races follow. Water strider males summon predators, moorland hawker females fake death, and termite queens clone themselves to cut out the king."
+     },
+     {
+      "b": "Wear your enemies",
+      "t": "Small animals borrow armour from what they kill or meet. The assassin bug wears ant corpses, trashline spiders sculpt decoys, and Photuris fireflies absorb their victims' poison."
+     }
+    ]
+   }
   ]
  }
 }

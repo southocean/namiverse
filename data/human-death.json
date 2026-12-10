@@ -48,7 +48,9 @@
     "buddhism",
     "high-altitude",
     "scavengers"
-   ]
+   ],
+   "wiki": "Sky burial",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Sky_burial_site%2C_Yerpa_Valley.JPG"
   },
   {
    "name": "Zoroastrian Towers of Silence (Dakhma)",
@@ -63,7 +65,9 @@
     "purity",
     "towers",
     "ecology"
-   ]
+   ],
+   "wiki": "Tower of Silence",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Parsee_Tower_of_Silence%2C_Bombay.jpg"
   },
   {
    "name": "Hanging coffins of Sagada",
@@ -78,7 +82,10 @@
     "coffins",
     "highlands",
     "ancestors"
-   ]
+   ],
+   "wiki": "Hanging coffins",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Sagada_Hanging_Coffin.jpg/960px-Sagada_Hanging_Coffin.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Sagada_Hanging_Coffin.jpg"
   },
   {
    "name": "Yanomami funerary ash-eating",
@@ -93,7 +100,8 @@
     "ashes",
     "amazon",
     "cremation"
-   ]
+   ],
+   "wiki": "Endocannibalism"
   },
   {
    "name": "Trunyan open-air tree burial",
@@ -108,7 +116,10 @@
     "skulls",
     "trees",
     "bali"
-   ]
+   ],
+   "wiki": "Trunyan",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Human_skulls%2C_Trunyan%2C_Lake_Batur%2C_Bali.jpg/960px-Human_skulls%2C_Trunyan%2C_Lake_Batur%2C_Bali.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Human_skulls,_Trunyan,_Lake_Batur,_Bali.jpg"
   },
   {
    "name": "Hollow-log and platform burial (Larrakitj)",
@@ -123,7 +134,9 @@
     "bones",
     "ochre",
     "australia"
-   ]
+   ],
+   "wiki": "Memorial pole",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/74/Aboriginal_hollow_log_tombs02_detail.jpg"
   },
   {
    "name": "Toraja living with the dead (To Makula')",
@@ -138,7 +151,9 @@
     "household",
     "indonesia",
     "buffalo"
-   ]
+   ],
+   "wiki": "Torajan people",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/C%C3%A9l%C3%A8bes_6543a.jpg/960px-C%C3%A9l%C3%A8bes_6543a.jpg"
   },
   {
    "name": "Anga smoked mummies",
@@ -153,7 +168,8 @@
     "smoke",
     "cliffs",
     "ancestors"
-   ]
+   ],
+   "wiki": "Angas people"
   },
   {
    "name": "Capuchin Catacombs of Palermo",
@@ -168,7 +184,9 @@
     "mummies",
     "monastery",
     "display"
-   ]
+   ],
+   "wiki": "Catacombe dei Cappuccini",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Professionalists%27_Corridor.jpg/960px-Professionalists%27_Corridor.jpg"
   },
   {
    "name": "Victorian post-mortem photography",
@@ -183,7 +201,9 @@
     "victorian",
     "keepsakes",
     "portraits"
-   ]
+   ],
+   "wiki": "Post-mortem photography",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Bernhard_Cathrinus_Pauss%2C_post_portem-portrett%2C_november_1907.jpg/960px-Bernhard_Cathrinus_Pauss%2C_post_portem-portrett%2C_november_1907.jpg"
   },
   {
    "name": "Chinchorro artificial mummies",
@@ -198,7 +218,9 @@
     "prehistoric",
     "desert",
     "clay"
-   ]
+   ],
+   "wiki": "Chinchorro mummies",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Chinchorro_mummy_heads_Arica.jpg/960px-Chinchorro_mummy_heads_Arica.jpg"
   },
   {
    "name": "Sedlec Ossuary (Bone Church)",
@@ -213,7 +235,9 @@
     "ossuary",
     "chapel",
     "plague"
-   ]
+   ],
+   "wiki": "Sedlec Ossuary",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Kostnice_Sedlec.JPG/960px-Kostnice_Sedlec.JPG"
   },
   {
    "name": "Dani finger amputation (Ikipalin)",
@@ -228,7 +252,9 @@
     "pain",
     "women",
     "banned"
-   ]
+   ],
+   "wiki": "Dani people",
+   "noimg": true
   },
   {
    "name": "Luo Tero Buru cattle drive",
@@ -243,7 +269,9 @@
     "procession",
     "warriors",
     "kenya"
-   ]
+   ],
+   "wiki": "Luo people",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/ea/COLLECTIE_TROPENMUSEUM_Luo_dansers_in_krijgskostuum_tijdens_de_Eldoret_Agricultural_Show_TMnr_20014318.jpg"
   },
   {
    "name": "Professional mourners",
@@ -258,7 +286,9 @@
     "weeping",
     "status",
     "global"
-   ]
+   ],
+   "wiki": "Professional mourning",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Mourner_E27247_mp3h9194.jpg/960px-Mourner_E27247_mp3h9194.jpg"
   },
   {
    "name": "Taiwanese funeral strippers (Electric Flower Cars)",
@@ -273,7 +303,9 @@
     "trucks",
     "noise",
     "taiwan"
-   ]
+   ],
+   "wiki": "Funeral stripper",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/%E6%A1%83%E5%9C%92%E5%A7%8A%E5%A6%B9%E7%B6%9C%E8%97%9D%E5%9C%98_RL-041_20080530f.jpg/960px-%E6%A1%83%E5%9C%92%E5%A7%8A%E5%A6%B9%E7%B6%9C%E8%97%9D%E5%9C%98_RL-041_20080530f.jpg"
   },
   {
    "name": "New Orleans jazz funerals (Second Line)",
@@ -288,7 +320,9 @@
     "parade",
     "dancing",
     "brass-band"
-   ]
+   ],
+   "wiki": "Jazz funeral",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/DrummersBarkerFuneral.jpg/960px-DrummersBarkerFuneral.jpg"
   },
   {
    "name": "Ghanaian dancing pallbearers",
@@ -303,7 +337,10 @@
     "pallbearers",
     "ghana",
     "celebration"
-   ]
+   ],
+   "wiki": "Dancing Pallbearers",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Undertakers_01.jpg/960px-Undertakers_01.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Undertakers_01.jpg"
   },
   {
    "name": "Sokushinbutsu (self-mummification)",
@@ -318,7 +355,8 @@
     "asceticism",
     "buddhism",
     "banned"
-   ]
+   ],
+   "wiki": "Sokushinbutsu"
   },
   {
    "name": "Ghanaian fantasy coffins (Abebuu Adekai)",
@@ -333,7 +371,9 @@
     "woodcarving",
     "status",
     "ghana"
-   ]
+   ],
+   "wiki": "Fantasy coffin",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Kane_Kwei_Carpentry_Workshop.jpg/960px-Kane_Kwei_Carpentry_Workshop.jpg"
   },
   {
    "name": "Sallekhana (Jain ritual fasting)",
@@ -348,7 +388,9 @@
     "jainism",
     "law",
     "voluntary"
-   ]
+   ],
+   "wiki": "Sallekhana",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Nishidhi_stone_with_14th_century_Old_Kannada_inscription_from_Tavanandi_forest.JPG/960px-Nishidhi_stone_with_14th_century_Old_Kannada_inscription_from_Tavanandi_forest.JPG"
   },
   {
    "name": "Swedish death cleaning (Döstädning)",
@@ -363,7 +405,9 @@
     "practical",
     "sweden",
     "ageing"
-   ]
+   ],
+   "wiki": "Swedish death cleaning",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Swedish_Death_Cleaning.jpg/960px-Swedish_Death_Cleaning.jpg"
   },
   {
    "name": "Kashi Labh Mukti Bhawan (Death Hotel)",
@@ -393,7 +437,9 @@
     "buried-alive",
     "victorian",
     "bells"
-   ]
+   ],
+   "wiki": "Safety coffin",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Safetycoffin.jpg"
   },
   {
    "name": "Chinese joss paper and ghost mansions",
@@ -408,7 +454,9 @@
     "fire",
     "money",
     "offerings"
-   ]
+   ],
+   "wiki": "Joss paper",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/StacksofJossPaper.jpg/960px-StacksofJossPaper.jpg"
   },
   {
    "name": "Balinese Ngaben cremation towers",
@@ -423,7 +471,9 @@
     "towers",
     "bali",
     "reincarnation"
-   ]
+   ],
+   "wiki": "Ngaben",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/BaliCremationTower.jpg/960px-BaliCremationTower.jpg"
   },
   {
    "name": "Ancient Egyptian shabti servants",
@@ -438,7 +488,9 @@
     "egypt",
     "tombs",
     "labour"
-   ]
+   ],
+   "wiki": "Ushabti",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Shabti_of_Khabekhnet_and_Iineferty_MET_DT202025.jpg/960px-Shabti_of_Khabekhnet_and_Iineferty_MET_DT202025.jpg"
   },
   {
    "name": "Yoruba Egungun ancestor masquerades",
@@ -453,7 +505,9 @@
     "ancestors",
     "dance",
     "west-africa"
-   ]
+   ],
+   "wiki": "Egungun",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Egungun_yoruba_1.jpg/960px-Egungun_yoruba_1.jpg"
   },
   {
    "name": "Forensic body farms",
@@ -468,7 +522,9 @@
     "science",
     "decomposition",
     "donation"
-   ]
+   ],
+   "wiki": "Body farm",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Looking_at_Deer_Carcasses_-_51769307357.jpg/960px-Looking_at_Deer_Carcasses_-_51769307357.jpg"
   },
   {
    "name": "Memorial coral reef balls",
@@ -483,7 +539,9 @@
     "coral",
     "ashes",
     "ecology"
-   ]
+   ],
+   "wiki": "Artificial reef",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Lake_Pontchartrain_Basin_Foundation_Reef_Balls%2C_close.jpg/960px-Lake_Pontchartrain_Basin_Foundation_Reef_Balls%2C_close.jpg"
   },
   {
    "name": "Human composting (Terramation)",
@@ -498,7 +556,8 @@
     "soil",
     "green-burial",
     "climate"
-   ]
+   ],
+   "wiki": "Human composting"
   },
   {
    "name": "Cryonics (freezing the dead)",
@@ -513,7 +572,9 @@
     "science-fiction",
     "liquid-nitrogen",
     "preservation"
-   ]
+   ],
+   "wiki": "Cryonics",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/76/Cryo_surgery.jpg"
   },
   {
    "name": "Space burials",
@@ -528,7 +589,9 @@
     "rockets",
     "ashes",
     "memorial"
-   ]
+   ],
+   "wiki": "Space burial",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Thunderstorms_over_the_Pacific_seen_from_Earth_orbit_on_STS-64.jpg/960px-Thunderstorms_over_the_Pacific_seen_from_Earth_orbit_on_STS-64.jpg"
   },
   {
    "name": "Alkaline hydrolysis (Water cremation)",
@@ -543,7 +606,9 @@
     "chemistry",
     "green-burial",
     "cremation"
-   ]
+   ],
+   "wiki": "Water cremation",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Alkaline_hydrolysis_vat.jpg/960px-Alkaline_hydrolysis_vat.jpg"
   }
  ],
  "patterns": {

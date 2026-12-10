@@ -48,7 +48,9 @@
     "caste",
     "fire",
     "gods"
-   ]
+   ],
+   "wiki": "Theyyam",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Kathivanoor_Veeran_Chemmarathi_Thara-Eripuram.jpg/960px-Kathivanoor_Veeran_Chemmarathi_Thara-Eripuram.jpg"
   },
   {
    "name": "Zar spirit possession",
@@ -63,7 +65,9 @@
     "women",
     "spirits",
     "healing"
-   ]
+   ],
+   "wiki": "Zār",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Z%C4%81r_ceremony_in_hormuz_island.jpg/960px-Z%C4%81r_ceremony_in_hormuz_island.jpg"
   },
   {
    "name": "Appalachian snake handling",
@@ -78,7 +82,9 @@
     "christianity",
     "danger",
     "ecstasy"
-   ]
+   ],
+   "wiki": "Snake handling in Christianity",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Handling_serpents_at_the_Pentecostal_Church_of_God._%28Kentucky%29_by_Russell_Lee._-_NARA_-_541335.jpg/960px-Handling_serpents_at_the_Pentecostal_Church_of_God._%28Kentucky%29_by_Russell_Lee._-_NARA_-_541335.jpg"
   },
   {
    "name": "Candomble orixa possession",
@@ -93,7 +99,9 @@
     "drums",
     "syncretism",
     "diaspora"
-   ]
+   ],
+   "wiki": "Candomblé",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Orix%C3%A1_Oba.jpg/960px-Orix%C3%A1_Oba.jpg"
   },
   {
    "name": "Anastenaria firewalking",
@@ -108,7 +116,9 @@
     "icons",
     "trance",
     "orthodox"
-   ]
+   ],
+   "wiki": "Anastenaria",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Nestinar.bulgari.jpg/960px-Nestinar.bulgari.jpg"
   },
   {
    "name": "Kuda Lumping",
@@ -123,7 +133,9 @@
     "glass",
     "dance",
     "spirits"
-   ]
+   ],
+   "wiki": "Kuda Lumping",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Kuda_Lumping_1.jpg/960px-Kuda_Lumping_1.jpg"
   },
   {
    "name": "John Frum movement",
@@ -138,7 +150,9 @@
     "colonialism",
     "messiah",
     "island"
-   ]
+   ],
+   "wiki": "John Frum",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/d8/John_Frum_gathering_area.jpg"
   },
   {
    "name": "Prince Philip Movement",
@@ -153,7 +167,9 @@
     "royalty",
     "prophecy",
     "island"
-   ]
+   ],
+   "wiki": "Prince Philip movement",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Yaohnanen_Tribesmen_Show_Pictures_of_2007_Visit_with_Prince_Philip.jpg/960px-Yaohnanen_Tribesmen_Show_Pictures_of_2007_Visit_with_Prince_Philip.jpg"
   },
   {
    "name": "Heaven's Gate",
@@ -168,7 +184,10 @@
     "doomsday",
     "suicide",
     "sect"
-   ]
+   ],
+   "wiki": "Heaven's Gate (religious group)",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Heaven%27s_Gate_member_lays_in_a_bedroom_in_Rancho_Santa_Fe.png",
+   "src": "https://commons.wikimedia.org/wiki/File:Heaven%27s_Gate_member_lays_in_a_bedroom_in_Rancho_Santa_Fe.png"
   },
   {
    "name": "Aum Shinrikyo",
@@ -183,7 +202,9 @@
     "terrorism",
     "sect",
     "apocalypse"
-   ]
+   ],
+   "wiki": "Aum Shinrikyo",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/8/85/Aleph-logo.png"
   },
   {
    "name": "Cao Dai",
@@ -198,7 +219,9 @@
     "spiritism",
     "saints",
     "new religion"
-   ]
+   ],
+   "wiki": "Caodaism",
+   "img": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/fc/Divine_Eye_sphere.jpg/960px-Divine_Eye_sphere.jpg"
   },
   {
    "name": "Raelism",
@@ -213,7 +236,9 @@
     "aliens",
     "cloning",
     "new religion"
-   ]
+   ],
+   "wiki": "Raëlism",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Raelian_symbol.svg/960px-Raelian_symbol.svg.png"
   },
   {
    "name": "Tetraphobia",
@@ -228,7 +253,9 @@
     "death",
     "architecture",
     "taboo"
-   ]
+   ],
+   "wiki": "Tetraphobia",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/0f/ShanghaiMissingFloors_%28cropped%29.jpg"
   },
   {
    "name": "South Korean fan death",
@@ -243,7 +270,9 @@
     "sleep",
     "health",
     "media"
-   ]
+   ],
+   "wiki": "Fan death",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Korean_fans_closeup.jpg"
   },
   {
    "name": "Kuchisake-onna panic",
@@ -258,7 +287,9 @@
     "panic",
     "ghost",
     "children"
-   ]
+   ],
+   "wiki": "Kuchisake-onna",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Shungyosai_Tayu-no-kao.jpg"
   },
   {
    "name": "Koro (genital retraction panic)",
@@ -273,7 +304,9 @@
     "body",
     "rumour",
     "psychology"
-   ]
+   ],
+   "wiki": "Koro (disease)",
+   "noimg": true
   },
   {
    "name": "Evil eye (Nazar)",
@@ -288,7 +321,9 @@
     "envy",
     "protection",
     "folk belief"
-   ]
+   ],
+   "wiki": "Evil eye",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Kapadokya%27dan_Nazar_Boncu%C4%9Fu.jpg/960px-Kapadokya%27dan_Nazar_Boncu%C4%9Fu.jpg"
   },
   {
    "name": "Triskaidekaphobia",
@@ -303,7 +338,9 @@
     "taboo",
     "architecture",
     "luck"
-   ]
+   ],
+   "wiki": "Triskaidekaphobia",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Many_buttons_%284187599550%29.jpg/960px-Many_buttons_%284187599550%29.jpg"
   },
   {
    "name": "Mount Kailash kora",
@@ -318,7 +355,9 @@
     "prostration",
     "tibet",
     "sacred"
-   ]
+   ],
+   "wiki": "Mount Kailash",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Kailash_north.JPG/960px-Kailash_north.JPG"
   },
   {
    "name": "San Pedro Cutud crucifixions",
@@ -333,7 +372,9 @@
     "easter",
     "blood",
     "vow"
-   ]
+   ],
+   "wiki": "San Pedro Cutud Lenten Rites",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Cutud_Lenten_Rites.jpg/960px-Cutud_Lenten_Rites.jpg"
   },
   {
    "name": "Croagh Patrick barefoot climb",
@@ -348,7 +389,9 @@
     "barefoot",
     "penance",
     "saint"
-   ]
+   ],
+   "wiki": "Croagh Patrick",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/8/84/Croagh_Patrick%2C_the_saddle_on_the_western_flanks_-_geograph.org.uk_-_605872.jpg"
   },
   {
    "name": "Sabarimala austerity pilgrimage",
@@ -363,7 +406,9 @@
     "celibacy",
     "forest",
     "taboo"
-   ]
+   ],
+   "wiki": "Sabarimala Temple",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/62/Sabarimala_2.jpg"
   },
   {
    "name": "Gambaga witch camps",
@@ -378,7 +423,9 @@
     "exile",
     "sanctuary",
     "women"
-   ]
+   ],
+   "wiki": "Gambaga Witch camp",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Witches_of_Gambaga.jpg"
   },
   {
    "name": "Akodessewa Fetish Market",
@@ -393,7 +440,9 @@
     "market",
     "amulets",
     "healing"
-   ]
+   ],
+   "wiki": "Akodessawa Fetish Market",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Booth_at_Akodessawa_Fetish_Market_2016.jpg/960px-Booth_at_Akodessawa_Fetish_Market_2016.jpg"
   },
   {
    "name": "Zangbeto nightwatchmen",
@@ -408,7 +457,9 @@
     "spirits",
     "policing",
     "secrecy"
-   ]
+   ],
+   "wiki": "Zangbeto",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Zangbeto.jpg/960px-Zangbeto.jpg"
   },
   {
    "name": "Sanguma sorcery hunts",
@@ -423,7 +474,8 @@
     "violence",
     "divination",
     "highlands"
-   ]
+   ],
+   "noimg": true
   },
   {
    "name": "Kurdaitcha bone pointing",
@@ -438,7 +490,9 @@
     "law",
     "death",
     "psychology"
-   ]
+   ],
+   "wiki": "Kurdaitcha",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Men_using_a_pointing_bone%2C_Aluridja_people%2C_Australia._Wellcome_M0012311.jpg/960px-Men_using_a_pointing_bone%2C_Aluridja_people%2C_Australia._Wellcome_M0012311.jpg"
   },
   {
    "name": "Icelandic Galdrastafir",
@@ -453,7 +507,10 @@
     "grimoire",
     "witchcraft",
     "folklore"
-   ]
+   ],
+   "wiki": "Icelandic magical staves",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Harley_manuscript_MS_5596%2C_fol._31r_-_ca._1450_-_magic_seals_very_similiar_to_later_Icelandic_magical_staves_%28Galdrastafir%29.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Harley_manuscript_MS_5596,_fol._31r_-_ca._1450_-_magic_seals_very_similiar_to_later_Icelandic_magical_staves_(Galdrastafir).jpg"
   },
   {
    "name": "Dayan witch-hunting",
@@ -468,7 +525,8 @@
     "land",
     "violence",
     "widows"
-   ]
+   ],
+   "noimg": true
   },
   {
    "name": "Santa Muerte devotion",
@@ -483,7 +541,10 @@
     "death",
     "altars",
     "syncretism"
-   ]
+   ],
+   "wiki": "Santa Muerte",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/55/Altar_Santa_Muerte.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Altar_Santa_Muerte.jpg"
   },
   {
    "name": "Aghori ascetics",
@@ -498,7 +559,10 @@
     "cremation",
     "taboo",
     "shiva"
-   ]
+   ],
+   "wiki": "Aghori",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Aghori_Sadhu_in_Varanasi.jpg/960px-Aghori_Sadhu_in_Varanasi.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Aghori_Sadhu_in_Varanasi.jpg"
   },
   {
    "name": "Romanian strigoi exhumations",
@@ -513,7 +577,8 @@
     "exhumation",
     "folklore",
     "healing"
-   ]
+   ],
+   "wiki": "Strigoi"
   },
   {
    "name": "Kuman Thong",
@@ -528,7 +593,9 @@
     "amulets",
     "luck",
     "offerings"
-   ]
+   ],
+   "wiki": "Kuman thong",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/72/Kuman_thong-ratchaburi53.JPG"
   }
  ],
  "patterns": {
