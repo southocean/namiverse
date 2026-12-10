@@ -251,3 +251,24 @@ dialog.item[open]::backdrop{opacity:var(--fade,1)}
   .gbar .chip{min-height:40px;padding:8px 12px}
   .gmap{height:calc(100dvh - 130px);min-height:360px;border-radius:14px}
 }
+
+.chip.dir{width:44px;justify-content:center;padding:0;font-size:18px}
+#dirw:empty{display:none}
+@media(max-width:600px){.chip.dir{width:40px}.sort select{max-width:118px}}
+@media(max-width:600px){
+  .prog{gap:8px 6px}
+  .seg .chip{padding:8px 9px}
+  .sort select{max-width:104px;padding:8px 4px}
+  .chip.dir{width:38px;min-width:38px}
+}
+
+.sortw{display:inline-flex;align-items:center;gap:8px;flex:none}
+@media(max-width:600px){
+  .prog .pk{flex:1 1 120px;order:1}
+  .sortw{order:2;gap:6px}
+  .sortw .sort{margin:0}
+  .seg{order:3;flex-basis:100%}
+  .seg .chip{flex:1;justify-content:center}
+  .sort select{max-width:none}
+}
+@media(max-width:600px){.prog .pk .bar{flex:1 1 30px;min-width:30px}.prog #ptext{flex:none}}

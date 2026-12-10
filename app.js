@@ -29,8 +29,8 @@ const tabs = [...tabsEl.querySelectorAll('a')];
 const cache = {};
 const load = f => cache[f] ??= fetch('data/' + f + '.json').then(r => r.ok ? r.json() : null).catch(() => null);
 const pref = JSON.parse(localStorage.getItem('hnu-view') || '{}');
-const st = {q:'', f:null, r:null, k: pref.k || 'all', s: pref.s || 'suggested'};
-const savePref = () => localStorage.setItem('hnu-view', JSON.stringify({k: st.k, s: st.s}));
+const st = {q:'', f:null, r:null, k: pref.k || 'all', s: pref.s === 'strange' ? 'novelty' : pref.s || 'suggested', up: !!pref.up};
+const savePref = () => localStorage.setItem('hnu-view', JSON.stringify({k: st.k, s: st.s, up: st.up}));
 const subbar = document.getElementById('subbar');
 const intoView = el => el && el.parentElement.scrollWidth > el.parentElement.clientWidth && el.parentElement.scrollTo({left: el.offsetLeft - 16, behavior: 'smooth'});
 
@@ -75,11 +75,13 @@ const dlg = document.createElement('dialog'); dlg.className = 'item'; document.b
 dlg.addEventListener('click', ev => { if (ev.target === dlg) dlg.close(); });
 let onDlgClose = null;
 dlg.addEventListener('close', () => { dlg.innerHTML = ''; onDlgClose?.(); });
-/* Swipe the open card away to close it: left, right or down, by touch or mouse drag. A short drag springs back.
+/* Swipe the open card: left for the next item, right for the previous one, down to close (touch or mouse drag).
+   A short drag springs back; at the first or last item a sideways drag resists and springs back.
    Down only starts when the card is scrolled to its top, so scrolling the text still works. */
 {
   let g = null, swallow = false;
   const box = () => dlg.querySelector('.ibox');
+  const navBtn = dir => dlg.querySelector(`.ibar [data-go="${dir}"]:not(:disabled), .ibar [data-wgo="${dir}"]:not(:disabled)`);
   const start = (x, y, t) => {
     if (!dlg.open || t.closest('button, a, input, select, iframe, .gmap') || !t.closest('.ibox')) return;
     g = {x, y, t: performance.now(), ax: null, top: box().scrollTop};
@@ -96,9 +98,10 @@ dlg.addEventListener('close', () => { dlg.innerHTML = ''; onDlgClose?.(); });
       b.style.transition = 'none'; b.classList.add('drag');
     }
     ev.cancelable && ev.preventDefault();
-    const d = g.ax === 'x' ? dx : Math.max(0, dy);
-    b.style.transform = g.ax === 'x' ? `translateX(${dx}px) rotate(${dx / 24}deg)` : `translateY(${d}px)`;
-    dlg.style.setProperty('--fade', Math.max(0, 1 - Math.abs(d) / 500));
+    const edge = g.ax === 'x' && !navBtn(dx < 0 ? 1 : -1);  /* nothing further that way */
+    const d = g.ax === 'x' ? (edge ? dx / 4 : dx) : Math.max(0, dy);
+    b.style.transform = g.ax === 'x' ? `translateX(${d}px) rotate(${d / 30}deg)` : `translateY(${d}px)`;
+    if (g.ax === 'y') dlg.style.setProperty('--fade', Math.max(0, 1 - d / 500));
     g.d = d;
   };
   const end = () => {
@@ -108,9 +111,14 @@ dlg.addEventListener('close', () => { dlg.innerHTML = ''; onDlgClose?.(); });
     swallow = true; setTimeout(() => swallow = false, 50);
     const v = Math.abs(d) / (performance.now() - t);
     b.style.transition = 'transform .24s ease-out, opacity .24s';
-    if (Math.abs(d) > 110 || (v > .5 && Math.abs(d) > 40)) {
-      b.style.transform = ax === 'x' ? `translateX(${Math.sign(d) * 120}vw) rotate(${Math.sign(d) * 18}deg)` : 'translateY(110vh)';
-      b.style.opacity = '0'; dlg.style.setProperty('--fade', 0);
+    const far = Math.abs(d) > 90 || (v > .5 && Math.abs(d) > 30), nb = ax === 'x' && navBtn(d < 0 ? 1 : -1);
+    if (far && nb) {  /* the card leaves the way it was pushed and the next one slides in from the other side */
+      b.style.transform = `translateX(${Math.sign(d) * 110}vw) rotate(${Math.sign(d) * 10}deg)`; b.style.opacity = '0';
+      setTimeout(() => { nb.click(); const n = box(); if (!n) return;
+        n.style.transition = 'none'; n.style.transform = `translateX(${-Math.sign(d) * 60}vw)`; n.style.opacity = '0'; n.offsetWidth;
+        n.style.transition = 'transform .26s ease-out, opacity .26s'; n.style.transform = ''; n.style.opacity = ''; }, 180);
+    } else if (far && ax === 'y') {
+      b.style.transform = 'translateY(110vh)'; b.style.opacity = '0'; dlg.style.setProperty('--fade', 0);
       setTimeout(() => dlg.close(), 220);
     } else { b.style.transform = ''; dlg.style.removeProperty('--fade'); setTimeout(() => b.classList.remove('drag'), 240); }
   };
@@ -156,14 +164,20 @@ dlg.addEventListener('keydown', ev => { if (dlg._wi != null) { if (ev.key === 'A
    (novelty score of the item's video in the watch list), newest added (data/added.json, from git history),
    A to Z, or festivals coming up next by month. */
 const KF = [['all','All'],['todo','Unknown'],['known','Known']];
-const SORTS = [['suggested','Suggested'],['strange','Strangest'],['new','Newest'],['az','A to Z'],['month','Coming up']];
+const SORTS = [['suggested','Suggested'],['novelty','Novelty'],['new','Added'],['az','Name'],['month','Coming up']];
+/* Sorts with a direction: the arrow flips them. st.up false = the natural way (highest novelty, newest, A first). */
+const DIRS = {novelty: ['High to low', 'Low to high'], new: ['Newest first', 'Oldest first'], az: ['A to Z', 'Z to A']};
+const dirBtn = () => DIRS[st.s] ? `<button class="chip dir" id="dir" aria-label="${DIRS[st.s][+st.up]}" title="${DIRS[st.s][+st.up]}: click to flip">${st.up !== (st.s === 'az') ? '↑' : '↓'}</button>` : '';
 let scoresMemo;
 const scoresP = () => scoresMemo ??= load('watchlist').then(d => { const m = {}; (d?.videos || []).forEach(v => { if (v.item && !(m[v.item] >= v.score)) m[v.item] = v.score; }); return m; });
 function sortList(L, file, E, {scores, added}) {
   const pos = new Map(E.map((e, i) => [e, i])), by = f => L.sort((a, b) => f(a, b) || pos.get(a) - pos.get(b));
-  if (st.s === 'strange') return by((a, b) => (scores?.[kid(file, b)] ?? -1) - (scores?.[kid(file, a)] ?? -1));
-  if (st.s === 'new') return by((a, b) => (added?.[kid(file, b)] || '9') < (added?.[kid(file, a)] || '9') ? -1 : (added?.[kid(file, b)] || '9') > (added?.[kid(file, a)] || '9') ? 1 : pos.get(b) - pos.get(a));
-  if (st.s === 'az') return by((a, b) => a.name.localeCompare(b.name));
+  const sg = st.up ? -1 : 1;  /* flips the order; items with no score stay last either way */
+  if (st.s === 'novelty') return by((a, b) => { const x = scores?.[kid(file, a)], y = scores?.[kid(file, b)];
+    return x == null ? (y == null ? 0 : 1) : y == null ? -1 : sg * (y - x); });
+  if (st.s === 'new') return by((a, b) => { const x = added?.[kid(file, a)] || '9', y = added?.[kid(file, b)] || '9';
+    return sg * (y < x ? -1 : y > x ? 1 : pos.get(b) - pos.get(a)); });
+  if (st.s === 'az') return by((a, b) => sg * a.name.localeCompare(b.name));
   if (st.s === 'month') {  /* days until the next time it happens; the day comes from "when" (e.g. "Around 5 Dec"), else mid-month */
     const now = new Date(); now.setHours(0, 0, 0, 0);
     const until = e => { if (!e.month) return 1e4; const d = +((e.when || '').match(/\b(\d{1,2})\s+[A-Z][a-z]{2}/) || [])[1] || 15;
@@ -193,17 +207,17 @@ async function collection(scope, sub, head) {
   ${filt.length > 1 ? chips('fl', filt, v => st.f === v).replace('class="sub"', 'class="sub scroll"') : ''}
   ${regions.length > 1 ? `<div class="sub scroll" id="regs">${['All',...regions].map(r => `<button class="chip" data-v="${esc(r)}" aria-pressed="${(r==='All'&&!st.r)||st.r===r}">${esc(r === 'All' ? 'All regions' : r)}</button>`).join('')}</div>` : ''}
   <div class="prog"><div class="pk"><div class="bar"><i id="pbar"></i></div><span id="ptext"></span></div><div class="sub seg" id="kf" role="group" aria-label="Show">${KF.map(([v,l]) => `<button class="chip" data-v="${v}" aria-pressed="${st.k===v}">${l} <small></small></button>`).join('')}</div>
-  <label class="sort"><span>Sort</span><select id="sort">${SORTS.filter(([v]) => v !== 'month' || E.some(e => e.month)).map(([v,l]) => `<option value="${v}" ${st.s===v?'selected':''}>${l}</option>`).join('')}</select></label></div>
+  <span class="sortw"><label class="sort"><span>Sort</span><select id="sort">${SORTS.filter(([v]) => v !== 'month' || E.some(e => e.month)).map(([v,l]) => `<option value="${v}" ${st.s===v?'selected':''}>${l}</option>`).join('')}</select></label><span id="dirw">${dirBtn()}</span></span></div>
   <div class="grid" id="grid"></div>${k === 'disasters' ? '' : patterns(d.patterns, ptitle || 'Patterns behind ' + d.title.toLowerCase())}`;
   let shown = [];
   if (st.s === 'month' && !E.some(e => e.month)) st.s = 'suggested';
-  const extra = {scores: await (st.s === 'strange' ? scoresP() : null), added: await (st.s === 'new' ? load('added') : null)};
+  const extra = {scores: await (st.s === 'novelty' ? scoresP() : null), added: await (st.s === 'new' ? load('added') : null)};
   const draw = () => {
     const L = E.filter(e => (!st.f || (typed ? e.type === st.f : (e.tags||[]).includes(st.f))) && (!st.r || e.region === st.r) && (st.k === 'all' || (st.k === 'known') === known.has(kid(file, e))) && hit(e));
     document.getElementById('count').textContent = L.length === E.length ? '' : `${L.length} shown`;
     sortList(L, file, E, extra);
     shown = L;
-    document.getElementById('grid').innerHTML = L.length ? L.map(e => card(e, typed ? T : null, file, st.s === 'strange' && extra.scores?.[kid(file, e)])).join('') : `<p class="empty">${st.k === 'all' ? 'Nothing matches.' : `No ${st.k === 'known' ? 'known' : 'unknown'} items here${st.q || st.f || st.r ? ' with these filters' : ''}.`}</p>`;
+    document.getElementById('grid').innerHTML = L.length ? L.map(e => card(e, typed ? T : null, file, st.s === 'novelty' && extra.scores?.[kid(file, e)])).join('') : `<p class="empty">${st.k === 'all' ? 'Nothing matches.' : `No ${st.k === 'known' ? 'known' : 'unknown'} items here${st.q || st.f || st.r ? ' with these filters' : ''}.`}</p>`;
     prog();
   };
   let resort;
@@ -236,8 +250,10 @@ async function collection(scope, sub, head) {
   grid.onkeydown = ev => { if ((ev.key === 'Enter' || ev.key === ' ') && ev.target.classList.contains('card')) { ev.preventDefault(); open(ev.target); } };
   const kf = document.getElementById('kf');
   kf.onclick = e => { const b = e.target.closest('[data-v]'); if (!b) return; st.k = b.dataset.v; savePref(); kf.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', c.dataset.v === st.k)); draw(); };
-  document.getElementById('sort').onchange = async e => { st.s = e.target.value; savePref();
-    if (st.s === 'strange') extra.scores = await scoresP(); if (st.s === 'new') extra.added = await load('added'); draw(); };
+  document.getElementById('sort').onchange = async e => { st.s = e.target.value; st.up = false; savePref();
+    document.getElementById('dirw').innerHTML = dirBtn();
+    if (st.s === 'novelty') extra.scores = await scoresP(); if (st.s === 'new') extra.added = await load('added'); draw(); };
+  document.getElementById('dirw').onclick = e => { if (!e.target.closest('#dir')) return; st.up = !st.up; savePref(); document.getElementById('dirw').innerHTML = dirBtn(); draw(); };
   const fl = document.getElementById('fl');
   if (fl) fl.onclick = e => { const b = e.target.closest('[data-v]'); if (!b) return; st.f = st.f === b.dataset.v ? null : b.dataset.v; fl.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', c.dataset.v === st.f)); draw(); };
   const rg = document.getElementById('regs');
