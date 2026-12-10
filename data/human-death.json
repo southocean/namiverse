@@ -1,0 +1,612 @@
+{
+ "category": "death",
+ "title": "Death and the dead",
+ "intro": "Every human culture has to solve the same two problems: what to do with a dead body, and how to live with the gap a person leaves behind. Their answers range from feeding corpses to vultures and keeping embalmed relatives in the spare room to launching ashes into orbit. These extremes show how geography, belief, money and grief shape the final act of a life.",
+ "types": {
+  "disposal": {
+   "l": "Disposal of the body",
+   "c": "#a83226",
+   "d": "Radical ways to return a corpse to earth, air, water or scavengers, including Tibetan sky burial, Zoroastrian Towers of Silence, Sagada hanging coffins and Yanomami funerary ash-eating."
+  },
+  "close": {
+   "l": "Keeping the dead close",
+   "c": "#5b4b7a",
+   "d": "Customs that keep the dead inside the home or village rather than out of sight, from Toraja embalmed relatives and Anga smoked mummies to the Capuchin Catacombs and Victorian post-mortem photos."
+  },
+  "mourning": {
+   "l": "Mourning and grief",
+   "c": "#1f6f78",
+   "d": "Public, physical or hired expressions of sorrow, from Dani finger amputation and Luo Tero Buru cattle drives to Taiwanese funeral strippers and New Orleans jazz funerals."
+  },
+  "preparing": {
+   "l": "Preparing for death",
+   "c": "#9e560a",
+   "d": "Steps the living take before they die to control their ending or send-off, including Japanese sokushinbutsu self-mummification, Jain sallekhana, Ghanaian fantasy coffins and Swedish death cleaning."
+  },
+  "afterlife": {
+   "l": "Afterlife care",
+   "c": "#2f5d3a",
+   "d": "Supplying, guiding or settling the dead in the next world, from Chinese joss paper mansions and ghost marriages to Balinese Ngaben towers and Egyptian shabti servants."
+  },
+  "modern": {
+   "l": "Modern death",
+   "c": "#334e73",
+   "d": "New scientific, ecological and commercial ways of handling human remains, including forensic body farms, coral reef balls, human composting, cryonics and space burials."
+  }
+ },
+ "entries": [
+  {
+   "name": "Tibetan sky burial (Jhator)",
+   "where": "Tibet and Qinghai, Tibetan Buddhists",
+   "region": "East Asia",
+   "when": "Ongoing",
+   "type": "disposal",
+   "what": "A corpse is carried before dawn to a high rocky charnel ground, sliced open by specialist body-breakers called rogyapas, and fed to Himalayan griffon vultures. Once the flesh is gone, the bones are smashed with mallets and mixed with barley flour so the birds eat every last scrap. The whole process is usually finished in a few hours.",
+   "why": "Documented since at least the 12th century, sky burial solves a practical problem on the Tibetan plateau, where ground above 4,000 metres is frozen rock and firewood is scarce. In Vajrayana Buddhism, the body is an empty shell once the spirit leaves, so feeding it to wild animals is a final act of generosity.",
+   "tags": [
+    "vultures",
+    "buddhism",
+    "high-altitude",
+    "scavengers"
+   ]
+  },
+  {
+   "name": "Zoroastrian Towers of Silence (Dakhma)",
+   "where": "Mumbai, India and Yazd, Iran, Zoroastrians",
+   "region": "South & West Asia",
+   "when": "Ancient to ongoing",
+   "type": "disposal",
+   "what": "Dead Zoroastrians are laid naked on the flat, open-topped roofs of circular stone towers in three concentric rings: men on the outside, women in the middle and children at the centre. Vultures strip the flesh and the sun bleaches the bones before attendants sweep them into a central lime pit. After India lost over 99 per cent of its vultures in the 1990s to the cattle drug diclofenac, Mumbai's Parsi community installed giant solar concentrators to dry bodies instead.",
+   "why": "Zoroastrian scripture treats corpses as ritually impure and forbids contaminating sacred earth, fire or water with them. Iran banned the towers in the 1970s, but Mumbai's Doongerwadi forest towers remain in active use.",
+   "tags": [
+    "vultures",
+    "purity",
+    "towers",
+    "ecology"
+   ]
+  },
+  {
+   "name": "Hanging coffins of Sagada",
+   "where": "Mountain Province, Philippines, Igorot people",
+   "region": "Southeast Asia",
+   "when": "Ancient to recent",
+   "type": "disposal",
+   "what": "Hollowed-out pine coffins are wedged into crevices or bolted onto metal pegs high on sheer limestone cliffs in Echo Valley, Sagada. Many coffins are only about one metre long, so the dead were folded into a foetal position, with bones sometimes broken to fit, after being tied to a wooden death chair during the wake. A similar cliff-coffin tradition was practised by the Bo people of Sichuan, China, over 2,000 years ago.",
+   "why": "Igorot elders believed placing bodies high on cliffs brought the soul closer to ancestral spirits while keeping corpses safe from floods, dogs and headhunters. Only a handful of elders still request cliff burial today, as most families now use conventional cemeteries.",
+   "tags": [
+    "cliffs",
+    "coffins",
+    "highlands",
+    "ancestors"
+   ]
+  },
+  {
+   "name": "Yanomami funerary ash-eating",
+   "where": "Amazon rainforest, Brazil and Venezuela, Yanomami people",
+   "region": "Americas",
+   "when": "Ongoing in remote villages",
+   "type": "disposal",
+   "what": "After a death, the body is burned in the forest and the charred bones are collected and pounded into a fine grey powder in a wooden mortar. Relatives mix the ash into a thick fermented plantain soup and drink it together in a solemn ceremony. Every possession of the dead person is burned and their name is never spoken again.",
+   "why": "Documented by anthropologists since the 1950s, the rite is an act of love rather than violence. The Yanomami believe consuming the ashes frees the soul from the corpse and keeps the person's vital energy safely inside the living community instead of rotting in the earth.",
+   "tags": [
+    "endocannibalism",
+    "ashes",
+    "amazon",
+    "cremation"
+   ]
+  },
+  {
+   "name": "Trunyan open-air tree burial",
+   "where": "Lake Batur, Bali, Indonesia, Bali Aga people",
+   "region": "Southeast Asia",
+   "when": "Ongoing",
+   "type": "disposal",
+   "what": "Unlike other Balinese Hindus who cremate their dead, villagers in Trunyan row corpses across Lake Batur to a tiny lakeside graveyard and lay them unburied on the ground inside woven bamboo cages. There are only eleven cages, tucked beneath a giant ancient tree called Taru Menyan, meaning fragrant tree. When a new body arrives, the oldest skeleton is removed and its skull is stacked on a stone shelf.",
+   "why": "Locals say the scent of the Taru Menyan tree completely masks the smell of rotting flesh, though visitors note that the constant breeze off the lake may also help. Only married villagers who died naturally qualify; unmarried people and accident victims are buried elsewhere.",
+   "tags": [
+    "open-air",
+    "skulls",
+    "trees",
+    "bali"
+   ]
+  },
+  {
+   "name": "Hollow-log and platform burial (Larrakitj)",
+   "where": "Arnhem Land, Australia, Yolngu people",
+   "region": "Oceania",
+   "when": "Historic to ongoing",
+   "type": "disposal",
+   "what": "Traditionally, the Yolngu laid a dead person on a raised bark platform high in tree branches, leaving the body exposed until wind, sun and birds stripped the flesh away. Months later, relatives gathered the clean bones, painted them with red ochre and sealed them inside a tall, termite-hollowed eucalyptus trunk called a larrakitj, painted with clan designs. The pole was stood upright in the bush and left to weather back into the earth.",
+   "why": "The two-stage burial matched the journey of the spirit back to its ancestral homeland. Today modern health laws end platform exposure, but decorated larrakitj poles are still made as memorials and sold as major works of Aboriginal art.",
+   "tags": [
+    "two-stage",
+    "bones",
+    "ochre",
+    "australia"
+   ]
+  },
+  {
+   "name": "Toraja living with the dead (To Makula')",
+   "where": "South Sulawesi, Indonesia, Toraja people",
+   "region": "Southeast Asia",
+   "when": "Ongoing",
+   "type": "close",
+   "what": "When a Toraja relative dies, the body is embalmed with formalin and kept inside the family house for months or even several years until the family can afford the grand Rambu Solo funeral. During this time, the corpse is called to makula', meaning a sick person, and is dressed, spoken to daily and brought plates of rice, coffee and cigarettes. Children grow up visiting dead grandparents in the back room as if they were simply asleep.",
+   "why": "Toraja tradition holds that a person is not truly dead until the first water buffalo is sacrificed at their funeral, which can cost tens of thousands of pounds. Modern formalin has made it easier to keep bodies indoors for years without decay.",
+   "tags": [
+    "embalming",
+    "household",
+    "indonesia",
+    "buffalo"
+   ]
+  },
+  {
+   "name": "Anga smoked mummies",
+   "where": "Morobe Province, Papua New Guinea, Anga people",
+   "region": "Oceania",
+   "when": "19th to mid-20th century",
+   "type": "close",
+   "what": "For up to three months after death, villagers smoked respected elders and warriors over slow bamboo fires inside a sealed hut, draining body fluids through bamboo tubes and coating the skin with red ochre and clay to keep insects out. Once dried into a dark, leathery shell, the seated mummies were tied onto bamboo frames along high cliff ledges overlooking the village. Descendants still climb up to repair loosened joints and introduce newborn children to their ancestors.",
+   "why": "Keeping the mummified elders perched above the valley allowed them to watch over the living and protect village land. Missionaries and colonial officials discouraged the practice in the 1950s, though a few families quietly revived it in later decades.",
+   "tags": [
+    "mummies",
+    "smoke",
+    "cliffs",
+    "ancestors"
+   ]
+  },
+  {
+   "name": "Capuchin Catacombs of Palermo",
+   "where": "Palermo, Sicily, Italy, Capuchin friars",
+   "region": "Europe",
+   "when": "1599 to 1920",
+   "type": "close",
+   "what": "Roughly 8,000 mummified bodies line the underground corridors of a Capuchin monastery, hung upright on walls or laid in open niches in their best clothes. The dead are sorted into separate halls for priests, doctors, women, virgins and children, including two-year-old Rosalia Lombardo, embalmed in 1920 and still remarkably lifelike. Friars dried bodies for eight months on ceramic racks in sealed rooms, washed them in vinegar and stuffed them with straw.",
+   "why": "The custom started in 1599 when friars noticed that a dead brother had naturally mummified in their crypt. Wealthy Palermo families soon paid to be displayed there, visiting on Sundays to pray, chat and change their relatives' outfits.",
+   "tags": [
+    "catacombs",
+    "mummies",
+    "monastery",
+    "display"
+   ]
+  },
+  {
+   "name": "Victorian post-mortem photography",
+   "where": "Britain, Europe and North America",
+   "region": "Worldwide",
+   "when": "1840s to 1910s",
+   "type": "close",
+   "what": "Grieving families dressed their dead relatives, especially infants and young children, and posed them for formal studio portraits, sometimes nestled beside living siblings or propped in chairs with eyes painted onto the print. Because early daguerreotypes required long exposures, the dead often appeared sharper than the slightly blurred living relatives beside them. Contrary to popular internet myth, heavy iron neck stands were standard studio kit for living sitters, not devices to hold up corpses.",
+   "why": "In an era of high child mortality and costly photography, a post-mortem picture was often the only likeness a family would ever own. As snapshot cameras became cheap in the early 20th century, the practice faded.",
+   "tags": [
+    "photography",
+    "victorian",
+    "keepsakes",
+    "portraits"
+   ]
+  },
+  {
+   "name": "Chinchorro artificial mummies",
+   "where": "Atacama Desert, Chile and Peru, Chinchorro people",
+   "region": "Americas",
+   "when": "c. 5050 to 1800 BCE",
+   "type": "close",
+   "what": "Two thousand years before Egypt's first pharaohs, coastal fishing communities flayed their dead, stripped the flesh from the bones, reinforced the skeleton with wooden sticks and reeds, and rebuilt the body with clay, ash and sea-lion skin. Early mummies were painted black with manganese and later ones bright red with ochre, wearing clay masks and human-hair wigs. Unlike Egypt, the Chinchorro mummified everyone, including stillborn babies and foetuses, and kept them above ground for years.",
+   "why": "Archaeologists have found high levels of natural arsenic in Atacama drinking water from that era, which causes miscarriages and infant deaths. One leading theory suggests that grief over losing so many babies drove the community to preserve them and keep them close.",
+   "tags": [
+    "mummies",
+    "prehistoric",
+    "desert",
+    "clay"
+   ]
+  },
+  {
+   "name": "Sedlec Ossuary (Bone Church)",
+   "where": "Kutná Hora, Czechia",
+   "region": "Europe",
+   "when": "1511 to 1870 (ongoing site)",
+   "type": "close",
+   "what": "A small Catholic chapel beneath a cemetery church holds the bones of an estimated 40,000 to 70,000 people, arranged into four giant pyramids, chalices, garlands and a chandelier containing at least one of every bone in the human body. A large coat of arms of the noble Schwarzenberg family is built entirely from skulls, femurs and hip bones, complete with a bone raven pecking at a skull.",
+   "why": "After an abbot scattered a handful of soil from Jerusalem onto the graveyard in 1278, people from across Central Europe wanted to be buried there, swollen further by the Black Death and Hussite wars. When space ran out, older graves were dug up, and in 1870 woodcarver František Rint bleached and wired the stacked bones into permanent decor.",
+   "tags": [
+    "bones",
+    "ossuary",
+    "chapel",
+    "plague"
+   ]
+  },
+  {
+   "name": "Dani finger amputation (Ikipalin)",
+   "where": "Baliem Valley, Papua, Indonesia, Dani people",
+   "region": "Oceania",
+   "when": "Historic (banned in recent decades)",
+   "type": "mourning",
+   "what": "Whenever a close family member died, Dani women cut off the top joint of one of their own fingers. A cord was tied tightly around the finger to numb it before the tip was sliced off with a stone blade or bitten off by a relative, then cauterised with ash and wrapped in leaves. Elderly Dani women in the highlands can still be seen missing the tips of six or more fingers.",
+   "why": "The Dani believed physical pain made grief real and kept the dead person's spirit from lingering angrily around the household. The Indonesian government outlawed the custom, so younger generations no longer practise it.",
+   "tags": [
+    "body-modification",
+    "pain",
+    "women",
+    "banned"
+   ]
+  },
+  {
+   "name": "Luo Tero Buru cattle drive",
+   "where": "Western Kenya, Luo people",
+   "region": "Africa",
+   "when": "Ongoing",
+   "type": "mourning",
+   "what": "Before dawn on the day after a respected elder dies, men in animal skins, feathered headdresses and body paint storm out of the homestead carrying spears and clubs, driving the family's herd of cattle into the bush at a run. Along the way they blow horns, stage mock battles and slash at bushes while women wail and sing praise songs. The procession returns covered in dust and sweat to eat and mourn together.",
+   "why": "Tero Buru literally means taking the ashes out. The Luo believe the loud, aggressive charge chases the spirit of death away from the homestead and honours the dead elder's courage and wealth.",
+   "tags": [
+    "cattle",
+    "procession",
+    "warriors",
+    "kenya"
+   ]
+  },
+  {
+   "name": "Professional mourners",
+   "where": "Egypt, India, China and Britain",
+   "region": "Worldwide",
+   "when": "Ancient to ongoing",
+   "type": "mourning",
+   "what": "Families hire strangers to weep, wail, beat their chests and sing laments at funerals so the dead receive a loud, crowded send-off. In Rajasthan, lower-caste women called rudaali dress in black and cry on cue for upper-caste families who are expected to stay stoic; in rural China, hired ku sang weepers sing tearful ballads through microphones. Even in modern Britain, agencies have offered rent-a-mourners at around £45 to £50 an hour to fill empty pews.",
+   "why": "From ancient Egyptian tomb paintings and Roman praeficae to modern agencies, hired grief solves a social problem: a quiet funeral looks shameful, as if nobody loved the deceased. Paying specialists lets a family display status and sorrow at once.",
+   "tags": [
+    "hired-grief",
+    "weeping",
+    "status",
+    "global"
+   ]
+  },
+  {
+   "name": "Taiwanese funeral strippers (Electric Flower Cars)",
+   "where": "Rural Taiwan",
+   "region": "East Asia",
+   "when": "1970s to ongoing",
+   "type": "mourning",
+   "what": "Neon-covered trucks called dianzi huache, or electric flower cars, unfold into mobile stages outside funerals, where singers and pole dancers perform in skimpy outfits to booming pop music. In 2017, the funeral of a local politician in Chiayi featured 50 pole dancers riding on the roofs of Jeeps in a kilometre-long convoy. Mourners often eat banquet food while watching the show.",
+   "why": "Taiwanese folk belief values renao, meaning hot and noisy, at funerals to honour the dead and entertain wandering spirits. Anthropologists trace the trend to the 1970s, when local gangs operated both funeral services and cabaret clubs, though police have cracked down on full nudity.",
+   "tags": [
+    "performance",
+    "trucks",
+    "noise",
+    "taiwan"
+   ]
+  },
+  {
+   "name": "New Orleans jazz funerals (Second Line)",
+   "where": "New Orleans, USA, African American communities",
+   "region": "Americas",
+   "when": "Late 19th century to ongoing",
+   "type": "mourning",
+   "what": "A brass band walks ahead of the hearse playing slow, mournful hymns on the way to the cemetery. The moment the body is laid to rest, the band breaks into upbeat jazz and the crowd bursts into dancing, known as cutting the body loose. Strangers and neighbours join the second line behind the family, twirling feathered parasols and waving white handkerchiefs through the streets.",
+   "why": "The custom blends West African funerary dancing from Dahomey and Yoruba traditions with French military brass bands and mutual-aid societies that pooled money to guarantee working-class members a dignified burial.",
+   "tags": [
+    "music",
+    "parade",
+    "dancing",
+    "brass-band"
+   ]
+  },
+  {
+   "name": "Ghanaian dancing pallbearers",
+   "where": "Prampram and Accra, Ghana",
+   "region": "Africa",
+   "when": "2000s to ongoing",
+   "type": "mourning",
+   "what": "Teams of six to eight pallbearers in sharp matching suits hoist heavy coffins onto their shoulders and perform choreographed footwork, spins and dramatic floor drops on the way to the grave. Entrepreneur Benjamin Aidoo launched the first troupe in the mid-2000s, turning a sombre job into a viral global meme in 2020. The dancers rehearse for months so the coffin stays balanced even when they crawl along the ground.",
+   "why": "In southern Ghana, funerals are major social celebrations of a long life, and families willingly pay extra for a joyous send-off. A lively procession shows respect for the dead and boosts the family's standing in the community.",
+   "tags": [
+    "dancing",
+    "pallbearers",
+    "ghana",
+    "celebration"
+   ]
+  },
+  {
+   "name": "Sokushinbutsu (self-mummification)",
+   "where": "Yamagata Prefecture, Japan, Shingon Buddhist monks",
+   "region": "East Asia",
+   "when": "11th to 19th centuries",
+   "type": "preparing",
+   "what": "Ascetic monks spent up to 3,000 days turning their own living bodies into mummies. For 1,000 days they ate only nuts and seeds to burn off body fat, then 1,000 days on pine bark, roots and a toxic tea brewed from urushi lacquer sap to poison parasites and induce vomiting. Finally, the monk was sealed alive in a stone pit with a bamboo air tube and a bell he rang daily until it went silent; the pit was opened 1,000 days later.",
+   "why": "Monks believed they were not dying but entering deep meditation to wait for the future Buddha, Maitreya, and help save humanity. Only 16 to 24 succeeded and remain enshrined in temples; the Meiji government banned the practice in 1879.",
+   "tags": [
+    "mummies",
+    "asceticism",
+    "buddhism",
+    "banned"
+   ]
+  },
+  {
+   "name": "Ghanaian fantasy coffins (Abebuu Adekai)",
+   "where": "Teshie and Accra, Ghana, Ga people",
+   "region": "Africa",
+   "when": "1950s to ongoing",
+   "type": "preparing",
+   "what": "Carpenters hand-carve bespoke wooden coffins shaped like giant fish, cocoa pods, Mercedes cars, chilli peppers, cameras, running shoes or aeroplanes, painted in glossy colours. People often choose their own design years before they die, picking a symbol of their trade, status or favourite joke. Each coffin takes several weeks to build and can cost more than a year's local wages.",
+   "why": "The Ga people believe the dead keep their social standing in the next world and should arrive in something that announces who they were. The craft began in the 1950s in workshops such as Seth Kane Kwei's, adapted from figurative palanquins once carried by chiefs.",
+   "tags": [
+    "coffins",
+    "woodcarving",
+    "status",
+    "ghana"
+   ]
+  },
+  {
+   "name": "Sallekhana (Jain ritual fasting)",
+   "where": "India, Jain community",
+   "region": "South & West Asia",
+   "when": "Ancient to ongoing",
+   "type": "preparing",
+   "what": "Elderly or terminally ill Jains take a formal public vow to stop eating and drinking in stages, moving from solid food to liquids and finally to nothing at all until they die, a process that can last weeks. Both monks and laypeople undertake it, with an estimated 200 to 300 cases a year in India. Relatives gather to chant and witness the fast.",
+   "why": "Jainism teaches that meeting death calmly without attachment burns away karma, and strictly separates sallekhana from suicide because it must be free of anger, fear or despair. In 2015 the Rajasthan High Court briefly outlawed it as suicide before India's Supreme Court stayed the ruling the same year.",
+   "tags": [
+    "fasting",
+    "jainism",
+    "law",
+    "voluntary"
+   ]
+  },
+  {
+   "name": "Swedish death cleaning (Döstädning)",
+   "where": "Sweden",
+   "region": "Europe",
+   "when": "Ongoing",
+   "type": "preparing",
+   "what": "People in their 60s and older methodically clear out their homes, giving away heirlooms, selling spare furniture and throwing out private diaries so their children are not stuck sorting through decades of clutter after they die. The word blends dö (death) and städning (cleaning) and reached a global audience after Swedish artist Margareta Magnusson published a bestselling guide in 2017 at age 84. Practitioners often keep a single small box labelled throw away for things only they care about.",
+   "why": "Rather than treating the task as gloomy, Swedes frame it as a practical, unsentimental kindness to the living. It also lets an older person watch loved ones enjoy their belongings while they are still alive.",
+   "tags": [
+    "decluttering",
+    "practical",
+    "sweden",
+    "ageing"
+   ]
+  },
+  {
+   "name": "Kashi Labh Mukti Bhawan (Death Hotel)",
+   "where": "Varanasi, India, Hindus",
+   "region": "South & West Asia",
+   "when": "1958 to ongoing",
+   "type": "preparing",
+   "what": "A 12-room charity guesthouse in Varanasi takes in dying Hindus who travel there specifically to spend their final days in the holy city. Guests pay a nominal fee or nothing at all, but there is a strict 15-day limit: if you have not died after two weeks, you are politely asked to leave so another dying person can take the bed. More than 14,500 people have died there since 1958, with priests chanting beside them and the burning ghats minutes away.",
+   "why": "Hindu tradition teaches that dying in Varanasi grants moksha, immediate release from the cycle of rebirth. Built by a wealthy industrialist family, the guesthouse offers poor pilgrims a clean room for that final passage.",
+   "tags": [
+    "hospice",
+    "pilgrimage",
+    "hinduism",
+    "varanasi"
+   ]
+  },
+  {
+   "name": "Safety coffins",
+   "where": "Germany, Britain and the USA",
+   "region": "Europe",
+   "when": "Late 18th to 19th centuries",
+   "type": "preparing",
+   "what": "Terrified of being buried alive, buyers paid for coffins fitted with air pipes, glass face windows, spring-loaded lids and cords tied to the corpse's fingers to ring a bell above the grave. More than 30 patents were filed across Europe and America, including Johann Gottfried Taberger's 1829 bell tube and Count Karnice-Karnicki's 1897 design that popped up a flag and a lamp at the slightest chest movement. Some German towns also built waiting mortuaries where bodies lay for days with bells wired to their hands.",
+   "why": "Cholera outbreaks and unreliable medical checks fuelled widespread fear of premature burial, amplified by Edgar Allan Poe's stories. No verified record exists of a safety coffin ever saving a living person, though decomposing bodies sometimes swelled and rang the bells.",
+   "tags": [
+    "inventions",
+    "buried-alive",
+    "victorian",
+    "bells"
+   ]
+  },
+  {
+   "name": "Chinese joss paper and ghost mansions",
+   "where": "China, Taiwan, Hong Kong and diaspora",
+   "region": "East Asia",
+   "when": "Ongoing",
+   "type": "afterlife",
+   "what": "Mourners burn thick stacks of hell banknotes printed in billions of dollars alongside elaborate papier-mâché replicas of luxury villas, sports cars, smartphones, passports and even paper servants. Skilled workshops craft multi-storey houses wired with tiny LED lights before families set the whole lot ablaze in metal drums. The smoke is believed to transfer the goods straight into the spirit world.",
+   "why": "Paper offerings began over 1,000 years ago during the Tang and Song dynasties as a cheaper, safer substitute for burying real bronze coins or servants. During Qingming and Hungry Ghost festivals, cities now encourage smokeless furnaces and online burning apps to cut air pollution.",
+   "tags": [
+    "paper",
+    "fire",
+    "money",
+    "offerings"
+   ]
+  },
+  {
+   "name": "Balinese Ngaben cremation towers",
+   "where": "Bali, Indonesia, Balinese Hindus",
+   "region": "Southeast Asia",
+   "when": "Ongoing",
+   "type": "afterlife",
+   "what": "Families build towering multi-tiered bamboo and papier-mâché structures called bade, sometimes over 20 metres high for royal funerals, carried by dozens of men along crowded roads. At every crossroads, bearers spin the tower three times to confuse the dead person's spirit so it cannot find its way back home. The corpse is then transferred into a huge carved wooden bull or lion sarcophagus and burned before the ashes are scattered at sea.",
+   "why": "Balinese Hindus believe fire releases the soul from the body so it can reincarnate. Because a full Ngaben is hugely expensive, ordinary villages often bury the dead temporarily and hold mass cremations every few years to share the cost.",
+   "tags": [
+    "cremation",
+    "towers",
+    "bali",
+    "reincarnation"
+   ]
+  },
+  {
+   "name": "Ancient Egyptian shabti servants",
+   "where": "Ancient Egypt",
+   "region": "Africa",
+   "when": "c. 2000 to 30 BCE",
+   "type": "afterlife",
+   "what": "Wealthy Egyptians packed their tombs with hundreds of tiny mummy-shaped figurines made of blue-green faience, wood or stone, inscribed with Spell 6 of the Book of the Dead. By the New Kingdom, a full set numbered 401 figures: 365 workers, one for each day of the year, plus 36 overseers; Pharaoh Taharqa's pyramid in Sudan held over 1,070. Each miniature figure carried tiny hoes and seed baskets.",
+   "why": "Egyptians believed the gods could summon the dead to dig irrigation canals and haul sand in the Field of Reeds. The word shabti means answerer: when the dead person's name was called for hard labour, a figurine magically sprang to life and shouted, Here I am!",
+   "tags": [
+    "figurines",
+    "egypt",
+    "tombs",
+    "labour"
+   ]
+  },
+  {
+   "name": "Yoruba Egungun ancestor masquerades",
+   "where": "Nigeria and Benin, Yoruba people",
+   "region": "Africa",
+   "when": "Ongoing",
+   "type": "afterlife",
+   "what": "Performers wrapped head to toe in heavy layers of bright cloth, beads and fine netting whirl through town streets, leaving not a single square centimetre of skin visible. Speaking in raspy, disguised voices, they dance and deliver advice while attendants with switches keep onlookers back, because touching an Egungun is strictly forbidden. Each elaborate costume is a family heirloom passed down for generations.",
+   "why": "The Yoruba believe the masquerader is literally possessed by returning ancestors visiting from the spirit world. Held at funerals and annual festivals, Egungun ceremonies let communities honour the dead, settle local disputes and receive ancestral blessings.",
+   "tags": [
+    "masquerade",
+    "ancestors",
+    "dance",
+    "west-africa"
+   ]
+  },
+  {
+   "name": "Forensic body farms",
+   "where": "Knoxville, Tennessee, USA (and Australia and the Netherlands)",
+   "region": "Americas",
+   "when": "1981 to ongoing",
+   "type": "modern",
+   "what": "Donated human corpses are left outdoors in fenced woods, car boots, shallow graves and water tanks so forensic scientists can log exactly how bodies decay across seasons, soils and insect cycles. Anthropologist William Bass opened the first site at the University of Tennessee in 1981 after misjudging the age of a Civil War body. At least ten facilities now operate worldwide, including Australia's AFTER site near Sydney, supplied by thousands of living volunteers who sign up in advance.",
+   "why": "Before body farms, police had very little hard data on how fast human tissue breaks down outdoors, making time-of-death estimates guesswork. The research now underpins murder investigations and mass-disaster identification worldwide.",
+   "tags": [
+    "forensics",
+    "science",
+    "decomposition",
+    "donation"
+   ]
+  },
+  {
+   "name": "Memorial coral reef balls",
+   "where": "Florida and coastal USA",
+   "region": "Americas",
+   "when": "1998 to ongoing",
+   "type": "modern",
+   "what": "Cremated human ashes are mixed into pH-neutral marine concrete and cast into hollow, perforated domes weighing up to 1,800 kilograms. Relatives can press handprints and bronze plaques into the wet cement before divers lower the dome onto the seabed. Launched by Eternal Reefs in 1998, more than 3,000 memorial reefs now sit off the US coast, quickly colonised by sponges, coral and reef fish.",
+   "why": "The idea began when two Florida divers noticed that concrete artificial reefs attracted marine life and realised cremated remains could fund ocean restoration. It appeals to sailors, divers and families looking for an ecological alternative to a graveyard plot.",
+   "tags": [
+    "ocean",
+    "coral",
+    "ashes",
+    "ecology"
+   ]
+  },
+  {
+   "name": "Human composting (Terramation)",
+   "where": "Washington State and other US states",
+   "region": "Americas",
+   "when": "2019 to ongoing",
+   "type": "modern",
+   "what": "An unembalmed body is placed inside a reusable steel cylinder packed with wood chips, alfalfa and straw, where naturally occurring microbes heat the vessel to 55 to 65 degrees Celsius. Within 30 to 45 days, the body breaks down into roughly one cubic metre of dark, nutrient-rich soil, with the remaining bones ground and mixed back in. Families can take home a few bags for their garden and donate the rest to forest conservation.",
+   "why": "Washington became the first US state to legalise natural organic reduction in 2019, followed by more than ten others, driven by worries over the carbon emissions of cremation and the concrete and embalming fluids used in modern cemeteries.",
+   "tags": [
+    "composting",
+    "soil",
+    "green-burial",
+    "climate"
+   ]
+  },
+  {
+   "name": "Cryonics (freezing the dead)",
+   "where": "Arizona and Michigan, USA (and Russia)",
+   "region": "Americas",
+   "when": "1967 to ongoing",
+   "type": "modern",
+   "what": "Within minutes of legal death, standby teams cool the body, pump cryoprotectant antifreeze through the blood vessels to stop ice crystals forming, and lower it to minus 196 degrees Celsius inside a liquid nitrogen tank. Clients can preserve their whole body or just their severed head, known as neuro-preservation, at prices ranging from roughly $28,000 to $200,000. Around 500 people are currently stored worldwide, starting with psychology professor James Bedford in 1967.",
+   "why": "Cryonicists bet that future medical technology will be able to repair cellular damage, cure ageing and revive preserved brains. Mainstream neuroscientists remain deeply sceptical and no frozen human has ever been revived.",
+   "tags": [
+    "freezing",
+    "science-fiction",
+    "liquid-nitrogen",
+    "preservation"
+   ]
+  },
+  {
+   "name": "Space burials",
+   "where": "USA (launched globally)",
+   "region": "Worldwide",
+   "when": "1992 to ongoing",
+   "type": "modern",
+   "what": "Between one and seven grams of a person's cremated ashes are sealed inside a lipstick-sized aluminium capsule and flown as secondary payload on commercial rockets into suborbital space, Earth orbit, the Moon or deep space. Star Trek creator Gene Roddenberry was among the first flown in 1992, and geologist Eugene Shoemaker's ashes reached the Moon aboard NASA's Lunar Prospector in 1999. Prices start around $3,000 for a brief hop and pass $12,000 for lunar or deep-space flights.",
+   "why": "Commercial spaceflight opened a new frontier for memorials, letting space enthusiasts and grieving families send a symbolic trace of a loved one beyond Earth. Orbiting capsules eventually fall back and burn up in the atmosphere like shooting stars.",
+   "tags": [
+    "space",
+    "rockets",
+    "ashes",
+    "memorial"
+   ]
+  },
+  {
+   "name": "Alkaline hydrolysis (Water cremation)",
+   "where": "USA, Canada, South Africa and UK",
+   "region": "Worldwide",
+   "when": "2011 to ongoing",
+   "type": "modern",
+   "what": "Instead of flame, a body is sealed inside a pressurised stainless-steel chamber filled with warm water and potassium hydroxide heated to about 150 degrees Celsius. In three to four hours, all soft tissue dissolves into a sterile amber liquid that is cooled and released into the local sewer system, leaving soft white bones that are dried and ground into pale ash for the family. Archbishop Desmond Tutu chose the process in Cape Town in 2022.",
+   "why": "First developed in the 19th century to process animal carcasses, water cremation uses roughly a tenth of the energy of flame cremation and releases no mercury from dental fillings. It is now legal in more than half of US states, several Canadian provinces and South Africa, with UK trials underway.",
+   "tags": [
+    "water",
+    "chemistry",
+    "green-burial",
+    "cremation"
+   ]
+  }
+ ],
+ "patterns": {
+  "intro": "Across every continent and century, death customs look bizarre only until you see the practical and social problems they are built to solve.",
+  "sections": [
+   {
+    "h": "The forces behind these extremes",
+    "items": [
+     {
+      "b": "Geography picks the method",
+      "t": "Frozen rock and scarce firewood pushed Tibetans towards sky burial, sheer limestone cliffs shaped Sagada's hanging coffins, and the bone-dry Atacama Desert let Chinchorro mummies survive for 7,000 years."
+     },
+     {
+      "b": "Purity rules outlaw ordinary burial",
+      "t": "When a culture treats corpses as ritually polluting, standard graves become impossible. Zoroastrians built Towers of Silence to protect earth and fire, while Balinese Ngaben uses fire to free the soul."
+     },
+     {
+      "b": "Social death lags behind biological death",
+      "t": "Many societies treat dying as a slow handover rather than a single moment. Toraja families keep embalmed relatives as sick people for years, Yolngu waited for flesh to leave the bones, and Chinese ghost marriages assume a lonely spirit still needs a spouse."
+     },
+     {
+      "b": "Status follows you past the grave",
+      "t": "Ghanaian car-shaped coffins, Egyptian shabti servants, Chinese paper mansions and dancing pallbearers all turn a funeral into proof of who you were, and make sure you stay comfortable in the next world."
+     },
+     {
+      "b": "Grief demands noise, pain or witnesses",
+      "t": "Private sorrow rarely feels enough. From Dani finger amputation and Luo cattle drives to hired Rudaali weepers and Taiwanese electric flower cars, communities make loss loud and visible so nobody grieves alone."
+     },
+     {
+      "b": "New technology rewrites the ending",
+      "t": "Formalin stretched Toraja home wakes into years, liquid nitrogen created cryonics, and commercial rockets turned a few grams of ash into space burials."
+     }
+    ]
+   },
+   {
+    "h": "How to invent a believable death custom for a fictional world",
+    "items": [
+     {
+      "b": "Start with what is scarce",
+      "t": "Ask whether your setting lacks timber, soil, fresh water or space. A treeless plateau, a floating city or a starship will quickly invent a disposal method no woodland village would ever consider."
+     },
+     {
+      "b": "Pick one element a corpse must not touch",
+      "t": "Make soil, river water, stone or fire sacred and easily defiled. One strict purity rule immediately forces strange architecture, specialist handlers and awkward workarounds."
+     },
+     {
+      "b": "Separate physical death from social death",
+      "t": "Decide when a person officially leaves the community: at the last breath, after the flesh rots, or only once the family pays off a debt. That waiting period is where the most memorable rituals live."
+     },
+     {
+      "b": "Give the afterlife a practical problem",
+      "t": "If the dead still have to farm, pay taxes, travel or keep warm, the living will invent substitutes, just like Egyptian shabti figures, Chinese hell banknotes or Ghanaian fantasy coffins."
+     },
+     {
+      "b": "Add friction with laws, money or nature",
+      "t": "Real customs collide with the modern world: vultures vanish in Mumbai, governments ban Dani finger cutting, and ghost marriages fuel black markets. A custom under pressure feels lived-in."
+     },
+     {
+      "b": "Include the boring rules",
+      "t": "Name the price, the waiting limit, who is excluded and who cleans up afterwards. Trunyan's eleven bamboo cages and Varanasi's 15-day stay limit are the tiny practical rules that make a whole culture believable."
+     }
+    ]
+   }
+  ]
+ }
+}

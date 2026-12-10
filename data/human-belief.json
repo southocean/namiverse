@@ -1,0 +1,597 @@
+{
+ "category": "belief",
+ "title": "Belief and magic",
+ "intro": "From walking barefoot over glowing embers to waiting decades for a mythical American soldier, human belief regularly pushes past pain, law and common sense. These rituals, cults, panics and spells show what people will build, endure or fear when they try to bargain with the unseen.",
+ "types": {
+  "possession": {
+   "l": "Possession and trance",
+   "c": "#8c237c",
+   "d": "Rites where a god, spirit or altered state takes over the body, letting people dance on coals (Anastenaria), chew glass (Kuda Lumping), hold rattlesnakes (Appalachian snake handling) or become living deities (Theyyam)."
+  },
+  "cult": {
+   "l": "Cults and new religions",
+   "c": "#c92a2a",
+   "d": "Fresh faiths born from war, visions or charismatic leaders, from Vanuatu's John Frum and Prince Philip movements to Vietnam's Cao Dai and the deadly apocalyptic sects Heaven's Gate and Aum Shinrikyo."
+  },
+  "superstition": {
+   "l": "Superstition and taboo",
+   "c": "#b85e00",
+   "d": "Everyday fears and mass panics that reshape architecture, medicine and street life, including Tetraphobia, South Korean fan death, the Kuchisake-onna panic and Koro."
+  },
+  "pilgrimage": {
+   "l": "Pilgrimage and penance",
+   "c": "#1b7f56",
+   "d": "Hard journeys and physical ordeals undertaken for grace, vows or purification, such as the Mount Kailash kora, Croagh Patrick's barefoot climb and Good Friday crucifixions in San Pedro Cutud."
+  },
+  "magic": {
+   "l": "Magic and witchcraft",
+   "c": "#2c3ec4",
+   "d": "Spells, charms, fetish markets and the deadly hunt for sorcerers, from Akodessewa's animal-skull stalls and Icelandic Galdrastafir to Gambaga's witch camps and Sanguma killings."
+  },
+  "spirits": {
+   "l": "Spirits and the dead",
+   "c": "#4f4c61",
+   "d": "Extreme ways of bargaining with mortality and ghosts, from Japan's self-mummifying Sokushinbutsu monks and Chinese ghost marriages to Santa Muerte shrines and Romanian strigoi exhumations."
+  }
+ },
+ "entries": [
+  {
+   "name": "Theyyam",
+   "where": "Northern Kerala, India",
+   "region": "South & West Asia",
+   "when": "Nov to May",
+   "type": "possession",
+   "what": "Performers from Dalit and lower-caste communities spend hours painting their faces and strapping on bamboo headdresses up to 6 metres tall, then dance into trance as living Hindu gods. Over 400 distinct Theyyam deities exist, some leaping through glowing bonfire embers. For the duration of the rite, upper-caste landowners bow at the performers' feet and ask for blessings.",
+   "why": "Rooted in pre-Vedic hero and ancestor worship across the Malabar coast, Theyyam gave oppressed communities a rare sacred authority. Because the gods speak through lower-caste bodies, the ritual temporarily flips rigid social hierarchies and survives in hundreds of village shrines.",
+   "tags": [
+    "trance",
+    "caste",
+    "fire",
+    "gods"
+   ]
+  },
+  {
+   "name": "Zar spirit possession",
+   "where": "Ethiopia, Sudan and Egypt",
+   "region": "Africa",
+   "when": "Ongoing",
+   "type": "possession",
+   "what": "In drumming and incense ceremonies led mostly by women, participants sway violently as a zar spirit takes hold of them. Unlike Christian or Islamic exorcisms, the goal is never to expel the spirit, which is considered impossible. Instead, the possessed person negotiates with it, often demanding fine clothes, perfume, jewellery or special food on the spirit's behalf.",
+   "why": "Documented since at least the 18th century in the Horn of Africa and spread along Red Sea trade routes, Zar gives women in patriarchal households a socially accepted outlet for distress. Husbands who refuse a spirit's demands risk bringing misfortune on the family.",
+   "tags": [
+    "trance",
+    "women",
+    "spirits",
+    "healing"
+   ]
+  },
+  {
+   "name": "Appalachian snake handling",
+   "where": "Eastern USA",
+   "region": "Americas",
+   "when": "Ongoing (since c. 1910)",
+   "type": "possession",
+   "what": "During loud, ecstatic services in small Holiness Pentecostal churches, worshippers lift live rattlesnakes, copperheads and cottonmouths with bare hands. Some believers also pass flames over their skin or drink diluted strychnine. More than 100 documented deaths from snakebites have occurred since the early 20th century, including several pastors.",
+   "why": "The practice took shape around 1909 in Tennessee under preacher George Went Hensley, based on a literal reading of Mark 16:17-18, which promises believers can take up serpents without harm. Despite bans in most Appalachian states other than West Virginia, a few dozen rural congregations still handle snakes as proof of the Holy Spirit.",
+   "tags": [
+    "snakes",
+    "christianity",
+    "danger",
+    "ecstasy"
+   ]
+  },
+  {
+   "name": "Candomble orixa possession",
+   "where": "Bahia, Brazil",
+   "region": "Americas",
+   "when": "Ongoing",
+   "type": "possession",
+   "what": "Inside sacred houses called terreiros, initiates dance in circles to three consecrated drums until a Yoruba, Fon or Bantu deity, known as an orixa, 'mounts' their body. Once possessed, the dancer's posture, voice and expression shift completely to match the god, whether a fierce warrior wielding a sword or a calm river spirit. Initiates later say they remember nothing of the hours spent in trance.",
+   "why": "Candomble formed in 19th-century Brazil among enslaved West and Central Africans who hid their deities behind Catholic saints to survive colonial bans. Police raided terreiros well into the 20th century, yet the faith survived as a cornerstone of Afro-Brazilian identity.",
+   "tags": [
+    "trance",
+    "drums",
+    "syncretism",
+    "diaspora"
+   ]
+  },
+  {
+   "name": "Anastenaria firewalking",
+   "where": "Northern Greece and southern Bulgaria",
+   "region": "Europe",
+   "when": "21 to 23 May",
+   "type": "possession",
+   "what": "To the steady beat of drums and bagpipes, barefoot villagers clutching framed icons of Saints Constantine and Helen dance across a bed of glowing oak embers for up to half an hour. Known as Nestinarstvo in Bulgaria, the dancers enter a trance-like state and claim the saints cool the coals beneath their feet. Scientists note that dry embers conduct heat poorly if feet keep moving, though burns still happen.",
+   "why": "Local legend says villagers first walked through flames to rescue sacred icons from a burning church in Kosti in the Middle Ages. The Greek Orthodox Church condemned the rite for centuries as pagan, yet refugees carried it into northern Greece in the 1920s and kept it alive.",
+   "tags": [
+    "firewalking",
+    "icons",
+    "trance",
+    "orthodox"
+   ]
+  },
+  {
+   "name": "Kuda Lumping",
+   "where": "Java, Indonesia",
+   "region": "Southeast Asia",
+   "when": "Ongoing",
+   "type": "possession",
+   "what": "Dancers straddling flat horses woven from painted bamboo gallop to hypnotic gamelan music until a spirit handler, the pawang, calls spirits into them. Once in trance, performers chew broken lightbulbs, peel raw coconuts with their teeth, eat live coals or let themselves be whipped without flinching. At the end, the pawang whispers prayers and splashes water to pull them back to normal consciousness.",
+   "why": "The dance blends Javanese spirit beliefs with stories of historical cavalry resisting Dutch colonial troops. Today it serves as village entertainment, rite of protection and display of spiritual power across Java and parts of Malaysia.",
+   "tags": [
+    "trance",
+    "glass",
+    "dance",
+    "spirits"
+   ]
+  },
+  {
+   "name": "John Frum movement",
+   "where": "Tanna Island, Vanuatu",
+   "region": "Oceania",
+   "when": "Ongoing (since late 1930s)",
+   "type": "cult",
+   "what": "Every 15 February, villagers in Sulphur Bay raise the American flag and march in formation carrying sharpened bamboo rifles with 'USA' painted on their chests. They await the return of John Frum, a messianic figure dressed in a US uniform who they believe will bring ships and planes loaded with cargo. Red wooden crosses stand in villages as beacons for his arrival.",
+   "why": "The movement began in the late 1930s as a pushback against European missionaries and colonial rule, then surged when tens of thousands of US troops arrived in the New Hebrides in 1942 with staggering supplies. Whether John Frum was ever a real person or an invented spirit remains disputed, but the faith still holds a seat in Vanuatu's cultural life.",
+   "tags": [
+    "cargo cult",
+    "colonialism",
+    "messiah",
+    "island"
+   ]
+  },
+  {
+   "name": "Prince Philip Movement",
+   "where": "Yaohnanen, Tanna Island, Vanuatu",
+   "region": "Oceania",
+   "when": "Ongoing (since 1970s)",
+   "type": "cult",
+   "what": "Villagers in southern Tanna revered Prince Philip, Duke of Edinburgh, as the pale-skinned son of a local mountain spirit who crossed the sea to marry a powerful woman. They kept framed portraits of him in huts and sent him a traditional pig-killing club, which he posed with in a signed photograph sent back to the island. When Philip died in April 2021, the village held weeks of mourning and transferred its devotion to King Charles III.",
+   "why": "The belief grew from older Kastom legends and crystallised after Queen Elizabeth II and Philip visited the New Hebrides in 1974. Islanders saw the royal couple's status as proof that their ancient prophecy had come true.",
+   "tags": [
+    "cargo cult",
+    "royalty",
+    "prophecy",
+    "island"
+   ]
+  },
+  {
+   "name": "Heaven's Gate",
+   "where": "Rancho Santa Fe, California, USA",
+   "region": "Americas",
+   "when": "1974 to 1997",
+   "type": "cult",
+   "what": "In March 1997, police entered a rented California mansion and found 39 members of a UFO religion dead in bunk beds, dressed in matching black shirts, trousers and Nike Decade trainers, with purple shrouds over their torsos. Each had eaten apple sauce or pudding laced with phenobarbital and vodka, leaving packed bags and five-dollar bills in their pockets. They believed their souls were boarding an alien spacecraft hidden behind Comet Hale-Bopp.",
+   "why": "Founded in 1974 by Marshall Applewhite and Bonnie Nettles, the group blended Christian apocalypticism with science fiction and strict celibacy, with several men undergoing voluntary castration. After Nettles died in 1985, Applewhite grew convinced that shedding their 'human vehicles' was the only way to reach the 'Next Level'.",
+   "tags": [
+    "ufo",
+    "doomsday",
+    "suicide",
+    "sect"
+   ]
+  },
+  {
+   "name": "Aum Shinrikyo",
+   "where": "Japan",
+   "region": "East Asia",
+   "when": "1984 to 1995",
+   "type": "cult",
+   "what": "Led by partially blind yoga teacher Shoko Asahara, this apocalyptic sect recruited university-trained chemists and physicists to build a secret chemical weapons plant near Mount Fuji. On 20 March 1995, five followers punctured plastic bags of liquid sarin nerve gas on crowded Tokyo subway trains during morning rush hour, killing at least 13 people and injuring more than 5,500. Members paid thousands of pounds to wear electrode headsets meant to sync their brainwaves with Asahara's.",
+   "why": "Started in 1984 as a small yoga and meditation circle, Aum mixed Buddhism, Hinduism and Christian end-times prophecy, promising survival after a coming nuclear war. After its political party failed in 1990 elections, Asahara turned to assassinations and mass terror; he and 12 followers were executed in 2018, though splinter groups remain under police watch.",
+   "tags": [
+    "doomsday",
+    "terrorism",
+    "sect",
+    "apocalypse"
+   ]
+  },
+  {
+   "name": "Cao Dai",
+   "where": "Tay Ninh, Vietnam",
+   "region": "Southeast Asia",
+   "when": "Ongoing (since 1926)",
+   "type": "cult",
+   "what": "Worshippers dressed in white, yellow, blue and red robes gather four times a day inside a brightly painted cathedral dominated by a giant Left Eye of God inside a triangle. The faith fuses Buddhism, Taoism, Confucianism, Christianity and French spiritism into one hierarchy, complete with its own pope and cardinals. Among its officially venerated saints are French novelist Victor Hugo, Chinese revolutionary Sun Yat-sen and Vietnamese poet Nguyen Binh Khiem.",
+   "why": "Officially founded in 1926 by Vietnamese civil servants under French colonial rule after seances using a beaked wicker basket to spell out messages from spirits. It offered a modern, unified Vietnamese religion and still counts several million followers.",
+   "tags": [
+    "syncretism",
+    "spiritism",
+    "saints",
+    "new religion"
+   ]
+  },
+  {
+   "name": "Raelism",
+   "where": "France, Canada and worldwide",
+   "region": "Worldwide",
+   "when": "Ongoing (since 1973)",
+   "type": "cult",
+   "what": "Followers believe humanity was created in laboratories 25,000 years ago by small, green-skinned aliens called the Elohim, who were mistaken for gods in ancient scriptures. The movement promotes sensual meditation, celebrates human cloning and lobbies governments for land to build an official extraterrestrial embassy with a landing pad. In 2002 an affiliated company claimed to have cloned a human baby named Eve, though it never produced any scientific evidence.",
+   "why": "Former racing driver and motoring journalist Claude Vorilhon founded the group in 1973 after claiming an alien landed in a volcanic crater in Clermont-Ferrand and renamed him Rael. The religion claims tens of thousands of members globally, though independent researchers put active numbers far lower.",
+   "tags": [
+    "ufo",
+    "aliens",
+    "cloning",
+    "new religion"
+   ]
+  },
+  {
+   "name": "Tetraphobia",
+   "where": "China, Japan, Korea and Taiwan",
+   "region": "East Asia",
+   "when": "Ongoing",
+   "type": "superstition",
+   "what": "Across East Asia, hospitals, hotels and tower blocks routinely omit the 4th, 14th, 24th and even all 40s floors from lift buttons, jumping straight from 39 to 50. Mobile phone numbers and car registration plates without the digit 4 sell at a premium, and Beijing skipped the number 4 in some Olympic venue plans. Major electronics brands such as Nokia once avoided launching 4000-series handsets in Asian markets.",
+   "why": "In Mandarin, Cantonese, Japanese and Korean, the word for 'four' sounds nearly identical to the word for 'death'. What began as a linguistic pun became a hard commercial rule because developers and hospitals lose customers if they ignore it.",
+   "tags": [
+    "numbers",
+    "death",
+    "architecture",
+    "taboo"
+   ]
+  },
+  {
+   "name": "South Korean fan death",
+   "where": "South Korea",
+   "region": "East Asia",
+   "when": "1920s to 2010s",
+   "type": "superstition",
+   "what": "For decades, many South Koreans believed that sleeping in a closed room with an electric fan running could kill a healthy person through suffocation, hypothermia or chopped-up oxygen molecules. Newspapers routinely blamed summer deaths on fans, and the government's Korea Consumer Protection Board issued official fan-safety warnings as late as 2006. Almost every electric fan sold in the country came fitted with an automatic shut-off timer.",
+   "why": "Newspaper scares about electric fans first appeared in the 1920s and spread widely in the 1970s, possibly helped by energy-saving campaigns during oil crises or as a polite way to report unexplained deaths. Scepticism online and medical debunkings have largely ended the belief among younger generations.",
+   "tags": [
+    "urban legend",
+    "sleep",
+    "health",
+    "media"
+   ]
+  },
+  {
+   "name": "Kuchisake-onna panic",
+   "where": "Japan",
+   "region": "East Asia",
+   "when": "1979",
+   "type": "superstition",
+   "what": "In the spring of 1979, a rumour swept across Japan about a tall woman in a surgical mask who stopped schoolchildren at dusk and asked, 'Am I pretty?' If the child said yes, she pulled off the mask to reveal a mouth slit from ear to ear and asked again; saying no meant being cut with scissors, and saying yes meant having your own mouth slit to match. Playgrounds emptied, schools sent pupils home in escorted groups and police stepped up street patrols.",
+   "why": "The tale began in Gifu Prefecture in late 1978 and travelled rapidly by word of mouth and cram-school networks, tapping into anxieties about cosmetic surgery and latchkey children walking home alone. By autumn 1979 the panic vanished as suddenly as it had arrived, though the figure remains a horror icon.",
+   "tags": [
+    "urban legend",
+    "panic",
+    "ghost",
+    "children"
+   ]
+  },
+  {
+   "name": "Koro (genital retraction panic)",
+   "where": "Southeast Asia, southern China and West Africa",
+   "region": "Worldwide",
+   "when": "Documented since 19th century",
+   "type": "superstition",
+   "what": "During sudden mass panics, hundreds of people become convinced that their penis, or in women their breasts or vulva, is shrinking into their abdomen and will kill them once it disappears. In Singapore in October 1967, more than 450 terrified patients flooded hospital wards in ten days, some using chopsticks, string or wooden pegs to stop the supposed retraction. In West Africa during the late 1990s and 2000s, similar scares triggered mob attacks on strangers accused of 'stealing' genitals with a handshake.",
+   "why": "Rooted in traditional Chinese concepts of yin-yang imbalance and West African fears of sorcery, Koro is classified by psychiatrists as a culture-bound syndrome. Outbreaks are almost always sparked by a local rumour, such as a 1967 Singapore scare about vaccinated pork, and fade once authorities broadcast reassurances.",
+   "tags": [
+    "mass panic",
+    "body",
+    "rumour",
+    "psychology"
+   ]
+  },
+  {
+   "name": "Evil eye (Nazar)",
+   "where": "Mediterranean, Middle East and South Asia",
+   "region": "South & West Asia",
+   "when": "Ancient to ongoing",
+   "type": "superstition",
+   "what": "Millions believe that an envious glance, or even too much open praise, can inflict sudden illness, bad luck or shattered glass on a person or household. To deflect the gaze, families hang blue glass eye beads on front doors, pin charms onto newborn babies, paint eyes on fishing boats and dab black kohl smudges on toddlers' cheeks to make them look less enviable. In Greece and Turkey, people often spit lightly three times after giving a compliment.",
+   "why": "Inscriptions warning against the envious eye survive from ancient Mesopotamia over 3,000 years ago and appear across Greek, Roman, Islamic and Hindu folk traditions. The belief thrives in tight-knit communities where visible good fortune risks breeding jealousy.",
+   "tags": [
+    "amulets",
+    "envy",
+    "protection",
+    "folk belief"
+   ]
+  },
+  {
+   "name": "Triskaidekaphobia",
+   "where": "Europe and the Americas",
+   "region": "Worldwide",
+   "when": "Ongoing",
+   "type": "superstition",
+   "what": "Fear of the number 13 leads high-rise developers to skip the 13th floor, airlines including Lufthansa and Ryanair to omit row 13, and some Formula One grids to avoid car number 13. In 19th-century Paris, wealthy hosts hired professional guests called quatorziemes who waited in evening dress to be summoned whenever a dinner party accidentally ended up with 13 people. Retailers and insurers still track measurable dips in travel and spending on Friday the 13th.",
+   "why": "Historians link the taboo to the Last Supper, where 13 sat at table before Judas betrayed Jesus, and to a Norse myth where Loki crashed a feast of 12 gods, though Friday the 13th itself is rarely recorded before the 19th century. Once built into architecture and calendars, the avoidance reinforces itself.",
+   "tags": [
+    "numbers",
+    "taboo",
+    "architecture",
+    "luck"
+   ]
+  },
+  {
+   "name": "Mount Kailash kora",
+   "where": "Ngari Prefecture, Tibet",
+   "region": "East Asia",
+   "when": "Ongoing",
+   "type": "pilgrimage",
+   "what": "Pilgrims from four religions, Hinduism, Buddhism, Jainism and Bon, walk a 52 km circuit around a 6,638 metre peak that nobody is permitted to climb. The path crosses the 5,630 metre Dolma La pass in thin, freezing air, taking most walkers three days. The most devout measure the entire route with their bodies, dropping flat onto the gravel, marking the spot, standing up and repeating for two to three weeks.",
+   "why": "Hindus revere Kailash as the home of Shiva, while Buddhists view it as the centre of the universe; a single circuit is said to erase a lifetime of sins, and 108 circuits bring enlightenment. Bon followers walk the route anticlockwise, the opposite direction to everyone else.",
+   "tags": [
+    "mountain",
+    "prostration",
+    "tibet",
+    "sacred"
+   ]
+  },
+  {
+   "name": "San Pedro Cutud crucifixions",
+   "where": "Pampanga, Philippines",
+   "region": "Southeast Asia",
+   "when": "Good Friday",
+   "type": "pilgrimage",
+   "what": "Every Good Friday, dozens of barefoot penitents whip their own backs bloody with bamboo flails along dusty roads before a handful are nailed through the palms and feet to wooden crosses using sterilised stainless-steel nails. They hang for several minutes in front of thousands of onlookers before medics lift them down. Local sign painter Ruben Enaje had been crucified 35 times by 2024 after vowing to do it when he survived a fall from a building.",
+   "why": "The modern ritual began in the late 1950s and early 1960s, growing out of Passion plays and personal vows to ask for healing or give thanks. Catholic bishops strongly discourage the practice, but local families treat it as a binding promise to God.",
+   "tags": [
+    "penance",
+    "easter",
+    "blood",
+    "vow"
+   ]
+  },
+  {
+   "name": "Croagh Patrick barefoot climb",
+   "where": "County Mayo, Ireland",
+   "region": "Europe",
+   "when": "Last Sunday of July",
+   "type": "pilgrimage",
+   "what": "On Reek Sunday, up to 20,000 pilgrims climb the 764 metre quartzite cone of Croagh Patrick, many barefoot over sharp, shifting scree that cuts feet and ankles. Along the ridge they circle three stone cairns while reciting decades of the Rosary, ending at a small chapel on the wind-scoured summit. Mountain rescue teams treat dozens of injuries every year.",
+   "why": "Christian tradition says St Patrick fasted for 40 days on the peak in 441 and banished snakes from Ireland from its slopes. Archaeologists have found Bronze Age and Iron Age remains nearby, suggesting the mountain drew pilgrims long before Christianity arrived.",
+   "tags": [
+    "mountain",
+    "barefoot",
+    "penance",
+    "saint"
+   ]
+  },
+  {
+   "name": "Sabarimala austerity pilgrimage",
+   "where": "Kerala, India",
+   "region": "South & West Asia",
+   "when": "Nov to Jan",
+   "type": "pilgrimage",
+   "what": "Tens of millions of Hindu devotees observe 41 days of strict celibacy, vegetarian food, no alcohol, no shaving and black or blue clothing before trekking barefoot through forest hills to the hilltop shrine of Lord Ayyappa. Each pilgrim carries a two-chambered cloth bundle on their head containing a ghee-filled coconut and rice. Traditionally, women aged 10 to 50 were barred from entering because Ayyappa is revered as a celibate deity.",
+   "why": "The 41-day vratham is meant to strip away ego and caste difference so every pilgrim addresses every other as 'Swami' (Lord). When India's Supreme Court struck down the age-based ban on women in 2018, months of fierce protests broke out around the temple.",
+   "tags": [
+    "austerity",
+    "celibacy",
+    "forest",
+    "taboo"
+   ]
+  },
+  {
+   "name": "Gambaga witch camps",
+   "where": "Northern Ghana",
+   "region": "Africa",
+   "when": "Ongoing (since c. 1900)",
+   "type": "magic",
+   "what": "Hundreds of mostly elderly, widowed women accused of causing illness, drought or sudden death live in permanent exile in walled sanctuary settlements such as Gambaga, Kukuo and Gnani. To enter Gambaga, a woman undergoes a chicken-sacrifice rite performed by the local chief, the Gambarana, which is said to neutralise her supposed powers and keep her safe from mob violence. Many women remain there for decades because their home villages refuse to take them back.",
+   "why": "Gambaga has sheltered accused witches for over a century, turning a feared stigma into a fragile refuge. Human rights groups note that accusations often target poor, childless or outspoken older women; Ghana's parliament passed a bill to outlaw witchcraft accusations in 2023, though final enactment stalled.",
+   "tags": [
+    "witchcraft",
+    "exile",
+    "sanctuary",
+    "women"
+   ]
+  },
+  {
+   "name": "Akodessewa Fetish Market",
+   "where": "Lome, Togo",
+   "region": "Africa",
+   "when": "Ongoing",
+   "type": "magic",
+   "what": "Spread across a dusty square on the outskirts of Togo's capital, the world's largest Vodun medicine market displays rows of dried monkey heads, crocodile skulls, hyena paws, dried chameleons and vulture wings. Traditional priests examine clients in small back rooms, then grind animal parts with herbs and roast them into black powder to be rubbed into small cuts on the chest or forehead. Charms are prescribed for everything from back pain and fertility to winning a football match or stopping a thief.",
+   "why": "In West African Vodun, every animal carries a spiritual force that a skilled priest can channel into protective or curative talismans. The market draws clients from across Togo, Benin, Ghana and Nigeria who combine traditional remedies with modern hospitals.",
+   "tags": [
+    "vodun",
+    "market",
+    "amulets",
+    "healing"
+   ]
+  },
+  {
+   "name": "Zangbeto nightwatchmen",
+   "where": "Benin, Togo and south-west Nigeria",
+   "region": "Africa",
+   "when": "Ongoing",
+   "type": "magic",
+   "what": "After dark in Ogu and Fon villages, towering cones of dyed raffia straw spin violently down narrow lanes, making eerie whistling sounds as they patrol for thieves and witches. Vodun tradition insists that no human hides inside the straw, only wild spirits of the night. During public ceremonies, handlers suddenly tip the giant cones upside down to reveal empty ground, a clay pot or a live snake.",
+   "why": "Created centuries ago as a secret village police force to guard against slave raiders and local criminals, the Zangbeto society still settles disputes and enforces curfews where state police are scarce. Outsiders assume agile initiates operate the cones through sleight of hand, but questioning the spirit openly is taboo.",
+   "tags": [
+    "vodun",
+    "spirits",
+    "policing",
+    "secrecy"
+   ]
+  },
+  {
+   "name": "Sanguma sorcery hunts",
+   "where": "Papua New Guinea",
+   "region": "Oceania",
+   "when": "Ongoing",
+   "type": "magic",
+   "what": "Across the Highlands and parts of the coast, sudden illness, road crashes or unexplained deaths are frequently blamed on sanguma, shape-shifting sorcerers said to devour a victim's internal organs invisibly. Relatives hire 'glassmen' diviners to name the culprit, usually a woman or outsider, who may then be bound, tortured with heated iron rods or killed by a mob. Researchers and churches document hundreds of sorcery-related attacks every year.",
+   "why": "Traditional beliefs in spiritual malice collided with modern stresses such as HIV, rapid urbanisation and land disputes, turning grief into deadly hunts. Papua New Guinea repealed its 1971 Sorcery Act in 2013 to stop killers claiming witchcraft as a legal defence, yet prosecutions remain rare.",
+   "tags": [
+    "sorcery",
+    "violence",
+    "divination",
+    "highlands"
+   ]
+  },
+  {
+   "name": "Kurdaitcha bone pointing",
+   "where": "Central Australia",
+   "region": "Oceania",
+   "when": "Historical and disputed",
+   "type": "magic",
+   "what": "Among some Central Australian Aboriginal groups such as the Arrernte, a ritual executioner or elder points a carved kangaroo or emu bone towards a target while chanting, supposedly driving an invisible spear into their body. Early anthropologists and Harvard physiologist Walter Cannon (1942) documented victims who learned they had been 'boned', withdrew from camp, refused food and water and died within days. Medical writers call the phenomenon psychogenic or 'voodoo' death, though how much is shock, dehydration or social isolation remains debated.",
+   "why": "In traditional desert societies without prisons, bone pointing acted as a feared legal sanction against serious breaches of sacred law. Once a community treated the cursed person as already dead, the psychological blow could prove fatal.",
+   "tags": [
+    "curse",
+    "law",
+    "death",
+    "psychology"
+   ]
+  },
+  {
+   "name": "Icelandic Galdrastafir",
+   "where": "Iceland",
+   "region": "Europe",
+   "when": "16th to 19th centuries",
+   "type": "magic",
+   "what": "Surviving spellbooks such as the Galdrabok (c. 1600) record dozens of intricate geometric sigils called galdrastafir, carved on oak, paper or skin to find thieves, survive storms, frighten enemies or win love. The strangest Icelandic folk spell is nabrok ('necropants'): skin trousers allegedly flayed from a consenting friend's corpse from the waist down, worn with a coin stolen from a poor widow so the scrotum never runs dry of money. No genuine pair is known to exist, though a realistic replica sits in Holmavik's witchcraft museum.",
+   "why": "Isolated, poor and hit by harsh winters and volcanic famines, early modern Icelanders blended Christian prayers, Norse runes and European grimoires into practical survival magic. Between 1625 and 1683, Icelandic courts burned 21 people for witchcraft, unusually almost all of them men.",
+   "tags": [
+    "sigils",
+    "grimoire",
+    "witchcraft",
+    "folklore"
+   ]
+  },
+  {
+   "name": "Dayan witch-hunting",
+   "where": "Rural eastern and central India",
+   "region": "South & West Asia",
+   "when": "Ongoing",
+   "type": "magic",
+   "what": "In villages across Jharkhand, Odisha, Assam, Bihar and Chhattisgarh, women branded as dayan (witches) are publicly stripped, beaten, forced to eat human excrement or murdered after a child dies or crops fail. India's National Crime Records Bureau recorded more than 2,500 witch-hunt murders between 2000 and 2016, and activists say many cases go unreported. Accused women are overwhelmingly widows, Dalits or members of Adivasi tribal communities.",
+   "why": "Local ojhas (witch doctors) charge fees to identify a culprit when healthcare is absent and misfortune strikes. Investigators and courts repeatedly find that relatives use witchcraft accusations as a pretext to drive widows off inherited land.",
+   "tags": [
+    "witchcraft",
+    "land",
+    "violence",
+    "widows"
+   ]
+  },
+  {
+   "name": "Santa Muerte devotion",
+   "where": "Mexico and USA",
+   "region": "Americas",
+   "when": "Ongoing (public since 2001)",
+   "type": "spirits",
+   "what": "Millions pray to a life-size skeletal female saint dressed as a bride, queen or grim reaper, leaving offerings of tequila, lit cigars, apples, cash and marigolds at street-side altars. Devotees ask her for protection, safe border crossings, steady work or justice, using different robe colours for love, money or defence. Condemned by the Catholic Church as blasphemous, the movement has grown rapidly since its first public shrine opened in Mexico City's Tepito district in 2001, with estimates of 10 to 12 million followers.",
+   "why": "Blending indigenous Aztec death imagery with Spanish Catholic saint devotion, Santa Muerte appeals to people who feel abandoned by church and state. Because death treats everyone equally, she is seen as non-judgemental and open to street vendors, migrants, prisoners and gang members alike.",
+   "tags": [
+    "folk saint",
+    "death",
+    "altars",
+    "syncretism"
+   ]
+  },
+  {
+   "name": "Aghori ascetics",
+   "where": "Varanasi and northern India",
+   "region": "South & West Asia",
+   "when": "Ongoing",
+   "type": "spirits",
+   "what": "A tiny, secretive sect of Shiva devotees lives on cremation grounds, smears human funeral ash across naked skin and drinks water or alcohol from human skull bowls. Anthropologists and journalists have documented Aghoris meditating on corpses and occasionally practising ritual necrophagy, deliberately breaking Hinduism's strictest purity taboos. Despite their fierce reputation, some Aghori centres run leprosy clinics and treat patients shunned by others.",
+   "why": "Aghori philosophy teaches that disgust, fear and purity are illusions that block enlightenment. By confronting death and filth head-on, ascetics aim to prove that God exists equally in everything.",
+   "tags": [
+    "asceticism",
+    "cremation",
+    "taboo",
+    "shiva"
+   ]
+  },
+  {
+   "name": "Romanian strigoi exhumations",
+   "where": "Southern Romania",
+   "region": "Europe",
+   "when": "Historical to 2004",
+   "type": "spirits",
+   "what": "In rural Oltenia and Wallachia, families who believed a dead relative had turned into a strigoi, a restless spirit draining the life of the living, secretly dug up the coffin at night to stop the haunting. In February 2004, in the village of Marotinu de Sus, six relatives exhumed a 76-year-old man six weeks after his burial, cut out his heart, burned it on a pitchfork and fed the ashes mixed with water to his sick niece. The niece recovered, but police arrested the men and courts convicted them of grave desecration.",
+   "why": "Southeastern European vampire folklore treated sudden family illness or nightmares as proof that a corpse had not crossed over properly. While the 2004 case shocked modern Romania, it showed how quietly old protective rites can survive in isolated villages.",
+   "tags": [
+    "vampire",
+    "exhumation",
+    "folklore",
+    "healing"
+   ]
+  },
+  {
+   "name": "Kuman Thong",
+   "where": "Thailand",
+   "region": "Southeast Asia",
+   "when": "Ongoing",
+   "type": "spirits",
+   "what": "Shopkeepers, taxi drivers and families across Thailand keep child-sized effigies called Kuman Thong ('Golden Boy') on shelves, offering them bottles of sweet red Fanta soda, toys and snacks in exchange for good business and warnings of danger. Old black-magic manuals described creating a Kuman Thong by roasting a stillborn foetus and covering it in gold leaf, a practice strictly outlawed today, though police still occasionally seize smuggled remains. Modern legal versions are made from blessed clay, wood or metal.",
+   "why": "Popularised by the 19th-century Thai epic Khun Chang Khun Phaen, the belief treats a cared-for child spirit as a loyal household guardian. Leaving red Fanta has become a modern substitute for older blood offerings.",
+   "tags": [
+    "spirits",
+    "amulets",
+    "luck",
+    "offerings"
+   ]
+  }
+ ],
+ "patterns": {
+  "intro": "Extreme beliefs rarely come out of nowhere. Most are practical answers to grief, poverty, powerlessness or sudden shock, wrapped in stories that make the unseen feel controllable.",
+  "sections": [
+   {
+    "h": "The forces behind extreme belief",
+    "items": [
+     {
+      "b": "Flipping the power table",
+      "t": "Possession and folk saints often hand authority to people who have none in daily life. Lower-caste Theyyam performers receive bows from landlords, Zar spirits let women demand resources from husbands, and Santa Muerte welcomes the marginalised."
+     },
+     {
+      "b": "Explaining sudden disaster",
+      "t": "When a child dies, crops fail or an epidemic hits without good medicine, people look for a face to blame. Sanguma hunts in Papua New Guinea, Dayan accusations in India and Gambaga's witch camps all turn bad luck into a human culprit, often letting relatives grab land."
+     },
+     {
+      "b": "Contact shock creates new gods",
+      "t": "When vastly wealthier outsiders arrive overnight, local myths stretch to explain them. World War II supply ships fuelled Tanna's John Frum movement, a 1974 royal tour anchored the Prince Philip Movement, and space-age science birthed Heaven's Gate and Raelism."
+     },
+     {
+      "b": "Pain as proof of sincerity",
+      "t": "Costly signals convince both the community and the believer that a vow is real. Prostrating 52 km around Mount Kailash, climbing Croagh Patrick barefoot, handling rattlesnakes or enduring crucifixion in San Pedro Cutud all put the body on the line."
+     },
+     {
+      "b": "Fear spreads faster than facts",
+      "t": "A single vivid rumour can empty streets or fill hospitals within days. The Kuchisake-onna panic in 1979, Singapore's 1967 Koro outbreak and decades of South Korean fan-death warnings all moved through schools, newspapers and word of mouth."
+     },
+     {
+      "b": "Old rites wear new clothes",
+      "t": "Beliefs survive bans by swapping in modern props while keeping the old logic. Kuman Thong spirits now drink red Fanta instead of blood, Candomble hid African deities behind Catholic saints, and Akodessewa's charms sit alongside modern clinics."
+     }
+    ]
+   },
+   {
+    "h": "How to invent a believable belief system for a fictional world",
+    "items": [
+     {
+      "b": "Start with a real local anxiety",
+      "t": "Tie the superstition or cult to something people genuinely fear losing: a harvest, a sea crossing, a child, a family line or land. Beliefs that solve an everyday worry last far longer than abstract theology."
+     },
+     {
+      "b": "Add a mundane workaround",
+      "t": "Show how ordinary life bends around the taboo: missing floor numbers on lifts (Tetraphobia), timer switches on fans (South Korean fan death), or red soda on a shop counter (Kuman Thong). Small daily habits make a belief feel lived-in."
+     },
+     {
+      "b": "Give it a visible cost",
+      "t": "A 41-day fast (Sabarimala), a scarred back, an expensive charm or a banned food proves who belongs. If a faith asks nothing from its followers, it rarely feels urgent."
+     },
+     {
+      "b": "Split the official view from the street view",
+      "t": "Let priests, courts or governments disapprove while ordinary people keep doing it anyway, like Good Friday crucifixions in Pampanga, Santa Muerte altars or Greek Orthodox bishops frowning at Anastenaria firewalkers."
+     },
+     {
+      "b": "Leave room for doubt and opportunism",
+      "t": "Include sceptical neighbours, matchmakers charging high fees (Minghun), or rivals using an accusation to seize property (Dayan witch-hunting). Real belief systems always mix deep devotion with politics and greed."
+     },
+     {
+      "b": "Keep one disputed origin",
+      "t": "Have insiders and historians disagree on how it began, whether angels helped carve Lalibela's rock churches or whether John Frum was ever a flesh-and-blood soldier. Unresolved origins make a tradition feel centuries old."
+     }
+    ]
+   }
+  ]
+ }
+}

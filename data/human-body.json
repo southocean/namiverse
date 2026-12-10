@@ -1,0 +1,577 @@
+{
+ "category": "body",
+ "title": "Body and beauty",
+ "intro": "Across history, people have stretched, bound, carved, starved and trained the human body to meet local ideals or survive harsh places. What looks unthinkable to an outsider is often a badge of belonging, wealth or sheer biological grit.",
+ "types": {
+  "modification": {
+   "l": "Permanent modification",
+   "c": "#c42b1c",
+   "d": "Cutting, stretching, filing or binding the body for life, as seen in Kayan neck rings, Chinese foot binding, Mursi lip plates and Māori tā moko."
+  },
+  "beauty": {
+   "l": "Beauty standards",
+   "c": "#8f2d87",
+   "d": "Ideals of weight, skin, hair or teeth that flip outsider assumptions upside down, from Mauritanian leblouh and Japanese ohaguro to Venetian lead makeup."
+  },
+  "fashion": {
+   "l": "Extreme fashion",
+   "c": "#b85d0b",
+   "d": "Clothes, shoes and hairstyles pushed past comfort into physical risk or pure spectacle, including Venetian chopines, steel-cage crinolines, Miao silver regalia and Mexican pointy boots."
+  },
+  "limits": {
+   "l": "Endurance and limits",
+   "c": "#1e4db7",
+   "d": "Trained feats of running, breath, cold or ascetic stillness that test how far human will can go, from Rarámuri ultrarunners and freedivers to Mount Hiei's marathon monks."
+  },
+  "adaptation": {
+   "l": "Biological adaptations",
+   "c": "#177a52",
+   "d": "Real genetic or lifelong physical changes shaped by extreme environments, including Bajau sea nomads' spleens, Sherpa altitude genes and Inuit fat metabolism."
+  }
+ },
+ "entries": [
+  {
+   "name": "Kayan neck rings",
+   "where": "Kayah State, Myanmar, and northern Thailand (Kayan Lahwi)",
+   "region": "Southeast Asia",
+   "when": "Ongoing",
+   "type": "modification",
+   "what": "Women wear heavy brass coils around their necks, starting with four to six turns around age five and building up to 20 to 25 turns weighing around 4 to 5 kg. Contrary to myth, X-rays show the neck bones do not stretch; instead, the weight presses the collarbones and upper ribs downwards, creating the look of a long neck. Removing the coils does not snap the neck, though muscles feel weak at first.",
+   "why": "Origin stories vary, from protection against tiger bites or slave raids to resembling a mythical dragon mother, and none is proven. Today it survives as a marker of Kayan identity and, in refugee villages in northern Thailand, a draw for tourists.",
+   "tags": [
+    "brass",
+    "stretching",
+    "identity",
+    "illusion"
+   ]
+  },
+  {
+   "name": "Mursi and Suri lip plates",
+   "where": "Omo Valley, Ethiopia (Mursi and Suri)",
+   "region": "Africa",
+   "when": "Ongoing",
+   "type": "modification",
+   "what": "Starting around age 15 to 18, a girl's lower lip is pierced and gradually stretched with baked clay or wooden discs that commonly reach 12 to 15 cm across, with rare plates exceeding 18 cm. Two to four lower front teeth are usually knocked out to hold the plate in place. The disc is worn for meals with men, ceremonies and public gatherings, and removed when sleeping.",
+   "why": "The plate marks adulthood, beauty and strength, and larger plates were traditionally linked to higher cattle bridewealth. Today the choice is optional, and some women keep wearing them for cultural pride or paid photos with visitors.",
+   "tags": [
+    "piercing",
+    "clay",
+    "coming-of-age",
+    "bridewealth"
+   ]
+  },
+  {
+   "name": "Chinese foot binding",
+   "where": "China (Han Chinese)",
+   "region": "East Asia",
+   "when": "10th century to early 1900s",
+   "type": "modification",
+   "what": "Between ages four and seven, girls had their four smaller toes folded tightly under the sole and bound in long cotton strips until the arch broke. The ideal was a 'three-inch golden lotus' measuring 7 to 10 cm long, which forced women to walk with tiny, swaying steps. Infection, chronic pain and lifelong disability were common.",
+   "why": "The custom began among court dancers in the 10th century and spread to elite and rural families as a sign of wealth, refinement and marriageability, since a bound woman could not do heavy field work. Banned by the Republic of China in 1912, it persisted secretly in some villages into the 1940s.",
+   "tags": [
+    "binding",
+    "status",
+    "historical",
+    "banned"
+   ]
+  },
+  {
+   "name": "Artificial cranial shaping",
+   "where": "Peru, Mesoamerica, DR Congo and others",
+   "region": "Worldwide",
+   "when": "Ancient to 20th century",
+   "type": "modification",
+   "what": "Infants' soft skulls were tightly wrapped with cloth bands or wooden cradleboards for several months to flatten the forehead or elongate the crown permanently. It arose independently across continents, from the Paracas culture of Peru (c. 800 BCE to 100 CE) and the Classic Maya to the Chinook of North America, the Huns and the Mangbetu of the Congo, where 'lipombo' lasted into the 1950s. Archaeological studies show it did not reduce brain volume or intelligence.",
+   "why": "Distinctive head shapes served as unmistakable badges of noble rank, ethnic belonging or beauty from infancy. Colonial authorities and modern states eventually suppressed the practice almost everywhere.",
+   "tags": [
+    "skull",
+    "infancy",
+    "status",
+    "global"
+   ]
+  },
+  {
+   "name": "Māori tā moko",
+   "where": "Aotearoa / New Zealand (Māori)",
+   "region": "Oceania",
+   "when": "Ongoing",
+   "type": "modification",
+   "what": "Unlike smooth needle tattooing, traditional tā moko used bone chisels ('uhi') tapped with a mallet to carve grooves straight into the skin, leaving textured ridges filled with soot pigment. Men traditionally wore full-face moko, while women wore chin designs ('moko kauae') and lip markings. Because the face is sacred, recipients could not eat with their hands while fresh wounds healed and were fed through funnels.",
+   "why": "Every line encodes genealogy ('whakapapa'), tribal ties, rank and personal achievement, making the face a living biography. Suppressed under colonial rule in the 19th century, tā moko has seen a strong revival since the late 20th century.",
+   "tags": [
+    "carving",
+    "tattoo",
+    "genealogy",
+    "revival"
+   ]
+  },
+  {
+   "name": "Balinese tooth filing (Metatah)",
+   "where": "Bali, Indonesia (Balinese Hindus)",
+   "region": "Southeast Asia",
+   "when": "Ongoing",
+   "type": "modification",
+   "what": "At a lavish coming-of-age ceremony, a priest uses iron files to flatten the tips of six upper front teeth (four incisors and two canines) without anaesthetic. The filings are collected in a yellow coconut and buried at the family shrine. Most Balinese still undergo it before marriage, though today the filing is often lighter than in the past.",
+   "why": "Pointed canines are seen as animal traits tied to the 'Sad Ripu', six inner vices of lust, greed, anger, drunkenness, confusion and jealousy. Flattening them symbolises self-control and ensures the ancestors recognise the soul as human after death.",
+   "tags": [
+    "teeth",
+    "rite-of-passage",
+    "hindu",
+    "symbolism"
+   ]
+  },
+  {
+   "name": "Apatani nose plugs (Yaping Hullo)",
+   "where": "Ziro Valley, Arunachal Pradesh, India (Apatani)",
+   "region": "South & West Asia",
+   "when": "Until the 1970s",
+   "type": "modification",
+   "what": "Apatani women had large, blackened bamboo or wooden plugs inserted through both sides of the nose, paired with a dark tattooed line running from forehead to chin. The plugs were gradually enlarged from girlhood until they stretched the nostrils wide. Only elderly women still wear them today.",
+   "why": "Local oral tradition says the plugs were invented to make Apatani women look unattractive to raiders from neighbouring tribes who kidnapped them. Historians debate that story and note the plugs also functioned as a clear tribal badge; the practice ended in the 1970s.",
+   "tags": [
+    "nose",
+    "plugs",
+    "tribal",
+    "disputed"
+   ]
+  },
+  {
+   "name": "Leblouh (force-feeding)",
+   "where": "Mauritania (Moorish communities)",
+   "region": "Africa",
+   "when": "Ongoing, declining",
+   "type": "beauty",
+   "what": "Girls as young as five to nine are sent to rural 'fattening camps' during the rainy season and forced to consume up to 14,000 to 16,000 calories a day of camel milk, millet porridge and melted butter. Overseers may pinch toes with wooden sticks or force girls to drink again if they vomit. Stretch marks and heavy folds of fat are praised as signs of beauty.",
+   "why": "In a desert society where hunger was common, a large wife proved her family had wealth to spare. Government campaigns have reduced traditional camps in cities, though some young women now turn to black-market appetite pills and animal steroids instead.",
+   "tags": [
+    "weight",
+    "food",
+    "desert",
+    "wealth"
+   ]
+  },
+  {
+   "name": "Ohaguro (teeth blackening)",
+   "where": "Japan",
+   "region": "East Asia",
+   "when": "Ancient to 1870",
+   "type": "beauty",
+   "what": "Married women, aristocrats and geisha painted their teeth glossy jet black using a foul-smelling iron solution made by soaking iron filings in vinegar and tea, mixed with tannin-rich gallnut powder. The dye had to be reapplied every few days to stay dark. Similar teeth-blackening customs also existed across Vietnam, Thailand and parts of the Philippines.",
+   "why": "Black teeth were prized as mature, refined and visually striking against white face powder, and the iron-tannin coating actually sealed enamel and helped prevent tooth decay. The Meiji government banned ohaguro for nobles in 1870 to align with Western tastes.",
+   "tags": [
+    "teeth",
+    "dye",
+    "historical",
+    "health-bonus"
+   ]
+  },
+  {
+   "name": "Yaeba (double tooth)",
+   "where": "Japan",
+   "region": "East Asia",
+   "when": "Ongoing (peaked 2010s)",
+   "type": "beauty",
+   "what": "While Western orthodontics spends billions straightening crooked smiles, Japanese pop culture has long found 'yaeba' (upper canine teeth pushed forward into slight fangs by a small jaw) endearing. In the early 2010s, Tokyo dental clinics offered 'tsuke-yaeba', bonding temporary plastic caps onto straight teeth for around 30,000 yen to create the crooked look on purpose.",
+   "why": "The look is linked to youth, approachability and the Japanese aesthetic of natural imperfection, contrasting with overly polished adult features. Interest has cooled since its 2010s peak, though natural yaeba remains widely liked.",
+   "tags": [
+    "teeth",
+    "modern",
+    "pop-culture",
+    "cosmetic"
+   ]
+  },
+  {
+   "name": "Venetian ceruse (lead makeup)",
+   "where": "Italy, England and France",
+   "region": "Europe",
+   "when": "16th to 18th century",
+   "type": "beauty",
+   "what": "Wealthy women painted their faces, necks and chests with a thick white paste of lead carbonate and vinegar to create a smooth, porcelain mask. Queen Elizabeth I applied it heavily to hide smallpox scars, and 18th-century socialite Maria Gunning died at 27 from suspected lead poisoning linked to her cosmetics. Chronic exposure caused rotting teeth, hair loss, greying skin and nerve damage.",
+   "why": "Pale, unmarked skin proved a person never worked outdoors in the sun. Tragically, the skin damage caused by lead pushed wearers to layer on even thicker coats to hide the decay.",
+   "tags": [
+    "poison",
+    "lead",
+    "skin",
+    "historical"
+   ]
+  },
+  {
+   "name": "Qajar unibrow and moustache ideal",
+   "where": "Iran (Qajar dynasty)",
+   "region": "South & West Asia",
+   "when": "1789 to 1925",
+   "type": "beauty",
+   "what": "Paintings and early royal photographs from Qajar Iran show an aristocratic beauty ideal that favoured thick, joined eyebrows darkened with kohl, a soft shadow of upper-lip hair on women and plump figures. Princess Taj al-Saltaneh, often cited in viral posts today, was considered a striking woman of her court. Men and women shared many of the same facial ideals of youth and fullness.",
+   "why": "For centuries Persian aesthetics treated beauty as less sharply divided by gender than in modern Europe, valuing lush hair and fullness as signs of health and royal leisure. From the 1920s onwards, Western fashions and hair-removal norms rapidly replaced the older court look.",
+   "tags": [
+    "eyebrows",
+    "hair",
+    "court",
+    "historical"
+   ]
+  },
+  {
+   "name": "Himba otjize paste",
+   "where": "Kunene region, Namibia (Himba)",
+   "region": "Africa",
+   "when": "Ongoing",
+   "type": "beauty",
+   "what": "Himba women coat their entire bodies and braided hair daily in 'otjize', a thick rust-red paste made from butterfat, ground ochre stone and aromatic resin. Instead of bathing in scarce desert water, they cleanse themselves by standing over smouldering herbs in a daily smoke bath. The red sheen stays on from morning until night.",
+   "why": "The rich red colour symbolises earth and life-giving blood and is prized as the height of beauty. It is also fiercely practical, acting as sunscreen, moisturiser and insect repellent in an arid climate.",
+   "tags": [
+    "ochre",
+    "skin",
+    "desert",
+    "practical"
+   ]
+  },
+  {
+   "name": "Mentawai teeth sharpening",
+   "where": "Mentawai Islands, Indonesia (Mentawai)",
+   "region": "Southeast Asia",
+   "when": "Ongoing, rare",
+   "type": "beauty",
+   "what": "Women, and formerly men, have their front teeth chiselled into sharp points using a small iron blade and a wooden mallet, with no anaesthetic. The person bites down on a stick of wood or green banana to absorb the blows while an elder shapes each tooth over an hour or more. Only a small number of people still choose the procedure today.",
+   "why": "In traditional Mentawai belief, a soul that finds its body ugly will wander off and bring sickness. Sharpened teeth are seen as beautiful and help keep body and spirit in balance.",
+   "tags": [
+    "teeth",
+    "chiselling",
+    "spirit",
+    "pain"
+   ]
+  },
+  {
+   "name": "Tight-laced corsets",
+   "where": "Europe and North America",
+   "region": "Europe",
+   "when": "16th to early 20th century",
+   "type": "fashion",
+   "what": "Stiffened with whalebone or steel rods, corsets were laced up the back to mould the torso into a narrow hourglass. Extreme Victorian tight-lacers squeezed their waists down to 40 cm or less, compressing the lower ribs, limiting deep breaths and shifting internal organs. Doctors warned of fainting and damaged livers, though historians note most working women laced far more loosely for everyday back support.",
+   "why": "A tiny waist paired with wide skirts exaggerated fertility and signalled that a woman had servants to dress her and did no heavy labour. The fashion faded after the First World War as looser silhouettes and elastic undergarments took over.",
+   "tags": [
+    "waist",
+    "victorian",
+    "organs",
+    "status"
+   ]
+  },
+  {
+   "name": "Venetian chopines",
+   "where": "Venice, Italy",
+   "region": "Europe",
+   "when": "15th to 17th century",
+   "type": "fashion",
+   "what": "Noblewomen wore carved wood or cork platform shoes reaching up to 50 cm high, hidden beneath floor-length skirts so they towered over everyone in the street. Because walking unaided was nearly impossible, wearers leaned on the shoulders of two servants or walked with long canes. In 1430 the Venetian Senate tried to cap their height after falls caused injuries and miscarriages.",
+   "why": "Chopines may have started as practical overshoes to stay above muddy streets, but soon became pure status display: taller platforms demanded extra yards of costly silk to cover them and proved a family could afford attendants just to help a woman walk.",
+   "tags": [
+    "shoes",
+    "height",
+    "renaissance",
+    "status"
+   ]
+  },
+  {
+   "name": "Steel-cage crinolines",
+   "where": "Britain, France and the USA",
+   "region": "Europe",
+   "when": "1856 to late 1860s",
+   "type": "fashion",
+   "what": "Patented in 1856, spring-steel hoop cages replaced heavy layers of starched petticoats and inflated skirts to as much as 5.5 metres around at the hem. Women struggled to fit through doorways or carriages, and gusts of wind could flip the cage upside down. Worse, wide skirts brushed unseen into open fireplaces and gas lamps, killing an estimated 3,000 women in Britain between 1858 and 1864, including two of Oscar Wilde's half-sisters in Ireland.",
+   "why": "For wearers, the cage felt like a liberating relief from 6 kg of hot woollen petticoats, and it made waists look smaller by contrast. By 1870 fashion had moved on to the narrower bustle.",
+   "tags": [
+    "skirts",
+    "fire-hazard",
+    "victorian",
+    "steel"
+   ]
+  },
+  {
+   "name": "Miao silver regalia",
+   "where": "Guizhou province, China (Miao)",
+   "region": "East Asia",
+   "when": "Ongoing",
+   "type": "fashion",
+   "what": "For weddings and major festivals, young Miao women wear towering hand-hammered silver crowns shaped like buffalo horns, stacked neck rings, chains and rattling aprons that together weigh 10 to 15 kg. They dance and parade in this metal armour for hours at a time. Each piece is forged by local silversmiths with intricate birds, flowers and dragons.",
+   "why": "Historically a migrating people, the Miao put their savings into wearable silver so a family's wealth could be carried on the body. Today it serves as dowry, family pride and a gleaming charm believed to ward off evil spirits.",
+   "tags": [
+    "silver",
+    "weight",
+    "dowry",
+    "festivals"
+   ]
+  },
+  {
+   "name": "Mexican pointy boots (Botas picudas)",
+   "where": "Matehuala, San Luis Potosí, Mexico",
+   "region": "Americas",
+   "when": "2009 to 2010s",
+   "type": "fashion",
+   "what": "Young men modified cowboy boots by extending the toes into long, upward-curling points up to 1.5 metres long, stuffed with foam and plastic tubing and covered in sequins, mirrors or LED lights. Rivals competed in crowded nightclubs to see who could wear the longest boots while still pulling off fast footwork. The trend spread across northern Mexico and into Texas before fading.",
+   "why": "The boots grew out of the 'tribal guarachero' electronic dance scene in Matehuala, where dance crews tried to outdo each other visually every weekend. What began as a local prank quickly turned into a serious craft for local cobblers.",
+   "tags": [
+    "boots",
+    "dance",
+    "modern",
+    "subculture"
+   ]
+  },
+  {
+   "name": "Huli wigmen",
+   "where": "Hela Province, Papua New Guinea (Huli)",
+   "region": "Oceania",
+   "when": "Ongoing",
+   "type": "fashion",
+   "what": "Young Huli men spend 18 months to three years in secluded bachelor schools growing their own hair into huge, mushroom-shaped domes, sleeping on wooden neck rests so the shape is never crushed. Once grown, the hair is cut off, woven into a solid cap, painted bright red and yellow and topped with bird-of-paradise feathers and flowers. Men wear the finished wigs in ceremonies or sell them to others.",
+   "why": "Wig schools teach discipline, spells and manhood while producing prized ceremonial dress that displays clan strength and wealth. A single man may grow several wigs over his lifetime.",
+   "tags": [
+    "hair",
+    "wigs",
+    "feathers",
+    "initiation"
+   ]
+  },
+  {
+   "name": "La SAPE (Sapeurs)",
+   "where": "Brazzaville, Republic of the Congo, and Kinshasa, DR Congo",
+   "region": "Africa",
+   "when": "Ongoing (since 1920s)",
+   "type": "fashion",
+   "what": "Members of the Society of Ambience-Makers and Elegant People spend months or years of modest wages on bespoke Parisian suits, silk ties, crocodile shoes and bright hats, parading proudly through neighbourhoods with unpaved streets and patchy electricity. A single outfit can cost several thousand dollars, often bought in Paris or borrowed among peers. Strict unwritten rules govern colour matching, posture and immaculate grooming.",
+   "why": "Rooted in colonial-era houseboys who adopted and out-dressed European fashions, the movement boomed in the 1970s as a defiant celebration of dignity and style. Sapeurs follow a code of honour and non-violence, treating extreme elegance as a way to rise above hardship.",
+   "tags": [
+    "suits",
+    "dandyism",
+    "urban",
+    "code"
+   ]
+  },
+  {
+   "name": "Rarámuri (Tarahumara) ultrarunners",
+   "where": "Copper Canyon, Chihuahua, Mexico (Rarámuri)",
+   "region": "Americas",
+   "when": "Ongoing",
+   "type": "limits",
+   "what": "Living across steep, roadless canyons, Rarámuri runners regularly cover 100 to 200 km in thin sandals ('huaraches') cut from old car tyres. In traditional 'rarajípari' races, teams kick a wooden ball along rocky mountain trails for up to 48 hours non-stop, running through the night with pine torches. They have repeatedly beaten elite, sponsor-backed athletes in international ultramarathons.",
+   "why": "Their own name means 'those who run fast', and distance running grew out of practical life: carrying messages between scattered ranchos, herding goats and historically chasing deer until the animals collapsed from heat. Races also knit isolated communities together.",
+   "tags": [
+    "running",
+    "endurance",
+    "sandals",
+    "canyon"
+   ]
+  },
+  {
+   "name": "Wim Hof cold endurance",
+   "where": "Netherlands (practised worldwide)",
+   "region": "Europe",
+   "when": "Ongoing",
+   "type": "limits",
+   "what": "Dutch athlete Wim Hof sat immersed in ice for 1 hour 52 minutes, climbed high on Mount Everest in shorts and ran a half-marathon barefoot above the Arctic Circle. In a 2014 study at Radboud University, 12 volunteers trained in his rapid breathing and cold-exposure routine were injected with a bacterial toxin; compared with untrained controls, they spiked adrenaline on command and showed sharply reduced fever and flu-like symptoms.",
+   "why": "Hof developed the routine after his wife's death in 1995 and built a global following around breathwork and ice baths. Scientists confirm his method can voluntarily trigger stress-hormone responses, though broader claims about curing chronic disease remain unproven and hyperventilating in water carries a real risk of drowning.",
+   "tags": [
+    "cold",
+    "breathing",
+    "science",
+    "ice"
+   ]
+  },
+  {
+   "name": "Competitive freediving breath-hold",
+   "where": "Worldwide",
+   "region": "Worldwide",
+   "when": "Ongoing",
+   "type": "limits",
+   "what": "Top apnea divers hold their breath underwater without oxygen tanks for over 11 minutes motionless (Stéphane Mifsud set an 11 min 35 sec record in 2009) and dive past 130 metres deep on a single breath. At those depths, water pressure squeezes the lungs to a fraction of their surface size and heart rates can drop below 30 beats per minute. Shallow-water blackout is a constant danger.",
+   "why": "Divers train the mammalian dive reflex, which slows the heart and shifts blood towards vital organs, and use 'lung packing' to gulp extra air before descending. What began as pearl and sponge diving turned into a precision sport pushing the edge of human oxygen tolerance.",
+   "tags": [
+    "diving",
+    "breath",
+    "pressure",
+    "records"
+   ]
+  },
+  {
+   "name": "Amar Bharati's raised arm",
+   "where": "India (Hindu sadhu)",
+   "region": "South & West Asia",
+   "when": "1973 to present",
+   "type": "limits",
+   "what": "A former bank clerk who left his family in 1970 to live as a wandering ascetic, Amar Bharati raised his right arm in 1973 and has never lowered it since. After roughly two years of intense pain, the muscles and nerves wasted away, permanently locking the skeletal limb upright with long, spiralling fingernails. Even if he wanted to put it down today, the joint is fused in place.",
+   "why": "He made the vow in devotion to the god Shiva and as a permanent prayer for world peace. Extreme bodily vows ('tapas') have a centuries-old place in Indian asceticism as proof of total detachment from comfort.",
+   "tags": [
+    "ascetic",
+    "vow",
+    "devotion",
+    "stillness"
+   ]
+  },
+  {
+   "name": "Pillar saints (Stylites)",
+   "where": "Syria and the Byzantine Levant",
+   "region": "South & West Asia",
+   "when": "5th to 12th century",
+   "type": "limits",
+   "what": "Christian ascetics lived year-round atop narrow stone columns exposed to summer heat, winter frost and storms. The first and most famous, Simeon Stylites, spent about 37 years on progressively taller pillars near Aleppo, the last around 15 metres high with a platform barely two metres wide. Disciples sent food up in baskets while crowds and even emperors came to hear him preach from the ground.",
+   "why": "Climbing a pillar separated the monk from worldly distractions while keeping him visible as a living sermon. Simeon's fame sparked a movement of stylites across the Byzantine world that lasted for seven centuries.",
+   "tags": [
+    "ascetic",
+    "columns",
+    "historical",
+    "endurance"
+   ]
+  },
+  {
+   "name": "Bajau sea nomads' enlarged spleens",
+   "where": "Sulawesi, Indonesia, and the Sulu Sea (Bajau)",
+   "region": "Southeast Asia",
+   "when": "Ongoing",
+   "type": "adaptation",
+   "what": "Traditional Bajau spearfishers dive up to 70 metres on a single breath and spend up to 60% of their working day underwater, using wooden goggles and hand-made weights. A 2018 study in Cell found their spleens are roughly 50% larger than those of neighbouring land-dwelling Saluan people, even in Bajau who do not dive. During a dive, the spleen contracts and squeezes extra oxygen-rich red blood cells into the bloodstream.",
+   "why": "Over roughly 1,000 years of sea-nomad life, natural selection favoured a variant in the PDE10A gene that raises thyroid hormone levels and grows a larger spleen. It is one of the clearest examples of recent human genetic adaptation to a way of life.",
+   "tags": [
+    "genetics",
+    "diving",
+    "spleen",
+    "sea-nomads"
+   ]
+  },
+  {
+   "name": "Sherpa and Tibetan altitude genes",
+   "where": "Himalayas and Tibetan Plateau, Nepal and China",
+   "region": "South & West Asia",
+   "when": "Ongoing",
+   "type": "adaptation",
+   "what": "At 4,000 metres and above, the air holds around 40% less oxygen than at sea level, yet Tibetans and Sherpas live, farm and haul heavy loads there with ease. Genetic studies show they carry a distinct variant of the EPAS1 gene, inherited from ancient Denisovans, which keeps red blood cell counts from rising dangerously thick. Instead, their bodies boost blood flow and run their cell mitochondria more efficiently on less oxygen.",
+   "why": "Lowlanders who move high up overproduce red blood cells, which thickens the blood and raises the risk of strokes and pregnancy complications. Thousands of years on the plateau selected strongly for this Denisovan gene, making it one of the fastest-spreading adaptations ever documented in humans.",
+   "tags": [
+    "genetics",
+    "altitude",
+    "denisovan",
+    "oxygen"
+   ]
+  },
+  {
+   "name": "Andean high-altitude lungs and blood",
+   "where": "Altiplano, Peru and Bolivia (Quechua and Aymara)",
+   "region": "Americas",
+   "when": "Ongoing",
+   "type": "adaptation",
+   "what": "Highland peoples of the Andes adapted to 4,000-metre elevations along a completely different biological route from Tibetans. Rather than keeping red blood cell counts low, Quechua and Aymara highlanders carry much higher haemoglobin concentrations, larger lung volumes and broader, barrel-shaped chests. Their blood packs more oxygen into every litre, though the thicker blood leaves them more prone to chronic mountain sickness in older age than Tibetans.",
+   "why": "Because humans settled the Andes later than the Tibetan Plateau and without the Denisovan EPAS1 variant, evolution worked with different genetic and developmental tools. Comparing the two regions proves there is more than one biological answer to thin air.",
+   "tags": [
+    "altitude",
+    "lungs",
+    "blood",
+    "evolution"
+   ]
+  },
+  {
+   "name": "Jeju Haenyeo cold-water divers",
+   "where": "Jeju Island, South Korea (Haenyeo)",
+   "region": "East Asia",
+   "when": "Ongoing",
+   "type": "adaptation",
+   "what": "Jeju's mostly female free-divers, many in their 60s and 70s, harvest abalone, octopus and sea urchins year-round in sea temperatures as low as 10°C without breathing gear. For centuries they dived in thin cotton shifts before neoprene wetsuits arrived in the 1970s. Physiological studies from the 1960s onwards found they shivered at much lower water temperatures than non-divers, and recent genetic research linked Jeju islanders to variants for cold tolerance and lower blood pressure during dives.",
+   "why": "A mix of lifelong cold conditioning and local genetics let women work as the island's primary breadwinners when many men were lost at sea or conscripted. UNESCO listed the culture in 2016, though the workforce is rapidly ageing.",
+   "tags": [
+    "cold",
+    "diving",
+    "women",
+    "genetics"
+   ]
+  },
+  {
+   "name": "Inuit cold-and-fat metabolism",
+   "where": "Greenland and Arctic Canada (Inuit)",
+   "region": "Americas",
+   "when": "Ongoing",
+   "type": "adaptation",
+   "what": "After millennia on a traditional Arctic diet of seal, whale blubber and fish with almost no plant carbohydrates, Greenlandic Inuit carry distinctive variants in the FADS gene cluster that change how their bodies process omega-3 fatty acids and cholesterol. The same gene variants also influence shorter average stature, which helps conserve body heat. Researchers also found variants near TBX15 and WARS2, likely inherited from Denisovans, tied to heat-generating brown fat.",
+   "why": "A diet that could raise heart-disease risk in other populations became fuel for survival in sub-zero cold. Natural selection reshaped metabolism and body build to fit both the Arctic climate and marine food.",
+   "tags": [
+    "genetics",
+    "cold",
+    "diet",
+    "arctic"
+   ]
+  },
+  {
+   "name": "Moken underwater vision",
+   "where": "Mergui Archipelago, Myanmar and Thailand (Moken)",
+   "region": "Southeast Asia",
+   "when": "Ongoing",
+   "type": "adaptation",
+   "what": "Moken sea-nomad children who dive daily to forage for clams and sea cucumbers on the seabed can see twice as clearly underwater as European children, without goggles. Normally, water blurs human vision because it matches the eye's cornea, but Moken children constrict their pupils to pinpoints and flex their eye lenses to sharpen focus. When researchers trained European children to dive and practise the same skill, they matched the Moken in about a month.",
+   "why": "What first looked like a unique genetic gift turned out to be a hidden human capability unlocked by childhood practice. It shows how extreme environments can rewire how the body uses tools every human already has.",
+   "tags": [
+    "vision",
+    "diving",
+    "learned",
+    "sea-nomads"
+   ]
+  }
+ ],
+ "patterns": {
+  "intro": "Across every continent, people treat the human body as both a tool to be pushed and a canvas to be rebuilt. Strip away the shock value, and the same handful of pressures drive almost every extreme.",
+  "sections": [
+   {
+    "h": "The forces behind these extremes",
+    "items": [
+     {
+      "b": "Proof of leisure and wealth",
+      "t": "Many painful or awkward fashions exist precisely because they stop you from doing manual work: Chinese foot binding, Venetian chopines, tight-laced corsets and Venetian ceruse all announced that someone else laboured for you."
+     },
+     {
+      "b": "Scarcity flips the ideal",
+      "t": "Whatever is hardest to get becomes beautiful. In desert Mauritania, leblouh prizes heavy weight where food is scarce; in Europe, pale lead-painted skin signalled indoor wealth until factory work made a suntan the rarer luxury."
+     },
+     {
+      "b": "Costly signals you cannot fake",
+      "t": "Permanent scars, filed teeth and years on a pillar work because nobody can copy them cheaply. Sepik crocodile scarification, Māori tā moko and Mount Hiei's marathon monks prove commitment by writing the cost into flesh."
+     },
+     {
+      "b": "Practical tools that grow into spectacle",
+      "t": "Venetian chopines likely began as mud-avoiding overshoes, Miao silver regalia as portable family savings, and Himba otjize as desert sun protection before turning into high-stakes displays of beauty and rank."
+     },
+     {
+      "b": "Two paths to the same harsh place",
+      "t": "Biology and culture solve the same problem in different ways: Tibetans keep blood thin via EPAS1 while Andeans thicken it and grow larger lungs, and Moken children sharpen underwater vision by training rather than new genes."
+     },
+     {
+      "b": "State bans and quiet survival",
+      "t": "Governments outlawed foot binding (1912), ohaguro (1870) and sokushinbutsu (1879), yet customs tied to pride or identity often adapt or revive instead of vanishing, as with Māori tā moko and Kayan neck rings."
+     }
+    ]
+   },
+   {
+    "h": "How to invent a believable body custom for a fictional world",
+    "items": [
+     {
+      "b": "Ask what is scarce or hard there",
+      "t": "Build the beauty ideal around what only the rich or resilient can afford: pale skin in a sunny farming world, heavy jewellery in a nomad society, or unscarred hands where everyone else works with fire or acid."
+     },
+     {
+      "b": "Start with a mundane reason",
+      "t": "Give the custom a practical seed (mud, sun, cold, carrying wealth, keeping hair out of machinery) and then let three generations of status competition push it past usefulness."
+     },
+     {
+      "b": "Add a hidden physical trade-off",
+      "t": "Real extremes always have a side effect, good or bad: ohaguro prevented cavities, lead makeup rotted the skin it hid, and Andean high-altitude blood aids oxygen delivery while raising mountain sickness in old age."
+     },
+     {
+      "b": "Disagree on the origin story",
+      "t": "People rarely agree on why an old custom began. Give your elders a proud myth (dragon mothers, raid defence) and your outsiders or scholars a blunter theory (status, bridewealth, tribal badges)."
+     },
+     {
+      "b": "Show the workarounds and modern twists",
+      "t": "Include how people live with it daily: feeding funnels for fresh tā moko, servants propping up chopines, or modern shortcuts like temporary yaeba caps and black-market pills replacing old camps."
+     },
+     {
+      "b": "Separate genetic from learned",
+      "t": "If a people have an extreme physical knack, decide whether it took millennia of selection (Bajau spleens, Sherpa genes) or is a trained childhood skill any outsider could learn in a month (Moken underwater sight)."
+     }
+    ]
+   }
+  ]
+ }
+}

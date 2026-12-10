@@ -1,400 +1,774 @@
 {
  "title": "Strange natural phenomena",
- "intro": "Real, documented events from sky, weather, earth, water, sound and living things that look like magic and have fed superstition for centuries. Where science is still unsure, the entry says so.",
+ "intro": "Real, documented events from sky, weather, earth, water and sound that look like magic and have fed superstition for centuries. Where science is still unsure, the entry says so.",
  "entries": [
-  {"name": "Ball lightning", "type": "sky",
+  {
+   "name": "Ball lightning",
+   "type": "sky",
    "where": "Worldwide, usually during thunderstorms; thousands of eyewitness reports, very few recordings",
    "what": "A glowing sphere, often the size of a grapefruit, drifts slowly through the air for several seconds. Witnesses report it entering houses through closed windows or chimneys, gliding along walls, then vanishing silently or with a bang. Some describe a smell of sulphur or ozone afterwards.",
    "cause": "Unknown. Leading theories include burning vaporised silicon from soil struck by lightning, trapped plasma, and microwave cavities; a spectrum was recorded by chance in China in 2012, showing silicon, iron and calcium.",
-   "folklore": "Often taken as a ghost, a demon or a visiting soul. During the Great Thunderstorm of Widecombe-in-the-Moor, England, in 1638, a fireball burst into a church mid-service, killing four, and locals blamed the Devil, who was said to have struck a bargain with a local gambler."},
-  {"name": "Red sprites", "type": "sky",
+   "folklore": "Often taken as a ghost, a demon or a visiting soul. During the Great Thunderstorm of Widecombe-in-the-Moor, England, in 1638, a fireball burst into a church mid-service, killing four, and locals blamed the Devil, who was said to have struck a bargain with a local gambler."
+  },
+  {
+   "name": "Red sprites",
+   "type": "sky",
    "where": "High above large thunderstorms worldwide, 50 to 90 km up",
    "what": "Huge red flashes shaped like jellyfish, carrots or columns appear for a few thousandths of a second above a storm. They are almost too fast for the eye, and pilots reported them for decades before anyone believed them. They come with cousins: blue jets shooting upward and rings of light called elves.",
    "cause": "Electrical discharges in the upper atmosphere triggered by strong positive lightning strikes below. First photographed by accident in 1989.",
-   "folklore": "Little recorded folklore, because so few people could see them. The scientific names themselves (sprites, elves, trolls, gnomes, pixies) were borrowed from fairy lore by the researchers."},
-  {"name": "Brocken spectre", "type": "sky",
+   "folklore": "Little recorded folklore, because so few people could see them. The scientific names themselves (sprites, elves, trolls, gnomes, pixies) were borrowed from fairy lore by the researchers."
+  },
+  {
+   "name": "Brocken spectre",
+   "type": "sky",
    "where": "Mountain ridges above fog; named after the Brocken peak in Germany's Harz mountains",
    "what": "A climber with the low sun behind them sees a giant dark figure standing in the mist below, often ringed by a rainbow halo. The figure copies every movement and seems to move closer or further away as the fog shifts.",
    "cause": "The climber's own shadow cast onto cloud, which looks huge because the eye has no sense of its distance; the coloured ring is a glory, made by light scattering back from tiny water droplets.",
-   "folklore": "The Brocken is the legendary meeting place of witches on Walpurgis Night, and the spectre fed that reputation. In Scotland the Ben Macdui legend of the Big Grey Man (Am Fear Liath Mòr) may be partly explained by the same effect."},
-  {"name": "Fire rainbow (circumhorizontal arc)", "type": "sky",
+   "folklore": "The Brocken is the legendary meeting place of witches on Walpurgis Night, and the spectre fed that reputation. In Scotland the Ben Macdui legend of the Big Grey Man (Am Fear Liath Mòr) may be partly explained by the same effect."
+  },
+  {
+   "name": "Fire rainbow (circumhorizontal arc)",
+   "type": "sky",
    "where": "Mid latitudes in summer, when the sun is very high",
    "what": "A wide band of pure rainbow colours spreads horizontally across thin clouds, as if the cloud itself were burning in colour. It can stretch across a large part of the sky and last for an hour.",
    "cause": "Sunlight refracting through flat, plate-shaped ice crystals lying horizontally in cirrus cloud, possible only when the sun is higher than about 58 degrees.",
-   "folklore": "Little recorded folklore; viral modern photos are often labelled as omens or signs from heaven."},
-  {"name": "Catatumbo lightning", "type": "sky",
+   "folklore": "Little recorded folklore; viral modern photos are often labelled as omens or signs from heaven."
+  },
+  {
+   "name": "Catatumbo lightning",
+   "type": "sky",
    "where": "Where the Catatumbo River meets Lake Maracaibo, Venezuela",
    "what": "Silent, near-constant lightning flickers over the marshes for hours, up to around 260 nights a year and often dozens of flashes a minute. From far away it is seen without thunder, like a lighthouse in the sky.",
    "cause": "Warm winds from the Caribbean meet cold air falling from the Andes over a hot, humid basin, creating thunderstorms almost every night.",
-   "folklore": "Called the Lighthouse of Maracaibo by sailors. Legend says it lit up Sir Francis Drake's ships and spoiled a night attack in 1595, and a lightning bolt now sits on the flag of Zulia state."},
-  {"name": "Light pillars", "type": "sky",
+   "folklore": "Called the Lighthouse of Maracaibo by sailors. Legend says it lit up Sir Francis Drake's ships and spoiled a night attack in 1595, and a lightning bolt now sits on the flag of Zulia state."
+  },
+  {
+   "name": "Light pillars",
+   "type": "sky",
    "where": "Cold regions in winter: Canada, Scandinavia, Russia, northern China",
    "what": "Vertical beams of coloured light rise straight up from towns and streetlights into the night sky, standing like glowing columns. They look like searchlights or a landing fleet.",
    "cause": "Flat ice crystals floating near the ground reflect lights below, so each lamp sends a pillar upward. Sun pillars form the same way at sunrise or sunset.",
-   "folklore": "Commonly reported as UFOs or portals in modern times. Sun pillars have been read as heavenly swords or crosses, especially in medieval accounts of signs in the sky."},
-  {"name": "Green flash", "type": "sky",
+   "folklore": "Commonly reported as UFOs or portals in modern times. Sun pillars have been read as heavenly swords or crosses, especially in medieval accounts of signs in the sky."
+  },
+  {
+   "name": "Green flash",
+   "type": "sky",
    "where": "Clear horizons at sea or over flat desert, at sunset or sunrise",
    "what": "In the last second before the sun disappears below the horizon, its upper rim turns vivid emerald green. It lasts a heartbeat, and many sailors spend a lifetime hoping to see one.",
    "cause": "The atmosphere bends light like a prism, separating colours at the very edge of the sun; green is the last colour visible before the sun sets.",
-   "folklore": "Jules Verne's 1882 novel The Green Ray draws on a Scottish legend that whoever sees it will no longer be deceived in matters of love. Sailors also say it shows that someone at sea is about to be lost, or that the viewer can see into their own heart."},
-  {"name": "St Elmo's fire", "type": "sky",
+   "folklore": "Jules Verne's 1882 novel The Green Ray draws on a Scottish legend that whoever sees it will no longer be deceived in matters of love. Sailors also say it shows that someone at sea is about to be lost, or that the viewer can see into their own heart."
+  },
+  {
+   "name": "St Elmo's fire",
+   "type": "sky",
    "where": "Ship masts, church spires, aircraft wings and cattle horns during storms",
    "what": "A blue or violet glow clings to pointed objects, sometimes hissing or crackling. It can dance along a ship's rigging for minutes without burning anything.",
    "cause": "A corona discharge: the strong electric field of a storm ionises the air around sharp points, making it glow.",
-   "folklore": "Named after St Erasmus, patron saint of sailors, and seen as his sign of protection. Ancient Greeks called a pair of lights Castor and Pollux and took it as good luck, while a single light (Helen) was a bad omen."},
-  {"name": "Earthquake lights", "type": "sky",
+   "folklore": "Named after St Erasmus, patron saint of sailors, and seen as his sign of protection. Ancient Greeks called a pair of lights Castor and Pollux and took it as good luck, while a single light (Helen) was a bad omen."
+  },
+  {
+   "name": "Earthquake lights",
+   "type": "sky",
    "where": "Reported before or during earthquakes worldwide, including L'Aquila, Italy (2009) and Pisco, Peru (2007)",
    "what": "Glowing orbs, flashes, ribbons or sheets of blue and white light appear in the sky or near the ground around the time of a quake. Some appear seconds or even hours before the shaking.",
    "cause": "Unknown and debated; some scientists doubt many reports. A leading theory says stressed rocks release electrical charges (positive holes) that reach the surface and ionise the air.",
-   "folklore": "In Japan, lights before quakes were linked to the giant catfish Namazu stirring under the ground. In many cultures they were read as the sky warning of disaster."},
-  {"name": "Noctilucent clouds", "type": "sky",
+   "folklore": "In Japan, lights before quakes were linked to the giant catfish Namazu stirring under the ground. In many cultures they were read as the sky warning of disaster."
+  },
+  {
+   "name": "Noctilucent clouds",
+   "type": "sky",
    "where": "Summer nights at high latitudes, about 80 km up, the highest clouds on Earth",
    "what": "Thin, electric blue and silver ripples glow in the sky long after sunset, when everything else is dark. They look like frozen waves or the veins of a leaf.",
    "cause": "Ice crystals forming on meteor dust at the edge of space, still lit by the sun from below the horizon. They were first reported in 1885, two years after Krakatoa erupted, and are becoming more common.",
-   "folklore": "Little recorded folklore, since they seem to be a modern phenomenon. Some scientists link their spread to climate change, which makes them a modern omen."},
-  {"name": "Hessdalen lights", "type": "sky",
+   "folklore": "Little recorded folklore, since they seem to be a modern phenomenon. Some scientists link their spread to climate change, which makes them a modern omen."
+  },
+  {
+   "name": "Hessdalen lights",
+   "type": "sky",
    "where": "The Hessdalen valley, central Norway",
    "what": "Balls of white, yellow or red light float above the valley, hover for minutes, then race away or vanish. In the early 1980s they appeared up to 20 times a week, and a research station still watches for them.",
    "cause": "Unknown. Theories include burning dust from the valley's minerals, natural plasma, and a kind of natural battery formed by rocks and the river.",
-   "folklore": "Locals and visitors have linked them to UFOs and spirits. Few older legends are recorded, which makes the sudden 1980s outbreak more eerie."},
-  {"name": "STEVE", "type": "sky",
+   "folklore": "Locals and visitors have linked them to UFOs and spirits. Few older legends are recorded, which makes the sudden 1980s outbreak more eerie."
+  },
+  {
+   "name": "STEVE",
+   "type": "sky",
    "where": "Under the northern lights in Canada, Scandinavia and other high latitudes",
    "what": "A thin purple ribbon of light cuts across the sky from east to west, sometimes with green bars beneath it like a picket fence. It can hang there for an hour, separate from the aurora.",
    "cause": "A river of very hot, fast-moving charged gas in the upper atmosphere. It is not a true aurora, and scientists still do not fully understand how it forms.",
-   "folklore": "Named Steve by aurora watchers in Alberta in 2016, after a joke in the film Over the Hedge; scientists later turned the name into an acronym (Strong Thermal Emission Velocity Enhancement)."},
-  {"name": "Fata Morgana", "type": "sky",
+   "folklore": "Named Steve by aurora watchers in Alberta in 2016, after a joke in the film Over the Hedge; scientists later turned the name into an acronym (Strong Thermal Emission Velocity Enhancement)."
+  },
+  {
+   "name": "Fata Morgana",
+   "type": "sky",
    "where": "Strait of Messina, polar seas, large lakes and deserts",
    "what": "Cities, cliffs or ships appear floating above the horizon, stretched into towers and walls. The image shifts and stacks as you watch, then dissolves.",
    "cause": "A complex mirage made by layers of warm air lying on cold air, which bend light and stack distorted images of distant objects.",
-   "folklore": "Named after Morgan le Fay, the sorceress of Arthurian legend, believed to build castles in the air to lure sailors. It is a likely source of the Flying Dutchman ghost ship story."},
-  {"name": "Novaya Zemlya effect", "type": "sky",
+   "folklore": "Named after Morgan le Fay, the sorceress of Arthurian legend, believed to build castles in the air to lure sailors. It is a likely source of the Flying Dutchman ghost ship story."
+  },
+  {
+   "name": "Novaya Zemlya effect",
+   "type": "sky",
    "where": "Polar regions, first recorded on the Arctic island of Novaya Zemlya",
    "what": "In the middle of the polar night, the sun appears above the horizon days or weeks before it should. Willem Barentsz's stranded crew saw it in 1597 and their navigator was mocked for it back home.",
    "cause": "A polar mirage: light from the sun below the horizon is bent along a layer of cold air, so its image rises early.",
-   "folklore": "Little recorded folklore, but it is the kind of false dawn that can make freezing travellers believe they are saved."},
-  {"name": "Min Min lights", "type": "sky",
+   "folklore": "Little recorded folklore, but it is the kind of false dawn that can make freezing travellers believe they are saved."
+  },
+  {
+   "name": "Min Min lights",
+   "type": "sky",
    "where": "Outback Queensland, Australia, around the town of Boulia",
    "what": "A single light hovers near the horizon at night and seems to follow travellers, keeping its distance when approached. Stockmen have reported it for more than a century.",
    "cause": "Not settled. A 2003 study proposed it is an inverted mirage carrying the light of distant headlights or campfires far beyond the horizon.",
-   "folklore": "Aboriginal stories of the region speak of spirit lights, and settler legend says anyone who chases the light and catches it never returns. The name comes from the Min Min hotel, a burnt-out pub near a graveyard."},
-  {"name": "Volcanic lightning", "type": "sky",
+   "folklore": "Aboriginal stories of the region speak of spirit lights, and settler legend says anyone who chases the light and catches it never returns. The name comes from the Min Min hotel, a burnt-out pub near a graveyard."
+  },
+  {
+   "name": "Volcanic lightning",
+   "type": "sky",
    "where": "Ash clouds of large eruptions, such as Eyjafjallajökull (2010) and Hunga Tonga (2022)",
    "what": "Lightning bolts flash inside a column of black ash and lava, a storm made of fire and stone. The 2022 Tonga eruption produced the most intense lightning ever recorded, thousands of flashes a minute.",
    "cause": "Ash particles, ice and rock fragments collide and build up static charge in the plume, which then discharges as lightning.",
-   "folklore": "Fed images of gods battling in the mountain. Many volcano cultures, from Iceland to the Pacific, saw eruptions with lightning as divine anger."},
-  {"name": "Sun dogs and three suns", "type": "sky",
+   "folklore": "Fed images of gods battling in the mountain. Many volcano cultures, from Iceland to the Pacific, saw eruptions with lightning as divine anger."
+  },
+  {
+   "name": "Sun dogs and three suns",
+   "type": "sky",
    "where": "Cold, clear days worldwide",
    "what": "Two bright false suns appear either side of the real sun, sometimes joined by a halo ring. On rare days they look almost as bright as the sun itself.",
    "cause": "Sunlight refracting through hexagonal ice crystals in high cloud, which bends light by 22 degrees.",
-   "folklore": "Before the Battle of Mortimer's Cross in 1461, Edward of York's army saw three suns and he declared it a sign of the Holy Trinity; he won and took the sun in splendour as his badge. Shakespeare put the scene in Henry VI."},
-  {"name": "Will-o'-the-wisp", "type": "sky",
+   "folklore": "Before the Battle of Mortimer's Cross in 1461, Edward of York's army saw three suns and he declared it a sign of the Holy Trinity; he won and took the sun in splendour as his badge. Shakespeare put the scene in Henry VI."
+  },
+  {
+   "name": "Will-o'-the-wisp",
+   "type": "sky",
    "where": "Marshes, bogs and graveyards, mainly reported in Europe before the 20th century",
    "what": "Pale, flickering lights float above wet ground at night and retreat when approached. Travellers who followed them were said to end up lost in the bog.",
    "cause": "Not confirmed. The leading idea is spontaneous burning of marsh gas (methane with phosphine) from rotting plants, but it has never been fully reproduced in the field, and reports have become rare.",
-   "folklore": "Known as Jack-o'-lantern, ignis fatuus (foolish fire), corpse candles in Wales and hinkypunk in the West Country. In Japan the similar kitsunebi (fox fire) were lanterns of foxes, and Swedes saw them as souls of the unbaptised."},
-  {"name": "Raining animals", "type": "weather",
+   "folklore": "Known as Jack-o'-lantern, ignis fatuus (foolish fire), corpse candles in Wales and hinkypunk in the West Country. In Japan the similar kitsunebi (fox fire) were lanterns of foxes, and Swedes saw them as souls of the unbaptised."
+  },
+  {
+   "name": "Raining animals",
+   "type": "weather",
    "where": "Worldwide; regular reports from Yoro, Honduras, and the Australian outback town of Lajamanu",
    "what": "Fish, frogs or worms fall from the sky with rain, sometimes alive and flapping on the streets. In Yoro, people say small fish fall almost every year after a summer storm.",
    "cause": "Usually explained by waterspouts or strong updrafts lifting small animals from lakes and dropping them miles away. For Yoro, some suggest the fish come up from underground rivers during floods.",
-   "folklore": "Yoro holds a yearly Festival of the Rain of Fish and credits a 19th century priest, Father Subirana, who prayed for food for the poor. Pliny the Elder wrote of rains of frogs and fish in ancient Rome."},
-  {"name": "Blood rain", "type": "weather",
+   "folklore": "Yoro holds a yearly Festival of the Rain of Fish and credits a 19th century priest, Father Subirana, who prayed for food for the poor. Pliny the Elder wrote of rains of frogs and fish in ancient Rome."
+  },
+  {
+   "name": "Blood rain",
+   "type": "weather",
    "where": "Kerala, India (2001), southern Europe, and anywhere downwind of deserts",
    "what": "Red rain falls and stains clothes, walls and puddles as if the sky were bleeding. In Kerala in 2001 it fell on and off for two months.",
    "cause": "Usually red dust from the Sahara carried by wind. The Kerala red rain was traced to spores of a local alga, though one physicist claimed the cells came from space.",
-   "folklore": "In Homer's Iliad, Zeus rains blood to mourn the death of his son Sarpedon. Medieval chronicles read blood rain as a sign of war, plague or God's anger."},
-  {"name": "Fire whirls", "type": "weather",
+   "folklore": "In Homer's Iliad, Zeus rains blood to mourn the death of his son Sarpedon. Medieval chronicles read blood rain as a sign of war, plague or God's anger."
+  },
+  {
+   "name": "Fire whirls",
+   "type": "weather",
    "where": "Large wildfires and city fires",
    "what": "A spinning tornado of flame rises out of a fire, sometimes hundreds of metres high, sucking in debris and throwing burning embers far ahead. In the 2018 Carr Fire in California, one produced winds like a strong tornado.",
    "cause": "Intense heat creates a rising column of air that starts to spin when wind or terrain adds rotation, like a dust devil made of fire.",
-   "folklore": "After the 1923 Great Kantō earthquake, a fire whirl swept an open ground in Tokyo where people had fled, killing around 38,000. It is remembered as the Dragon Twist, tatsumaki of fire."},
-  {"name": "Morning Glory cloud", "type": "weather",
+   "folklore": "After the 1923 Great Kantō earthquake, a fire whirl swept an open ground in Tokyo where people had fled, killing around 38,000. It is remembered as the Dragon Twist, tatsumaki of fire."
+  },
+  {
+   "name": "Morning Glory cloud",
+   "type": "weather",
    "where": "Gulf of Carpentaria, northern Australia, around Burketown, mostly September to November",
    "what": "A single tube-shaped cloud up to 1,000 km long rolls across the dawn sky like a rolling pin. Sometimes three or four arrive in a row, each spinning backwards as it moves.",
    "cause": "A solitary wave in the atmosphere, created where sea breezes from both sides of Cape York collide overnight. Its exact trigger is still being studied.",
-   "folklore": "Local Aboriginal Garawa people know it as a seasonal sign. Today it draws glider pilots who surf the cloud on a kind of pilgrimage."},
-  {"name": "Haboob", "type": "weather",
+   "folklore": "Local Aboriginal Garawa people know it as a seasonal sign. Today it draws glider pilots who surf the cloud on a kind of pilgrimage."
+  },
+  {
+   "name": "Haboob",
+   "type": "weather",
    "where": "Sudan, the Sahara, the Arabian Peninsula and Arizona",
    "what": "A wall of dust hundreds of metres high moves across the land, turning day to night in minutes. Visibility drops to zero and the air turns orange and hot.",
    "cause": "Cold air rushing down from a collapsing thunderstorm hits the ground and spreads outward, lifting a front of dust and sand.",
-   "folklore": "The word comes from the Arabic for 'blowing'. Herodotus tells of the army of the Persian king Cambyses, 50,000 men, swallowed by a sandstorm in the Egyptian desert, a story long treated as legend."},
-  {"name": "Thundersnow", "type": "weather",
+   "folklore": "The word comes from the Arabic for 'blowing'. Herodotus tells of the army of the Persian king Cambyses, 50,000 men, swallowed by a sandstorm in the Egyptian desert, a story long treated as legend."
+  },
+  {
+   "name": "Thundersnow",
+   "type": "weather",
    "where": "Rare winter storms, often near large lakes or coasts",
    "what": "Lightning flashes inside a heavy snowfall and thunder rolls, muffled by the snow. The flash lights up the whole snowy landscape at once.",
    "cause": "Strong rising air inside a winter storm, often over warmer water, builds the charge needed for lightning even when it is cold enough to snow.",
-   "folklore": "Old English weather lore treats winter thunder as a bad omen, with sayings linking it to a poor harvest or deaths to come."},
-  {"name": "Frost flowers", "type": "weather",
+   "folklore": "Old English weather lore treats winter thunder as a bad omen, with sayings linking it to a poor harvest or deaths to come."
+  },
+  {
+   "name": "Frost flowers",
+   "type": "weather",
    "where": "New sea ice in the polar seas; also on plant stems in autumn in the American Midwest",
    "what": "Fields of delicate ice crystals sprout on dark young sea ice like a meadow of white flowers. On land, thin curled ribbons of ice grow out of cracked plant stems on frosty mornings.",
    "cause": "On sea ice, water vapour freezes onto salty spots on very cold calm days; these flowers are salty and full of bacteria. On plants, sap is pushed out of the stem and freezes as it emerges.",
-   "folklore": "Little recorded folklore."},
-  {"name": "Needle ice", "type": "weather",
+   "folklore": "Little recorded folklore."
+  },
+  {
+   "name": "Needle ice",
+   "type": "weather",
    "where": "Damp soil on cold nights; common in Japan and temperate uplands",
    "what": "Columns of ice push up out of the ground overnight, lifting soil and stones on their tips. By morning the ground crunches underfoot like broken glass.",
    "cause": "Water in the soil is drawn upward to the freezing surface, where it freezes in long needles that keep growing from the base.",
-   "folklore": "Called shimobashira (frost pillars) in Japan, a word also given to a plant whose dead stems grow ice ribbons in winter."},
-  {"name": "Hair ice", "type": "weather",
+   "folklore": "Called shimobashira (frost pillars) in Japan, a word also given to a plant whose dead stems grow ice ribbons in winter."
+  },
+  {
+   "name": "Hair ice",
+   "type": "weather",
    "where": "Rotting wood in broadleaf forests, mainly Europe, on humid nights just below freezing",
    "what": "Fine white hair, silky like cotton candy, grows from dead branches overnight and melts by noon. Each strand is about the width of a human hair and can be several centimetres long.",
    "cause": "A fungus, Exidiopsis effusa, living in the wood shapes the ice as it freezes; the link was proven only in 2015, though Alfred Wegener suspected a fungus in 1918.",
-   "folklore": "Known as ice wool or frost beard. Its overnight appearance on dead wood easily reads as the hair of a forest spirit or an old man of the woods."},
-  {"name": "Snow rollers", "type": "weather",
+   "folklore": "Known as ice wool or frost beard. Its overnight appearance on dead wood easily reads as the hair of a forest spirit or an old man of the woods."
+  },
+  {
+   "name": "Snow rollers",
+   "type": "weather",
    "where": "Open fields and frozen lakes in rare winter conditions",
    "what": "Hundreds of snow cylinders, some hollow like doughnuts, appear across a field overnight, each with a track behind it. Nobody sees them form.",
    "cause": "Wind pushes a thin, sticky top layer of snow over icy ground beneath, rolling it into a cylinder.",
-   "folklore": "Little recorded folklore, but they look exactly like the work of invisible hands."},
-  {"name": "Sailing stones", "type": "earth",
+   "folklore": "Little recorded folklore, but they look exactly like the work of invisible hands."
+  },
+  {
+   "name": "Sailing stones",
+   "type": "earth",
    "where": "Racetrack Playa, Death Valley, California",
    "what": "Heavy rocks sit at the ends of long tracks on a dry lakebed, as if they had crawled across it. Some tracks are hundreds of metres long and some stones seem to have turned corners.",
    "cause": "Solved in 2014 by time-lapse: thin sheets of ice form on a shallow layer of rainwater, break up in the sun, and light winds push the ice panels, which shove the rocks.",
-   "folklore": "For decades, explanations ranged from magnetism to aliens and pranksters. The stones moved so rarely that no one had ever seen them move."},
-  {"name": "Mud volcanoes", "type": "earth",
+   "folklore": "For decades, explanations ranged from magnetism to aliens and pranksters. The stones moved so rarely that no one had ever seen them move."
+  },
+  {
+   "name": "Mud volcanoes",
+   "type": "earth",
    "where": "Azerbaijan (nearly half the world's total), Trinidad, Indonesia",
    "what": "Cones of grey mud bubble, burp and sometimes explode with columns of fire hundreds of metres high. In East Java, the Lusi mud flow that began in 2006 buried villages and has never stopped.",
    "cause": "Gas and water under pressure push mud up through cracks, often near oil and gas fields; methane can ignite. Whether Lusi was triggered by gas drilling or an earthquake is still debated.",
-   "folklore": "Burning mud volcanoes and gas vents in Azerbaijan, 'land of fire', are linked to ancient fire worship and Zoroastrian sacred sites."},
-  {"name": "Darvaza gas crater", "type": "earth",
+   "folklore": "Burning mud volcanoes and gas vents in Azerbaijan, 'land of fire', are linked to ancient fire worship and Zoroastrian sacred sites."
+  },
+  {
+   "name": "Darvaza gas crater",
+   "type": "earth",
    "where": "Karakum Desert, Turkmenistan",
    "what": "A pit about 70 metres wide burns in the desert night, glowing orange with countless small flames. It has burned for decades.",
    "cause": "Usually said to be a Soviet gas drilling site that collapsed, after which geologists set the methane alight to stop it spreading. The date and details are poorly documented.",
-   "folklore": "Known as the Door to Hell or the Gates of Hell, a modern name that quickly became legend."},
-  {"name": "Sinkholes", "type": "earth",
+   "folklore": "Known as the Door to Hell or the Gates of Hell, a modern name that quickly became legend."
+  },
+  {
+   "name": "Sinkholes",
+   "type": "earth",
    "where": "Limestone and gypsum regions worldwide; Guatemala City (2007 and 2010); Mexico's Yucatán",
    "what": "The ground opens without warning, swallowing a road, a house or a factory into a perfectly round shaft. The 2010 Guatemala City sinkhole was about 20 metres wide and 90 metres deep.",
    "cause": "Water slowly dissolves rock or washes away soil underneath, leaving a cavity until the surface collapses. Leaking pipes and heavy rain speed it up.",
-   "folklore": "The Maya saw the cenotes of the Yucatán as entrances to Xibalba, the underworld, and threw offerings and people into them."},
-  {"name": "Frost quakes", "type": "earth",
+   "folklore": "The Maya saw the cenotes of the Yucatán as entrances to Xibalba, the underworld, and threw offerings and people into them."
+  },
+  {
+   "name": "Frost quakes",
+   "type": "earth",
    "where": "Canada, the northern United States, Finland and other cold regions",
    "what": "Loud booms wake people in the middle of very cold nights, sometimes shaking houses and cracking the ground. Residents often think someone has hit the house or fired a gun.",
    "cause": "Called cryoseisms: water in saturated ground freezes quickly after a sudden temperature drop, expands, and cracks soil or rock with a bang.",
-   "folklore": "Little recorded folklore, but the sudden bang with no visible source fits tales of house spirits and night knockings."},
-  {"name": "Fairy circles", "type": "earth",
+   "folklore": "Little recorded folklore, but the sudden bang with no visible source fits tales of house spirits and night knockings."
+  },
+  {
+   "name": "Fairy circles",
+   "type": "earth",
    "where": "The Namib desert in Namibia and the Pilbara in Western Australia",
    "what": "Millions of round bare patches, each several metres across and ringed by tall grass, spread across the land in an almost perfect pattern. From the air they look like the skin of a giraffe.",
    "cause": "Debated: one camp blames sand termites eating grass roots, another says grasses self-organise to share scarce water, as predicted by Alan Turing's pattern maths. Both may play a part.",
-   "folklore": "In Namibia they are said to be footprints of the gods or marks left by a dragon breathing from underground. Aboriginal Martu people in Western Australia call them linyji and link them to termites."},
-  {"name": "Eternal flames", "type": "earth",
+   "folklore": "In Namibia they are said to be footprints of the gods or marks left by a dragon breathing from underground. Aboriginal Martu people in Western Australia call them linyji and link them to termites."
+  },
+  {
+   "name": "Eternal flames",
+   "type": "earth",
    "where": "Yanartaş (Chimaera) in Turkey; Eternal Flame Falls in New York; Baba Gurgur in Iraq; Jwalamukhi in India",
    "what": "Flames burn out of bare rock or behind a waterfall, never going out for centuries or even millennia. At Yanartaş dozens of small fires flicker on a mountainside at night.",
    "cause": "Natural gas, mostly methane, seeping up through cracks and kept alight once lit.",
-   "folklore": "The Yanartaş fires are linked to the fire-breathing Chimera of Greek myth. Baba Gurgur is claimed in tradition as Nebuchadnezzar's fiery furnace, and the flames at Jwalamukhi are worshipped as the goddess Jwala Devi."},
-  {"name": "Siberian blowout craters", "type": "earth",
+   "folklore": "The Yanartaş fires are linked to the fire-breathing Chimera of Greek myth. Baba Gurgur is claimed in tradition as Nebuchadnezzar's fiery furnace, and the flames at Jwalamukhi are worshipped as the goddess Jwala Devi."
+  },
+  {
+   "name": "Siberian blowout craters",
+   "type": "earth",
    "where": "Yamal and Gydan peninsulas, Arctic Siberia",
    "what": "Deep round holes appear suddenly in the tundra, some 20 to 50 metres wide, with earth thrown around them as if by an explosion. The first was spotted from a helicopter in 2014.",
    "cause": "Methane builds up under thawing permafrost in a mound until it bursts. Warming climate seems to make them more common.",
-   "folklore": "Yamal means 'end of the land' in the language of the Nenets reindeer herders. Early news stories linked the craters to missiles and meteorites."},
-  {"name": "Burning coal seams", "type": "earth",
+   "folklore": "Yamal means 'end of the land' in the language of the Nenets reindeer herders. Early news stories linked the craters to missiles and meteorites."
+  },
+  {
+   "name": "Burning coal seams",
+   "type": "earth",
    "where": "Centralia, Pennsylvania (since 1962); Burning Mountain, New South Wales, Australia",
    "what": "Smoke rises from cracks in the earth and the ground is warm to the touch, with no fire in sight. Centralia's town was abandoned; Burning Mountain's seam is thought to have burned for about 6,000 years.",
    "cause": "Underground coal catches fire, from lightning, bushfire or human activity, and slowly burns along the seam, impossible to put out.",
-   "folklore": "Settlers first thought Burning Mountain was a volcano. The Wonnarua people of the area have their own Dreaming story for the fire."},
-  {"name": "Trovants", "type": "earth",
+   "folklore": "Settlers first thought Burning Mountain was a volcano. The Wonnarua people of the area have their own Dreaming story for the fire."
+  },
+  {
+   "name": "Trovants",
+   "type": "earth",
    "where": "Costești, Vâlcea County, Romania",
    "what": "Rounded grey stones seem to grow, swell and sprout new lumps after heavy rain. Some sit in fields like giant eggs or melted sculptures.",
    "cause": "Sandstone concretions: mineral-rich water slowly adds layers of cement to the stone, so they really do grow, but only a few centimetres in a thousand years.",
-   "folklore": "Locals call them the living stones and say they breed, grow and even move."},
-  {"name": "Mima mounds", "type": "earth",
+   "folklore": "Locals call them the living stones and say they breed, grow and even move."
+  },
+  {
+   "name": "Mima mounds",
+   "type": "earth",
    "where": "Mima Prairie in Washington State, and similar fields in California, Mexico and Africa",
    "what": "Thousands of low, round hills, each about two metres high and evenly spaced, cover a prairie like bubbles. They look built rather than natural.",
    "cause": "Unknown, debated for 150 years. Theories include generations of burrowing gophers, earthquake shaking, wind and erosion.",
-   "folklore": "Settlers suspected ancient burial mounds, and later stories added aliens. No burials have been found."},
-  {"name": "Penitentes", "type": "earth",
+   "folklore": "Settlers suspected ancient burial mounds, and later stories added aliens. No burials have been found."
+  },
+  {
+   "name": "Penitentes",
+   "type": "earth",
    "where": "High dry Andes in Chile and Argentina, above 4,000 metres",
    "what": "Fields of sharp snow and ice blades, some taller than a person, all leaning toward the sun. They make walking almost impossible.",
    "cause": "In thin, dry air the sun turns ice straight to vapour; small dips grow deeper and leave tall spikes between them.",
-   "folklore": "Named because they look like rows of hooded penitent monks in procession. Darwin described them in 1835 and was told by locals they were made by the wind."},
-  {"name": "Tidal bores", "type": "water",
+   "folklore": "Named because they look like rows of hooded penitent monks in procession. Darwin described them in 1835 and was told by locals they were made by the wind."
+  },
+  {
+   "name": "Tidal bores",
+   "type": "water",
    "where": "Qiantang River in China, the Amazon (pororoca), the Severn in England",
    "what": "A single wall of water roars up a river against its flow, sometimes several metres high. The Qiantang bore crashes over embankments and sweeps away spectators.",
    "cause": "A strong incoming tide is squeezed into a funnel-shaped estuary and the water piles up into a moving wave.",
-   "folklore": "In China the bore is said to be driven by the angry spirit of Wu Zixu, a loyal general whose body was thrown into the river; crowds gather around the 18th day of the eighth lunar month. Pororoca comes from the Tupi for 'great roar'."},
-  {"name": "Naga fireballs", "type": "water",
+   "folklore": "In China the bore is said to be driven by the angry spirit of Wu Zixu, a loyal general whose body was thrown into the river; crowds gather around the 18th day of the eighth lunar month. Pororoca comes from the Tupi for 'great roar'."
+  },
+  {
+   "name": "Naga fireballs",
+   "type": "water",
    "where": "The Mekong River around Nong Khai, on the Thailand and Laos border",
    "what": "Reddish balls of light rise silently from the river and climb into the night sky, mostly around the October full moon at the end of Buddhist Lent. Hundreds of thousands gather to watch.",
    "cause": "Disputed. A 2002 Thai TV programme filmed what looked like soldiers firing tracer rounds on the Lao bank; others propose gas from the riverbed, which most scientists find unlikely.",
-   "folklore": "Called bang fai phaya nak: the serpent king Naga, who lives under the Mekong, shoots fireballs to honour the Buddha's return from heaven."},
-  {"name": "Milky seas", "type": "water",
+   "folklore": "Called bang fai phaya nak: the serpent king Naga, who lives under the Mekong, shoots fireballs to honour the Buddha's return from heaven."
+  },
+  {
+   "name": "Milky seas",
+   "type": "water",
    "where": "Mainly the northwest Indian Ocean and the seas around Indonesia",
    "what": "At night the sea glows a steady pale white from horizon to horizon, as if a ship were sailing over snow. One event, confirmed by satellite, covered an area about the size of Connecticut.",
    "cause": "Thought to be vast colonies of glowing bacteria, possibly Vibrio harveyi, living on algae blooms. Few have been sampled.",
-   "folklore": "Sailors' accounts go back centuries and were often dismissed as tall tales. Jules Verne's Nautilus passes through a milk sea in Twenty Thousand Leagues Under the Seas."},
-  {"name": "Rogue waves", "type": "water",
+   "folklore": "Sailors' accounts go back centuries and were often dismissed as tall tales. Jules Verne's Nautilus passes through a milk sea in Twenty Thousand Leagues Under the Seas."
+  },
+  {
+   "name": "Rogue waves",
+   "type": "water",
    "where": "Open oceans; famously the North Sea and the Agulhas Current off South Africa",
    "what": "A single wave twice as high as those around it rises from a moderate sea, a wall of water or a deep hole in the ocean. Ships have vanished or returned with smashed bridges.",
    "cause": "Waves combine and focus energy, sometimes helped by currents; the exact mechanisms are still studied. The first measured one hit the Draupner platform on 1 January 1995, about 26 metres high.",
-   "folklore": "For centuries sailors' stories of 'walls of water' were dismissed as exaggeration. They fit old tales of sea monsters and the anger of the sea gods."},
-  {"name": "Brinicles", "type": "water",
+   "folklore": "For centuries sailors' stories of 'walls of water' were dismissed as exaggeration. They fit old tales of sea monsters and the anger of the sea gods."
+  },
+  {
+   "name": "Brinicles",
+   "type": "water",
    "where": "Under the sea ice in Antarctica and the Arctic",
    "what": "A hollow tube of ice grows downward from the sea ice like a frozen finger. When it touches the seabed it spreads a web of ice that freezes starfish and sea urchins in place.",
    "cause": "Very cold, salty brine leaks from forming sea ice, sinks, and freezes the seawater around it into a tube.",
-   "folklore": "Little recorded folklore; first filmed in 2011 by the BBC, it was nicknamed the icicle of death."},
-  {"name": "Red tides", "type": "water",
+   "folklore": "Little recorded folklore; first filmed in 2011 by the BBC, it was nicknamed the icicle of death."
+  },
+  {
+   "name": "Red tides",
+   "type": "water",
    "where": "Coasts worldwide, notably Florida, the Gulf of Mexico and the Pacific coast of Asia",
    "what": "The sea turns rusty red or brown, dead fish wash ashore and people on the beach cough. Some blooms glow blue at night when waves break.",
    "cause": "Algal blooms of microorganisms such as Karenia brevis, which produce toxins that kill fish and poison shellfish.",
-   "folklore": "Often linked to the first plague of Egypt in Exodus, when the Nile turned to blood and the fish died."},
-  {"name": "Moskstraumen maelstrom", "type": "water",
+   "folklore": "Often linked to the first plague of Egypt in Exodus, when the Nile turned to blood and the fish died."
+  },
+  {
+   "name": "Moskstraumen maelstrom",
+   "type": "water",
    "where": "Lofoten islands, northern Norway; also Saltstraumen near Bodø",
    "what": "Powerful tidal currents form whirlpools and boiling water between islands, strong enough to drag small boats. Sailors timed their passage to slack water.",
    "cause": "Strong tides forced through a narrow, shallow channel between open sea and fjord create violent eddies.",
-   "folklore": "In Norse myth the sea is salty because the magic mill Grótti grinds salt at the bottom, making a whirlpool. Edgar Allan Poe and Jules Verne made it a vortex that swallows ships, and it gave the word maelstrom to other languages."},
-  {"name": "Ice volcanoes", "type": "water",
+   "folklore": "In Norse myth the sea is salty because the magic mill Grótti grinds salt at the bottom, making a whirlpool. Edgar Allan Poe and Jules Verne made it a vortex that swallows ships, and it gave the word maelstrom to other languages."
+  },
+  {
+   "name": "Ice volcanoes",
+   "type": "water",
    "where": "Shores of the Great Lakes, especially Lake Michigan and Lake Erie",
    "what": "Cones of ice build up along the frozen shore and erupt with spouts of icy water and slush when waves hit. Some grow several metres tall.",
    "cause": "Waves drive water under the shore ice and force it up through holes, where it freezes around the opening into a cone.",
-   "folklore": "Little recorded folklore."},
-  {"name": "The Boiling River", "type": "water",
+   "folklore": "Little recorded folklore."
+  },
+  {
+   "name": "The Boiling River",
+   "type": "water",
    "where": "Shanay-Timpishka, Peruvian Amazon",
    "what": "A river in the jungle runs hot enough to kill animals that fall in, with water reaching about 90 degrees Celsius. Steam rises among the trees, far from any volcano.",
    "cause": "Hot water from deep geothermal faults rises and mixes with the river; it is not volcanic. Geologist Andrés Ruzo documented it in the 2010s.",
-   "folklore": "The name means 'boiled with the heat of the sun'. It is a sacred healing site for local Asháninka shamans, linked to Yacumama, the great serpent mother of waters."},
-  {"name": "Blood Falls", "type": "water",
+   "folklore": "The name means 'boiled with the heat of the sun'. It is a sacred healing site for local Asháninka shamans, linked to Yacumama, the great serpent mother of waters."
+  },
+  {
+   "name": "Blood Falls",
+   "type": "water",
    "where": "Taylor Glacier, McMurdo Dry Valleys, Antarctica",
    "what": "A dark red stain pours out of a white glacier onto a frozen lake, like a wound in the ice. It was found in 1911 by geologist Griffith Taylor.",
    "cause": "Very salty, iron-rich water trapped under the glacier for over a million years seeps out and rusts in the air. It hosts microbes living without light or oxygen.",
-   "folklore": "Little recorded folklore; first blamed on red algae."},
-  {"name": "Underwater brine pools", "type": "water",
+   "folklore": "Little recorded folklore; first blamed on red algae."
+  },
+  {
+   "name": "Underwater brine pools",
+   "type": "water",
    "where": "The deep Gulf of Mexico, the Red Sea and the Mediterranean",
    "what": "On the seabed lie lakes and rivers with their own shorelines and waves, made of water so salty and toxic that animals swimming in die and are preserved. One in the Gulf of Mexico was nicknamed the Jacuzzi of Despair.",
    "cause": "Ancient salt layers dissolve and form super-dense brine that pools on the seafloor without mixing, often with methane and hydrogen sulphide.",
-   "folklore": "Little recorded folklore, since they were only found by submersibles."},
-  {"name": "Skyquakes (mistpouffers)", "type": "sound",
+   "folklore": "Little recorded folklore, since they were only found by submersibles."
+  },
+  {
+   "name": "Skyquakes (mistpouffers)",
+   "type": "sound",
    "where": "Ganges delta (Barisal guns), Seneca Lake in New York (Seneca guns), the North Sea coasts of Belgium and the Netherlands (mistpouffers)",
    "what": "Deep booms like distant cannon fire roll across water or land from a clear sky. They come with no visible source and no shaking ground.",
    "cause": "Unknown. Theories include distant thunder carried by the atmosphere, small offshore earthquakes, gas bursting from the seabed, and sonic booms.",
-   "folklore": "In Bangladesh the Barisal guns were once blamed on unseen battles or spirits. James Fenimore Cooper's 1850 story The Lake Gun drew on Seneca Lake legend."},
-  {"name": "The Hum", "type": "sound",
+   "folklore": "In Bangladesh the Barisal guns were once blamed on unseen battles or spirits. James Fenimore Cooper's 1850 story The Lake Gun drew on Seneca Lake legend."
+  },
+  {
+   "name": "The Hum",
+   "type": "sound",
    "where": "Bristol, England (1970s), Taos, New Mexico (1990s), Windsor, Ontario, and many other towns",
    "what": "A small share of people, often a few percent, hear a constant low drone like a distant diesel engine, worst at night and indoors. Others in the same room hear nothing.",
    "cause": "Unknown, and may differ by place. Windsor's hum was linked to an industrial island nearby; elsewhere theories include tinnitus, low-frequency industrial noise and natural ocean vibrations.",
-   "folklore": "Modern folklore blames secret military projects, mind control and communications with submarines. Sufferers form online communities to map it."},
-  {"name": "The Bloop", "type": "sound",
+   "folklore": "Modern folklore blames secret military projects, mind control and communications with submarines. Sufferers form online communities to map it."
+  },
+  {
+   "name": "The Bloop",
+   "type": "sound",
    "where": "Recorded in the remote South Pacific in 1997",
    "what": "Hydrophones thousands of kilometres apart picked up a powerful low sound rising in pitch, much louder than any whale. It was heard once and never again.",
    "cause": "Now identified by NOAA as an icequake: an Antarctic iceberg cracking and breaking apart.",
-   "folklore": "The source lay near the fictional sunken city of R'lyeh in H. P. Lovecraft's stories, so fans claimed it was Cthulhu waking."},
-  {"name": "Booming dunes", "type": "sound",
+   "folklore": "The source lay near the fictional sunken city of R'lyeh in H. P. Lovecraft's stories, so fans claimed it was Cthulhu waking."
+  },
+  {
+   "name": "Booming dunes",
+   "type": "sound",
    "where": "Mingsha Shan near Dunhuang in China, the Eureka Dunes in California, the Sahara and Arabian deserts",
    "what": "When sand slides down a dune face it gives off a deep hum or roar, like an organ or a low-flying plane, sometimes heard kilometres away. It can last minutes.",
    "cause": "Grains of dry, rounded sand avalanche together and vibrate in sync; why only some dunes sing is still argued.",
-   "folklore": "Marco Polo wrote that spirits in the Gobi called travellers by name and lured them away with music and drums. Arabic traditions credit djinn, and Mingsha Shan means Singing Sand Mountain."},
-  {"name": "Ringing rocks", "type": "sound",
+   "folklore": "Marco Polo wrote that spirits in the Gobi called travellers by name and lured them away with music and drums. Arabic traditions credit djinn, and Mingsha Shan means Singing Sand Mountain."
+  },
+  {
+   "name": "Ringing rocks",
+   "type": "sound",
    "where": "Ringing Rocks Park, Upper Black Eddy, Pennsylvania, and similar boulder fields in Montana",
    "what": "In a field of bare boulders where little grows, some stones ring like bells when struck with a hammer, while others nearby are silent. A concert was once played on them in 1890.",
    "cause": "Not fully understood. The rock is a dense volcanic diabase, and weathering stresses may let it vibrate, but why only some ring is unclear.",
-   "folklore": "Local stories say no birds or animals live in the field and that compasses go wrong there. Native American tradition in Montana is said to treat its ringing rocks as sacred."},
-  {"name": "Synchronous fireflies", "type": "life",
-   "where": "Elkmont, Great Smoky Mountains, USA; mangrove rivers of Malaysia and Thailand",
-   "what": "Thousands of fireflies flash together in rhythm, so the whole forest or riverbank blinks on and off like a heartbeat. In Southeast Asia, whole trees pulse as one.",
-   "cause": "Each male adjusts his flash to his neighbours' to attract females, so the pattern spreads through the swarm.",
-   "folklore": "In Japan, fireflies are souls of the dead, and one species is named Heike-botaru after the samurai clan destroyed in 1185. In much of Southeast Asia firefly trees are thought to hold spirits."},
-  {"name": "Red crab migration", "type": "life",
-   "where": "Christmas Island, Indian Ocean",
-   "what": "Tens of millions of bright red crabs pour out of the forest and march to the sea, covering roads, homes and cliffs. They spawn on one exact night, timed to the moon and tide.",
-   "cause": "The first rains of the wet season trigger the march, and the moon phase sets the spawning night so eggs hatch on a receding high tide.",
-   "folklore": "Little recorded folklore; the island has no native people. Roads close and locals rake crabs aside."},
-  {"name": "Foxfire", "type": "life",
-   "where": "Rotting wood in damp forests worldwide",
-   "what": "Decaying logs and stumps glow faint green at night, bright enough to see by in total darkness. The glow is steady and cold.",
-   "cause": "Bioluminescent fungi such as honey fungus (Armillaria) produce light through a chemical reaction in their threads.",
-   "folklore": "Aristotle noted it; Benjamin Franklin suggested it to light the gauges of the Turtle submarine in 1776. In Appalachian lore it was fairy fire, and its glow in forests fed stories of ghosts."},
-  {"name": "Glowing mushrooms", "type": "life",
-   "where": "Hachijō-jima in Japan (Mycena chlorophos), Australian forests (ghost fungus), Brazilian rainforest",
-   "what": "Clusters of mushrooms glow bright green in the dark forest after rain. On Hachijō-jima they are bright enough to photograph without a flash.",
-   "cause": "Bioluminescence produced by luciferin and an enzyme; it may attract insects that spread spores.",
-   "folklore": "Japanese call Mycena chlorophos yakoutake (night light mushroom), and Hachijō-jima tells of ancestor spirits in the glow. In Brazil one glowing mushroom is known as coconut flower."},
-  {"name": "Starling murmurations", "type": "life",
-   "where": "Winter roosts across Europe: Rome, Gretna Green, Danish marshes (sort sol, the black sun)",
-   "what": "Hundreds of thousands of starlings swirl at dusk in one shape-shifting cloud that folds, splits and pours like smoke. The Danish name means the black sun.",
-   "cause": "Each bird tracks about seven neighbours, so changes in direction ripple through the flock; it likely protects against falcons.",
-   "folklore": "Roman augurs read the flight of birds to tell the future, and large flocks were seen as messages from the gods."},
-  {"name": "Periodical cicadas", "type": "life",
-   "where": "Eastern United States",
-   "what": "After 13 or 17 years underground, billions of red-eyed cicadas emerge in the same few weeks, coating trees and filling the air with a deafening drone. Then they vanish for another generation.",
-   "cause": "Their prime-number life cycles may help them avoid predators that follow shorter cycles; mass emergence overwhelms birds.",
-   "folklore": "Early colonists took them for the locusts of Exodus. A dark W pattern on the wings was read as a sign of coming war."},
-  {"name": "Monarch overwintering", "type": "life",
-   "where": "Fir forests of Michoacán and the State of Mexico, Mexico",
-   "what": "Millions of orange butterflies cover trees so densely that branches bend under them, and their wings sound like rain. They arrive after a journey of up to 4,000 km.",
-   "cause": "Monarchs migrate from Canada and the US to a cool, sheltered forest for the winter, navigating by the sun and the earth's magnetic field.",
-   "folklore": "They arrive around 1 and 2 November, Day of the Dead, and local Mazahua and Purépecha people say they are the souls of the dead returning."},
-  {"name": "Spider ballooning (angel hair)", "type": "life",
-   "where": "Worldwide; dramatic events in Wagga Wagga and Goulburn Valley, Australia, after floods",
-   "what": "Fields and fences are blanketed with shining silk, and threads drift down from a clear sky. Millions of tiny spiders travel through the air on their silk.",
-   "cause": "Spiders release silk lines that catch the wind and the earth's electric field, lifting them sometimes kilometres high.",
-   "folklore": "Old English gossamer may come from 'goose summer', the autumn season when it appeared. Falling silk has been taken as angel hair, a sign from heaven, or residue from UFOs."},
-  {"name": "Jatinga bird phenomenon", "type": "life",
-   "where": "Jatinga village, Dima Hasao, Assam, India",
-   "what": "On foggy, moonless nights late in the monsoon, birds of many species fly toward village lights and crash or land dazed. Villagers once killed them in large numbers.",
-   "cause": "Likely birds disoriented by fog and wind, drawn to lights in a mountain pass. The exact reason this valley is affected is not fully understood.",
-   "folklore": "Villagers believed the birds were spirits flying down from the sky, often called bird suicide by the press."},
-  {"name": "Tunguska event", "type": "disaster",
+   "folklore": "Local stories say no birds or animals live in the field and that compasses go wrong there. Native American tradition in Montana is said to treat its ringing rocks as sacred."
+  },
+  {
+   "name": "Tunguska event",
+   "type": "disaster",
    "where": "Podkamennaya Tunguska River, Siberia, 30 June 1908",
    "what": "A huge blast flattened about 80 million trees over 2,000 square km, yet left no crater. For several nights the sky over Europe glowed so brightly that people read newspapers outside at midnight.",
    "cause": "An asteroid or comet fragment exploded in the air a few kilometres above the ground.",
-   "folklore": "Local Evenki people saw it as a visit from the thunder god Ogdy, or the curse of a shaman, and avoided the area. Later theories added antimatter, black holes and a crashed alien ship."},
-  {"name": "The Year Without a Summer", "type": "disaster",
+   "folklore": "Local Evenki people saw it as a visit from the thunder god Ogdy, or the curse of a shaman, and avoided the area. Later theories added antimatter, black holes and a crashed alien ship."
+  },
+  {
+   "name": "The Year Without a Summer",
+   "type": "disaster",
    "where": "Northern hemisphere, 1816, after the eruption of Mount Tambora in Indonesia in 1815",
    "what": "Snow fell in New England in June, crops froze and famine spread across Europe. Sunsets were lurid orange and red for months.",
    "cause": "Tambora threw so much sulphur into the stratosphere that it dimmed sunlight across the globe.",
-   "folklore": "Americans called it Eighteen Hundred and Froze to Death. Kept indoors by storms at Lake Geneva, Mary Shelley began Frankenstein and John Polidori wrote The Vampyre."},
-  {"name": "Carrington event", "type": "disaster",
+   "folklore": "Americans called it Eighteen Hundred and Froze to Death. Kept indoors by storms at Lake Geneva, Mary Shelley began Frankenstein and John Polidori wrote The Vampyre."
+  },
+  {
+   "name": "Carrington event",
+   "type": "disaster",
    "where": "Worldwide, 1 to 2 September 1859",
    "what": "Auroras lit the sky as far south as the Caribbean, so bright that gold miners in the Rocky Mountains got up and made breakfast thinking it was dawn. Telegraph wires sparked, shocked operators, and carried messages even with batteries disconnected.",
    "cause": "A massive solar flare and coronal mass ejection hit the earth's magnetic field, the strongest geomagnetic storm on record.",
-   "folklore": "Many took the blood-red skies as signs of the end of the world or of war; some thought distant cities were on fire."},
-  {"name": "Lake Nyos limnic eruption", "type": "disaster",
+   "folklore": "Many took the blood-red skies as signs of the end of the world or of war; some thought distant cities were on fire."
+  },
+  {
+   "name": "Lake Nyos limnic eruption",
+   "type": "disaster",
    "where": "Lake Nyos, Cameroon, 21 August 1986",
    "what": "In one night the lake released a cloud of carbon dioxide that rolled down the valleys and suffocated about 1,700 people and 3,500 cattle in their sleep. Survivors woke to silence; the lake had turned red.",
    "cause": "Volcanic carbon dioxide had built up in the deep water, and something, possibly a landslide, triggered its sudden release. Pipes now degas the lake.",
-   "folklore": "Local traditions spoke of lake spirits and of lakes that could kill, and some survivors blamed angry spirits or a secret weapon. A similar smaller event at Lake Monoun in 1984 killed 37."},
-  {"name": "Krakatoa eruption", "type": "disaster",
+   "folklore": "Local traditions spoke of lake spirits and of lakes that could kill, and some survivors blamed angry spirits or a secret weapon. A similar smaller event at Lake Monoun in 1984 killed 37."
+  },
+  {
+   "name": "Krakatoa eruption",
+   "type": "disaster",
    "where": "Sunda Strait, Indonesia, 26 to 27 August 1883",
    "what": "The loudest sound in recorded history was heard 4,800 km away on Rodrigues Island, where people thought it was distant gunfire. For months, sunsets glowed blood red worldwide and the moon sometimes looked blue.",
    "cause": "A violent volcanic eruption and collapse, followed by tsunamis that killed more than 36,000 people.",
-   "folklore": "Fire crews in New York were called out because the red sky looked like a great fire. Some suggest the sky in Edvard Munch's The Scream echoes those sunsets."},
-  {"name": "New England's Dark Day", "type": "disaster",
+   "folklore": "Fire crews in New York were called out because the red sky looked like a great fire. Some suggest the sky in Edvard Munch's The Scream echoes those sunsets."
+  },
+  {
+   "name": "New England's Dark Day",
+   "type": "disaster",
    "where": "New England and parts of Canada, 19 May 1780",
    "what": "By midday the sky turned so dark that people lit candles, birds went silent and chickens went to roost. The night that followed was pitch black, and the moon looked red.",
    "cause": "Smoke from huge wildfires in Ontario, combined with fog and cloud.",
-   "folklore": "Many believed Judgement Day had come. In the Connecticut legislature Abraham Davenport refused to adjourn, saying if it was the end he would be found doing his duty, and asked for candles."},
-  {"name": "Lisbon earthquake", "type": "disaster",
+   "folklore": "Many believed Judgement Day had come. In the Connecticut legislature Abraham Davenport refused to adjourn, saying if it was the end he would be found doing his duty, and asked for candles."
+  },
+  {
+   "name": "Lisbon earthquake",
+   "type": "disaster",
    "where": "Lisbon, Portugal, 1 November 1755",
    "what": "On All Saints' Day morning, with churches full, a huge earthquake struck, then a tsunami, then fires that burned for days. People who fled to the harbour watched the sea pull back before the waves came.",
    "cause": "A great earthquake in the Atlantic seafloor southwest of Portugal.",
-   "folklore": "The timing on a holy day while the city prayed shook faith across Europe; preachers called it divine punishment, while Voltaire mocked that idea in Candide."},
-  {"name": "Chelyabinsk meteor", "type": "disaster",
+   "folklore": "The timing on a holy day while the city prayed shook faith across Europe; preachers called it divine punishment, while Voltaire mocked that idea in Candide."
+  },
+  {
+   "name": "Chelyabinsk meteor",
+   "type": "disaster",
    "where": "Chelyabinsk, Russia, 15 February 2013",
    "what": "A fireball brighter than the sun crossed the morning sky, filmed by hundreds of dashcams. Minutes later the shock wave shattered windows across the city and injured about 1,500 people.",
    "cause": "A rock about 20 metres wide exploded in the air. By coincidence, a different asteroid passed close to the earth that same day; the two were unrelated.",
-   "folklore": "Some locals feared war or the end of the world, and a fragment pulled from Lake Chebarkul became a near-sacred object in the local museum."}
+   "folklore": "Some locals feared war or the end of the world, and a fragment pulled from Lake Chebarkul became a near-sacred object in the local museum."
+  },
+  {
+   "name": "Toba supereruption",
+   "type": "disaster",
+   "where": "Lake Toba, Sumatra, Indonesia, about 74,000 years ago",
+   "what": "The largest volcanic eruption of the last two million years blasted out roughly 2,800 cubic km of ash and rock and carved a caldera 100 km long. A blanket of ash settled across the Indian Ocean and South Asia, in places several metres thick.",
+   "cause": "A supervolcano magma chamber collapsed in a single colossal eruption. One famous theory claims the resulting volcanic winter nearly wiped out early humans, but recent archaeological finds in India and South Africa suggest many groups survived with little disruption, so the bottleneck idea is disputed.",
+   "folklore": "Batak legend says Lake Toba formed when a man broke a promise to his fish-wife and angry rains flooded the valley, with Samosir Island left behind as their son."
+  },
+  {
+   "name": "Storegga slide",
+   "type": "disaster",
+   "where": "Off the coast of western Norway, about 6200 BC",
+   "what": "Around 3,000 cubic km of seabed slumped into the Norwegian Sea, sending tsunami waves up to 20 metres high into Shetland and across eastern Scotland and Norway. Peat layers in Scotland still hold bands of sea sand dropped far inland.",
+   "cause": "An underwater landslide on the edge of the continental shelf, possibly triggered by an earthquake and melting methane hydrates after the last ice age. It flooded parts of Doggerland, the low land that once joined Britain to Europe, though rising seas had already drowned most of it.",
+   "folklore": "No written memory survives, but archaeologists suggest the sudden loss of coastal camps may have lingered in prehistoric oral tales of drowned lands."
+  },
+  {
+   "name": "Shaanxi earthquake",
+   "type": "disaster",
+   "where": "Shaanxi province, China, 23 January 1556",
+   "what": "The deadliest earthquake in recorded history flattened towns across the Wei River valley in seconds and was felt 800 km away. About 830,000 people died, though the exact toll is uncertain because Ming records counted registered households and included later deaths from famine and cold.",
+   "cause": "A roughly magnitude 8 earthquake struck a region where millions lived in yaodong, caves carved into soft loess cliffs that collapsed on top of them in the middle of winter.",
+   "folklore": "Ming scholars saw the disaster as a warning from Heaven about imperial misrule, and local chronicles recorded lights in the sky and strange animal behaviour beforehand."
+  },
+  {
+   "name": "Lituya Bay megatsunami",
+   "type": "disaster",
+   "where": "Lituya Bay, Alaska, USA, 9 July 1958",
+   "what": "A wall of water stripped trees up to 524 metres above sea level on a mountainside, the highest wave run-up ever recorded. Two fishermen in the bay died, while a father and son in a small boat rode up the face of the wave and survived.",
+   "cause": "A magnitude 7.8 earthquake shook loose about 30 million cubic metres of rock from a steep cliff into the narrow fjord, sending a splash straight across the inlet.",
+   "folklore": "Local Tlingit tradition already knew Lituya Bay as a dangerous place haunted by Kah Lituya, a sea monster that shook the water like a blanket to drown intruders."
+  },
+  {
+   "name": "1931 China floods",
+   "type": "disaster",
+   "where": "Yangtze, Yellow and Huai river basins, China, July to November 1931",
+   "what": "Rivers burst their banks across an area roughly the size of England and Scotland combined, turning cities like Wuhan into shallow seas for months. Estimates of the dead range widely, from about 422,000 in official contemporary counts to 2 million or more when later famine and cholera are included.",
+   "cause": "Two years of drought ended with heavy winter snow, spring rain and seven cyclones in July alone, overwhelming dykes already weakened by war and neglect.",
+   "folklore": "Many rural people blamed the floods on angry river dragons or the loss of the Mandate of Heaven during China's civil turmoil."
+  },
+  {
+   "name": "Tri-State Tornado",
+   "type": "disaster",
+   "where": "Missouri, Illinois and Indiana, USA, 18 March 1925",
+   "what": "The deadliest tornado in US history killed 695 people and injured more than 2,000 along a 352 km track over three and a half hours. In Murphysboro, Illinois, alone, 234 people died.",
+   "cause": "A severe supercell storm moving at about 100 km/h produced a wide, low cloud of boiling dust that looked like fog rather than a funnel, giving people little warning. Meteorologists still debate whether it was one continuous tornado or a tight family of tornadoes.",
+   "folklore": "Survivors spoke of a roaring like a hundred freight trains and of farms lifted clean away while a single lamp or jar sat untouched on a table."
+  },
+  {
+   "name": "Bhola cyclone",
+   "type": "disaster",
+   "where": "East Pakistan (now Bangladesh) and West Bengal, India, 12 November 1970",
+   "what": "The deadliest tropical cyclone on record drove a storm surge up to 10 metres high across the flat islands of the Ganges delta at night. Between 300,000 and 500,000 people died, and some islands lost nearly every inhabitant.",
+   "cause": "A strong cyclone in the Bay of Bengal coincided with a high tide, funnelled into the shallow, low-lying delta where few storm shelters existed.",
+   "folklore": "Anger over the central government's slow relief effort helped spark the 1971 war that created Bangladesh, making the storm a turning point in national memory."
+  },
+  {
+   "name": "Mount Pelée eruption",
+   "type": "disaster",
+   "where": "Saint-Pierre, Martinique, 8 May 1902",
+   "what": "A scorching cloud of gas, ash and rock raced down the volcano at over 160 km/h and wiped out the port city in minutes, killing about 29,000 people. Only two or three people inside the town survived, most famously Ludger Sylbaris, a prisoner shielded by the thick stone walls of an underground jail cell.",
+   "cause": "A sudden pyroclastic surge burst from the side of the volcano after weeks of ash falls and steam. Politicians had urged residents to stay in town for an upcoming election.",
+   "folklore": "Sylbaris was badly burned but survived four days in his cell before rescue, and later toured with Barnum and Bailey's circus as 'the man who lived through Doomsday'."
+  },
+  {
+   "name": "Eruption of Mount Vesuvius",
+   "type": "disaster",
+   "where": "Bay of Naples, Italy, AD 79",
+   "what": "For two days, Vesuvius buried Pompeii, Herculaneum and nearby villas under metres of pumice, ash and fast-moving clouds of hot gas. Pliny the Younger left the first detailed eyewitness account of an eruption, while his uncle Pliny the Elder died trying to rescue friends by boat.",
+   "cause": "A violent explosive eruption followed by collapsing ash columns that swept down the slopes. The traditional date is 24 August, though inscriptions and autumn fruit found in Pompeii suggest it may have happened in October.",
+   "folklore": "Romans had forgotten Vesuvius was a volcano, and some blamed the disaster on the anger of the gods; later Christian writers read it as punishment for Pompeii's sins."
+  },
+  {
+   "name": "Laki eruption and the Haze Famine",
+   "type": "disaster",
+   "where": "Skaftárfell, Iceland, June 1783 to February 1784",
+   "what": "A 27 km volcanic fissure poured out about 14 cubic km of lava and roughly 120 million tonnes of sulphur dioxide. A blue toxic haze drifted over Europe, ruining crops and causing thousands of extra deaths in Britain and France; in Iceland, fluorine poisoning killed more than half the livestock and famine claimed about a fifth of the people.",
+   "cause": "A prolonged fissure eruption injected vast amounts of poisonous gas into the lower atmosphere and cooled the northern hemisphere for years.",
+   "folklore": "Icelanders called it the Móðuharðindin, the Mist Hardships. Priest Jón Steingrímsson preached a famous 'Fire Sermon' as lava stopped just short of his church at Kirkjubæjarklaustur, which locals saw as a miracle."
+  },
+  {
+   "name": "Valdivia earthquake",
+   "type": "disaster",
+   "where": "Southern Chile, 22 May 1960",
+   "what": "At magnitude 9.5, the strongest earthquake ever measured shook the ground for about ten minutes and dropped parts of the coast by two metres. Its tsunami raced across the Pacific, killing people in Hawaii, Japan and the Philippines. Death toll estimates range from about 1,000 to 6,000.",
+   "cause": "A massive rupture roughly 1,000 km long along the boundary where the Nazca plate dives beneath South America.",
+   "folklore": "Mapuche tradition tells of the serpents Trentren Vilu and Caicai Vilu battling by raising mountains and flooding the sea; after the quake, some coastal communities revived old rituals to calm the water."
+  },
+  {
+   "name": "Indian Ocean tsunami",
+   "type": "disaster",
+   "where": "Off northern Sumatra, Indonesia, and across the Indian Ocean, 26 December 2004",
+   "what": "Waves up to 30 metres high struck Aceh in northern Sumatra within twenty minutes, then crossed the ocean to hit Thailand, Sri Lanka, India and even Somalia. About 228,000 people died across 14 countries.",
+   "cause": "A magnitude 9.1 to 9.3 undersea earthquake lifted a 1,300 km stretch of seafloor by several metres, displacing a vast volume of water.",
+   "folklore": "On Simeulue Island, just off the epicentre, almost everyone survived because oral tradition since a 1907 tsunami taught them that when the sea pulls back after a quake, the smong is coming and you run for the hills."
+  },
+  {
+   "name": "Daulatpur-Saturia tornado",
+   "type": "disaster",
+   "where": "Manikganj district, Bangladesh, 26 April 1989",
+   "what": "The deadliest tornado ever recorded worldwide, about 1.5 km wide, tore through the towns of Daulatpur and Saturia in minutes, leaving almost every building flat. Around 1,300 people were killed, 12,000 injured and 80,000 made homeless, though exact figures are uncertain.",
+   "cause": "Hot, humid air from the Bay of Bengal collided with cool, dry air off the Himalayas after a six-month drought, sparking an extreme storm.",
+   "folklore": "In rural Bengal, sudden spring storms are known as Kalbaisakhi, the calamities of the month of Baisakh, long feared as a season when the sky turns without warning."
+  },
+  {
+   "name": "Black Sunday dust storm",
+   "type": "disaster",
+   "where": "Southern Great Plains, USA, 14 April 1935",
+   "what": "After a calm, sunny morning, a black wall of topsoil hundreds of metres high rolled south from the Dakotas to Texas at up to 100 km/h, turning midday into pitch darkness. People could not see their own hands in front of their faces, and an estimated 300,000 tonnes of soil blew away.",
+   "cause": "A fast-moving cold front swept across plains stripped of native grass by years of ploughing and severe drought.",
+   "folklore": "A reporter covering the storm coined the name 'Dust Bowl', and Woody Guthrie wrote songs about the day people thought the world had ended."
+  },
+  {
+   "name": "Armero tragedy",
+   "type": "disaster",
+   "where": "Nevado del Ruiz, Tolima, Colombia, 13 November 1985",
+   "what": "Two hours after a modest eruption, walls of thick volcanic mud roared down river valleys at night and buried the town of Armero, killing about 23,000 of its 29,000 residents. Photographs of 13-year-old Omayra Sánchez, trapped in the mud for three days before she died, shocked the world.",
+   "cause": "Hot ash and pyroclastic flows melted the volcano's summit ice cap, sending four lahars down the slopes at up to 60 km/h. Geologists had warned of the risk for weeks, but evacuation orders never reached the town in time.",
+   "folklore": "Local rumours claimed a priest had cursed Armero decades earlier; today the ruins are a quiet memorial visited by pilgrims who leave flowers and messages."
+  },
+  {
+   "name": "Huascarán avalanche",
+   "type": "disaster",
+   "where": "Yungay and Ranrahirca, Ancash, Peru, 31 May 1970",
+   "what": "A vast slab of ice and rock broke off Peru's highest peak, picked up mud and boulders and raced 16 km down the valley at roughly 280 to 335 km/h. It jumped a ridge and buried the town of Yungay in minutes, killing around 20,000 people there; only about 300 survived, many by running up the cemetery hill.",
+   "cause": "A magnitude 7.9 offshore earthquake destabilised the overhanging glacier on the steep north face of Mount Huascarán.",
+   "folklore": "In Andean belief, high snow peaks called apus are living mountain spirits; survivors noted that only four palm trees from the main plaza and the statue of Christ on the cemetery hill remained standing."
+  },
+  {
+   "name": "Missoula floods",
+   "type": "disaster",
+   "where": "Eastern Washington and the Columbia River Gorge, USA, about 15,000 to 13,000 years ago",
+   "what": "Walls of water up to 120 metres high swept across eastern Washington at highway speeds, stripping topsoil to bare basalt and carving the dry waterfalls and canyons of the Channeled Scablands. Giant ripple marks still cross the hills, visible from aeroplanes.",
+   "cause": "An ice sheet dammed the Clark Fork River to form Glacial Lake Missoula, holding more water than Lakes Erie and Ontario combined. Dozens of times over two millennia, the ice dam floated and burst.",
+   "folklore": "When geologist J Harlen Bretz proposed the floods in the 1920s, peers mocked the idea as biblical catastrophism for decades before satellite images proved him right."
+  },
+  {
+   "name": "Chicxulub impact",
+   "type": "disaster",
+   "where": "Yucatán Peninsula, Mexico, about 66 million years ago",
+   "what": "An asteroid roughly 10 to 15 km wide slammed into a shallow sea, blasting out a crater about 180 km across, triggering global wildfires and tsunamis, and plunging the earth into years of darkness and cold. About three-quarters of all species died out, including the non-avian dinosaurs.",
+   "cause": "A hypervelocity asteroid impact vapourised sulphur-rich rock and threw dust and soot high into the stratosphere. Some scientists argue huge volcanic eruptions in India's Deccan Traps were already stressing life before the strike.",
+   "folklore": "The buried crater sits beneath a ring of sinkholes, or cenotes, which the Maya revered as entrances to the underworld long before oil geologists found the impact ring in 1978."
+  },
+  {
+   "name": "Thera eruption",
+   "type": "disaster",
+   "where": "Santorini, Aegean Sea, Greece, around 1600 BC",
+   "what": "One of the largest volcanic eruptions of the last 10,000 years blew out the centre of the island, buried the Minoan town of Akrotiri under deep ash and sent tsunamis across Crete. The exact date is still disputed, with estimates ranging between roughly 1620 BC and 1500 BC.",
+   "cause": "A colossal explosive eruption collapsed the volcano into a sea-filled caldera.",
+   "folklore": "Many writers have linked the catastrophe to Plato's tale of Atlantis, though most historians think Atlantis was Plato's own invention. Some also connect the ash cloud to the biblical plague of darkness."
+  },
+  {
+   "name": "Glacial lake outburst floods",
+   "type": "disaster",
+   "where": "Andes of Peru and the Himalayas of Nepal, Bhutan and India",
+   "what": "High mountain lakes held back by loose walls of ice and rubble can empty in minutes, sending walls of water and boulders down valleys with no rain in sight. In December 1941, Lake Palcacocha burst above Huaraz in Peru, killing at least 1,800 people (some estimates say 5,000); in October 2023, South Lhonak Lake in Sikkim, India, emptied and washed away a major hydroelectric dam.",
+   "cause": "Retreating glaciers leave meltwater trapped behind fragile moraine dams; an icefall, rockslide or sudden melt can overtop the dam and cut through it in moments.",
+   "folklore": "In the Andes these sudden mud torrents are called aluviones, and in the Himalayas some mountain lakes are regarded as the homes of spirits that must not be disturbed."
+  },
+  {
+   "name": "Mount Nyiragongo lava drain",
+   "type": "disaster",
+   "where": "Goma, Democratic Republic of the Congo, 10 January 1977 and 17 January 2002",
+   "what": "In 1977 the walls of Nyiragongo's crater cracked and its lava lake drained in under an hour, sending lava down the slopes at up to 60 km/h, the fastest flow ever recorded, killing between 70 and 600 people according to differing accounts. In 2002 another drain poured through the city of Goma, burning a fifth of it and forcing hundreds of thousands to flee.",
+   "cause": "Nyiragongo's magma is unusually low in silica, making it nearly as runny as heavy oil, so when fissures open in the volcano's flank the lake empties at terrifying speed.",
+   "folklore": "Local tradition views the glowing summit crater as a place of spirits, and after the 2002 eruption residents rebuilt right on top of the cooling black lava."
+  },
+  {
+   "name": "Cyclone Mahina",
+   "type": "disaster",
+   "where": "Bathurst Bay, Queensland, Australia, 4 March 1899",
+   "what": "The deadliest cyclone in Australian history sank more than 100 pearling vessels and killed over 300 people. It drove a storm surge long cited as about 13 metres, the highest ever recorded, though some modern researchers argue the surge was closer to 5 metres and that breaking waves threw dolphins, sharks and fish onto 15-metre cliffs.",
+   "cause": "An intense tropical cyclone slammed straight into a funnel-shaped bay at low barometric pressure, piling seawater against the coast.",
+   "folklore": "Pearling crews remembered the sudden dead calm of the eye followed by a wall of sea, and Aboriginal people who rescued survivors on the shore were later given medals by the Queensland government."
+  }
  ],
  "patterns": {
   "intro": "Most of these phenomena became superstition for the same few reasons: they were rare, they had no visible cause, and they arrived at a meaningful moment. A writer can borrow those same ingredients to make an invented wonder feel real.",
   "sections": [
-   {"h": "How strangeness turns into superstition",
+   {
+    "h": "How strangeness turns into superstition",
     "items": [
-     {"b": "Rarity makes an omen.", "t": "Things seen once in a lifetime get remembered as messages. Sun dogs at Mortimer's Cross became the Trinity, and the Carrington auroras were read as the end of the world."},
-     {"b": "Timing with human events.", "t": "When nature strikes on a holy day or before a battle, people link the two. Lisbon fell on All Saints' Day, and the Naga fireballs rise exactly at the end of Buddhist Lent."},
-     {"b": "Light or sound without a source.", "t": "A glow or a boom that nobody can trace gets a ghost or a god as its owner. Will-o'-the-wisps, Hessdalen lights, Barisal guns and the Hum all follow this rule."},
-     {"b": "Death without a visible cause.", "t": "When people or animals die and nothing seems to have touched them, spirits get the blame. Lake Nyos killed sleepers with invisible gas, and Jatinga's birds seem to fall for no reason."},
-     {"b": "Nature that seems to choose.", "t": "Phenomena that affect some and spare others feel like judgement. Only a few people hear the Hum, only some rocks ring, and only one valley in Assam pulls birds from the sky."}
-    ]},
-   {"h": "What makes a phenomenon feel supernatural",
+     {
+      "b": "Rarity makes an omen.",
+      "t": "Things seen once in a lifetime get remembered as messages. Sun dogs at Mortimer's Cross became the Trinity, and the Carrington auroras were read as the end of the world."
+     },
+     {
+      "b": "Timing with human events.",
+      "t": "When nature strikes on a holy day or before a battle, people link the two. Lisbon fell on All Saints' Day, and the Naga fireballs rise exactly at the end of Buddhist Lent."
+     },
+     {
+      "b": "Light or sound without a source.",
+      "t": "A glow or a boom that nobody can trace gets a ghost or a god as its owner. Will-o'-the-wisps, Hessdalen lights, Barisal guns and the Hum all follow this rule."
+     },
+     {
+      "b": "Death without a visible cause.",
+      "t": "When people or animals die and nothing seems to have touched them, spirits get the blame. Lake Nyos killed sleepers with invisible gas, and Jatinga's birds seem to fall for no reason."
+     },
+     {
+      "b": "Nature that seems to choose.",
+      "t": "Phenomena that affect some and spare others feel like judgement. Only a few people hear the Hum, only some rocks ring, and only one valley in Assam pulls birds from the sky."
+     }
+    ]
+   },
+   {
+    "h": "What makes a phenomenon feel supernatural",
     "items": [
-     {"b": "It behaves like it has a will.", "t": "Things that follow, copy or retreat seem alive. The Min Min light keeps its distance, the Brocken spectre mirrors every move, and ball lightning drifts through rooms as if looking for someone."},
-     {"b": "It breaks what elements should do.", "t": "Fire in water, stones that move or grow, a river that boils far from a volcano. Eternal Flame Falls, sailing stones, trovants and Shanay-Timpishka all feel wrong in a satisfying way."},
-     {"b": "It happens while nobody watches.", "t": "Overnight change is eerie because the transformation is never seen. Hair ice, snow rollers, frost flowers and the sailing stones were all found finished, never in motion."},
-     {"b": "The colour is wrong.", "t": "Red water and green light read as blood and spirit. Blood rain, Blood Falls, red tides, the green flash and foxfire all borrow emotional colours."},
-     {"b": "Science admits it does not know.", "t": "An honest 'unknown' keeps the door open. Ball lightning, earthquake lights and skyquakes stay magical because the experts still argue."}
-    ]},
-   {"h": "Inventing a believable phenomenon",
+     {
+      "b": "It behaves like it has a will.",
+      "t": "Things that follow, copy or retreat seem alive. The Min Min light keeps its distance, the Brocken spectre mirrors every move, and ball lightning drifts through rooms as if looking for someone."
+     },
+     {
+      "b": "It breaks what elements should do.",
+      "t": "Fire in water, stones that move or grow, a river that boils far from a volcano. Eternal Flame Falls, sailing stones, trovants and Shanay-Timpishka all feel wrong in a satisfying way."
+     },
+     {
+      "b": "It happens while nobody watches.",
+      "t": "Overnight change is eerie because the transformation is never seen. Hair ice, snow rollers, frost flowers and the sailing stones were all found finished, never in motion."
+     },
+     {
+      "b": "The colour is wrong.",
+      "t": "Red water and green light read as blood and spirit. Blood rain, Blood Falls, red tides, the green flash and foxfire all borrow emotional colours."
+     },
+     {
+      "b": "Science admits it does not know.",
+      "t": "An honest 'unknown' keeps the door open. Ball lightning, earthquake lights and skyquakes stay magical because the experts still argue."
+     }
+    ]
+   },
+   {
+    "h": "Inventing a believable phenomenon",
     "items": [
-     {"b": "Give it a precise place and season.", "t": "Real wonders have addresses and calendars: Catatumbo's 260 nights a year, the Morning Glory in spring, the red crabs on one moon-timed night. An invented phenomenon with a village name and a month feels documented."},
-     {"b": "Mix two real mechanisms.", "t": "Combine known physics into something new, such as needle ice that grows only on graves or a tidal bore that sings like booming dunes. Readers sense the plausible parts and accept the strange whole."},
-     {"b": "Let locals and scientists disagree.", "t": "The Naga fireballs work because villagers, TV crews and physicists each have a version. Give your phenomenon a folk name, an official name and a quarrel between them."},
-     {"b": "Add one sensory detail nobody would invent.", "t": "Real accounts carry odd specifics: the sulphur smell after ball lightning, milky seas looking like sailing over snow, Davenport asking for candles. One such detail makes the rest believable."},
-     {"b": "Leave a residue.", "t": "Strong phenomena leave evidence: tracks behind sailing stones, fallen forests at Tunguska, silk blankets after spiders fly. An invented wonder that leaves something to touch lives longer than one that only flashes."}
-    ]}
+     {
+      "b": "Give it a precise place and season.",
+      "t": "Real wonders have addresses and calendars: Catatumbo's 260 nights a year, the Morning Glory in spring, the red crabs on one moon-timed night. An invented phenomenon with a village name and a month feels documented."
+     },
+     {
+      "b": "Mix two real mechanisms.",
+      "t": "Combine known physics into something new, such as needle ice that grows only on graves or a tidal bore that sings like booming dunes. Readers sense the plausible parts and accept the strange whole."
+     },
+     {
+      "b": "Let locals and scientists disagree.",
+      "t": "The Naga fireballs work because villagers, TV crews and physicists each have a version. Give your phenomenon a folk name, an official name and a quarrel between them."
+     },
+     {
+      "b": "Add one sensory detail nobody would invent.",
+      "t": "Real accounts carry odd specifics: the sulphur smell after ball lightning, milky seas looking like sailing over snow, Davenport asking for candles. One such detail makes the rest believable."
+     },
+     {
+      "b": "Leave a residue.",
+      "t": "Strong phenomena leave evidence: tracks behind sailing stones, fallen forests at Tunguska, silk blankets after spiders fly. An invented wonder that leaves something to touch lives longer than one that only flashes."
+     }
+    ]
+   }
   ]
  }
 }

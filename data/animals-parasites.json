@@ -1,371 +1,524 @@
 {
-  "category": "parasites",
-  "title": "Parasites",
-  "intro": "Parasites live on or inside another creature and take what they need, and some go further, rewriting the host's body, sex or behaviour. These are the real cases behind the 'zombie' stories, from brain-steering flukes to birds that hand their children to strangers.",
-  "entries": [
-    {
-      "name": "Green-banded broodsac",
-      "latin": "Leucochloridium paradoxum",
-      "where": "Amber snails in Europe and North America, then songbirds",
-      "behavior": "Turns a snail's eyestalks into pulsing, caterpillar-coloured bait for birds.",
-      "detail": "The flatworm's larvae fill brood sacs that swell into the snail's eye tentacles, striped green and banded, throbbing in daylight. Infected snails also tend to move into brighter, more exposed spots. A bird pecks off the 'caterpillar', the fluke matures in the bird, and its eggs leave in droppings for the next snail to eat.",
-      "why": "The parasite must reach a bird's gut to breed, so it turns the snail into an advertisement. The snail can survive and regrow the tentacle, giving the fluke repeated chances.",
-      "tags": ["mind-control", "mimicry", "deception", "extreme-body"]
-    },
-    {
-      "name": "Toxoplasma",
-      "latin": "Toxoplasma gondii",
-      "where": "Almost any warm-blooded animal; breeds only in cats",
-      "behavior": "Makes rats drawn to the smell of cat urine.",
-      "detail": "Infected rats and mice lose their normal fear of cat odour, and in some experiments seem attracted to it. Infected chimpanzees in Gabon showed reduced aversion to leopard urine. Roughly a quarter to a third of humans carry it; links to risk-taking, car crashes and schizophrenia appear in some studies, but effects are small, disputed, and popular articles often overstate them.",
-      "why": "The parasite can only reproduce sexually in a cat's gut, so a rodent that walks toward cats is useful to it. It forms cysts in brain and muscle, and may alter dopamine or other signalling, though the exact mechanism is still argued over.",
-      "tags": ["mind-control", "zombie", "death"]
-    },
-    {
-      "name": "Lancet liver fluke",
-      "latin": "Dicrocoelium dendriticum",
-      "where": "Snails, then ants, then grazing sheep and cattle",
-      "behavior": "Makes ants climb grass at dusk and clamp on, waiting to be eaten.",
-      "detail": "Snails eat fluke eggs and cough up larvae in slime balls, which ants drink. Many larvae settle in the ant's abdomen, but one lodges near the ant's brain. As evening cools, that ant climbs a grass blade and locks its jaws onto the tip, and if it survives the night it releases at daytime heat and returns to the colony, repeating until a grazing animal swallows it.",
-      "why": "The fluke needs a sheep or cow to eat the ant, and grazers feed in cool hours. The daily release protects the ant, and so the parasite, from dying in the sun.",
-      "tags": ["mind-control", "zombie", "sacrifice"]
-    },
-    {
-      "name": "Killifish brain fluke",
-      "latin": "Euhaplorchis californiensis",
-      "where": "Salt marshes of California: horn snails, killifish, wading birds",
-      "behavior": "Carpets a fish's brain and makes it dance near the surface.",
-      "detail": "Thousands of cysts can coat the top of a California killifish's brain. Infected fish shimmy, flash their sides and swim near the surface. A field study found heavily infected fish were 10 to 30 times more likely to be eaten by birds.",
-      "why": "The fluke matures only in a bird. Conspicuous fish are easier to catch, so manipulation shortens the trip to the final host.",
-      "tags": ["mind-control", "zombie", "death"]
-    },
-    {
-      "name": "Hairworm",
-      "latin": "Spinochordodes tellinii and relatives",
-      "where": "Crickets and grasshoppers near streams and ponds",
-      "behavior": "Drives a cricket to leap into water and drown.",
-      "detail": "A hairworm grows coiled inside the insect until it is several times longer than its host. Near maturity, the cricket seeks water and jumps in, and the worm wriggles out to find a mate. If a frog or fish eats the infected cricket, the worm can sometimes escape through the predator's mouth or gills.",
-      "why": "Adult hairworms live and breed in water, but larvae grow in land insects. Studies found changes in proteins linked to the host's nervous system, suggesting the worm releases molecules that mimic the cricket's own.",
-      "tags": ["mind-control", "zombie", "death", "extreme-body"]
-    },
-    {
-      "name": "Emerald jewel wasp",
-      "latin": "Ampulex compressa",
-      "where": "Cockroaches in tropical Asia, Africa and the Pacific",
-      "behavior": "Stings a cockroach's brain and walks it home by the antenna.",
-      "detail": "The wasp stings once into the thorax to briefly freeze the front legs, then threads its stinger into the brain. The cockroach grooms for a while, then loses the will to move on its own, though it can still walk. The wasp bites off part of each antenna, drinks some blood, leads the roach into a burrow by the stub, lays an egg on it and seals it in; the larva eats the organs in an order that keeps the roach alive longest.",
-      "why": "A cockroach is bigger than the wasp, so carrying it is hard. Venom that removes motivation but keeps legs working makes the meal walk itself and stay fresh.",
-      "tags": ["mind-control", "zombie", "cruelty", "hunting"]
-    },
-    {
-      "name": "Bodyguard caterpillar wasp",
-      "latin": "Glyptapanteles sp.",
-      "where": "Geometrid caterpillars in Brazil",
-      "behavior": "Its larvae leave, and the half-eaten caterpillar stands guard over them.",
-      "detail": "Dozens of wasp larvae feed inside a caterpillar, then chew out and spin cocoons beside it. The caterpillar does not leave; it stops eating, arches over the cocoons and violently swings its head at approaching predators. In experiments, guarded broods lost about half as many pupae, and the caterpillar dies soon after the adults emerge.",
-      "why": "One or two larvae stay behind inside the caterpillar and appear to drive its behaviour, sacrificing themselves for their siblings. The host becomes a living bodyguard instead of a corpse.",
-      "tags": ["mind-control", "zombie", "sacrifice"]
-    },
-    {
-      "name": "Ladybird zombie wasp",
-      "latin": "Dinocampus coccinellae",
-      "where": "Ladybirds worldwide",
-      "behavior": "Leaves a twitching ladybird to guard its cocoon for a week.",
-      "detail": "The larva grows inside a ladybird, exits, and spins a cocoon between the beetle's legs. The ladybird stays frozen on top, twitching, and its warning colours deter predators. Researchers found the wasp carries a virus that infects the ladybird's brain and causes the paralysis; about a quarter of ladybirds recover and walk away.",
-      "why": "The wasp outsources mind control to a virus it injects with its egg. This is one of the best documented cases where the 'puppet master' is a second passenger.",
-      "tags": ["mind-control", "zombie", "body-snatching"]
-    },
-    {
-      "name": "Spider-web hijacking wasp",
-      "latin": "Hymenoepimecis argyraphaga",
-      "where": "Orb-weaving spiders (Leucauge argyra) in Costa Rica",
-      "behavior": "Makes a spider weave a new web designed for the wasp.",
-      "detail": "The larva rides on the spider's abdomen, sipping its blood. On its last night, the spider abandons normal web building and spins a strong, simple structure of a few reinforced lines. The larva then kills and eats the spider and hangs its cocoon from that custom web, safe from rain and predators.",
-      "why": "Chemicals from the larva appear to switch on an early, simplified part of the spider's web routine and repeat it. Removing the larva shortly before showed the effect fades over days, implying a chemical cause.",
-      "tags": ["mind-control", "zombie", "cruelty"]
-    },
-    {
-      "name": "Tongue-eating louse",
-      "latin": "Cymothoa exigua",
-      "where": "Snappers and other fish off the Pacific coast of the Americas",
-      "behavior": "Eats a fish's tongue and then becomes its tongue.",
-      "detail": "The isopod enters through the gills and clamps onto the tongue, feeding on blood until the tongue withers away. It then attaches to the stub and stays in place for life, and the fish seems to use it like a tongue to grip food. It is often called the only known parasite that functionally replaces a host organ; it is harmless to people who find one in fish.",
-      "why": "A spot in the mouth gives steady blood and a share of food. The animals start out male and become female inside the host, so the mouth also becomes a breeding chamber.",
-      "tags": ["body-snatching", "extreme-body", "theft"]
-    },
-    {
-      "name": "Crab castrator barnacle",
-      "latin": "Sacculina carcini",
-      "where": "Shore crabs in Europe; invasive elsewhere",
-      "behavior": "A barnacle turns a crab into a sterile nanny for its eggs.",
-      "detail": "A female larva injects a few cells into the crab, which grow into roots threaded through the whole body. A sac bulges out where the crab's eggs would be, and the crab stops moulting and never breeds again. Male crabs are feminised: their bodies widen and they groom and air the parasite's brood as if it were their own.",
-      "why": "Energy that would go into crab offspring is redirected to the parasite. Using the crab's own parental care behaviour gives the barnacle a free, armoured babysitter.",
-      "tags": ["castration", "body-snatching", "mind-control", "extreme-body"]
-    },
-    {
-      "name": "Common cuckoo",
-      "latin": "Cuculus canorus",
-      "where": "Reed warblers, meadow pipits and other small birds across Eurasia",
-      "behavior": "A newly hatched chick pushes the host's eggs out of the nest.",
-      "detail": "The female lays one egg in a host nest in seconds, often taking a host egg. Within hours of hatching, the blind cuckoo chick heaves every other egg or chick over the rim. Its rapid begging calls sound like a whole brood, so tiny foster parents keep feeding a chick far larger than themselves.",
-      "why": "Raising young is costly, so outsourcing it pays. Female lines specialise on particular hosts and lay eggs matching that host's colour, an ongoing arms race with hosts that learn to reject odd eggs.",
-      "tags": ["deception", "mimicry", "cruelty", "death"]
-    },
-    {
-      "name": "Brown-headed cowbird",
-      "latin": "Molothrus ater",
-      "where": "Over 200 bird species in North America",
-      "behavior": "Wrecks the nest of hosts who reject its eggs.",
-      "detail": "In a study on prothonotary warblers, when researchers removed cowbird eggs, those nests were destroyed far more often than nests where the egg was left, consistent with cowbirds checking back and punishing rejection. This is the 'mafia hypothesis'. Great spotted cuckoos seem to do something similar to magpies in Spain.",
-      "why": "If rejecting costs the host its whole brood, accepting the parasite becomes the lesser evil. It is a protection racket enforced by retaliation.",
-      "tags": ["cruelty", "theft", "deception"]
-    },
-    {
-      "name": "Greater honeyguide",
-      "latin": "Indicator indicator",
-      "where": "Bee-eaters and other hole-nesters in sub-Saharan Africa",
-      "behavior": "Chicks hatch with a hooked bill made for killing foster siblings.",
-      "detail": "The honeyguide chick hatches blind in a dark burrow with sharp hooks on its bill tips. It bites and shakes the host's chicks until they die, often within a day or so, then the hooks fall off. As adults, the same species guides human honey hunters to bee nests, a famous real cooperation.",
-      "why": "Killing rivals secures all the food the foster parents bring. The weapon is temporary because it is only needed in the first days.",
-      "tags": ["cruelty", "death", "extreme-body", "cooperation"]
-    },
-    {
-      "name": "Slave-making ant",
-      "latin": "Temnothorax americanus (also Polyergus)",
-      "where": "Acorn-dwelling ant colonies in North American forests",
-      "behavior": "Raids neighbours for pupae and raises them as workers.",
-      "detail": "Slave-maker workers raid nearby Temnothorax colonies, kill or drive off the adults and carry away the brood. The stolen pupae hatch and work for their captors, foraging and feeding them. Some enslaved workers 'rebel' by neglecting or killing the slave-makers' pupae, which reduces raids on their home area.",
-      "why": "Smell is identity in ants, and workers bond to the colony odour they meet after hatching. Polyergus raiders have sickle jaws for fighting and cannot feed themselves at all.",
-      "tags": ["slavery", "theft", "deception"]
-    },
-    {
-      "name": "Alcon and mountain Alcon blue",
-      "latin": "Phengaris alcon and Phengaris rebeli",
-      "where": "Myrmica ant nests in European meadows",
-      "behavior": "A caterpillar passes as an ant queen and is fed first.",
-      "detail": "The caterpillar drops from its food plant and smells like an ant grub, so workers carry it into their nest. It is fed by the ants, and sometimes eats their brood. Some species also make sounds like the ant queen, and when food runs low workers save the caterpillar over their own larvae; a parasitic wasp then hunts these caterpillars inside the nest by releasing chemicals that make the ants fight each other.",
-      "why": "Ant societies trust chemical and sound passwords. A parasite that copies the password gets the whole colony's care.",
-      "tags": ["mimicry", "deception", "theft"]
-    },
-    {
-      "name": "Magnificent frigatebird",
-      "latin": "Fregata magnificens",
-      "where": "Tropical seas; harasses boobies and terns",
-      "behavior": "Chases seabirds in the air until they drop or vomit their catch.",
-      "detail": "Frigatebirds pursue other birds, sometimes grabbing their tail, until the victim releases its fish. They then snatch it mid-air. Studies suggest piracy is only a small part of most frigatebirds' diet; it is dramatic but they mainly fish for themselves.",
-      "why": "Frigatebirds cannot land on water safely, so food they can take in flight is valuable. Stealing is opportunistic, used when other birds are loaded with food.",
-      "tags": ["theft", "cruelty"]
-    },
-    {
-      "name": "Pearlfish",
-      "latin": "Carapus and Encheliophis",
-      "where": "Inside sea cucumbers and sea stars in tropical seas",
-      "behavior": "A fish lives in a sea cucumber's anus.",
-      "detail": "The slender fish backs in tail first through the sea cucumber's anus and spends the day inside the body cavity, leaving at night to feed. Some species eat the host's gonads and other tissues. Some sea cucumbers have evolved anal teeth that may help keep them out.",
-      "why": "A sea cucumber offers a ready-made shelter that breathes through its rear. Over time, some lodgers became true parasites feeding on their home.",
-      "tags": ["body-snatching", "theft", "extreme-body"]
-    },
-    {
-      "name": "Candiru",
-      "latin": "Vandellia cirrhosa",
-      "where": "Gills of large fish in the Amazon basin",
-      "behavior": "A tiny catfish that drinks fish blood, and starred in a famous myth.",
-      "detail": "The candiru squeezes under the gill covers of fish and bites to feed on blood. Stories say it swims up human urine streams into the urethra. There is only one modern medical report of this, from Brazil in 1997, and its details have been widely questioned; the urethra tale is mostly legend.",
-      "why": "It finds hosts by following water flowing out of gills. The myth grew from that real behaviour plus travellers' tales.",
-      "tags": ["extreme-body", "theft"]
-    },
-    {
-      "name": "Guinea worm",
-      "latin": "Dracunculus medinensis",
-      "where": "Humans and dogs, via water fleas in drinking water",
-      "behavior": "A metre-long worm burns its way out of the foot into water.",
-      "detail": "People swallow tiny copepods carrying larvae in still drinking water. A year later a female worm up to about a metre long forms a burning blister, usually on the leg. Victims soak the wound to cool it, the worm releases larvae into the water, and it is wound out on a stick over weeks; campaigns cut cases from millions in the 1980s to a handful a year by the mid 2020s.",
-      "why": "The pain drives the host to water, exactly where the larvae need to go. It is a parasite whose symptom is its transmission route.",
-      "tags": ["mind-control", "extreme-body", "cruelty"]
-    },
-    {
-      "name": "African eye worm",
-      "latin": "Loa loa",
-      "where": "Humans in the rainforests of Central and West Africa, via deer flies",
-      "behavior": "A worm you can see crawling across the white of an eye.",
-      "detail": "Adult worms wander under the skin for years, sometimes passing across the eye's surface in a visible journey that takes minutes. Their larvae swim in the blood mostly in the daytime, matching when the biting flies feed. Many infected people have few symptoms besides itchy swellings.",
-      "why": "Timing larvae to the vector's feeding hours raises the odds of being picked up. The eye crossings are a side effect of the adults' constant travel.",
-      "tags": ["extreme-body"]
-    },
-    {
-      "name": "Human botfly",
-      "latin": "Dermatobia hominis",
-      "where": "Mammals including humans in Central and South America",
-      "behavior": "Uses mosquitoes as couriers to deliver its eggs to your skin.",
-      "detail": "The female botfly catches a mosquito or other biting fly and glues eggs to it. When that insect lands on a warm body, the eggs hatch and larvae burrow into the skin. Each larva lives in a small lump for weeks, breathing through a hole, before dropping out to pupate in soil.",
-      "why": "Hijacking another insect gets eggs onto hosts without the botfly approaching them. Body warmth is the hatching trigger.",
-      "tags": ["body-snatching", "extreme-body", "deception"]
-    },
-    {
-      "name": "Blood fluke",
-      "latin": "Schistosoma mansoni and relatives",
-      "where": "Freshwater snails, then human blood vessels in the tropics",
-      "behavior": "Male and female worms live locked together for decades.",
-      "detail": "The male wraps the slender female in a groove along his body, and they live paired in blood vessels, sometimes for decades. Females depend on the male to mature, and can partly revert if separated. The worms coat themselves in host molecules to hide from the immune system.",
-      "why": "Permanent pairing guarantees a mate in a hidden world. Disguise lets them sit in the bloodstream, the most patrolled place in the body.",
-      "tags": ["sex", "mimicry", "extreme-body"]
-    },
-    {
-      "name": "Wandering brain tapeworm",
-      "latin": "Spirometra erinaceieuropaei",
-      "where": "Frogs, snakes and mammals; rare human infections",
-      "behavior": "A tapeworm larva crawled across a man's brain over four years.",
-      "detail": "In a case reported in the UK in 2014, scans showed a lesion moving about 5 cm through a patient's brain over four years. Surgeons removed a living larval tapeworm, and its genome was then sequenced. People usually get it from eating raw frog or snake, or using raw flesh as a poultice.",
-      "why": "In its natural cycle the larva migrates through tissues of intermediate hosts. In a 'wrong' host like a human it keeps wandering because it can never reach its final host.",
-      "tags": ["extreme-body", "body-snatching"]
-    },
-    {
-      "name": "Salmon jellyfish parasite",
-      "latin": "Henneguya salminicola",
-      "where": "Salmon muscle and freshwater worms in the Pacific Northwest",
-      "behavior": "A jellyfish relative that lives without breathing oxygen.",
-      "detail": "Myxozoans are cnidarians, kin of jellyfish, shrunk down to a few cells living inside fish. In 2020, researchers reported that Henneguya has no mitochondrial genome, the first known animal unable to use oxygen this way. Its relative Myxobolus cerebralis causes whirling disease, making young trout spin in circles.",
-      "why": "Inside a host, many organs and genes become unnecessary. Extreme parasitic life can strip away even features thought basic to all animals.",
-      "tags": ["extreme-body"]
-    },
-    {
-      "name": "Extra-leg frog fluke",
-      "latin": "Ribeiroia ondatrae",
-      "where": "Snails, then frogs and salamanders, then herons, in North America",
-      "behavior": "Makes tadpoles grow extra or missing legs.",
-      "detail": "Larvae burrow into tadpoles near developing limb buds and form cysts. The resulting frogs may grow extra legs, missing legs or twisted limbs. These deformed frogs cannot hop away well and are easier prey for birds, the fluke's final host.",
-      "why": "Disrupting limb growth is a crude but effective form of manipulation. Fertiliser runoff that boosts snail numbers makes outbreaks worse.",
-      "tags": ["extreme-body", "death"]
-    },
-    {
-      "name": "Ant-decapitating fly",
-      "latin": "Pseudacteon spp.",
-      "where": "Fire ants in South America; released as biocontrol in the US",
-      "behavior": "Its larva eats an ant's brain until the head falls off.",
-      "detail": "The tiny fly darts at a worker and injects an egg in seconds. The larva moves into the head and eats its contents, and after a couple of weeks the head drops off. The larva pupates inside the empty head capsule, then a new fly emerges; ants freeze or hide when the flies hover nearby.",
-      "why": "The head capsule is a hard, ready-made shelter for pupating. Even the threat of attack reduces the ants' foraging, which is why the flies are used to curb invasive fire ants.",
-      "tags": ["body-snatching", "death", "cruelty"]
-    },
-    {
-      "name": "Twisted-wing parasite",
-      "latin": "Xenos vesparum",
-      "where": "Paper wasps (Polistes) in Europe",
-      "behavior": "Turns paper wasps into castrated deserters that gather in secret.",
-      "detail": "Infected wasps stop working, leave the colony early and cluster on vegetation with other infected wasps. The female parasite never leaves her host: legless and wingless, she sticks only part of her body out through the wasp's abdomen. Winged males find her there and mate through the host's body, and she releases thousands of larvae.",
-      "why": "Gathering infected wasps together brings male and female parasites close enough to mate. Castration diverts the wasp's energy to the parasite.",
-      "tags": ["zombie", "castration", "sex", "body-snatching"]
-    },
-    {
-      "name": "Tree-top disease virus",
-      "latin": "Lymantria dispar multiple nucleopolyhedrovirus",
-      "where": "Spongy moth (gypsy moth) caterpillars",
-      "behavior": "A virus makes caterpillars climb high, then melt.",
-      "detail": "Infected caterpillars climb to the tops of trees instead of hiding low by day. There they die and their bodies liquefy, dripping virus onto the leaves below. A single viral gene, egt, was shown to be needed for the climbing.",
-      "why": "Dying high spreads the virus over more foliage for new caterpillars to eat. The egt gene inactivates a moulting hormone, which seems to keep the larva in a 'feeding, climbing' state.",
-      "tags": ["mind-control", "zombie", "death"]
-    },
-    {
-      "name": "Duck spiny-headed worm",
-      "latin": "Polymorphus paradoxus",
-      "where": "Freshwater shrimp (Gammarus) in Canada, then ducks and muskrats",
-      "behavior": "Shrimp skim the surface and cling to plants where ducks feed.",
-      "detail": "Healthy shrimp flee from light and dive when disturbed. Infected ones swim toward light, skim the surface and cling to floating plants or a duck's bill. They are eaten far more often by dabbling ducks, where the worm breeds.",
-      "why": "Reversing escape behaviour delivers the shrimp to the parasite's next host. Related worms alter serotonin in their crustacean hosts.",
-      "tags": ["mind-control", "zombie", "death"]
-    },
-    {
-      "name": "Wolbachia",
-      "latin": "Wolbachia pipientis",
-      "where": "Inside the cells of a large share of insect species, plus mites, spiders and worms",
-      "behavior": "A bacterium that kills males or turns them into females.",
-      "detail": "Passed down only through eggs, it manipulates host reproduction: killing male embryos, turning genetic males into females, or letting females clone themselves. In the butterfly Hypolimnas bolina on Samoa, male-killing left about one male per hundred females, until the butterflies evolved resistance within a few years. Mosquitoes carrying Wolbachia are now released to block dengue.",
-      "why": "Males are a dead end for a bacterium that only travels in eggs. Anything that boosts the number of infected daughters spreads the bacterium.",
-      "tags": ["castration", "sex", "death", "body-snatching"]
-    },
-    {
-      "name": "Russian-doll fish fluke",
-      "latin": "Gyrodactylus spp.",
-      "where": "Skin and gills of salmon and other fish",
-      "behavior": "Born already pregnant, with a granddaughter inside its daughter.",
-      "detail": "Each worm carries a developing embryo that already holds another embryo inside it. Generations stack like nesting dolls, so populations can explode within days. One species, Gyrodactylus salaris, devastated wild salmon rivers in Norway.",
-      "why": "On a fish that might die or be eaten at any moment, breeding as fast as possible is the winning strategy. Skipping mating makes even a single worm a founder.",
-      "tags": ["extreme-body", "sex"]
-    },
-    {
-      "name": "Corpse flower",
-      "latin": "Rafflesia arnoldii",
-      "where": "Inside Tetrastigma vines in Sumatra and Borneo rainforest",
-      "behavior": "A plant with no leaves, stems or roots: just one giant stinking flower.",
-      "detail": "Rafflesia lives as threads hidden inside its host vine's tissues, invisible for most of its life. It then bursts out as the largest single flower on Earth, up to about a metre across, smelling of rotting meat to attract carrion flies. Some Rafflesia species appear to have lost their chloroplast genome entirely, very rare for a plant.",
-      "why": "Taking all its food from the vine let it discard photosynthesis. The only part that must be visible is the part that needs pollinators.",
-      "tags": ["body-snatching", "deception", "extreme-body"]
-    },
-    {
-      "name": "Dodder",
-      "latin": "Cuscuta pentagona",
-      "where": "Crops and wild plants worldwide",
-      "behavior": "A rootless vine that sniffs out its victims.",
-      "detail": "A dodder seedling has only days to find a host before it starves. Experiments showed seedlings grow toward the scent of tomato plants and prefer them over wheat. Once it touches a host, it coils around it and pushes feeding pegs into its veins, later dropping its own root.",
-      "why": "Without chlorophyll worth speaking of, dodder depends on finding food fast. Reading plant volatiles is a way to 'hunt' without eyes.",
-      "tags": ["hunting", "theft", "body-snatching"]
-    },
-    {
-      "name": "Deep-sea anglerfish",
-      "latin": "Ceratioid anglerfish, e.g. Haplophryne mollis",
-      "where": "The dark deep ocean worldwide",
-      "behavior": "Tiny males fuse to the female and dissolve into her.",
-      "detail": "In some species, a dwarf male bites a female and their bodies fuse, sharing blood. The male loses much of his own body and becomes a permanent source of sperm; some females carry several. Research in 2020 found these species have lost key parts of the adaptive immune system that would normally reject fused tissue.",
-      "why": "In the vast dark, finding a mate is so rare that holding on forever pays off. Sexual parasitism is the extreme fix for loneliness.",
-      "tags": ["sex", "extreme-body", "body-snatching"]
-    },
-    {
-      "name": "Cuckoo catfish",
-      "latin": "Synodontis multipunctatus",
-      "where": "Mouthbrooding cichlids in Lake Tanganyika",
-      "behavior": "Slips its eggs into a cichlid's mouth during spawning.",
-      "detail": "While cichlids spawn, the catfish dart in, eat some cichlid eggs and lay their own, which the mother scoops into her mouth. The catfish hatch first and eat the cichlid babies inside her mouth. The mother broods the intruders as her own.",
-      "why": "Mouthbrooding offers superb protection, so it is worth stealing. It is one of the only known brood parasites outside birds and insects.",
-      "tags": ["deception", "cannibalism", "theft"]
-    },
-    {
-      "name": "Malaria parasite",
-      "latin": "Plasmodium falciparum",
-      "where": "Humans and Anopheles mosquitoes, tropics",
-      "behavior": "May make infected people smell tastier to mosquitoes.",
-      "detail": "In a study in Kenya, children carrying the parasite's transmissible stage attracted about twice as many mosquitoes as uninfected children. Later work found the parasite produces a molecule that boosts the release of mosquito-attracting scents. Effects vary across studies, but the pattern has been seen repeatedly.",
-      "why": "The parasite must get into a mosquito to complete its life cycle. Changing the host's smell is manipulation from the inside without touching the brain.",
-      "tags": ["mind-control", "deception"]
-    }
-  ],
-  "patterns": {
-    "intro": "Almost every extreme here comes from one problem: a parasite must leave one body and find the next. The stranger the life cycle, the stranger the tricks it needs to bridge the gaps.",
-    "sections": [
-      {
-        "h": "Getting to the next host",
-        "items": [
-          {"b": "Make the host easier to eat", "t": "If the next host is a predator, the parasite makes its current host bold, slow or showy. The killifish fluke, the lancet fluke and Toxoplasma all deliver prey to the animal they need next."},
-          {"b": "Use the symptom as transport", "t": "Guinea worm pain sends victims to water, the exact place its larvae must go. Design the symptom as the route and the parasite becomes believable."},
-          {"b": "Change where the host goes, not just how it acts", "t": "Climbing (tree-top virus, lancet fluke), jumping into water (hairworm) and moving to light (broodsac snails) all place the host somewhere useful to the parasite."},
-          {"b": "Time it to the clock", "t": "The lancet fluke works in the cool of evening, Loa loa larvae swim in the blood when flies bite by day. A parasite in fiction feels real if it obeys the rhythm of its host or vector."}
-        ]
-      },
-      {
-        "h": "How the control works",
-        "items": [
-          {"b": "Chemicals, not wires", "t": "Real parasites do not steer like pilots. They nudge neurotransmitters, hormones or genes: the jewel wasp's venom, the egt gene in the caterpillar virus, possible protein mimicry in hairworms."},
-          {"b": "Hijack an existing behaviour", "t": "The best manipulations reuse something the host already does. The orb spider's web routine, the crab's brood care and ant colony passwords are all borrowed, not invented."},
-          {"b": "Accomplices and passengers", "t": "Sometimes the puppet master is a third party: the ladybird wasp's virus, the larvae that stay behind in the bodyguard caterpillar, the mosquito couriers of the botfly."},
-          {"b": "Effects are often partial", "t": "Some ladybirds recover, some rats only lose fear rather than seeking cats, human Toxoplasma effects are small. Leaving room for exceptions makes invented parasites more credible."}
-        ]
-      },
-      {
-        "h": "What parasites take and what they lose",
-        "items": [
-          {"b": "Steal the reproductive budget", "t": "Castration is common because a host's breeding energy is the richest supply: Sacculina, Xenos, Wolbachia. A castrated host often lives longer, which helps the parasite."},
-          {"b": "Steal care, not just food", "t": "Cuckoos, cowbirds, cuckoo catfish and Alcon blue caterpillars outsource parenting. Mimicry of eggs, calls or smells is the key, and hosts fight back, creating arms races."},
-          {"b": "Shrink until almost nothing is left", "t": "Inside a host, organs become optional: Henneguya lost its mitochondrial genome, Rafflesia lost leaves and roots, male anglerfish dissolve into females. The ultimate parasite is barely a body at all."}
-        ]
-      }
-    ]
+ "category": "parasites",
+ "title": "Parasites",
+ "intro": "Parasites live on or inside another creature and take what they need, and some go further, rewriting the host's body, sex or behaviour. These are the real cases behind the 'zombie' stories, from brain-steering flukes to birds that hand their children to strangers.",
+ "entries": [
+  {
+   "name": "Green-banded broodsac",
+   "latin": "Leucochloridium paradoxum",
+   "where": "Amber snails in Europe and North America, then songbirds",
+   "behavior": "Turns a snail's eyestalks into pulsing, caterpillar-coloured bait for birds.",
+   "detail": "The flatworm's larvae fill brood sacs that swell into the snail's eye tentacles, striped green and banded, throbbing in daylight. Infected snails also tend to move into brighter, more exposed spots. A bird pecks off the 'caterpillar', the fluke matures in the bird, and its eggs leave in droppings for the next snail to eat.",
+   "why": "The parasite must reach a bird's gut to breed, so it turns the snail into an advertisement. The snail can survive and regrow the tentacle, giving the fluke repeated chances.",
+   "tags": [
+    "mind-control",
+    "mimicry",
+    "deception",
+    "extreme-body"
+   ]
+  },
+  {
+   "name": "Toxoplasma",
+   "latin": "Toxoplasma gondii",
+   "where": "Almost any warm-blooded animal; breeds only in cats",
+   "behavior": "Makes rats drawn to the smell of cat urine.",
+   "detail": "Infected rats and mice lose their normal fear of cat odour, and in some experiments seem attracted to it. Infected chimpanzees in Gabon showed reduced aversion to leopard urine. Roughly a quarter to a third of humans carry it; links to risk-taking, car crashes and schizophrenia appear in some studies, but effects are small, disputed, and popular articles often overstate them.",
+   "why": "The parasite can only reproduce sexually in a cat's gut, so a rodent that walks toward cats is useful to it. It forms cysts in brain and muscle, and may alter dopamine or other signalling, though the exact mechanism is still argued over.",
+   "tags": [
+    "mind-control",
+    "zombie",
+    "death"
+   ]
+  },
+  {
+   "name": "Lancet liver fluke",
+   "latin": "Dicrocoelium dendriticum",
+   "where": "Snails, then ants, then grazing sheep and cattle",
+   "behavior": "Makes ants climb grass at dusk and clamp on, waiting to be eaten.",
+   "detail": "Snails eat fluke eggs and cough up larvae in slime balls, which ants drink. Many larvae settle in the ant's abdomen, but one lodges near the ant's brain. As evening cools, that ant climbs a grass blade and locks its jaws onto the tip, and if it survives the night it releases at daytime heat and returns to the colony, repeating until a grazing animal swallows it.",
+   "why": "The fluke needs a sheep or cow to eat the ant, and grazers feed in cool hours. The daily release protects the ant, and so the parasite, from dying in the sun.",
+   "tags": [
+    "mind-control",
+    "zombie",
+    "sacrifice"
+   ]
+  },
+  {
+   "name": "Killifish brain fluke",
+   "latin": "Euhaplorchis californiensis",
+   "where": "Salt marshes of California: horn snails, killifish, wading birds",
+   "behavior": "Carpets a fish's brain and makes it dance near the surface.",
+   "detail": "Thousands of cysts can coat the top of a California killifish's brain. Infected fish shimmy, flash their sides and swim near the surface. A field study found heavily infected fish were 10 to 30 times more likely to be eaten by birds.",
+   "why": "The fluke matures only in a bird. Conspicuous fish are easier to catch, so manipulation shortens the trip to the final host.",
+   "tags": [
+    "mind-control",
+    "zombie",
+    "death"
+   ]
+  },
+  {
+   "name": "Hairworm",
+   "latin": "Spinochordodes tellinii and relatives",
+   "where": "Crickets and grasshoppers near streams and ponds",
+   "behavior": "Drives a cricket to leap into water and drown.",
+   "detail": "A hairworm grows coiled inside the insect until it is several times longer than its host. Near maturity, the cricket seeks water and jumps in, and the worm wriggles out to find a mate. If a frog or fish eats the infected cricket, the worm can sometimes escape through the predator's mouth or gills.",
+   "why": "Adult hairworms live and breed in water, but larvae grow in land insects. Studies found changes in proteins linked to the host's nervous system, suggesting the worm releases molecules that mimic the cricket's own.",
+   "tags": [
+    "mind-control",
+    "zombie",
+    "death",
+    "extreme-body"
+   ]
+  },
+  {
+   "name": "Emerald jewel wasp",
+   "latin": "Ampulex compressa",
+   "where": "Cockroaches in tropical Asia, Africa and the Pacific",
+   "behavior": "Stings a cockroach's brain and walks it home by the antenna.",
+   "detail": "The wasp stings once into the thorax to briefly freeze the front legs, then threads its stinger into the brain. The cockroach grooms for a while, then loses the will to move on its own, though it can still walk. The wasp bites off part of each antenna, drinks some blood, leads the roach into a burrow by the stub, lays an egg on it and seals it in; the larva eats the organs in an order that keeps the roach alive longest.",
+   "why": "A cockroach is bigger than the wasp, so carrying it is hard. Venom that removes motivation but keeps legs working makes the meal walk itself and stay fresh.",
+   "tags": [
+    "mind-control",
+    "zombie",
+    "cruelty",
+    "hunting"
+   ]
+  },
+  {
+   "name": "Bodyguard caterpillar wasp",
+   "latin": "Glyptapanteles sp.",
+   "where": "Geometrid caterpillars in Brazil",
+   "behavior": "Its larvae leave, and the half-eaten caterpillar stands guard over them.",
+   "detail": "Dozens of wasp larvae feed inside a caterpillar, then chew out and spin cocoons beside it. The caterpillar does not leave; it stops eating, arches over the cocoons and violently swings its head at approaching predators. In experiments, guarded broods lost about half as many pupae, and the caterpillar dies soon after the adults emerge.",
+   "why": "One or two larvae stay behind inside the caterpillar and appear to drive its behaviour, sacrificing themselves for their siblings. The host becomes a living bodyguard instead of a corpse.",
+   "tags": [
+    "mind-control",
+    "zombie",
+    "sacrifice"
+   ]
+  },
+  {
+   "name": "Ladybird zombie wasp",
+   "latin": "Dinocampus coccinellae",
+   "where": "Ladybirds worldwide",
+   "behavior": "Leaves a twitching ladybird to guard its cocoon for a week.",
+   "detail": "The larva grows inside a ladybird, exits, and spins a cocoon between the beetle's legs. The ladybird stays frozen on top, twitching, and its warning colours deter predators. Researchers found the wasp carries a virus that infects the ladybird's brain and causes the paralysis; about a quarter of ladybirds recover and walk away.",
+   "why": "The wasp outsources mind control to a virus it injects with its egg. This is one of the best documented cases where the 'puppet master' is a second passenger.",
+   "tags": [
+    "mind-control",
+    "zombie",
+    "body-snatching"
+   ]
+  },
+  {
+   "name": "Spider-web hijacking wasp",
+   "latin": "Hymenoepimecis argyraphaga",
+   "where": "Orb-weaving spiders (Leucauge argyra) in Costa Rica",
+   "behavior": "Makes a spider weave a new web designed for the wasp.",
+   "detail": "The larva rides on the spider's abdomen, sipping its blood. On its last night, the spider abandons normal web building and spins a strong, simple structure of a few reinforced lines. The larva then kills and eats the spider and hangs its cocoon from that custom web, safe from rain and predators.",
+   "why": "Chemicals from the larva appear to switch on an early, simplified part of the spider's web routine and repeat it. Removing the larva shortly before showed the effect fades over days, implying a chemical cause.",
+   "tags": [
+    "mind-control",
+    "zombie",
+    "cruelty"
+   ]
+  },
+  {
+   "name": "Tongue-eating louse",
+   "latin": "Cymothoa exigua",
+   "where": "Snappers and other fish off the Pacific coast of the Americas",
+   "behavior": "Eats a fish's tongue and then becomes its tongue.",
+   "detail": "The isopod enters through the gills and clamps onto the tongue, feeding on blood until the tongue withers away. It then attaches to the stub and stays in place for life, and the fish seems to use it like a tongue to grip food. It is often called the only known parasite that functionally replaces a host organ; it is harmless to people who find one in fish.",
+   "why": "A spot in the mouth gives steady blood and a share of food. The animals start out male and become female inside the host, so the mouth also becomes a breeding chamber.",
+   "tags": [
+    "body-snatching",
+    "extreme-body",
+    "theft"
+   ]
+  },
+  {
+   "name": "Crab castrator barnacle",
+   "latin": "Sacculina carcini",
+   "where": "Shore crabs in Europe; invasive elsewhere",
+   "behavior": "A barnacle turns a crab into a sterile nanny for its eggs.",
+   "detail": "A female larva injects a few cells into the crab, which grow into roots threaded through the whole body. A sac bulges out where the crab's eggs would be, and the crab stops moulting and never breeds again. Male crabs are feminised: their bodies widen and they groom and air the parasite's brood as if it were their own.",
+   "why": "Energy that would go into crab offspring is redirected to the parasite. Using the crab's own parental care behaviour gives the barnacle a free, armoured babysitter.",
+   "tags": [
+    "castration",
+    "body-snatching",
+    "mind-control",
+    "extreme-body"
+   ]
+  },
+  {
+   "name": "Common cuckoo",
+   "latin": "Cuculus canorus",
+   "where": "Reed warblers, meadow pipits and other small birds across Eurasia",
+   "behavior": "A newly hatched chick pushes the host's eggs out of the nest.",
+   "detail": "The female lays one egg in a host nest in seconds, often taking a host egg. Within hours of hatching, the blind cuckoo chick heaves every other egg or chick over the rim. Its rapid begging calls sound like a whole brood, so tiny foster parents keep feeding a chick far larger than themselves.",
+   "why": "Raising young is costly, so outsourcing it pays. Female lines specialise on particular hosts and lay eggs matching that host's colour, an ongoing arms race with hosts that learn to reject odd eggs.",
+   "tags": [
+    "deception",
+    "mimicry",
+    "cruelty",
+    "death"
+   ]
+  },
+  {
+   "name": "Brown-headed cowbird",
+   "latin": "Molothrus ater",
+   "where": "Over 200 bird species in North America",
+   "behavior": "Wrecks the nest of hosts who reject its eggs.",
+   "detail": "In a study on prothonotary warblers, when researchers removed cowbird eggs, those nests were destroyed far more often than nests where the egg was left, consistent with cowbirds checking back and punishing rejection. This is the 'mafia hypothesis'. Great spotted cuckoos seem to do something similar to magpies in Spain.",
+   "why": "If rejecting costs the host its whole brood, accepting the parasite becomes the lesser evil. It is a protection racket enforced by retaliation.",
+   "tags": [
+    "cruelty",
+    "theft",
+    "deception"
+   ]
+  },
+  {
+   "name": "Greater honeyguide",
+   "latin": "Indicator indicator",
+   "where": "Bee-eaters and other hole-nesters in sub-Saharan Africa",
+   "behavior": "Chicks hatch with a hooked bill made for killing foster siblings.",
+   "detail": "The honeyguide chick hatches blind in a dark burrow with sharp hooks on its bill tips. It bites and shakes the host's chicks until they die, often within a day or so, then the hooks fall off. As adults, the same species guides human honey hunters to bee nests, a famous real cooperation.",
+   "why": "Killing rivals secures all the food the foster parents bring. The weapon is temporary because it is only needed in the first days.",
+   "tags": [
+    "cruelty",
+    "death",
+    "extreme-body",
+    "cooperation"
+   ]
+  },
+  {
+   "name": "Slave-making ant",
+   "latin": "Temnothorax americanus (also Polyergus)",
+   "where": "Acorn-dwelling ant colonies in North American forests",
+   "behavior": "Raids neighbours for pupae and raises them as workers.",
+   "detail": "Slave-maker workers raid nearby Temnothorax colonies, kill or drive off the adults and carry away the brood. The stolen pupae hatch and work for their captors, foraging and feeding them. Some enslaved workers 'rebel' by neglecting or killing the slave-makers' pupae, which reduces raids on their home area.",
+   "why": "Smell is identity in ants, and workers bond to the colony odour they meet after hatching. Polyergus raiders have sickle jaws for fighting and cannot feed themselves at all.",
+   "tags": [
+    "slavery",
+    "theft",
+    "deception"
+   ]
+  },
+  {
+   "name": "Alcon and mountain Alcon blue",
+   "latin": "Phengaris alcon and Phengaris rebeli",
+   "where": "Myrmica ant nests in European meadows",
+   "behavior": "A caterpillar passes as an ant queen and is fed first.",
+   "detail": "The caterpillar drops from its food plant and smells like an ant grub, so workers carry it into their nest. It is fed by the ants, and sometimes eats their brood. Some species also make sounds like the ant queen, and when food runs low workers save the caterpillar over their own larvae; a parasitic wasp then hunts these caterpillars inside the nest by releasing chemicals that make the ants fight each other.",
+   "why": "Ant societies trust chemical and sound passwords. A parasite that copies the password gets the whole colony's care.",
+   "tags": [
+    "mimicry",
+    "deception",
+    "theft"
+   ]
+  },
+  {
+   "name": "Magnificent frigatebird",
+   "latin": "Fregata magnificens",
+   "where": "Tropical seas; harasses boobies and terns",
+   "behavior": "Chases seabirds in the air until they drop or vomit their catch.",
+   "detail": "Frigatebirds pursue other birds, sometimes grabbing their tail, until the victim releases its fish. They then snatch it mid-air. Studies suggest piracy is only a small part of most frigatebirds' diet; it is dramatic but they mainly fish for themselves.",
+   "why": "Frigatebirds cannot land on water safely, so food they can take in flight is valuable. Stealing is opportunistic, used when other birds are loaded with food.",
+   "tags": [
+    "theft",
+    "cruelty"
+   ]
+  },
+  {
+   "name": "Pearlfish",
+   "latin": "Carapus and Encheliophis",
+   "where": "Inside sea cucumbers and sea stars in tropical seas",
+   "behavior": "A fish lives in a sea cucumber's anus.",
+   "detail": "The slender fish backs in tail first through the sea cucumber's anus and spends the day inside the body cavity, leaving at night to feed. Some species eat the host's gonads and other tissues. Some sea cucumbers have evolved anal teeth that may help keep them out.",
+   "why": "A sea cucumber offers a ready-made shelter that breathes through its rear. Over time, some lodgers became true parasites feeding on their home.",
+   "tags": [
+    "body-snatching",
+    "theft",
+    "extreme-body"
+   ]
+  },
+  {
+   "name": "Candiru",
+   "latin": "Vandellia cirrhosa",
+   "where": "Gills of large fish in the Amazon basin",
+   "behavior": "A tiny catfish that drinks fish blood, and starred in a famous myth.",
+   "detail": "The candiru squeezes under the gill covers of fish and bites to feed on blood. Stories say it swims up human urine streams into the urethra. There is only one modern medical report of this, from Brazil in 1997, and its details have been widely questioned; the urethra tale is mostly legend.",
+   "why": "It finds hosts by following water flowing out of gills. The myth grew from that real behaviour plus travellers' tales.",
+   "tags": [
+    "extreme-body",
+    "theft"
+   ]
+  },
+  {
+   "name": "Guinea worm",
+   "latin": "Dracunculus medinensis",
+   "where": "Humans and dogs, via water fleas in drinking water",
+   "behavior": "A metre-long worm burns its way out of the foot into water.",
+   "detail": "People swallow tiny copepods carrying larvae in still drinking water. A year later a female worm up to about a metre long forms a burning blister, usually on the leg. Victims soak the wound to cool it, the worm releases larvae into the water, and it is wound out on a stick over weeks; campaigns cut cases from millions in the 1980s to a handful a year by the mid 2020s.",
+   "why": "The pain drives the host to water, exactly where the larvae need to go. It is a parasite whose symptom is its transmission route.",
+   "tags": [
+    "mind-control",
+    "extreme-body",
+    "cruelty"
+   ]
+  },
+  {
+   "name": "African eye worm",
+   "latin": "Loa loa",
+   "where": "Humans in the rainforests of Central and West Africa, via deer flies",
+   "behavior": "A worm you can see crawling across the white of an eye.",
+   "detail": "Adult worms wander under the skin for years, sometimes passing across the eye's surface in a visible journey that takes minutes. Their larvae swim in the blood mostly in the daytime, matching when the biting flies feed. Many infected people have few symptoms besides itchy swellings.",
+   "why": "Timing larvae to the vector's feeding hours raises the odds of being picked up. The eye crossings are a side effect of the adults' constant travel.",
+   "tags": [
+    "extreme-body"
+   ]
+  },
+  {
+   "name": "Human botfly",
+   "latin": "Dermatobia hominis",
+   "where": "Mammals including humans in Central and South America",
+   "behavior": "Uses mosquitoes as couriers to deliver its eggs to your skin.",
+   "detail": "The female botfly catches a mosquito or other biting fly and glues eggs to it. When that insect lands on a warm body, the eggs hatch and larvae burrow into the skin. Each larva lives in a small lump for weeks, breathing through a hole, before dropping out to pupate in soil.",
+   "why": "Hijacking another insect gets eggs onto hosts without the botfly approaching them. Body warmth is the hatching trigger.",
+   "tags": [
+    "body-snatching",
+    "extreme-body",
+    "deception"
+   ]
+  },
+  {
+   "name": "Blood fluke",
+   "latin": "Schistosoma mansoni and relatives",
+   "where": "Freshwater snails, then human blood vessels in the tropics",
+   "behavior": "Male and female worms live locked together for decades.",
+   "detail": "The male wraps the slender female in a groove along his body, and they live paired in blood vessels, sometimes for decades. Females depend on the male to mature, and can partly revert if separated. The worms coat themselves in host molecules to hide from the immune system.",
+   "why": "Permanent pairing guarantees a mate in a hidden world. Disguise lets them sit in the bloodstream, the most patrolled place in the body.",
+   "tags": [
+    "sex",
+    "mimicry",
+    "extreme-body"
+   ]
+  },
+  {
+   "name": "Wandering brain tapeworm",
+   "latin": "Spirometra erinaceieuropaei",
+   "where": "Frogs, snakes and mammals; rare human infections",
+   "behavior": "A tapeworm larva crawled across a man's brain over four years.",
+   "detail": "In a case reported in the UK in 2014, scans showed a lesion moving about 5 cm through a patient's brain over four years. Surgeons removed a living larval tapeworm, and its genome was then sequenced. People usually get it from eating raw frog or snake, or using raw flesh as a poultice.",
+   "why": "In its natural cycle the larva migrates through tissues of intermediate hosts. In a 'wrong' host like a human it keeps wandering because it can never reach its final host.",
+   "tags": [
+    "extreme-body",
+    "body-snatching"
+   ]
+  },
+  {
+   "name": "Salmon jellyfish parasite",
+   "latin": "Henneguya salminicola",
+   "where": "Salmon muscle and freshwater worms in the Pacific Northwest",
+   "behavior": "A jellyfish relative that lives without breathing oxygen.",
+   "detail": "Myxozoans are cnidarians, kin of jellyfish, shrunk down to a few cells living inside fish. In 2020, researchers reported that Henneguya has no mitochondrial genome, the first known animal unable to use oxygen this way. Its relative Myxobolus cerebralis causes whirling disease, making young trout spin in circles.",
+   "why": "Inside a host, many organs and genes become unnecessary. Extreme parasitic life can strip away even features thought basic to all animals.",
+   "tags": [
+    "extreme-body"
+   ]
+  },
+  {
+   "name": "Extra-leg frog fluke",
+   "latin": "Ribeiroia ondatrae",
+   "where": "Snails, then frogs and salamanders, then herons, in North America",
+   "behavior": "Makes tadpoles grow extra or missing legs.",
+   "detail": "Larvae burrow into tadpoles near developing limb buds and form cysts. The resulting frogs may grow extra legs, missing legs or twisted limbs. These deformed frogs cannot hop away well and are easier prey for birds, the fluke's final host.",
+   "why": "Disrupting limb growth is a crude but effective form of manipulation. Fertiliser runoff that boosts snail numbers makes outbreaks worse.",
+   "tags": [
+    "extreme-body",
+    "death"
+   ]
+  },
+  {
+   "name": "Ant-decapitating fly",
+   "latin": "Pseudacteon spp.",
+   "where": "Fire ants in South America; released as biocontrol in the US",
+   "behavior": "Its larva eats an ant's brain until the head falls off.",
+   "detail": "The tiny fly darts at a worker and injects an egg in seconds. The larva moves into the head and eats its contents, and after a couple of weeks the head drops off. The larva pupates inside the empty head capsule, then a new fly emerges; ants freeze or hide when the flies hover nearby.",
+   "why": "The head capsule is a hard, ready-made shelter for pupating. Even the threat of attack reduces the ants' foraging, which is why the flies are used to curb invasive fire ants.",
+   "tags": [
+    "body-snatching",
+    "death",
+    "cruelty"
+   ]
+  },
+  {
+   "name": "Twisted-wing parasite",
+   "latin": "Xenos vesparum",
+   "where": "Paper wasps (Polistes) in Europe",
+   "behavior": "Turns paper wasps into castrated deserters that gather in secret.",
+   "detail": "Infected wasps stop working, leave the colony early and cluster on vegetation with other infected wasps. The female parasite never leaves her host: legless and wingless, she sticks only part of her body out through the wasp's abdomen. Winged males find her there and mate through the host's body, and she releases thousands of larvae.",
+   "why": "Gathering infected wasps together brings male and female parasites close enough to mate. Castration diverts the wasp's energy to the parasite.",
+   "tags": [
+    "zombie",
+    "castration",
+    "sex",
+    "body-snatching"
+   ]
+  },
+  {
+   "name": "Tree-top disease virus",
+   "latin": "Lymantria dispar multiple nucleopolyhedrovirus",
+   "where": "Spongy moth (gypsy moth) caterpillars",
+   "behavior": "A virus makes caterpillars climb high, then melt.",
+   "detail": "Infected caterpillars climb to the tops of trees instead of hiding low by day. There they die and their bodies liquefy, dripping virus onto the leaves below. A single viral gene, egt, was shown to be needed for the climbing.",
+   "why": "Dying high spreads the virus over more foliage for new caterpillars to eat. The egt gene inactivates a moulting hormone, which seems to keep the larva in a 'feeding, climbing' state.",
+   "tags": [
+    "mind-control",
+    "zombie",
+    "death"
+   ]
+  },
+  {
+   "name": "Duck spiny-headed worm",
+   "latin": "Polymorphus paradoxus",
+   "where": "Freshwater shrimp (Gammarus) in Canada, then ducks and muskrats",
+   "behavior": "Shrimp skim the surface and cling to plants where ducks feed.",
+   "detail": "Healthy shrimp flee from light and dive when disturbed. Infected ones swim toward light, skim the surface and cling to floating plants or a duck's bill. They are eaten far more often by dabbling ducks, where the worm breeds.",
+   "why": "Reversing escape behaviour delivers the shrimp to the parasite's next host. Related worms alter serotonin in their crustacean hosts.",
+   "tags": [
+    "mind-control",
+    "zombie",
+    "death"
+   ]
+  },
+  {
+   "name": "Wolbachia",
+   "latin": "Wolbachia pipientis",
+   "where": "Inside the cells of a large share of insect species, plus mites, spiders and worms",
+   "behavior": "A bacterium that kills males or turns them into females.",
+   "detail": "Passed down only through eggs, it manipulates host reproduction: killing male embryos, turning genetic males into females, or letting females clone themselves. In the butterfly Hypolimnas bolina on Samoa, male-killing left about one male per hundred females, until the butterflies evolved resistance within a few years. Mosquitoes carrying Wolbachia are now released to block dengue.",
+   "why": "Males are a dead end for a bacterium that only travels in eggs. Anything that boosts the number of infected daughters spreads the bacterium.",
+   "tags": [
+    "castration",
+    "sex",
+    "death",
+    "body-snatching"
+   ]
+  },
+  {
+   "name": "Russian-doll fish fluke",
+   "latin": "Gyrodactylus spp.",
+   "where": "Skin and gills of salmon and other fish",
+   "behavior": "Born already pregnant, with a granddaughter inside its daughter.",
+   "detail": "Each worm carries a developing embryo that already holds another embryo inside it. Generations stack like nesting dolls, so populations can explode within days. One species, Gyrodactylus salaris, devastated wild salmon rivers in Norway.",
+   "why": "On a fish that might die or be eaten at any moment, breeding as fast as possible is the winning strategy. Skipping mating makes even a single worm a founder.",
+   "tags": [
+    "extreme-body",
+    "sex"
+   ]
+  },
+  {
+   "name": "Deep-sea anglerfish",
+   "latin": "Ceratioid anglerfish, e.g. Haplophryne mollis",
+   "where": "The dark deep ocean worldwide",
+   "behavior": "Tiny males fuse to the female and dissolve into her.",
+   "detail": "In some species, a dwarf male bites a female and their bodies fuse, sharing blood. The male loses much of his own body and becomes a permanent source of sperm; some females carry several. Research in 2020 found these species have lost key parts of the adaptive immune system that would normally reject fused tissue.",
+   "why": "In the vast dark, finding a mate is so rare that holding on forever pays off. Sexual parasitism is the extreme fix for loneliness.",
+   "tags": [
+    "sex",
+    "extreme-body",
+    "body-snatching"
+   ]
+  },
+  {
+   "name": "Cuckoo catfish",
+   "latin": "Synodontis multipunctatus",
+   "where": "Mouthbrooding cichlids in Lake Tanganyika",
+   "behavior": "Slips its eggs into a cichlid's mouth during spawning.",
+   "detail": "While cichlids spawn, the catfish dart in, eat some cichlid eggs and lay their own, which the mother scoops into her mouth. The catfish hatch first and eat the cichlid babies inside her mouth. The mother broods the intruders as her own.",
+   "why": "Mouthbrooding offers superb protection, so it is worth stealing. It is one of the only known brood parasites outside birds and insects.",
+   "tags": [
+    "deception",
+    "cannibalism",
+    "theft"
+   ]
+  },
+  {
+   "name": "Malaria parasite",
+   "latin": "Plasmodium falciparum",
+   "where": "Humans and Anopheles mosquitoes, tropics",
+   "behavior": "May make infected people smell tastier to mosquitoes.",
+   "detail": "In a study in Kenya, children carrying the parasite's transmissible stage attracted about twice as many mosquitoes as uninfected children. Later work found the parasite produces a molecule that boosts the release of mosquito-attracting scents. Effects vary across studies, but the pattern has been seen repeatedly.",
+   "why": "The parasite must get into a mosquito to complete its life cycle. Changing the host's smell is manipulation from the inside without touching the brain.",
+   "tags": [
+    "mind-control",
+    "deception"
+   ]
   }
+ ],
+ "patterns": {
+  "intro": "Almost every extreme here comes from one problem: a parasite must leave one body and find the next. The stranger the life cycle, the stranger the tricks it needs to bridge the gaps.",
+  "sections": [
+   {
+    "h": "Getting to the next host",
+    "items": [
+     {
+      "b": "Make the host easier to eat",
+      "t": "If the next host is a predator, the parasite makes its current host bold, slow or showy. The killifish fluke, the lancet fluke and Toxoplasma all deliver prey to the animal they need next."
+     },
+     {
+      "b": "Use the symptom as transport",
+      "t": "Guinea worm pain sends victims to water, the exact place its larvae must go. Design the symptom as the route and the parasite becomes believable."
+     },
+     {
+      "b": "Change where the host goes, not just how it acts",
+      "t": "Climbing (tree-top virus, lancet fluke), jumping into water (hairworm) and moving to light (broodsac snails) all place the host somewhere useful to the parasite."
+     },
+     {
+      "b": "Time it to the clock",
+      "t": "The lancet fluke works in the cool of evening, Loa loa larvae swim in the blood when flies bite by day. A parasite in fiction feels real if it obeys the rhythm of its host or vector."
+     }
+    ]
+   },
+   {
+    "h": "How the control works",
+    "items": [
+     {
+      "b": "Chemicals, not wires",
+      "t": "Real parasites do not steer like pilots. They nudge neurotransmitters, hormones or genes: the jewel wasp's venom, the egt gene in the caterpillar virus, possible protein mimicry in hairworms."
+     },
+     {
+      "b": "Hijack an existing behaviour",
+      "t": "The best manipulations reuse something the host already does. The orb spider's web routine, the crab's brood care and ant colony passwords are all borrowed, not invented."
+     },
+     {
+      "b": "Accomplices and passengers",
+      "t": "Sometimes the puppet master is a third party: the ladybird wasp's virus, the larvae that stay behind in the bodyguard caterpillar, the mosquito couriers of the botfly."
+     },
+     {
+      "b": "Effects are often partial",
+      "t": "Some ladybirds recover, some rats only lose fear rather than seeking cats, human Toxoplasma effects are small. Leaving room for exceptions makes invented parasites more credible."
+     }
+    ]
+   },
+   {
+    "h": "What parasites take and what they lose",
+    "items": [
+     {
+      "b": "Steal the reproductive budget",
+      "t": "Castration is common because a host's breeding energy is the richest supply: Sacculina, Xenos, Wolbachia. A castrated host often lives longer, which helps the parasite."
+     },
+     {
+      "b": "Steal care, not just food",
+      "t": "Cuckoos, cowbirds, cuckoo catfish and Alcon blue caterpillars outsource parenting. Mimicry of eggs, calls or smells is the key, and hosts fight back, creating arms races."
+     },
+     {
+      "b": "Shrink until almost nothing is left",
+      "t": "Inside a host, organs become optional: Henneguya lost its mitochondrial genome, Rafflesia lost leaves and roots, male anglerfish dissolve into females. The ultimate parasite is barely a body at all."
+     }
+    ]
+   }
+  ]
+ }
 }

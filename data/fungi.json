@@ -1,0 +1,432 @@
+{
+ "category": "fungi",
+ "title": "Fungi and slime moulds",
+ "intro": "Fungi are closer to animals than to plants, and they eat by growing into their food. Some steer insects to their deaths, some glow, some farm or are farmed, and the slime moulds, which are not fungi at all, solve puzzles without a brain.",
+ "entries": [
+  {
+   "name": "Zombie-ant fungus",
+   "latin": "Ophiocordyceps unilateralis (species complex)",
+   "where": "Carpenter ants in tropical forests, notably Thailand and Brazil",
+   "behavior": "Makes an ant climb, bite a leaf vein at noon, and die there.",
+   "detail": "Infected ants leave the colony trail, climb to roughly 25 cm above the forest floor and bite the underside of a leaf vein, often around solar noon. Their jaw muscles lock and they die in the 'death grip', and days later a stalk grows from the back of the head and rains spores on ants below. A 2017 study found fungal cells surrounding and invading muscles throughout the body but not the brain, so the fungus seems to work more like a puppeteer of the body than a brain invader.",
+   "why": "The chosen height has the humidity and temperature the fungus needs to grow, above a busy ant highway. Fossil leaves about 48 million years old show the same bite scars, so this trick is ancient.",
+   "tags": [
+    "mind-control",
+    "zombie",
+    "death"
+   ]
+  },
+  {
+   "name": "Cicada saltshaker fungus",
+   "latin": "Massospora cicadina",
+   "where": "Periodical cicadas in eastern North America",
+   "behavior": "A cicada's abdomen falls off, and it keeps flying and mating.",
+   "detail": "The fungus replaces the rear of the cicada's body with a chalky plug of spores. The rear segments drop away, yet the cicada stays active, flying around and sprinkling spores like a saltshaker. Infected males also flick their wings like females, drawing other males to try mating, and M. cicadina produces cathinone, an amphetamine-like drug, while related species produce psilocybin.",
+   "why": "A living, moving, mating host spreads spores much further than a corpse. The drugs may keep the hollowed-out insect energetic, though this is a hypothesis.",
+   "tags": [
+    "zombie",
+    "sex",
+    "deception",
+    "mind-control"
+   ]
+  },
+  {
+   "name": "Fly-killing fungus",
+   "latin": "Entomophthora muscae",
+   "where": "House flies and fruit flies worldwide",
+   "behavior": "Flies climb high at sunset, wings up, and die posed.",
+   "detail": "A few days after infection, a fly climbs to a high point around dusk, extends its mouthparts to glue itself down and raises its wings. It dies within hours, and spores shoot from bands on its abdomen overnight. Male flies are attracted to dead infected females and may try to mate with the corpses, picking up spores.",
+   "why": "Height and a raised-wing pose clear the way for spores to fly. Night humidity helps germination, so death timed to sunset gives the fungus the best conditions.",
+   "tags": [
+    "zombie",
+    "death",
+    "sex",
+    "deception"
+   ]
+  },
+  {
+   "name": "Wood ant summit fungus",
+   "latin": "Pandora formicae",
+   "where": "Red wood ants in European forests",
+   "behavior": "Ants climb grass or twigs, clamp on, and become spore towers.",
+   "detail": "Infected wood ants leave the nest and climb vegetation, biting onto stems and wrapping their legs around them. The fungus breaks out through the joints and releases spores. Studies found ants tend to die in a particular window of the day, linked to the fungus's own rhythms.",
+   "why": "Ants guard their nest hygiene fiercely, so the fungus must kill its host away from the colony. Summit disease, dying high up, is a pattern seen in many unrelated insect fungi.",
+   "tags": [
+    "zombie",
+    "mind-control",
+    "death"
+   ]
+  },
+  {
+   "name": "Caterpillar fungus",
+   "latin": "Ophiocordyceps sinensis",
+   "where": "Ghost moth larvae in soil on the Tibetan Plateau and Himalayas",
+   "behavior": "A fungus worth more than gold by weight grows from a dead caterpillar.",
+   "detail": "The fungus kills caterpillars living underground and fills the body, then a thin brown stalk pushes up through the soil in spring. Collectors crawl across mountain meadows to find them, and top grades have sold for more per gram than gold. Its traditional medicinal claims are mostly unproven, but the trade supports whole regional economies.",
+   "why": "The caterpillar's mummified body is a food store for the fungus through the winter. Demand in traditional medicine turned a natural oddity into a gold rush.",
+   "tags": [
+    "body-snatching",
+    "death",
+    "extreme-body"
+   ]
+  },
+  {
+   "name": "Amphibian chytrid",
+   "latin": "Batrachochytrium dendrobatidis",
+   "where": "Frogs, toads and salamanders on every continent with amphibians",
+   "behavior": "A skin fungus behind one of the worst wildlife die-offs recorded.",
+   "detail": "The fungus infects the thin skin frogs use to breathe and balance salts, causing heart failure. It spread globally, probably from East Asia via the amphibian trade. A 2019 study linked it to declines in about 500 species and roughly 90 extinctions; the exact figures are debated, but the scale is not in doubt.",
+   "why": "Amphibians outside its homeland had no evolved defences. Moving animals around the world gave an old pathogen new, defenceless hosts.",
+   "tags": [
+    "death",
+    "extreme-body"
+   ]
+  },
+  {
+   "name": "Humongous fungus",
+   "latin": "Armillaria ostoyae",
+   "where": "Malheur National Forest, Oregon",
+   "behavior": "One fungus spreads under nearly 10 square kilometres of forest.",
+   "detail": "Genetic tests show a single individual of honey fungus covering about 9.6 square kilometres, among the largest organisms on Earth. It moves through soil with black, root-like cords and slowly kills the trees it feeds on. Age estimates range widely, from about 2,400 to over 8,000 years; its rotting wood can glow faintly, the 'foxfire' of folklore.",
+   "why": "Underground cords let it move food across large distances and reach new trees. A fungus has no fixed body size, so it can keep growing as long as food lasts.",
+   "tags": [
+    "network",
+    "immortality",
+    "light",
+    "death"
+   ]
+  },
+  {
+   "name": "Coconut flower mushroom",
+   "latin": "Neonothopanus gardneri",
+   "where": "Palm bases in Brazilian coconut forests",
+   "behavior": "Glows green on a clock to lure insects at night.",
+   "detail": "The mushroom glows bright green, and its light is controlled by an internal circadian clock that peaks at night. Experiments with glowing fake mushrooms drew more insects than dark ones. Over 100 fungus species glow, using a shared chemistry discovered in 2018, which has since been put into glowing plants.",
+   "why": "Insects attracted at night may carry spores to new spots in still forest air. Making light costs energy, so running it on a clock saves it for when it is useful.",
+   "tags": [
+    "light",
+    "deception"
+   ]
+  },
+  {
+   "name": "Nematode lasso fungus",
+   "latin": "Drechslerella dactyloides (and Arthrobotrys oligospora)",
+   "where": "Soil worldwide",
+   "behavior": "Snaps a ring shut around a worm in a tenth of a second.",
+   "detail": "Some soil fungi build traps: sticky nets, knobs, or rings of three cells. When a nematode pushes through a constricting ring, the cells swell inward in about a tenth of a second and grip it tight. The fungus then grows into the worm and digests it from inside; Arthrobotrys builds sticky nets when it smells worms nearby.",
+   "why": "Soil is often poor in nitrogen, and worms are rich in it. Trap-making is switched on by worm scents, so the fungus only spends energy when prey is around.",
+   "tags": [
+    "hunting",
+    "death",
+    "extreme-body"
+   ]
+  },
+  {
+   "name": "Oyster mushroom",
+   "latin": "Pleurotus ostreatus",
+   "where": "Rotting wood worldwide; a common edible",
+   "behavior": "The supermarket mushroom paralyses and eats worms.",
+   "detail": "Its threads carry tiny toxin-filled knobs. When a nematode touches them, a gas, 3-octanone, damages its sensory cilia and paralyses it within minutes. The fungus grows into the body and digests it.",
+   "why": "Wood is low in nitrogen, so worms are a protein supplement. A volatile weapon works on contact without needing to trap the prey.",
+   "tags": [
+    "hunting",
+    "death"
+   ]
+  },
+  {
+   "name": "Shaggy ink cap",
+   "latin": "Coprinus comatus",
+   "where": "Lawns and roadsides in the Northern Hemisphere",
+   "behavior": "Melts itself into black ink and stabs worms with spiky balls.",
+   "detail": "The cap digests itself from the edge inward, dripping black liquid full of spores; the ink was once used for writing. Its threads also make microscopic spiny balls that injure and immobilise nematodes, which the fungus then digests.",
+   "why": "Self-digestion peels the cap back so spores can fall from the gills in order. The spiny balls are another way to add nitrogen from animal prey.",
+   "tags": [
+    "hunting",
+    "sacrifice",
+    "extreme-body"
+   ]
+  },
+  {
+   "name": "Leafcutter ant fungus",
+   "latin": "Leucoagaricus gongylophorus",
+   "where": "Underground gardens of Atta and Acromyrmex ants, the Americas",
+   "behavior": "A fungus that lives only as crops in ant farms.",
+   "detail": "Leafcutter ants cut leaves, chew them into mulch and feed it to their fungus, which produces swollen tips the ants eat. A weed fungus, Escovopsis, attacks the gardens, and many ants carry bacteria on their bodies that make antibiotics against it. Fungus farming by ants began around 55 to 65 million years ago, long before human agriculture.",
+   "why": "Ants cannot digest leaves, but the fungus can, so the partnership unlocks a huge food source. The fungus is propagated by queens who carry a piece when they found new colonies.",
+   "tags": [
+    "farming",
+    "cooperation"
+   ]
+  },
+  {
+   "name": "Termite mushroom",
+   "latin": "Termitomyces titanicus",
+   "where": "Termite mounds in West and Central Africa",
+   "behavior": "Grows the largest edible mushroom cap, up to a metre wide.",
+   "detail": "Macrotermes termites farm Termitomyces on combs built from chewed plant matter inside their mounds. After rains, the fungus pushes mushrooms up through the mound; T. titanicus caps can reach about a metre across. People across Africa harvest them as food.",
+   "why": "The termites provide steady temperature, moisture and food, and the fungus breaks down tough plant fibre for them. Mushrooms let the fungus spread to new colonies.",
+   "tags": [
+    "farming",
+    "cooperation",
+    "extreme-body"
+   ]
+  },
+  {
+   "name": "Ambrosia beetle gardens",
+   "latin": "Ambrosia fungi farmed by Xyleborinus saxesenii and others",
+   "where": "Tunnels in trees worldwide",
+   "behavior": "Beetles carry fungus seed in body pockets to farm inside wood.",
+   "detail": "Ambrosia beetles bore into wood and plant fungus carried in special pouches. The fungus lines the tunnels and is the only food for adults and larvae. In some species, daughters stay home to tend and weed the garden, a step toward insect society.",
+   "why": "Wood is hard to digest, but fungus turns it into food. Farming has evolved independently more than ten times among bark and ambrosia beetles.",
+   "tags": [
+    "farming",
+    "cooperation"
+   ]
+  },
+  {
+   "name": "Many-headed slime mould",
+   "latin": "Physarum polycephalum",
+   "where": "Damp forest floors and logs worldwide",
+   "behavior": "A brainless blob solves mazes and redesigns Tokyo's rail network.",
+   "detail": "Physarum is one giant cell with many nuclei, a yellow web of tubes. In 2000, it found the shortest path through a maze between two food sources. In 2010, oat flakes placed like cities around Tokyo led it to grow a network very similar to the real rail system, and it is said to have over 700 mating types.",
+   "why": "Tubes carrying more food grow thicker, unused tubes shrink, so efficient routes emerge without any decision maker. It also leaves slime trails it avoids, a kind of external memory.",
+   "tags": [
+    "intelligence",
+    "network"
+   ]
+  },
+  {
+   "name": "Social amoeba",
+   "latin": "Dictyostelium discoideum",
+   "where": "Forest soil worldwide",
+   "behavior": "Amoebas gather into a slug; a fifth die to lift the rest.",
+   "detail": "When food runs out, thousands of single amoebas stream together into a slug that crawls toward light and heat. It then forms a stalk topped by a ball of spores, and the roughly 20 percent of cells that become the stalk die. Some strains cheat to avoid the stalk, and some carry bacteria with them to 'farm' in the new spot.",
+   "why": "Lifting spores above the soil helps them spread on passing animals. Cells mainly team up with relatives, which keeps cheating in check.",
+   "tags": [
+    "sacrifice",
+    "cooperation",
+    "farming",
+    "death"
+   ]
+  },
+  {
+   "name": "Wood wide web",
+   "latin": "Mycorrhizal fungi, e.g. Rhizopogon and many others",
+   "where": "Roots of most land plants worldwide",
+   "behavior": "Fungal threads link tree roots underground, but the 'talking trees' story is overstated.",
+   "detail": "Most plants trade sugars with fungi in their roots in return for water and minerals, and fungal threads can connect several trees. Popular books describe 'mother trees' feeding their seedlings and warning neighbours through the network. A 2023 review found evidence for networks being widespread but weak support for big claims about trees deliberately sharing resources or messages; this is an active, heated debate.",
+   "why": "Fungi cannot make sugar and plants struggle to mine soil, so trading pays both. Any sharing between trees may be a side effect of fungi moving their own resources.",
+   "tags": [
+    "network",
+    "cooperation"
+   ]
+  },
+  {
+   "name": "Radiation-loving black fungi",
+   "latin": "Cladosporium sphaerospermum and Cryptococcus neoformans",
+   "where": "Inside the Chernobyl reactor ruins; tested on the ISS",
+   "behavior": "Dark fungi that seem to grow faster near radiation.",
+   "detail": "Melanin-rich fungi were found growing on walls inside the damaged Chernobyl reactor. Lab work in 2007 showed some grew faster under ionising radiation, and a test on the International Space Station suggested a layer of fungus slightly reduced radiation behind it. The idea that they 'eat' radiation like plants eat light ('radiosynthesis') is a hypothesis, not proven.",
+   "why": "Melanin absorbs radiation and may turn some of its energy into chemical energy the cell can use. Dark pigment also protects the fungus from damage.",
+   "tags": [
+    "extreme-body",
+    "immortality"
+   ]
+  },
+  {
+   "name": "Plastic-eating fungus",
+   "latin": "Pestalotiopsis microspora",
+   "where": "Inside plant stems in the Ecuadorian Amazon",
+   "behavior": "Lives on polyurethane plastic, even without oxygen.",
+   "detail": "Students on a Yale expedition in 2011 found this fungus could break down polyurethane and grow on it as its only carbon source. It did so even in oxygen-free conditions, like the bottom of a landfill. It is a lab result, not yet a solution to plastic waste.",
+   "why": "Fungi make enzymes to break down tough natural polymers like wood, and some of these also attack similar synthetic bonds.",
+   "tags": [
+    "extreme-body"
+   ]
+  },
+  {
+   "name": "Hat thrower",
+   "latin": "Pilobolus crystallinus",
+   "where": "Herbivore dung worldwide",
+   "behavior": "Shoots its spore pack at 20,000 g toward the light.",
+   "detail": "A tiny stalk with a swollen bulb aims at the brightest light, then bursts, firing a black spore cap up to about 2.5 metres. The launch is one of the fastest accelerations in nature, around 20,000 times gravity. The cap sticks to grass, a cow eats it, and spores pass through the gut into new dung.",
+   "why": "Cows avoid grazing near their own dung, so spores must be thrown clear. Aiming at light points the shot upward and outward.",
+   "tags": [
+    "extreme-body",
+    "light"
+   ]
+  },
+  {
+   "name": "Stinkhorn",
+   "latin": "Phallus impudicus",
+   "where": "Woods and gardens in Europe and North America",
+   "behavior": "Rises from an 'egg' in hours and stinks of carrion.",
+   "detail": "A stinkhorn starts as a soft white egg underground, then expands in a few hours into a phallic stalk topped with olive slime. The slime smells of rotting meat, and flies swarm to eat it. Victorian legend says people destroyed them to protect young women's modesty; that story is anecdotal.",
+   "why": "Smell recruits flies as couriers, which carry or excrete the spores elsewhere. Fast growth from stored water puts the bait up before it can be eaten or dry out.",
+   "tags": [
+    "deception",
+    "mimicry",
+    "sex"
+   ]
+  },
+  {
+   "name": "Lichen",
+   "latin": "Xanthoria elegans and others",
+   "where": "Rocks, bark and tundra worldwide; tested in space",
+   "behavior": "A partnership of fungus and algae that survived open space.",
+   "detail": "A lichen is a fungus housing algae or cyanobacteria that make sugar from light. In 2016, many lichens were found to also contain a third partner, a yeast. Some lichens survived up to a year and a half exposed to open space on the outside of the International Space Station, and some on Earth are estimated to be thousands of years old.",
+   "why": "Pooling skills lets lichens live on bare rock where neither partner could alone. They dry out completely and revive with water, which helps them endure extremes.",
+   "tags": [
+    "cooperation",
+    "immortality",
+    "extreme-body"
+   ]
+  },
+  {
+   "name": "Ergot",
+   "latin": "Claviceps purpurea",
+   "where": "Rye and other grasses worldwide",
+   "behavior": "Grain fungus behind medieval 'holy fire' and the LSD story.",
+   "detail": "Ergot replaces grain with dark spurs full of alkaloids. Eating bread made from infected rye caused outbreaks of ergotism: burning limbs, gangrene, convulsions and hallucinations, called St Anthony's Fire. LSD was first made in 1938 from an ergot chemical; claims that ergot caused the Salem witch trials are a disputed hypothesis.",
+   "why": "The alkaloids deter grazing animals from eating the infected grass. Their resemblance to brain signalling molecules is why they affect humans so strongly.",
+   "tags": [
+    "mind-control",
+    "death",
+    "body-snatching"
+   ]
+  },
+  {
+   "name": "White-nose fungus",
+   "latin": "Pseudogymnoascus destructans",
+   "where": "Hibernating bats in North America; native to Europe and Asia",
+   "behavior": "Wakes bats too often in winter until they starve.",
+   "detail": "The fungus grows on bats' muzzles and wings while they hibernate in cold caves. Infected bats wake more often, burning their fat stores, and some fly out into the winter and die. Since 2006 it has killed millions of bats in North America.",
+   "why": "It grows best in cold, which is exactly when a hibernating bat's immune system is turned down. European bats seem to tolerate it after long coexistence.",
+   "tags": [
+    "death",
+    "extreme-body"
+   ]
+  },
+  {
+   "name": "Lobster mushroom",
+   "latin": "Hypomyces lactifluorum",
+   "where": "Russula and Lactarius mushrooms in North American forests",
+   "behavior": "A fungus that takes over another mushroom and turns it lobster red.",
+   "detail": "The parasite covers a host mushroom in a bright orange-red crust and changes its shape, twisting the cap and fusing the gills. The host is so transformed it is hard to tell what species it was. The result is a prized edible with a seafood-like taste.",
+   "why": "Mushrooms are rich food packets, so other fungi evolved to parasitise them. Taking over the fruiting body gives the parasite a ready-made launch platform for its own spores.",
+   "tags": [
+    "body-snatching",
+    "extreme-body"
+   ]
+  },
+  {
+   "name": "Beetle-hanger fungi",
+   "latin": "Laboulbeniales, e.g. Hesperomyces virescens",
+   "where": "On the shells of beetles, flies and other insects",
+   "behavior": "Tiny fungi that spread mainly through their host's sex.",
+   "detail": "These fungi grow as tiny bristles on the outside of insects and never kill them. Many species live only on particular body parts, and on ladybirds and other beetles they pass mostly during mating. Some species are known only from one sex of one host.",
+   "why": "Spores are sticky and short-lived, so they need direct body contact to spread. Mating is the most reliable body contact insects have.",
+   "tags": [
+    "sex",
+    "extreme-body"
+   ]
+  },
+  {
+   "name": "Attenborough's spider fungus",
+   "latin": "Gibellula attenboroughii",
+   "where": "Cave spiders in Ireland and Northern Ireland",
+   "behavior": "A newly named fungus that may lure cave spiders out to die.",
+   "detail": "Described in 2025 after being found during BBC filming, it infects orb-weaving cave spiders and covers them in white fluff. Infected spiders were found away from their webs, on exposed cave ceilings and walls. Whether the fungus actively changes the spider's behaviour, like zombie-ant fungus, is suspected but not yet proven.",
+   "why": "Exposed positions would help spores catch air currents. Its relatives in the genus Gibellula infect spiders in many countries.",
+   "tags": [
+    "zombie",
+    "mind-control",
+    "death"
+   ]
+  },
+  {
+   "name": "Foxfire",
+   "where": "Rotting wood in damp forests worldwide",
+   "what": "Decaying logs and stumps glow faint green at night, bright enough to see by in total darkness. The glow is steady and cold.",
+   "cause": "Bioluminescent fungi such as honey fungus (Armillaria) produce light through a chemical reaction in their threads.",
+   "folklore": "Aristotle noted it; Benjamin Franklin suggested it to light the gauges of the Turtle submarine in 1776. In Appalachian lore it was fairy fire, and its glow in forests fed stories of ghosts.",
+   "tags": [
+    "glow"
+   ]
+  },
+  {
+   "name": "Glowing mushrooms",
+   "where": "Hachijō-jima in Japan (Mycena chlorophos), Australian forests (ghost fungus), Brazilian rainforest",
+   "what": "Clusters of mushrooms glow bright green in the dark forest after rain. On Hachijō-jima they are bright enough to photograph without a flash.",
+   "cause": "Bioluminescence produced by luciferin and an enzyme; it may attract insects that spread spores.",
+   "folklore": "Japanese call Mycena chlorophos yakoutake (night light mushroom), and Hachijō-jima tells of ancestor spirits in the glow. In Brazil one glowing mushroom is known as coconut flower.",
+   "tags": [
+    "glow"
+   ]
+  }
+ ],
+ "patterns": {
+  "intro": "Fungi cannot walk, so their extremes are about getting spores to the right place at the right time, and about trading with or taking from animals that can move. Slime moulds show how far simple growth rules can go before they look like thinking.",
+  "sections": [
+   {
+    "h": "Making the host do the travelling",
+    "items": [
+     {
+      "b": "Die high, die on time",
+      "t": "Zombie-ant fungus, the fly fungus and the wood ant fungus all push hosts upward before death and time it to noon or dusk. A fictional fungus feels real if its puppet has a place and an hour to die."
+     },
+     {
+      "b": "Keep the puppet alive",
+      "t": "Massospora lets cicadas fly and mate while their bodies are gone, turning them into spore sprinklers. A moving host spreads more than a corpse."
+     },
+     {
+      "b": "Use sex as transport",
+      "t": "Male flies court dead infected females, Laboulbeniales pass during mating, Massospora males act like females. Courtship is the most reliable contact animals make."
+     },
+     {
+      "b": "Work on the body, not the brain",
+      "t": "Zombie-ant fungus surrounds muscles rather than invading the brain. Real control is often chemical and muscular, which is stranger and more believable than a takeover of thoughts."
+     }
+    ]
+   },
+   {
+    "h": "Partnerships and theft",
+    "items": [
+     {
+      "b": "Farmed and farmer",
+      "t": "Leafcutter ants, termites and ambrosia beetles grow fungi as crops, and Dictyostelium carries bacteria to plant. Farming in nature is old, often older than mammals."
+     },
+     {
+      "b": "Trade networks invite cheats",
+      "t": "Mycorrhizal fungi trade with trees, and ghost pipe steals from the trade. Any fictional network should have parasites and free riders."
+     },
+     {
+      "b": "Watch for overstated stories",
+      "t": "Talking trees, ergot witches and radiation-eating fungi all have real cores and exaggerated popular versions. The real edge is often stranger than the myth and easier to defend."
+     }
+    ]
+   },
+   {
+    "h": "Odd bodies and odd minds",
+    "items": [
+     {
+      "b": "No fixed size, no fixed age",
+      "t": "The humongous fungus covers nearly 10 square kilometres and may be thousands of years old, lichens survive space. A fungal character can be huge, ancient and almost impossible to kill."
+     },
+     {
+      "b": "Intelligence without a brain",
+      "t": "Physarum solves mazes because busy tubes thicken and idle ones shrink. Simple local rules plus memory in the environment can produce behaviour that looks planned."
+     },
+     {
+      "b": "Light, smell and speed as bait",
+      "t": "Glowing mushrooms on a clock, stinkhorns smelling of carrion, Pilobolus firing at 20,000 g. Fungi lure helpers with signals rather than chase them."
+     },
+     {
+      "b": "Hunting in slow motion, then fast",
+      "t": "Oyster mushrooms gas worms and lasso fungi snap shut in a tenth of a second. A still organism can still be a predator if its trap is quick."
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,582 @@
+{
+ "category": "society",
+ "title": "Law and society",
+ "intro": "Every human group has to solve the same basic problems: how to settle a fight, trade without getting cheated, talk across distance, and live together without killing each other. Across history, societies have solved them in ways that look bizarre from the outside, from putting pigs on trial to using immovable four-tonne boulders as cash. These extremes matter because they show how flexible human rules really are, and how quickly a strange custom starts to feel like common sense.",
+ "types": {
+  "law": {
+   "l": "Law and punishment",
+   "c": "#c62828",
+   "d": "Unusual ways of deciding guilt, keeping order or punishing offenders: medieval animal trials, Inuit song duels, trial by ordeal and Somali Xeer."
+  },
+  "money": {
+   "l": "Money and exchange",
+   "c": "#1b7a43",
+   "d": "Strange currencies, gift economies and speculative manias: Yap's stone money, the Kula ring, potlatch feasts and Dutch tulip mania."
+  },
+  "language": {
+   "l": "Language and signalling",
+   "c": "#1d4ed8",
+   "d": "Communication shaped by landscape, isolation or secrecy: Silbo Gomero whistling, Yoruba talking drums, Piraha without numbers and Martha's Vineyard sign language."
+  },
+  "rules": {
+   "l": "Social rules and honour",
+   "c": "#7e22ce",
+   "d": "Strict codes of kinship, hospitality, status and nature that govern daily life: Pashtunwali, Albanian sworn virgins, Mosuo walking marriages and Bishnoi conservation rules."
+  },
+  "mass": {
+   "l": "Mass behaviour",
+   "c": "#c2410c",
+   "d": "Moments when crowds act in sudden, baffling unison: the 1518 dancing plague, the Tanganyika laughter epidemic, the 1995 milk miracle and the 1973 toilet paper panic."
+  },
+  "governance": {
+   "l": "Strange governance",
+   "c": "#0f766e",
+   "d": "Unusual ways of choosing leaders, sharing resources or living without a state: Venetian Doge lotteries, Kowloon Walled City, Bali's water temples and Oromo Gadaa democracy."
+  }
+ },
+ "entries": [
+  {
+   "name": "Medieval animal trials",
+   "where": "France, Switzerland and neighbouring regions",
+   "region": "Europe",
+   "when": "13th to 18th century",
+   "type": "law",
+   "what": "Pigs, cows, horses, rats and even crop-eating weevils were put on formal trial in secular and church courts, complete with defence lawyers, summonses and witnesses. In 1386 a sow in Falaise, France, was dressed in human clothes and publicly hanged for killing a baby. In 1522 the French lawyer Barthelemy de Chassenee famously defended the rats of Autun, arguing they could not safely obey the court summons because local cats would attack them on the road.",
+   "why": "Medieval legal thinkers believed a violent death or crop ruin broke the moral order, and only proper legal procedure could restore it. Putting animals through the same rules as people showed that the law ruled over all creation.",
+   "tags": [
+    "courts",
+    "animals",
+    "medieval",
+    "punishment"
+   ]
+  },
+  {
+   "name": "Inuit song duels",
+   "where": "Greenland and Arctic Canada, Inuit",
+   "region": "Americas",
+   "when": "Traditional, up to 20th century",
+   "type": "law",
+   "what": "Two rivals with a serious grudge, from theft or adultery to murder, met before the entire camp to trade improvised songs mocking each other's looks, hunting skill and family. Singers beat frame drums and sometimes bumped heads, while the audience laughed and judged who got the better of the exchange. Losing meant public humiliation, and striking back with fists broke the rules.",
+   "why": "In small Arctic camps where everyone relied on everyone else to survive winter, a blood feud could wipe out a community. Turning anger into public satire let grievances end without losing hunters.",
+   "tags": [
+    "disputes",
+    "music",
+    "arctic",
+    "honour"
+   ]
+  },
+  {
+   "name": "Trial by ordeal",
+   "where": "Medieval Europe, West Africa and South Asia",
+   "region": "Worldwide",
+   "when": "Ancient to 19th century",
+   "type": "law",
+   "what": "Suspects had to carry red-hot iron for nine paces, pull a stone from boiling water or be dropped bound into cold water; clean healing after three days, or sinking rather than floating, proved innocence. In medieval Europe, priests blessed the water or iron before the test. Surviving court registers from Nagyvarad in Hungary (1208 to 1235) show more than half of all suspects passed and walked free.",
+   "why": "When witnesses were scarce, communities asked God to reveal the truth directly. Economist Peter Leeson has argued that priests could subtly adjust the heat or bandaging, using a guilty person's fear of divine judgement to scare them into confessing first.",
+   "tags": [
+    "justice",
+    "religion",
+    "ritual",
+    "proof"
+   ]
+  },
+  {
+   "name": "Sassywood poison ordeal",
+   "where": "Liberia and Sierra Leone, Kpelle and Grebo",
+   "region": "Africa",
+   "when": "Historical, banned but sporadically reported",
+   "type": "law",
+   "what": "People accused of theft, murder or witchcraft drank a bitter brew made from the bark of the ordeal tree (Erythrophleum suaveolens) in front of the village. Vomiting the poison proved innocence, while keeping it down brought severe illness or death. Liberia's Supreme Court banned the practice in 1916 and the government outlawed it again in 2009, though rare cases still surface in remote areas.",
+   "why": "Where state courts were distant, slow or seen as corrupt, sassywood gave a quick, public verdict that the whole community accepted. Specialists mixed the dose and could vary its strength, though the brew was genuinely lethal.",
+   "tags": [
+    "ordeal",
+    "poison",
+    "customary law",
+    "witchcraft"
+   ]
+  },
+  {
+   "name": "Xeer customary law",
+   "where": "Somalia and Somaliland, Somali clans",
+   "region": "Africa",
+   "when": "Ongoing, centuries old",
+   "type": "law",
+   "what": "An unwritten legal system with no central police force or prison, built around clan insurance groups called diya-paying units. If someone kills or injures a neighbour, their extended clan pays blood compensation to the victim's clan, traditionally set at 100 camels for a man and 50 for a woman. Elders chosen by both sides hear the case under a tree and set the terms.",
+   "why": "Built by nomadic herders who lived without a permanent state, Xeer turns an entire clan into its own police force. Because relatives have to pay for a member's crime, they have a strong financial reason to keep troublemakers in line.",
+   "tags": [
+    "stateless",
+    "compensation",
+    "clans",
+    "customary law"
+   ]
+  },
+  {
+   "name": "Nine familial exterminations",
+   "where": "Imperial China",
+   "region": "East Asia",
+   "when": "221 BC to 1905",
+   "type": "law",
+   "what": "For treason or rebellion, Chinese emperors could execute not only the offender but up to nine degrees of relatives across the father's, mother's and wife's families. In 1402, after the scholar Fang Xiaoru refused to write an edict for the usurping Yongle Emperor, later accounts say the emperor added a tenth degree, killing Fang's students and friends for a total of 873 executions. Historians note the exact number and the 'tenth degree' detail come from later chronicles and may be exaggerated.",
+   "why": "Rulers used collective terror to make plotting against the throne unthinkable, turning a person's own family into watchful informants. The punishment was finally abolished in 1905 during late Qing legal reforms.",
+   "tags": [
+    "collective punishment",
+    "treason",
+    "empire",
+    "terror"
+   ]
+  },
+  {
+   "name": "Rai stones of Yap",
+   "where": "Yap, Federated States of Micronesia",
+   "region": "Oceania",
+   "when": "Ongoing, centuries old",
+   "type": "money",
+   "what": "Carved limestone discs with a hole in the centre, up to 3.6 metres wide and weighing up to 4 tonnes, quarried on Palau 400 kilometres away and hauled home by canoe and raft. Because the biggest stones never move, people spend them simply by announcing the new owner to the community. One famous stone sank to the seabed during a storm, yet islanders continued to trade it because everyone agreed it was still down there.",
+   "why": "A stone's value depended on its size, its carving and how many lives were risked bringing it to Yap, not on holding it in a pocket. Today US dollars buy groceries, while Rai stones are still used for land deals, marriage gifts and political settlements.",
+   "tags": [
+    "currency",
+    "ledger",
+    "islands",
+    "trust"
+   ]
+  },
+  {
+   "name": "Kula ring",
+   "where": "Massim archipelago, Papua New Guinea",
+   "region": "Oceania",
+   "when": "Ongoing",
+   "type": "money",
+   "what": "Traders sail hundreds of kilometres in outrigger canoes across 18 island communities to swap two kinds of shell ornaments: red shell necklaces (soulava) travel clockwise around the ring, while white shell armbands (mwali) travel anticlockwise. The shells cannot buy food and are rarely kept for long. A trader's fame comes from holding celebrated, named pieces for a time and passing them on to a lifelong partner.",
+   "why": "Documented by anthropologist Bronislaw Malinowski in 1922, the Kula ring turns potential enemies on distant islands into trusted allies. While senior men swap ceremonial shells, practical barter in yams, pots and pigs takes place safely alongside.",
+   "tags": [
+    "gift economy",
+    "trade",
+    "shells",
+    "alliances"
+   ]
+  },
+  {
+   "name": "Potlatch",
+   "where": "Pacific Northwest, Canada and USA, Kwakiutl, Haida and Tlingit",
+   "region": "Americas",
+   "when": "Ongoing, banned 1884 to 1951",
+   "type": "money",
+   "what": "Chiefs hosted multi-day feasts where they gave away mountains of blankets, carved copper shields, canoes and candlefish oil to hundreds of guests. In intense 19th-century rivalries, hosts even burned piles of blankets or smashed prized coppers to prove they were richer than their rivals. Status went not to the person who hoarded the most wealth, but to the one who gave away or destroyed the most.",
+   "why": "Giving redistributed surplus salmon and goods across villages and witnessed claims to titles, marriages and fishing grounds. Canada banned potlatches from 1884 to 1951 as wasteful, driving ceremonies underground until the law was repealed.",
+   "tags": [
+    "gift economy",
+    "status",
+    "feasts",
+    "banned"
+   ]
+  },
+  {
+   "name": "Tulip mania",
+   "where": "Dutch Republic",
+   "region": "Europe",
+   "when": "1634 to 1637",
+   "type": "money",
+   "what": "During a winter craze in taverns across Holland, bulbs of rare striped tulips, coloured by a mosaic virus, were bought and sold on paper contracts while still buried in the ground. At the peak in early 1637, a single Semper Augustus bulb reportedly traded for 5,000 to 10,000 guilders, roughly the price of a grand canal house in Amsterdam. Prices crashed in February 1637 when buyers in Haarlem stopped turning up.",
+   "why": "Historian Anne Goldgar showed that the famous story of nationwide ruin was heavily exaggerated by moralising pamphlets, and only a handful of people went bankrupt. Even so, trading paper promises for unseen bulbs became the classic case of a speculative bubble.",
+   "tags": [
+    "bubble",
+    "finance",
+    "markets",
+    "mania"
+   ]
+  },
+  {
+   "name": "Cowrie shell currency",
+   "where": "Maldives, West Africa, South Asia and China",
+   "region": "Worldwide",
+   "when": "c. 1400 BC to 20th century",
+   "type": "money",
+   "what": "Tiny glossy shells of the sea snail Monetaria moneta, harvested mostly in the Maldives, served as everyday cash across half the world for over 3,000 years. They were tough, uniform in size and impossible to forge. In 18th-century West Africa, European ships imported billions of shells, and in Uganda around 1860 a cow cost 2,500 cowries.",
+   "why": "Long before metal coins reached every village, cowries solved the problem of small change across kingdoms that did not trust each other's rulers. Mass imports during the Atlantic slave trade eventually triggered steep inflation, and colonial governments banned them in the early 1900s.",
+   "tags": [
+    "currency",
+    "trade",
+    "shells",
+    "inflation"
+   ]
+  },
+  {
+   "name": "Hawala informal banking",
+   "where": "Middle East, South Asia and Horn of Africa",
+   "region": "South & West Asia",
+   "when": "Ongoing, since at least 8th century",
+   "type": "money",
+   "what": "A global money-transfer network with no banks, no wire transfers and often no written contracts. A sender hands cash to a broker (hawaladar) in London or Dubai, who phones a partner in Karachi or Mogadishu to pay out the same sum to the recipient, checked with a simple code word. Billions of pounds move this way each year on pure reputation, with brokers settling debts months later through trade goods or offsetting transfers.",
+   "why": "Invented along Silk Road and Indian Ocean trade routes so merchants could move wealth without carrying gold past bandits. It survives because it is cheaper, faster and reaches rural towns that formal banks ignore.",
+   "tags": [
+    "banking",
+    "trust",
+    "remittances",
+    "trade"
+   ]
+  },
+  {
+   "name": "Silbo Gomero",
+   "where": "La Gomera, Canary Islands, Spain",
+   "region": "Europe",
+   "when": "Ongoing, centuries old",
+   "type": "language",
+   "what": "A whistled version of Spanish that carries up to 5 kilometres across the island's steep volcanic ravines, far beyond the reach of a shouting voice. Whistlers compress Spanish into two vowels and four consonants using pitch and contour, allowing full conversations, news and warnings across valleys. A similar whistled Turkish, Kus Dili, survives in the mountain village of Kuskoy.",
+   "why": "Originally adapted from the pre-Hispanic Guanche language by shepherds herding goats over rough terrain. Nearly extinct by the 1990s, Silbo Gomero became a compulsory school subject in 1999 and was listed by UNESCO in 2009.",
+   "tags": [
+    "whistled",
+    "mountains",
+    "signalling",
+    "unesco"
+   ]
+  },
+  {
+   "name": "Piraha language",
+   "where": "Maici River, Amazonas, Brazil, Piraha people",
+   "region": "Americas",
+   "when": "Ongoing",
+   "type": "language",
+   "what": "Spoken by roughly 700 to 800 hunter-gatherers in the Amazon, Piraha has no exact number words at all, only rough terms linguists translate as 'small amount', 'larger amount' and 'many'. Linguist Daniel Everett also claimed it lacks colour terms, creation myths and nested clauses (recursion), sparking one of the fiercest arguments in modern linguistics. Other researchers dispute the recursion claim, though controlled tests confirmed speakers do not use exact counting.",
+   "why": "Everett argues Piraha culture follows an 'immediacy of experience' rule, talking only about things witnessed directly by the speaker or someone they know. Without exact counting or fixed tenses, the language stays tightly anchored to the present.",
+   "tags": [
+    "numbers",
+    "amazon",
+    "linguistics",
+    "disputed"
+   ]
+  },
+  {
+   "name": "Martha's Vineyard Sign Language",
+   "where": "Martha's Vineyard, Massachusetts, USA",
+   "region": "Americas",
+   "when": "Late 17th century to 1952",
+   "type": "language",
+   "what": "For over 200 years, a recessive gene for deafness was so common in the island's isolated towns, reaching 1 in 25 people in Chilmark compared with 1 in 5,700 on the US mainland, that almost everyone grew up fluent in sign language. Deaf islanders farmed, voted and sat on town committees without interpreters. Hearing neighbours even switched to sign when chatting across a noisy shop or from boat to boat.",
+   "why": "Settlers from the Weald of Kent in England brought the gene in the 1690s, and island intermarriage kept it common until outsiders arrived in the late 1800s. The last fluent deaf signer, Katie West, died in 1952, though the language helped shape modern American Sign Language.",
+   "tags": [
+    "sign language",
+    "islands",
+    "deafness",
+    "inclusion"
+   ]
+  },
+  {
+   "name": "Guugu Yimithirr compass speech",
+   "where": "Hope Vale, Queensland, Australia, Guugu Yimithirr people",
+   "region": "Oceania",
+   "when": "Ongoing",
+   "type": "language",
+   "what": "This Aboriginal language has no words for 'left', 'right', 'in front' or 'behind' relative to the speaker's body. Instead, speakers use exact compass directions for everything, saying 'there is an ant on your southeast leg' or 'move the cup a little to the north', even indoors in the dark.",
+   "why": "Researchers John Haviland and Stephen Levinson found that speakers build an unconscious internal compass from childhood, tracking their orientation constantly even when recounting memories from decades earlier. It is one of the sharpest examples of language shaping how people track space.",
+   "tags": [
+    "navigation",
+    "space",
+    "cognition",
+    "australia"
+   ]
+  },
+  {
+   "name": "Nushu women's script",
+   "where": "Jiangyong County, Hunan, China",
+   "region": "East Asia",
+   "when": "19th century or earlier to 2004",
+   "type": "language",
+   "what": "A slender, diamond-shaped phonetic script invented and used exclusively by peasant women in one remote valley, written on fans, handkerchiefs and cloth-bound 'third-day books' given to brides. Men could not read it, and women used it to trade songs and laments about arranged marriages, foot-binding and daily hardship within sworn sisterhoods.",
+   "why": "Shut out of formal schooling in standard Chinese characters, rural women built their own literacy system passed from mothers and grandmothers to daughters. The last fluent native writer, Yang Huanyi, died in 2004, though scholars and local schools now preserve it.",
+   "tags": [
+    "writing",
+    "women",
+    "secret",
+    "literacy"
+   ]
+  },
+  {
+   "name": "Pashtunwali",
+   "where": "Afghanistan and northwestern Pakistan, Pashtun people",
+   "region": "South & West Asia",
+   "when": "Ongoing, centuries old",
+   "type": "rules",
+   "what": "An unwritten tribal honour code built on strict duties: melmastia (unconditional hospitality and protection to any guest), badal (blood revenge that can pass down generations) and nanawatai (asylum granted when a supplicant humbles themselves at a household's door, even an enemy). Breaking the code brings lasting shame (peghor) on the entire family.",
+   "why": "Developed in mountainous borderlands where empires came and went without ever fully ruling the valleys. The code remains strong enough that in 2005 villagers in Kunar province sheltered wounded US Navy SEAL Marcus Luttrell against Taliban fighters under the rule of nanawatai.",
+   "tags": [
+    "honour",
+    "hospitality",
+    "revenge",
+    "code"
+   ]
+  },
+  {
+   "name": "Sankin-kotai (alternate attendance)",
+   "where": "Japan",
+   "region": "East Asia",
+   "when": "1635 to 1862",
+   "type": "rules",
+   "what": "For more than 200 years, the Tokugawa shogunate forced roughly 250 feudal lords (daimyo) to spend every other year living in the capital, Edo, while leaving their wives and heirs behind as permanent political hostages when they went home. Lords travelled with processions of hundreds or thousands of samurai, burning through up to 60 or 70 percent of their domain's tax revenue on travel and mansions.",
+   "why": "It was a deliberate trap to stop regional lords from saving enough money or staying home long enough to stage a rebellion. As an unintended result, it turned Edo into a city of over a million people and built a nationwide network of roads and inns.",
+   "tags": [
+    "hostages",
+    "feudal",
+    "control",
+    "shogunate"
+   ]
+  },
+  {
+   "name": "Adat Minangkabau",
+   "where": "West Sumatra, Indonesia, Minangkabau people",
+   "region": "Southeast Asia",
+   "when": "Ongoing",
+   "type": "rules",
+   "what": "The world's largest matrilineal society, numbering over 4 million people, where ancestral longhouses (rumah gadang) and rice paddies belong solely to women and pass from mother to daughter. Young men are expected to leave home (merantau) to earn their own fortune elsewhere, and husbands move into their wives' family homes as honoured guests.",
+   "why": "Blending matrilineal custom with devout Islam, the Minangkabau divide ancestral property (controlled by women) from self-earned wealth (which follows Islamic inheritance rules). The system protects women's financial security while pushing men to trade across Indonesia.",
+   "tags": [
+    "matrilineal",
+    "inheritance",
+    "property",
+    "migration"
+   ]
+  },
+  {
+   "name": "Bishnoi 29 rules",
+   "where": "Rajasthan, India, Bishnoi community",
+   "region": "South & West Asia",
+   "when": "Ongoing, since 1485",
+   "type": "rules",
+   "what": "Founded by Guru Jambheshwar after a brutal desert drought, the Bishnoi follow 29 strict rules including a total ban on cutting green trees or killing wild animals, plus daily bathing and filtering water. According to Bishnoi tradition, in 1730 the Maharaja of Jodhpur sent soldiers to fell sacred khejri trees in Khejarli village, and 363 villagers led by Amrita Devi hugged the trunks and were killed rather than let the trees be cut.",
+   "why": "In the Thar Desert, trees and wildlife were essential to survival, so environmental protection was written directly into religious law. Modern Bishnoi still patrol for poachers and nurse injured blackbuck antelopes, and the 1730 story inspired India's 1970s Chipko tree-hugging movement.",
+   "tags": [
+    "conservation",
+    "taboo",
+    "desert",
+    "religion"
+   ]
+  },
+  {
+   "name": "Dancing plague of 1518",
+   "where": "Strasbourg, Holy Roman Empire",
+   "region": "Europe",
+   "when": "July to September 1518",
+   "type": "mass",
+   "what": "In July 1518, a woman named Frau Troffea stepped into a street in Strasbourg and began dancing without music for days; within a month, between 50 and 400 townspeople had joined her, some collapsing from exhaustion. City leaders first hired musicians and cleared guild halls hoping they would dance the fever out, before banning music and sending dancers to a shrine of St Vitus.",
+   "why": "Later tales claiming 15 people died a day are disputed by historians, who find far fewer confirmed deaths. Modern scholars point to mass psychogenic illness driven by famine, disease and deep religious terror, rather than the popular ergot-poisoning theory.",
+   "tags": [
+    "hysteria",
+    "medieval",
+    "crowd",
+    "stress"
+   ]
+  },
+  {
+   "name": "Tanganyika laughter epidemic",
+   "where": "Kashasha, Tanganyika (now Tanzania)",
+   "region": "Africa",
+   "when": "January 1962 to mid-1964",
+   "type": "mass",
+   "what": "On 30 January 1962, three girls at a mission boarding school began laughing and crying uncontrollably; within weeks 95 of the school's 159 pupils were struck by fits lasting from a few hours to 16 days, forcing the school to shut. When pupils went home, the fits spread to neighbouring villages, affecting around 1,000 people and closing 14 schools over 18 months.",
+   "why": "Medical teams found no virus, toxin or brain illness. Researchers classify it as mass psychogenic illness, sparked by the rigid pressure of colonial-era boarding schools and the rapid social upheaval right after independence in December 1961.",
+   "tags": [
+    "hysteria",
+    "schools",
+    "laughter",
+    "contagion"
+   ]
+  },
+  {
+   "name": "The Great Stork Derby",
+   "where": "Toronto, Canada",
+   "region": "Americas",
+   "when": "1926 to 1936",
+   "type": "mass",
+   "what": "Eccentric lawyer Charles Vance Millar left a will promising his fortune, roughly 500,000 Canadian dollars, to whichever Toronto woman gave birth to the most children in the ten years after his death. Amid the Great Depression, dozens of families competed in a newspaper frenzy. In 1938 a court split the prize among four mothers who had nine children each, while two others were disqualified on technicalities and given smaller payouts.",
+   "why": "Millar was a lifelong prankster who also left brewery shares to teetotal ministers and racecourse stock to anti-gambling campaigners. His will showed how quickly desperate families would reshape their entire lives around a sudden financial prize.",
+   "tags": [
+    "incentives",
+    "prank",
+    "depression",
+    "wills"
+   ]
+  },
+  {
+   "name": "Toilet paper panic of 1973",
+   "where": "Japan and USA",
+   "region": "East Asia",
+   "when": "November to December 1973",
+   "type": "mass",
+   "what": "During the 1973 oil shock, rumours in Osaka that paper mills were running out of pulp triggered a stampede that stripped supermarket shelves bare in hours and injured shoppers in crushes. Weeks later in the United States, comedian Johnny Carson joked on The Tonight Show to 20 million viewers about a congressman's warning of a shortage, prompting Americans to buy out 20 million rolls in a few days.",
+   "why": "Neither country had an actual shortage of toilet paper before the panic began. Because toilet paper is bulky, shops keep small stocks on shelves, so a modest jump in buying creates empty aisles that prove the rumour true and trigger a self-fulfilling run.",
+   "tags": [
+    "panic buying",
+    "rumour",
+    "shortage",
+    "media"
+   ]
+  },
+  {
+   "name": "1995 Hindu milk miracle",
+   "where": "India and diaspora communities",
+   "region": "South & West Asia",
+   "when": "21 September 1995",
+   "type": "mass",
+   "what": "Before dawn on 21 September 1995, a worshipper in New Delhi offered a spoonful of milk to a statue of the elephant-headed god Ganesha and saw it vanish. Word spread by phone and television within hours, sending millions rushing to temples across India, London and New York, jamming city traffic and causing milk prices to spike. By the next morning, the phenomenon faded as quickly as it started.",
+   "why": "Physicists from India's Ministry of Science showed that capillary action drew the liquid over the rim of the spoon and down the porous stone in a thin, nearly invisible film. Mass belief, instant phone trees and eagerness to witness a miracle turned simple physics into a nationwide event in a single day.",
+   "tags": [
+    "miracle",
+    "crowd",
+    "rumour",
+    "physics"
+   ]
+  },
+  {
+   "name": "Venetian Doge election",
+   "where": "Republic of Venice, Italy",
+   "region": "Europe",
+   "when": "1268 to 1797",
+   "type": "governance",
+   "what": "To pick a new Doge (head of state), Venice used a ten-stage maze of alternating random lotteries and votes inside the Great Council: 30 men drawn by lot were cut by lot to 9, who voted for 40, cut by lot to 12, who voted for 25, then 9, then 45, then 11, who finally chose 41 electors who needed 25 votes to pick the Doge. Electors were locked in the palace away from outsiders until they finished.",
+   "why": "Rich merchant families constantly tried to buy votes and turn the republic into a family dictatorship. Mixing random draws with supermajority votes made bribery mathematically pointless and kept Venice's system stable for more than 500 years.",
+   "tags": [
+    "lottery",
+    "elections",
+    "republic",
+    "anti-corruption"
+   ]
+  },
+  {
+   "name": "Kowloon Walled City",
+   "where": "Hong Kong",
+   "region": "East Asia",
+   "when": "1940s to 1993",
+   "type": "governance",
+   "what": "A 2.6-hectare block of roughly 350 fused high-rises built without architects or building codes, packing between 33,000 and 50,000 people at a density of over 1.2 million per square kilometre, the densest settlement ever recorded. Neither Britain nor China enforced regular law inside for decades, yet residents ran unlicensed dentists, noodle factories, rooftop playgrounds, water pipes and neighbourhood committees.",
+   "why": "An 1898 treaty leasing the New Territories to Britain left the old Qing military fort as a legal loophole. Refugees poured in after the Chinese Civil War and built upwards until low-flying jets into Kai Tak airport capped the height at 14 storeys; it was demolished in 1993 and turned into a park.",
+   "tags": [
+    "enclave",
+    "density",
+    "stateless",
+    "urban"
+   ]
+  },
+  {
+   "name": "Haudenosaunee Great Law of Peace",
+   "where": "Upstate New York and Ontario, Haudenosaunee Confederacy",
+   "region": "Americas",
+   "when": "Ongoing, c. 1142 or 1450",
+   "type": "governance",
+   "what": "Five, later six, warring nations united under an oral constitution recorded on woven wampum belts, governed by a Grand Council of 50 chiefs who had to reach consensus. Senior women called Clan Mothers appointed every male chief and held the power to remove ('dehorn') him if he broke the law or ignored his people.",
+   "why": "Founded to end generations of blood feuds among the Mohawk, Oneida, Onondaga, Cayuga and Seneca. Benjamin Franklin praised the confederacy's federal union, though historians still debate how directly it shaped the US Constitution.",
+   "tags": [
+    "constitution",
+    "consensus",
+    "women",
+    "confederacy"
+   ]
+  },
+  {
+   "name": "Gadaa age-grade democracy",
+   "where": "Oromia, Ethiopia, Oromo people",
+   "region": "Africa",
+   "when": "Ongoing, since at least 16th century",
+   "type": "governance",
+   "what": "An indigenous democratic system where men move through five eight-year generation grades, taking on different civic, military and judicial duties at each stage. Every eight years, political power transfers peacefully to the next generation set, with strict single-term limits and a supreme assembly (Gumi Gayo) that can impeach leaders who abuse their office.",
+   "why": "Built to stop any single clan or strongman from holding power for life, Gadaa spreads leadership across an entire generation. Though weakened under imperial and state rule, it survives as a living institution and was listed by UNESCO in 2016.",
+   "tags": [
+    "democracy",
+    "term limits",
+    "age grades",
+    "unesco"
+   ]
+  },
+  {
+   "name": "Subak water temples",
+   "where": "Bali, Indonesia",
+   "region": "Southeast Asia",
+   "when": "Ongoing, since 9th century",
+   "type": "governance",
+   "what": "Bali's terraced rice paddies are coordinated not by state engineers, but by a democratic network of farmers' cooperatives (subak) linked through Hindu water temples. By synchronising when thousands of farmers flood or drain their fields across a whole watershed, the temples balance water sharing and starve out rice pests at the same time.",
+   "why": "In the 1970s, Green Revolution advisers told farmers to ignore the temples and plant year-round, causing severe pest outbreaks and water shortages. Anthropologist Stephen Lansing used computer models to show the ancient temple calendar was mathematically near-optimal, and UNESCO listed the system in 2012.",
+   "tags": [
+    "irrigation",
+    "commons",
+    "temples",
+    "cooperation"
+   ]
+  },
+  {
+   "name": "Zomia stateless highlands",
+   "where": "Uplands of Myanmar, Thailand, Laos, Vietnam and Southwest China",
+   "region": "Southeast Asia",
+   "when": "Historical, centuries",
+   "type": "governance",
+   "what": "Across a mountainous expanse of roughly 2.5 million square kilometres, dozens of highland peoples lived for centuries outside the reach of lowland kingdoms, practising shifting hill agriculture, keeping oral rather than written records, and splitting into small mobile villages whenever states drew near.",
+   "why": "Political scientist James C. Scott argued in 2009 that these upland societies were not 'left behind' by civilisation, but deliberately designed their farming, kinship and lack of kings to evade taxes, forced labour and conscription. Other historians debate how intentional the evasion was, noting that highlanders also traded eagerly with lowland states.",
+   "tags": [
+    "stateless",
+    "mountains",
+    "evasion",
+    "disputed"
+   ]
+  }
+ ],
+ "patterns": {
+  "intro": "Extreme laws, currencies and customs rarely start out as eccentricities. Most are practical solutions to a hard local problem, pushed to their logical limit until the rule itself becomes the glue holding a group together.",
+  "sections": [
+   {
+    "h": "The forces behind these extremes",
+    "items": [
+     {
+      "b": "No state, so the group polices itself",
+      "t": "Where kings and courts cannot reach, communities build self-enforcing rules: Somali Xeer makes the whole clan pay for a murder, Pashtunwali turns hospitality into a sacred shield, and Inuit song duels replace blood feuds with public mockery."
+     },
+     {
+      "b": "Trust replaces hardware",
+      "t": "Money and banks do not need coins or vaults if everyone agrees on the ledger. Yap's Rai stones work even at the bottom of the sea, and hawala brokers move billions across borders on a phone call and a reputation."
+     },
+     {
+      "b": "Landscape rewires how people talk",
+      "t": "Deep ravines produced Silbo Gomero whistling, island deafness made everyone on Martha's Vineyard sign, and open Australian bushland kept Guugu Yimithirr speakers locked onto compass points."
+     },
+     {
+      "b": "Costly rules prove loyalty",
+      "t": "Giving away everything at a potlatch, bankrupting feudal lords through sankin-kotai, or swearing lifelong celibacy as a burrnesha all work because the price is too high to fake."
+     },
+     {
+      "b": "Randomness and rotation beat bribery",
+      "t": "When power is too tempting, societies break it up by chance or the clock: Venice's ten-stage Doge lottery baffled vote-buyers, and Oromo Gadaa hands power to a new generation every eight years."
+     },
+     {
+      "b": "Stress turns small sparks into crowds",
+      "t": "Mass behaviour rarely needs a real physical cause. Famine, rigid schools or a single late-night joke were enough to launch the 1518 dancing plague, the Tanganyika laughter epidemic and the 1973 toilet paper panic."
+     }
+    ]
+   },
+   {
+    "h": "How to invent a believable law or custom for a fictional world",
+    "items": [
+     {
+      "b": "Start with the problem it stops",
+      "t": "Ask what would destroy this community in one generation: a blood feud, a water shortage, a rebellious duke, a famine. Build the strange rule as an answer to that exact threat."
+     },
+     {
+      "b": "Make it self-enforcing",
+      "t": "The best customs do not need a policeman on every corner. Tie them to family wallets (like Xeer), public shame (like Inuit song duels) or a religious calendar (like Bali's water temples)."
+     },
+     {
+      "b": "Give it a loophole or a workaround",
+      "t": "Real societies always bend their own rigid rules: Albanian sworn virgins let women inherit in a male-only system, and Kowloon Walled City thrived inside a treaty footnote."
+     },
+     {
+      "b": "Let geography shape the language",
+      "t": "A people living on cliffs, ships or endless plains will develop unusual ways to signal, count or give directions, just like Silbo Gomero or Guugu Yimithirr."
+     },
+     {
+      "b": "Add an unintended side effect",
+      "t": "Sankin-kotai was meant to trap rebel lords, but it accidentally built Japan's road network and turned Edo into a mega-city. Side effects make a rule feel lived-in."
+     },
+     {
+      "b": "Include outsiders who misunderstand it",
+      "t": "Colonial officials banned potlatches as wasteful and agronomists dismissed Bali's water temples as superstition. Showing someone get the custom wrong lets the reader see how clever it actually is."
+     }
+    ]
+   }
+  ]
+ }
+}

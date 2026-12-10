@@ -1,0 +1,627 @@
+{
+ "category": "sports",
+ "title": "Sports and games",
+ "intro": "From bare-knuckle headbutting and lava sledding to three-minute rounds of boxing and chess, humans will turn almost any danger, chore or bet into a contest. These extreme sports and games show what a society values, what risks it accepts and how far people will push their bodies and minds just to win.",
+ "types": {
+  "blood": {
+   "l": "Blood and danger",
+   "c": "#c62828",
+   "d": "Contests where broken bones, knockout blows or lethal risk are built into the rules, from Myanmar's Lethwei and the Isle of Man TT to bo-taoshi and wingsuit BASE jumping."
+  },
+  "animals": {
+   "l": "With animals",
+   "c": "#2e7d32",
+   "d": "Games that pit riders, hunters or handlers against beasts, or turn animals into racers and fighters, such as Mongolia's Naadam horse races, berkutchi eagle hunting, pato and jallikattu."
+  },
+  "absurd": {
+   "l": "Absurd and invented",
+   "c": "#b85300",
+   "d": "Competitions born from pub bets, chores or comic mashups that gained real rules and championships, including chess boxing, fierljeppen, toe wrestling and extreme ironing."
+  },
+  "ancient": {
+   "l": "Ancient and vanished",
+   "c": "#6a3d9a",
+   "d": "Sports and board games that ruled empires and disappeared, leaving stone courts, carved boards or fragmentary rules, such as the Mesoamerican ballgame, pankration, senet and lava sledding."
+  },
+  "mind": {
+   "l": "Mind and chance",
+   "c": "#1f5aa6",
+   "d": "High-stakes duels of memory, calculation and nerve, from Go and oware to the World Memory Championships, two-up and the World Series of Poker."
+  },
+  "endurance": {
+   "l": "Bodies and endurance",
+   "c": "#00695c",
+   "d": "Trials that push human lungs, limbs and sanity past normal limits, including the Barkley Marathons, Rarámuri ball-kicking races, kabaddi, sumo and competitive freediving."
+  }
+ },
+ "entries": [
+  {
+   "name": "Lethwei",
+   "where": "Myanmar, Burmese and Karen fighters",
+   "region": "Southeast Asia",
+   "when": "Ongoing",
+   "type": "blood",
+   "what": "Bare-knuckle kickboxing that allows punches, kicks, elbows, knees and headbutts, with only cotton gauze and tape wrapped around the hands. Under traditional rules, a fighter knocked unconscious can be revived during a two-minute injury timeout and sent back in to continue. Traditional bouts have no judges' scorecards, so you win only by knockout or the fight ends in a draw.",
+   "why": "Rooted in Burmese martial training dating back at least to the Pyu era over 1,500 years ago, it was staged at royal courts and village temple fairs. It survives as Myanmar's national combat sport despite medical concern over head trauma.",
+   "tags": [
+    "bare-knuckle",
+    "headbutts",
+    "combat",
+    "knockout"
+   ]
+  },
+  {
+   "name": "Isle of Man TT",
+   "where": "Isle of Man, British Crown Dependency",
+   "region": "Europe",
+   "when": "Late May to early June",
+   "type": "blood",
+   "what": "Motorcyclists race at speeds over 320 km/h along 60.7 km of closed public roads lined with stone walls, lampposts, trees and houses. Over 260 riders have died on the Mountain Course across the TT and its sister races since 1907, making it one of the deadliest annual sports events in the world. Senior TT riders complete six laps, covering more than 360 km with almost no run-off space.",
+   "why": "British Parliament restricted road racing on the mainland in 1903, so organisers moved to the Isle of Man, which has its own parliament and agreed to close public highways. The race remains the island's biggest tourist draw and a fierce badge of honour among road racers.",
+   "tags": [
+    "motorsport",
+    "road-racing",
+    "fatal",
+    "speed"
+   ]
+  },
+  {
+   "name": "Dambe",
+   "where": "Northern Nigeria, Hausa fighters",
+   "region": "Africa",
+   "when": "Ongoing, peak in harvest season",
+   "type": "blood",
+   "what": "Traditional boxing in which each fighter wraps one fist tightly in cord and cloth to form a hard striking club called the spear, while the open front hand acts as a shield. Kicking is also allowed, and a bout ends when one fighter knocks the other down or forces them onto a knee. Fighters historically dipped the wrapped hand in resin and crushed glass, though that practice is now banned.",
+   "why": "It developed among travelling Hausa butchers who formed guild fraternities and fought at harvest festivals for prizes and prestige. Today it thrives in packed urban arenas across northern Nigeria and draws millions of views online.",
+   "tags": [
+    "boxing",
+    "guild",
+    "combat",
+    "bare-knuckle"
+   ]
+  },
+  {
+   "name": "Bo-taoshi",
+   "where": "Yokosuka, Japan, National Defense Academy cadets",
+   "region": "East Asia",
+   "when": "Annual, November",
+   "type": "blood",
+   "what": "Two teams of 150 cadets clash in a frantic two-minute brawl to pull the rival team's wooden pole down to a 30-degree angle. Half of each team defends its own pole in a human wall, with a designated defender perched on top kicking attackers away, while the other 75 storm the opposing pole by climbing over bodies. Cadets wear helmets and pads, yet kicks to the head, trampling and broken bones are routine.",
+   "why": "The game began in Japanese schools and military academies in the early 20th century to build teamwork and toughness. Most high schools dropped it over injury risks, but the National Defense Academy keeps it as its signature anniversary spectacle.",
+   "tags": [
+    "mass-brawl",
+    "pole",
+    "military",
+    "team"
+   ]
+  },
+  {
+   "name": "Competitive woodchopping",
+   "where": "Australia and New Zealand",
+   "region": "Oceania",
+   "when": "Ongoing, agricultural shows",
+   "type": "blood",
+   "what": "Axemen compete against the clock to sever thick timber blocks using razor-sharp 3 kg racing axes. In the underhand chop, competitors stand directly on top of a horizontal log and swing between their own feet, often wearing chainmail socks to avoid losing a toe. In the springboard chop, they cut notches into a vertical trunk, wedge in narrow planks and climb three metres up to chop off the top while balancing on a bouncing board.",
+   "why": "Organised woodchopping began in Tasmania in 1870 after a 25-pound pub bet between two lumberjacks over who could fell a tree faster. It remains a headline spectator sport at royal agricultural shows across Australia and New Zealand.",
+   "tags": [
+    "axes",
+    "logging",
+    "speed",
+    "working-craft"
+   ]
+  },
+  {
+   "name": "Wingsuit BASE jumping",
+   "where": "Lauterbrunnen Valley, Switzerland; Norway; worldwide",
+   "region": "Worldwide",
+   "when": "Ongoing",
+   "type": "blood",
+   "what": "Jumpers leap from cliffs in webbed nylon suits and glide at over 200 km/h just metres above rock faces and trees before opening a parachute seconds from impact. Because there is almost no margin for wind shear or miscalculation, BASE jumping has a far higher fatality rate than skydiving, with hundreds of recorded deaths since the 1980s. In Switzerland's Lauterbrunnen Valley alone, dozens of jumpers have died since 2000.",
+   "why": "French skydiver Patrick de Gayardon developed the modern wingsuit in the late 1990s and died testing a modified rig in 1998. Cheap helmet cameras and online video turned proximity flying into a global subculture despite bans in US national parks and parts of the Alps.",
+   "tags": [
+    "flight",
+    "cliffs",
+    "fatal",
+    "extreme"
+   ]
+  },
+  {
+   "name": "Naadam",
+   "where": "Mongolia",
+   "region": "East Asia",
+   "when": "Annual, July",
+   "type": "animals",
+   "what": "Mongolia's 'Three Games of Men' combines open-weight wrestling, traditional archery and gruelling cross-country horse races ridden by children aged five to thirteen. Horses gallop 15 to 30 km across open steppe, often bareback, and a horse that loses its rider still counts if it crosses the finish line. Even the horse that comes last in the two-year-old race is honoured with a comforting song wishing it better luck next year.",
+   "why": "Its roots lie in nomadic military parades and clan gatherings from at least the 13th-century Mongol Empire, when riding and archery were survival skills. Today it is Mongolia's main national holiday, and women compete in both archery and horse racing.",
+   "tags": [
+    "horse-racing",
+    "nomads",
+    "steppe",
+    "archery"
+   ]
+  },
+  {
+   "name": "Berkutchi (golden eagle hunting)",
+   "where": "Bayan-Ölgii, Mongolia, and Kazakhstan; Kazakh hunters",
+   "region": "South & West Asia",
+   "when": "Autumn and winter",
+   "type": "animals",
+   "what": "Mounted hunters carry trained female golden eagles weighing up to 7 kg on a padded leather gauntlet and launch them from mountain ridges to hunt foxes, hares and occasionally wolves. At annual contests, eagles are timed as they swoop from hilltops to strike a dragged fox pelt or fly back to their handler's arm from over a kilometre away. Hunters usually capture birds young, work with them for roughly ten seasons and then release them to breed.",
+   "why": "Kazakh nomads relied on eagle hunting for warm winter pelts and meat across the Altai Mountains for centuries, with steppe falconry traditions stretching back over 2,000 years. Festivals launched in the 1990s have revived the craft and brought in a new generation of female hunters.",
+   "tags": [
+    "falconry",
+    "eagles",
+    "horses",
+    "nomads"
+   ]
+  },
+  {
+   "name": "Pato",
+   "where": "Argentina, gauchos",
+   "region": "Americas",
+   "when": "Ongoing",
+   "type": "animals",
+   "what": "Four-a-side teams on horseback battle for a six-handled leather ball and try to hurl it through a vertical ring mounted on a post. Until it was banned in 1822, gauchos played across open pampas between rival ranches using a live duck stuffed inside a leather basket, trampling crops and sometimes killing each other. Modern rules require the ball carrier to hold the ball out at arm's length so opponents can wrench it away at full gallop.",
+   "why": "Recorded near Buenos Aires as early as 1610, pato was repeatedly outlawed by the Church and colonial governors for its violence. Revived in the 1930s with a ball and a 200-metre pitch, it became Argentina's official national sport in 1953.",
+   "tags": [
+    "horseback",
+    "ball-game",
+    "gauchos",
+    "national-sport"
+   ]
+  },
+  {
+   "name": "Ostrich racing",
+   "where": "Oudtshoorn, South Africa, and Chandler, USA",
+   "region": "Africa",
+   "when": "Ongoing",
+   "type": "animals",
+   "what": "Jockeys climb onto the backs of 130 kg flightless birds with no reins, steering only by gripping the wings and leaning as the ostriches sprint at up to 70 km/h. Other events hitch ostriches to lightweight two-wheeled sulky carts like harness racing. Because the birds are unpredictable and kick forward with enough force to break ribs, falls are common and heats regularly dissolve into chaos.",
+   "why": "Ostrich farming boomed in South Africa's Little Karoo in the late 1800s for the fashion feather trade, and handlers began racing birds for fun. Tourists and novelty race days in South Africa and the United States kept the sport going after the feather market collapsed in 1914.",
+   "tags": [
+    "birds",
+    "racing",
+    "riding",
+    "chaos"
+   ]
+  },
+  {
+   "name": "Jallikattu",
+   "where": "Tamil Nadu, India",
+   "region": "South & West Asia",
+   "when": "Annual, mid-January (Pongal)",
+   "type": "animals",
+   "what": "Hundreds of unarmed young men crowd outside a narrow gate as specially bred Bos indicus bulls bolt into the arena, then leap onto a bull's hump and cling on for 15 metres or three jumps. Unlike Spanish bullfighting, the bull is not killed or stabbed, yet dozens of tamers and spectators are gored or trampled every season. Winning bulls gain fame and high stud value, while successful tamers win gold coins, motorcycles or household goods.",
+   "why": "References to bull-embracing appear in Tamil Sangam poetry around 2,000 years old, tied to harvest feasts and selecting strong breeding stock. India's Supreme Court banned it in 2014 over animal welfare, sparking mass protests in 2017 that led to a state law restoring it under veterinary and medical checks.",
+   "tags": [
+    "bulls",
+    "harvest",
+    "bare-handed",
+    "disputed"
+   ]
+  },
+  {
+   "name": "Sabong (cockfighting)",
+   "where": "Philippines",
+   "region": "Southeast Asia",
+   "when": "Ongoing",
+   "type": "animals",
+   "what": "Two specially bred gamecocks are fitted with razor-sharp curved steel blades called tari on their left legs and released in a pit, where bouts often end in under a minute with one bird dead. Crowds pack dedicated stadiums and place rapid-fire bets through callers known as kristos, who take dozens of wagers by hand signals alone without writing anything down. Top breeders trade prized bloodlines for thousands of dollars.",
+   "why": "Spanish chronicler Antonio Pigafetta recorded organised cockfighting in the islands in 1521, before colonial rule began. Although banned across most of the world on animal cruelty grounds, it remains a legal, taxed billion-dollar industry in the Philippines.",
+   "tags": [
+    "betting",
+    "birds",
+    "blood-sport",
+    "arena"
+   ]
+  },
+  {
+   "name": "Chess boxing",
+   "where": "Berlin, Germany; worldwide",
+   "region": "Worldwide",
+   "when": "Ongoing",
+   "type": "absurd",
+   "what": "Two competitors alternate between three-minute rounds of speed chess and three-minute rounds of full-contact boxing for up to eleven rounds. A match ends by knockout, referee stoppage, checkmate or a player running out of time on the chess clock. Fighters must switch within seconds from trading heavy punches to calculating endgames with a racing pulse and blurred vision.",
+   "why": "Inspired by a 1992 graphic novel by Enki Bilal, Dutch artist Iepe Rubingh staged the first real bout in Berlin in 2003 as performance art and won it himself. It caught on as a genuine sport with world titles and active clubs across Europe, India and Russia.",
+   "tags": [
+    "hybrid",
+    "boxing",
+    "chess",
+    "modern"
+   ]
+  },
+  {
+   "name": "Fierljeppen (canal vaulting)",
+   "where": "Friesland and Holland, Netherlands",
+   "region": "Europe",
+   "when": "May to September",
+   "type": "absurd",
+   "what": "Athletes sprint towards a wide drainage canal, leap onto a carbon-fibre pole up to 13.25 metres long, scramble rapidly up the pole as it tips forward and jump onto a sandbank on the far side. The world record stands at more than 22 metres across open water. Mistime the climb and the vaulter plunges straight into the murky canal from several metres up.",
+   "why": "Farmers in the flat Dutch polders originally used wooden poles to cross ditches without walking kilometres to the nearest bridge. The first documented contest took place in 1771, and a modern federation formed in 1957.",
+   "tags": [
+    "pole-vault",
+    "canals",
+    "folk",
+    "jumping"
+   ]
+  },
+  {
+   "name": "World Toe Wrestling Championship",
+   "where": "Derbyshire and Staffordshire, England",
+   "region": "Europe",
+   "when": "Annual, summer",
+   "type": "absurd",
+   "what": "Barefoot competitors lock big toes inside a wooden frame called a toedium and try to pin their opponent's foot flat against the side board in best-of-three bouts, alternating right and left feet. A nurse inspects every foot beforehand for fungal infections, and broken toes and sprained ankles are surprisingly common. Bouts are overseen by a referee in front of cheering pub crowds.",
+   "why": "Four drinkers invented it in a Staffordshire pub in 1976 because they wanted a sport Britain could finally dominate, only for a Canadian visitor to win the inaugural title. Organisers even applied to the International Olympic Committee in 1997, and were politely turned down.",
+   "tags": [
+    "pub-game",
+    "wrestling",
+    "feet",
+    "quirky"
+   ]
+  },
+  {
+   "name": "Yukigassen (competitive snowball fighting)",
+   "where": "Sobetsu, Hokkaido, Japan; also Finland and Norway",
+   "region": "East Asia",
+   "when": "Winter",
+   "type": "absurd",
+   "what": "Two teams of seven players battle on a 40-metre snow court dotted with bunkers, armed with exactly 90 machine-moulded snowballs per three-minute set. Any player struck by a snowball is out immediately, and a team wins by capturing the rival flag or finishing with more players standing. Helmets with face shields are mandatory because top throwers fire snowballs at baseball-like speeds.",
+   "why": "The town of Sobetsu created the sport in 1988 to boost winter tourism and give childhood snowball fights a strict rulebook. International championships now draw teams from Scandinavia, Russia and North America.",
+   "tags": [
+    "snow",
+    "team",
+    "tactics",
+    "winter"
+   ]
+  },
+  {
+   "name": "Extreme ironing",
+   "where": "Leicester, England; worldwide",
+   "region": "Worldwide",
+   "when": "Ongoing, sporadic",
+   "type": "absurd",
+   "what": "Competitors haul an ironing board, a real iron and creased laundry into hostile places such as cliff faces, mountain summits, white-water rapids, mid-air skydives or underwater reefs, then press the clothes flat. At the 2002 World Championships in Germany, 80 teams raced an obstacle course that required ironing while hanging from trees and balanced on wrecked cars. Judges score both the difficulty of the stunt and the crispness of the shirt.",
+   "why": "Knitwear factory worker Phil Shaw invented it in Leicester in 1997 when he wanted to go rock climbing instead of doing his Sunday chores, so he took the ironing board outside. A deadpan manifesto turned it into a cult outdoor stunt.",
+   "tags": [
+    "stunt",
+    "outdoor",
+    "satire",
+    "modern"
+   ]
+  },
+  {
+   "name": "Tuna tossing",
+   "where": "Port Lincoln, South Australia",
+   "region": "Oceania",
+   "when": "Annual, January",
+   "type": "absurd",
+   "what": "Competitors spin like Olympic hammer throwers and hurl a 9 kg bluefin tuna as far as possible down a grass field. The world record stands at 37.23 metres, set by former Olympic hammer thrower Sean Carlin in 1998. Since 2007, organisers have used a weighted polyurethane replica fish for most heats to avoid wasting real tuna.",
+   "why": "Started in 1979 as the centrepiece of the Tunarama festival to honour local fishermen who used to heave tuna off boats onto trucks by hand. After a brief pause in 2024 over rising costs, the town revived the event in 2025.",
+   "tags": [
+    "throwing",
+    "fish",
+    "coastal",
+    "working-craft"
+   ]
+  },
+  {
+   "name": "Mesoamerican ballgame",
+   "where": "Mexico and Central America, Olmec, Maya and Aztec peoples",
+   "region": "Americas",
+   "when": "c. 1400 BCE to 16th century CE",
+   "type": "ancient",
+   "what": "Teams struck a solid rubber ball weighing up to 4 kg using only their hips, forearms or knees inside I-shaped stone courts, some longer than a modern football pitch. In late versions such as at Chichen Itza, passing the ball through a high vertical stone ring ended the match at once. In major ritual games, players or captives were sometimes beheaded afterwards, though historians still debate whether winners or losers were sacrificed, and most everyday matches were non-lethal.",
+   "why": "Among the oldest team ballgames on Earth, it served as sport, gambling arena, proxy warfare between city-states and a re-enactment of cosmic myths. Spanish colonists banned it in the 1500s, though a hip-ball descendant called ulama still survives in Sinaloa, Mexico.",
+   "tags": [
+    "ball-game",
+    "rubber",
+    "ritual",
+    "pre-columbian"
+   ]
+  },
+  {
+   "name": "Pankration",
+   "where": "Ancient Greece, Olympic Games",
+   "region": "Europe",
+   "when": "648 BCE to 393 CE",
+   "type": "ancient",
+   "what": "An Olympic combat event combining boxing, wrestling and kicking with only two rules: no biting and no eye-gouging. Fighters competed naked and bare-handed, with no rounds, no weight classes and no time limit, fighting until one raised a finger to submit or fell unconscious. In 564 BCE, Arrhichion of Phigalia won the Olympic crown after dying in a chokehold, because his opponent tapped out at the same instant from a dislocated toe.",
+   "why": "Greek myth credited Heracles and Theseus with inventing it to defeat monsters, and city-states prized it as battlefield conditioning. It vanished when Emperor Theodosius I suppressed pagan festivals in the late 4th century.",
+   "tags": [
+    "olympics",
+    "combat",
+    "no-holds-barred",
+    "classical"
+   ]
+  },
+  {
+   "name": "Roman chariot racing",
+   "where": "Rome and Constantinople, Roman and Byzantine Empires",
+   "region": "Europe",
+   "when": "6th century BCE to 12th century CE",
+   "type": "ancient",
+   "what": "Four-horse chariots raced seven laps around the Circus Maximus before up to 150,000 spectators, with drivers tying the leather reins around their waists and carrying a curved knife to cut themselves free in a crash. Teams were organised into professional factions known by colour, chiefly Blues and Greens, whose fans acted like violent political parties. In 532 CE, a riot between Blues and Greens in Constantinople's Hippodrome burned half the city and left an estimated 30,000 dead.",
+   "why": "Chariot races began as funeral and religious rites before emperors turned them into mass entertainment to keep urban crowds loyal. Star drivers such as Gaius Appuleius Diocles earned fortunes that rivalled senior senators.",
+   "tags": [
+    "chariots",
+    "factions",
+    "stadium",
+    "empire"
+   ]
+  },
+  {
+   "name": "Senet",
+   "where": "Ancient Egypt",
+   "region": "Africa",
+   "when": "c. 3100 BCE to 3rd century CE",
+   "type": "ancient",
+   "what": "A two-player race game played on a 30-square grid using carved pawns and four throwing sticks instead of dice. Boards survive in royal tombs, including four buried with Tutankhamun, alongside wall paintings showing the dead playing against an invisible opponent. Because no complete rulebook survived, modern reconstructions are educated guesses based on funerary texts and square markings.",
+   "why": "It began as a popular everyday pastime before taking on deep religious meaning around 1500 BCE, when winning senet came to represent the soul's safe passage through the underworld. It faded in Roman Egypt as newer Roman board games took over.",
+   "tags": [
+    "board-game",
+    "afterlife",
+    "egypt",
+    "lost-rules"
+   ]
+  },
+  {
+   "name": "Royal Game of Ur",
+   "where": "Ur, southern Iraq, Sumerians",
+   "region": "South & West Asia",
+   "when": "c. 2600 BCE to 1st millennium CE",
+   "type": "ancient",
+   "what": "Players raced seven counters across a 20-square board shaped like a bridge, rolling four pyramid-shaped dice to move and knock rival pieces off shared squares. For decades after Leonard Woolley excavated inlaid boards from the Royal Cemetery of Ur in the 1920s, nobody knew how to play. In the 1980s, British Museum curator Irving Finkel decoded a Babylonian cuneiform tablet from 177 BCE that preserved the rules and linked landing squares to fortune-telling.",
+   "why": "It was one of the widest-travelled board games of antiquity, found from Mesopotamia to Egypt, Crete and Sri Lanka over two millennia. Backgammon eventually displaced it, though a descendant called Aasha survived into the 20th century among Jewish families in Kochi, India.",
+   "tags": [
+    "board-game",
+    "mesopotamia",
+    "cuneiform",
+    "dice"
+   ]
+  },
+  {
+   "name": "He'e holua (lava sledding)",
+   "where": "Hawaii, Polynesian chiefs",
+   "region": "Oceania",
+   "when": "Pre-contact Hawaii to early 19th century",
+   "type": "ancient",
+   "what": "Chiefs lay face-down on narrow, four-metre hardwood sleds with runners just 15 cm apart and hurtled down steep stone ramps greased with kukui nut oil and grass. The longest surviving courses, such as Keauhou on Hawaii Island, stretched over a kilometre down volcanic slopes, sending riders at speeds estimated above 60 km/h with nothing to soften a crash onto sharp lava rock.",
+   "why": "Reserved largely for high-ranking ali'i during the Makahiki harvest season, lava sledding was a test of nerve, royal status and devotion to the volcano goddess Pele. Christian missionaries discouraged it in the 1820s, though modern Hawaiian craftsmen have occasionally rebuilt and ridden traditional sleds.",
+   "tags": [
+    "sledding",
+    "volcano",
+    "royalty",
+    "polynesia"
+   ]
+  },
+  {
+   "name": "Go (Weiqi / Baduk)",
+   "where": "China, Korea and Japan; worldwide",
+   "region": "East Asia",
+   "when": "c. 2,500 years ago to ongoing",
+   "type": "mind",
+   "what": "Two players place black and white stones on a 19-by-19 grid to surround territory, with rules simple enough for a child yet more legal board positions (roughly 2 times 10 to the power of 170) than atoms in the observable universe. In 1835, Japan's famous 'blood-vomiting game' saw master Akaboshi Intetsu reportedly cough up blood over the board against Honinbo Jowa and die weeks later. Go resisted computer mastery decades after chess fell, until DeepMind's AlphaGo beat 18-time world champion Lee Sedol 4 to 1 in 2016.",
+   "why": "Originating in China at least 2,500 years ago, Go was one of the four scholarly arts expected of educated elites and was funded by Japanese shoguns through salaried houses. Its blend of intuition and vast depth keeps it at the summit of strategy games.",
+   "tags": [
+    "board-game",
+    "strategy",
+    "ai-milestone",
+    "ancient"
+   ]
+  },
+  {
+   "name": "Pachisi",
+   "where": "India",
+   "region": "South & West Asia",
+   "when": "Ancient to ongoing",
+   "type": "mind",
+   "what": "A cross-shaped race game for four players in pairs, throwing cowrie shells as dice to move pieces home while capturing opponents. According to court tradition, the 16th-century Mughal Emperor Akbar played life-size pachisi on a marble courtyard at Fatehpur Sikri, using sixteen richly dressed attendants as living pieces while he called moves from a raised stone seat. Its simpler commercial offspring became Ludo in Britain and Parcheesi in the United States.",
+   "why": "Linked by Indian tradition to the fateful dice games of the Mahabharata epic, where a kingdom and a queen were wagered on a throw, pachisi bridged royal spectacle and everyday gambling. Cloth boards remain widely played across South Asia.",
+   "tags": [
+    "board-game",
+    "dice",
+    "royal",
+    "gambling"
+   ]
+  },
+  {
+   "name": "Oware",
+   "where": "West Africa, Ashanti and wider diaspora",
+   "region": "Africa",
+   "when": "Ongoing",
+   "type": "mind",
+   "what": "Two players sow and capture 48 seeds around twelve carved wooden pits in a fast game of mental arithmetic with zero luck and no hidden information. Experienced players calculate ten or more moves ahead at blitz speed, counting seeds by touch alone as they scoop and drop them. In 2002, computer scientists mathematically solved the standard game, proving that with perfect play from both sides it always ends in a draw.",
+   "why": "Part of the ancient mancala family found across Africa and Asia, oware is Ghana's national game and was traditionally played outdoors on carved boards to sharpen counting and settle disputes peacefully. Enslaved West Africans carried variants across the Atlantic to the Caribbean and South America.",
+   "tags": [
+    "seeds",
+    "strategy",
+    "solved-game",
+    "mancala"
+   ]
+  },
+  {
+   "name": "World Memory Championships",
+   "where": "London and worldwide",
+   "region": "Worldwide",
+   "when": "Annual since 1991",
+   "type": "mind",
+   "what": "Mental athletes compete across ten timed disciplines, memorising the exact order of a shuffled 52-card deck in under 13 seconds, hundreds of random binary digits in five minutes or over 3,000 decimal digits in an hour. Top competitors use the ancient 'memory palace' method, turning strings of numbers into vivid, bizarre scenes placed along familiar rooms in their minds. Competitors wear industrial ear defenders and stare silently at printed sheets while their heart rates spike like sprinters.",
+   "why": "Co-founded in London in 1991 by memory writer Tony Buzan and chess grandmaster Raymond Keene to show that extreme memory is a trainable skill rather than an inborn gift. Rival federations now run championships across Europe and Asia.",
+   "tags": [
+    "memory",
+    "mnemonics",
+    "speed",
+    "mental-sport"
+   ]
+  },
+  {
+   "name": "Two-up",
+   "where": "Australia",
+   "region": "Oceania",
+   "when": "Annual, 25 April (Anzac Day)",
+   "type": "mind",
+   "what": "A 'spinner' stands inside a chalk ring and tosses two pennies high into the air off a flat wooden paddle called a kip, while surrounding crowds shout and bet cash on whether both coins will land heads or tails. The game is illegal almost everywhere in Australia for 364 days of the year, except on Anzac Day, when pubs and veterans' clubs legally erupt into roaring gambling rings. Large side bets change hands in seconds on the spin of two copper coins.",
+   "why": "Descended from 18th-century convict 'pitch and toss', two-up became the defining pastime of Australian soldiers in the trenches of the First World War. State governments carved out an annual legal exemption on Anzac Day to honour that wartime memory.",
+   "tags": [
+    "gambling",
+    "coins",
+    "illegal-normally",
+    "wartime"
+   ]
+  },
+  {
+   "name": "World Series of Poker",
+   "where": "Las Vegas, Nevada, USA",
+   "region": "Americas",
+   "when": "Annual, summer",
+   "type": "mind",
+   "what": "Over 10,000 players each pay a 10,000 US dollar entry fee to grind through roughly ten days of 12-hour sessions of no-limit Texas hold'em until one survivor claims a multi-million-dollar top prize. A single bad read or statistical fluke after a week of play eliminates a contestant on the spot. Players sit under television lights in sunglasses and hoodies, hiding micro-expressions while computing odds in real time.",
+   "why": "It began in 1970 when casino owner Benny Binion invited seven top gamblers to Binion's Horseshoe and asked them to vote on the best player. Hole-card cameras and amateur accountant Chris Moneymaker's 2003 win triggered a global poker boom.",
+   "tags": [
+    "poker",
+    "gambling",
+    "bluffing",
+    "endurance"
+   ]
+  },
+  {
+   "name": "Barkley Marathons",
+   "where": "Frozen Head State Park, Tennessee, USA",
+   "region": "Americas",
+   "when": "Annual, spring (secret date)",
+   "type": "endurance",
+   "what": "Forty runners attempt five 32 km loops through unmarked, briar-choked mountain woods with roughly 18,000 metres of total climb, nearly twice the height of Everest, inside a strict 60-hour cutoff. GPS devices are banned, and runners must locate hidden paperback books along the ridges and tear out the page matching their bib number as proof. Since 1986, only 20 people have ever finished the full race, and in many years nobody finishes at all.",
+   "why": "Ultra-runner Gary 'Lazarus Lake' Cantrell created it in 1986 after James Earl Ray escaped nearby Brushy Mountain prison and covered only 13 km in 54 hours of woods, prompting Cantrell to joke he could do 100 miles. Entry requires a secret application, an essay and a licence plate from the runner's home region.",
+   "tags": [
+    "ultramarathon",
+    "navigation",
+    "secretive",
+    "mountains"
+   ]
+  },
+  {
+   "name": "Rarámuri Rarajípari (ball-kicking race)",
+   "where": "Sierra Tarahumara, Chihuahua, Mexico; Rarámuri people",
+   "region": "Americas",
+   "when": "Ongoing, community gatherings",
+   "type": "endurance",
+   "what": "Teams of runners wearing thin sandals cut from old car tyres kick a fist-sized wooden ball along rocky mountain trails for 80 to 160 km, often running nonstop through the night by the light of pine torches. Touching the ball with your hands is forbidden, so runners flick it out of crevices and over boulders with their bare toes while moving at altitude. Entire villages wager livestock, cloth and cash on the outcome.",
+   "why": "The Rarámuri, whose name means 'runners on foot', lived scattered across deep Copper Canyon gorges where long-distance running was the fastest way to travel, carry messages and hunt deer by persistence. The races bind remote communities together without modern gear.",
+   "tags": [
+    "ultrarunning",
+    "indigenous",
+    "ball-game",
+    "altitude"
+   ]
+  },
+  {
+   "name": "Kabaddi",
+   "where": "India, Bangladesh and South Asia",
+   "region": "South & West Asia",
+   "when": "Ongoing",
+   "type": "endurance",
+   "what": "A full-contact tag-and-wrestling match between two teams of seven with no ball, no equipment and one extraordinary rule: the attacker must chant 'kabaddi, kabaddi' aloud without taking a single breath while crossing into rival territory. The raider tries to tag defenders and dash back across the centre line while up to seven opponents tackle and pin them to the mat before they can exhale or escape.",
+   "why": "Originating in ancient India as rural physical training and village sport, kabaddi needs only a patch of dirt and strong lungs. It is the national sport of Bangladesh, a medal event at the Asian Games and a slick televised pro league in India.",
+   "tags": [
+    "breath-hold",
+    "wrestling",
+    "tag",
+    "team"
+   ]
+  },
+  {
+   "name": "Sepak takraw",
+   "where": "Malaysia, Thailand and Southeast Asia",
+   "region": "Southeast Asia",
+   "when": "Ongoing",
+   "type": "endurance",
+   "what": "Often described as kick volleyball, three-a-side teams smash a hard woven rattan or plastic ball over a 1.52-metre net using only their feet, knees, chest and head. Top strikers launch themselves upside down into full mid-air somersaults to spike the ball downward at over 120 km/h, landing on their hands or feet on a hard court.",
+   "why": "Circle kick-ball games are recorded at the Malacca Sultanate court in the 15th century, and modern net rules were standardised in Malaysia and Thailand in the mid-20th century. Its name fuses the Malay word for kick (sepak) and the Thai word for the woven ball (takraw).",
+   "tags": [
+    "acrobatics",
+    "kick-volleyball",
+    "ball-game",
+    "agility"
+   ]
+  },
+  {
+   "name": "Sumo",
+   "where": "Japan",
+   "region": "East Asia",
+   "when": "Six grand tournaments a year",
+   "type": "endurance",
+   "what": "Wrestlers weighing 150 to 250 kg collide bare-handed inside a 4.55-metre clay ring, where touching the ground with anything other than the soles of the feet or stepping out ends the bout in seconds. Top wrestlers live in strict communal stables, eat huge bowls of chankonabe stew to build mass and face no weight classes, meaning a 100 kg technician can meet a 200 kg giant. Intense training and extreme body weight have historically given retired wrestlers a life expectancy roughly ten years shorter than the Japanese male average.",
+   "why": "Sumo grew from Shinto shrine rituals and harvest prayers recorded in the 8th-century Kojiki chronicles, which is why referees dress as priests and wrestlers scatter salt to purify the ring. Professional Edo-period tournaments fixed its modern rules and rankings.",
+   "tags": [
+    "wrestling",
+    "shinto",
+    "weight",
+    "ritual"
+   ]
+  }
+ ],
+ "patterns": {
+  "intro": "Extreme sports and games rarely start as entertainment. Most begin as war drills, daily labour, religious rites or pub bets, then survive by locking in one unforgettable constraint.",
+  "sections": [
+   {
+    "h": "The forces behind these extremes",
+    "items": [
+     {
+      "b": "War and work turned into play",
+      "t": "Many brutal contests began as battlefield conditioning or daily labour. Pankration trained Greek soldiers, fierljeppen came from farmers vaulting Dutch ditches, and competitive woodchopping and tuna tossing grew straight out of logging camps and fishing boats."
+     },
+     {
+      "b": "One unnatural constraint makes the game",
+      "t": "Remove one basic freedom and ordinary movement becomes a spectacle. Kabaddi forbids taking a breath, sepak takraw bans the hands, chess boxing forces fighters to switch from punches to endgames, and the Barkley Marathons bans GPS and hides paperback pages in the woods."
+     },
+     {
+      "b": "Betting keeps old blood sports alive",
+      "t": "Wagering turns folk pastimes into organised industries with pedigrees, stadiums and strict rules. Sabong in the Philippines, Roman chariot racing, Rarámuri ball races and the World Series of Poker all grew around risking real stakes on a few moments of action."
+     },
+     {
+      "b": "Bans rarely kill a sport; they reshape it",
+      "t": "When authorities outlaw a violent custom, players adapt it or turn it into a badge of identity. Argentina replaced the live duck in pato with a handled ball, Tamil Nadu protested until jallikattu returned under medical checks, and Australia legalised two-up for one sacred day a year."
+     },
+     {
+      "b": "Simple rules outlive empires",
+      "t": "Games with few components and clear goals survive for millennia while elite spectacles vanish. Go, oware and the Royal Game of Ur spread across continents on pebbles, seeds and scratched grids, whereas lava sledding and the Mesoamerican ballgame faded when the elites who sponsored them fell."
+     },
+     {
+      "b": "Prestige pushes bodies past safe limits",
+      "t": "When a win brings fame, honour or a national title, athletes accept extreme physical costs. Sumo wrestlers trade years of life expectancy for mass, Isle of Man TT riders race centimetres from stone walls, and wingsuit flyers chase tiny margins above cliff faces."
+     }
+    ]
+   },
+   {
+    "h": "How to invent a believable sport or game for a fictional world",
+    "items": [
+     {
+      "b": "Start from a local job, weapon or landscape",
+      "t": "Ask what people in this place already do to survive. Canal workers get pole-vaulting, canyon messengers get overnight ball-kicking races, and steppe herders get child horse races and eagle hunting."
+     },
+     {
+      "b": "Add one strange rule that defines it",
+      "t": "A single odd limit makes a fictional game memorable in one sentence. Forbid breathing during an attack, ban touching the ball with your hands, or make competitors alternate full-contact fighting with a silent board game."
+     },
+     {
+      "b": "Give it a gamble and a crowd",
+      "t": "Real sports rarely exist in a vacuum. Decide who bets on it, what they wager (cash, livestock, land or status), and whether rival colours or neighbourhoods brawl in the stands like Rome's Blues and Greens."
+     },
+     {
+      "b": "Build in scars and rule changes",
+      "t": "Nothing feels older than a rule that exists because someone died. Mention the banned crushed glass on the wrapped fist, the shift from live ducks to leather balls, or the day authorities outlawed the game and drove it underground."
+     },
+     {
+      "b": "Tie it to class, ritual or a single day",
+      "t": "Decide who is allowed to play and when. Restricting a contest to chiefs like lava sledding, guild members like dambe, or one annual holiday like two-up immediately shows how the society works."
+     },
+     {
+      "b": "Keep the mundane machinery",
+      "t": "Include the boring details alongside the glory: the nurse checking feet before toe wrestling, the veterinary checks at jallikattu, the tyre-rubber sandals of the Rarámuri or the salt thrown into a sumo ring. Small practical details sell the wildest premise."
+     }
+    ]
+   }
+  ]
+ }
+}

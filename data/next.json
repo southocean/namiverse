@@ -1,26 +1,105 @@
 {
  "title": "What's next",
- "intro": "Other domains where the real world already holds extremes worth collecting. Each one would become its own tab, with the same shape: the outliers, then the patterns behind them.",
+ "intro": "Domains still to collect, sorted by scope ring. Each would become its own section with the same shape: the outliers, then the patterns behind them.",
  "entries": [
-  {"name": "Games and sports", "why": "What people do for fun shows what a society values and fears.", "examples": ["Buzkashi: horsemen fight over a goat carcass", "Calcio Storico: football with wrestling and punches", "Chess boxing: alternating rounds of chess and boxing", "Mesoamerican ballgame, which may have ended in sacrifice"]},
-  {"name": "Death and funerals", "why": "Every culture has to answer the same question, and the answers are wildly different.", "examples": ["Tibetan sky burial: bodies offered to vultures", "Hanging coffins on cliffs in Sagada and Sichuan", "Ghana's fantasy coffins shaped like fish, cars or shoes", "Toraja keeping the dead at home for years"]},
-  {"name": "Food and taboos", "why": "What a people will and won't eat carries their history, climate and gods.", "examples": ["Casu marzu: Sardinian cheese with live maggots", "Kiviak: seabirds fermented inside a seal for months", "Pufferfish chefs licensed to serve a lethal dish", "Cultures where an everyday food is strictly forbidden"]},
-  {"name": "Bodies and modification", "why": "What people do to their own bodies to belong, to be beautiful or to be holy.", "examples": ["Neck rings of the Kayan", "Scarification as an ID card", "Self-mummification of Japanese monks (sokushinbutsu)", "Lip plates of the Mursi"]},
-  {"name": "Human limits", "why": "The real edges of the human body make superhuman characters believable.", "examples": ["Bajau sea nomads with enlarged spleens for diving", "Sherpa adaptation to thin air", "Tummo meditation raising body heat", "People who feel no pain (congenital insensitivity)"]},
-  {"name": "Mass hysteria and collective behaviour", "why": "When whole groups act strangely at once, it reads like a curse.", "examples": ["The dancing plague of Strasbourg, 1518", "The Tanganyika laughter epidemic, 1962", "Koro panics about vanishing genitals", "The June bug epidemic in a 1962 textile mill"]},
-  {"name": "Laws, punishment and justice", "why": "How a society decides guilt shows what it believes about truth.", "examples": ["Trial by ordeal: hot iron, boiling water", "Animal trials in medieval Europe, pigs hanged for murder", "Iceland's outlawry and the Althing", "Laws that are still on the books and absurd today"]},
-  {"name": "Beliefs, cults and superstitions", "why": "The raw material of magical realism: how people explain the unexplained.", "examples": ["Cargo cults of Melanesia waiting for planes", "The cult of Santa Muerte", "Penanggalan, a flying head with trailing organs (Malay folklore)", "Ghost marriages for the unmarried dead"]},
-  {"name": "Marriage, family and kinship", "why": "Who belongs to whom is the engine of most stories.", "examples": ["The Mosuo walking marriage, households run by women", "Polyandry in the Himalayas", "Ghost marriage in China", "Bride kidnapping customs"]},
-  {"name": "Languages and communication", "why": "Strange ways of speaking can carry a whole invented culture.", "examples": ["Whistled languages in the Canary Islands and Turkey", "Click languages of southern Africa", "Pirahã, said to lack numbers", "Drum languages that send messages across forests"]},
-  {"name": "Places people live", "why": "Extreme settlements show how far people will adapt.", "examples": ["Coober Pedy, a town underground", "La Rinconada, a gold town at 5,100 metres", "Floating reed islands of the Uros", "Oymyakon at minus 50 degrees"]},
-  {"name": "Architecture and structures", "why": "What people build when they believe something strongly.", "examples": ["Living root bridges of Meghalaya", "Ise Shrine, rebuilt every 20 years for 1,300 years", "Djenné's mud mosque", "Ossuaries decorated with thousands of bones"]},
-  {"name": "Money and economies", "why": "Value is a shared story, and the stories are strange.", "examples": ["Rai stones of Yap, too big to move", "Cigarettes and mackerel as prison currency", "Potlatch, gaining status by destroying wealth", "Kula ring shell exchange"]},
-  {"name": "Medicine and remedies", "why": "Old cures are half science, half magic.", "examples": ["Trepanation: drilling holes in skulls", "Mummy powder sold as medicine in Europe", "Fish pedicures and leech therapy", "Placebo surgery studies"]},
-  {"name": "Plants", "why": "The quiet kingdom has its own monsters.", "examples": ["The corpse flower that smells of rotting meat", "Plants that warn neighbours of attack", "The suicide palm that flowers once and dies", "Carnivorous plants that count touches"]},
-  {"name": "Microbes and viruses", "why": "The smallest life explains plagues, madness and immortality.", "examples": ["Tardigrades surviving space", "Bacteria that live in nuclear reactors", "Viruses that make caterpillars climb and melt", "Immortal HeLa cells"]},
-  {"name": "Landscapes and places on Earth", "why": "Settings that already look invented.", "examples": ["Danakil Depression's acid pools", "Socotra's dragon blood trees", "Lake Natron turning animals to stone-like statues", "Underground rivers and cave worlds"]},
-  {"name": "Sky and space", "why": "Omens, calendars and cosmic scale.", "examples": ["Planets that rain glass", "Rogue planets with no star", "Eclipses that changed history", "Comets read as omens across cultures"]},
-  {"name": "Historical events stranger than fiction", "why": "Real history gives permission for the impossible.", "examples": ["The Great Emu War of 1932", "The London Beer Flood of 1814", "The Boston Molasses Flood of 1919", "The Year of Four Emperors"]},
-  {"name": "Records and human obsessions", "why": "How far one person will go for one strange goal.", "examples": ["A man who ate an aeroplane", "Decades-long silent vows", "The longest-running experiments", "Collections of absurd things"]}
+  {
+   "name": "Places people live",
+   "why": "Extreme settlements show how far people will adapt.",
+   "examples": [
+    "Coober Pedy, a town underground",
+    "La Rinconada, a gold town at 5,100 metres",
+    "Floating reed islands of the Uros",
+    "Oymyakon at minus 50 degrees"
+   ],
+   "scope": "Human"
+  },
+  {
+   "name": "Architecture and structures",
+   "why": "What people build when they believe something strongly.",
+   "examples": [
+    "Living root bridges of Meghalaya",
+    "Ise Shrine, rebuilt every 20 years for 1,300 years",
+    "Djenné's mud mosque",
+    "Ossuaries decorated with thousands of bones"
+   ],
+   "scope": "Human"
+  },
+  {
+   "name": "Medicine and remedies",
+   "why": "Old cures are half science, half magic.",
+   "examples": [
+    "Trepanation: drilling holes in skulls",
+    "Mummy powder sold as medicine in Europe",
+    "Fish pedicures and leech therapy",
+    "Placebo surgery studies"
+   ],
+   "scope": "Human"
+  },
+  {
+   "name": "Landscapes and places on Earth",
+   "why": "Settings that already look invented.",
+   "examples": [
+    "Danakil Depression's acid pools",
+    "Socotra's dragon blood trees",
+    "Lake Natron turning animals to stone-like statues",
+    "Underground rivers and cave worlds"
+   ],
+   "scope": "Inanimate"
+  },
+  {
+   "name": "Historical events stranger than fiction",
+   "why": "Real history gives permission for the impossible.",
+   "examples": [
+    "The Great Emu War of 1932",
+    "The London Beer Flood of 1814",
+    "The Boston Molasses Flood of 1919",
+    "The Year of Four Emperors"
+   ],
+   "scope": "Human"
+  },
+  {
+   "name": "Records and human obsessions",
+   "why": "How far one person will go for one strange goal.",
+   "examples": [
+    "A man who ate an aeroplane",
+    "Decades-long silent vows",
+    "The longest-running experiments",
+    "Collections of absurd things"
+   ],
+   "scope": "Human"
+  },
+  {
+   "name": "Crime and outlaws",
+   "scope": "Human",
+   "why": "How people break the rules shows what the rules really are.",
+   "examples": [
+    "The Yakuza's finger-cutting apology (yubitsume)",
+    "Pirate codes that gave crews votes and injury pay",
+    "Thuggee: the strangler cult of colonial India (partly a British invention)",
+    "Prison economies run on ramen and stamps"
+   ]
+  },
+  {
+   "name": "Weapons and war",
+   "scope": "Human",
+   "why": "War pushes invention and ritual to their limits.",
+   "examples": [
+    "Flower wars of the Aztecs, fought to take captives",
+    "The 335-year war between the Netherlands and the Scilly Isles",
+    "Bat bombs and pigeon-guided missiles",
+    "Japanese holdout Hiroo Onoda, fighting until 1974"
+   ]
+  },
+  {
+   "name": "Weather and climate extremes",
+   "scope": "Inanimate",
+   "why": "The hottest, coldest, wettest and driest places shape how anything can live.",
+   "examples": [
+    "Death Valley at 56.7 C",
+    "Vostok Station at -89.2 C",
+    "Mawsynram, the wettest inhabited place",
+    "The Atacama, where some stations have never recorded rain"
+   ]
+  }
  ]
 }

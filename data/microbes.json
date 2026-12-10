@@ -1,0 +1,490 @@
+{
+ "category": "microbes",
+ "title": "Microbes and viruses",
+ "intro": "Too small to see and far older than animals, bacteria, archaea, protists and viruses run the planet's chemistry and push life past every limit we assume. Every entry is real and documented; where scientists still argue, the text says so.",
+ "entries": [
+  {
+   "name": "Conan the bacterium",
+   "latin": "Deinococcus radiodurans",
+   "where": "Soil, dust and dry surfaces worldwide",
+   "behavior": "Survives a thousand times the radiation dose that kills a human, and three years in open space.",
+   "detail": "Discovered in 1956 in a tin of meat sterilised with gamma rays in Oregon, this pink bacterium shrugs off 5,000 grays of radiation without losing viability, while 5 grays is usually fatal to a human. It also endures extreme cold, vacuum, acid and years of total dryness. Between 2015 and 2018, dried pellets of it survived three years exposed on the outside of the International Space Station.",
+   "why": "It keeps four to ten backup copies of its genome and floods its cells with manganese antioxidants that protect its repair enzymes. Radiation still shatters its DNA into fragments, but the cell stitches the whole genome back together within hours.",
+   "tags": [
+    "extremophile",
+    "dormancy"
+   ]
+  },
+  {
+   "name": "Giant mangrove bacterium",
+   "latin": "Thiomargarita magnifica",
+   "where": "Mangrove swamps of Guadeloupe, Caribbean",
+   "behavior": "A single bacterial cell long enough to pick up with tweezers.",
+   "detail": "Formally described in 2022, this white thread-like bacterium averages about one centimetre long and reaches up to two centimetres, roughly 5,000 times larger than a typical bacterium. Most of its volume is a giant water-filled sac that pushes its living machinery into a thin outer layer. Stranger still, it packs its DNA inside membrane-bound pouches called pepins, something textbooks long said bacteria do not have.",
+   "why": "A hollow sac keeps the living layer thin enough for nutrients to diffuse in from the water. Its DNA pouches blur the old dividing line between simple bacteria and complex cells.",
+   "tags": [
+    "giant",
+    "weird-body",
+    "evolution"
+   ]
+  },
+  {
+   "name": "Male-killing Wolbachia",
+   "latin": "Wolbachia pipientis and relatives",
+   "where": "Inside insects, spiders and worms worldwide",
+   "behavior": "A bacterium that kills, feminises or replaces males across half of all insect species.",
+   "detail": "Wolbachia lives inside the cells of an estimated 40 to 60 per cent of all insect species on Earth. Because it passes to the next generation only through females' eggs, males are a dead end for it. Depending on the host, it kills male embryos, turns genetic males into functional females, lets females clone themselves without mating, or sabotages infected males' sperm so uninfected females cannot produce young with them.",
+   "why": "Eliminating or sidelining males forces the host population to produce more egg-laying females, which spreads the bacterium faster. Public health teams now use Wolbachia-infected mosquitoes to block dengue fever.",
+   "tags": [
+    "parasite",
+    "hijack",
+    "planet-scale"
+   ]
+  },
+  {
+   "name": "Cable bacteria",
+   "latin": "Candidatus Electrothrix and Candidatus Electronema",
+   "where": "Marine and freshwater mud worldwide",
+   "behavior": "Thousands of bacteria link end to end to form living electrical wires.",
+   "detail": "These bacteria grow in straight filaments up to several centimetres long, buried vertically in seafloor sediment. Cells deep in oxygen-free mud strip electrons from hydrogen sulphide and conduct them along protein fibres running through the chain's outer coat. Cells at the top hand those electrons off to oxygen in the water above, completing a circuit across centimetres of mud.",
+   "why": "Food and oxygen sit centimetres apart in seafloor mud, too far for a single microbe to reach both. By wiring themselves together, the filament shares a metabolism across a macroscopic distance.",
+   "tags": [
+    "cooperation",
+    "chemistry",
+    "weird-body"
+   ]
+  },
+  {
+   "name": "Deep-seafloor survivors",
+   "latin": "Not a species",
+   "where": "Sediment up to 2.5 kilometres beneath the ocean floor",
+   "behavior": "Microbes buried under the seabed wake up after more than 100 million years.",
+   "detail": "Drilling ships have found living microbes kilometres beneath the ocean floor in rocks and clay cut off from the surface since the age of dinosaurs. In 2020, scientists in Japan and the United States revived aerobic bacteria from sediment drilled beneath the South Pacific Gyre dated to 101.5 million years old. Once given nutrients in the lab, most of the ancient cells woke up and started dividing again.",
+   "why": "With almost no food, these microbes throttle their metabolism down to a crawl, repairing cell damage and dividing perhaps once in centuries or millennia. They show that life can wait out geological epochs.",
+   "tags": [
+    "extremophile",
+    "dormancy",
+    "deep-time"
+   ]
+  },
+  {
+   "name": "Magnetotactic bacteria",
+   "latin": "Magnetospirillum magneticum and relatives",
+   "where": "Muddy ponds, estuaries and oceans worldwide",
+   "behavior": "Bacteria that grow internal compasses of iron crystals to steer by Earth's magnetic field.",
+   "detail": "Each cell builds a neat chain of 15 to 20 nano-sized crystals of magnetite or greigite, wrapped in tiny membranes called magnetosomes. The chain acts as a stiff bar magnet that turns the whole bacterium to line up with the Earth's magnetic field. Because field lines tilt downwards away from the equator, swimming along the field guides the cell straight down into the low-oxygen mud it prefers.",
+   "why": "Finding the thin layer where oxygen meets mud in three dimensions is hard for a blind microbe. Turning a three-dimensional search into a one-dimensional track saves energy.",
+   "tags": [
+    "senses",
+    "chemistry"
+   ]
+  },
+  {
+   "name": "Squid-lighting bacteria",
+   "latin": "Aliivibrio fischeri",
+   "where": "Oceans worldwide, notably inside Hawaiian bobtail squid",
+   "behavior": "Bacteria count their own numbers before switching on a squid's cloaking device.",
+   "detail": "Formerly called Vibrio fischeri, these marine bacteria glow blue-green, but only when packed tightly together. Each cell releases a chemical signal into the water, and once the signal crosses a threshold, a process called quorum sensing, the whole crowd switches on its light genes at once. The Hawaiian bobtail squid houses them in a belly organ to match moonlight from above and erase its shadow, then flushes out 90 per cent of them every dawn.",
+   "why": "A single glowing bacterium wastes energy without being seen, so counting the crowd ensures the light is worth making. The squid gets nightly camouflage and the bacteria get a safe, sugary home.",
+   "tags": [
+    "cooperation",
+    "senses"
+   ]
+  },
+  {
+   "name": "Strain 121",
+   "latin": "Geogemma barossii",
+   "where": "Hydrothermal vents 2.4 kilometres deep on the Juan de Fuca Ridge, Pacific Ocean",
+   "behavior": "An archaeon that thrives at the exact temperature used to sterilise hospital tools.",
+   "detail": "Collected in 2003 from a boiling black smoker vent off the coast of Washington, Strain 121 doubles its numbers in 24 hours at 121 C, the temperature of a medical autoclave. It even survived two hours at 130 C and resumed growing once cooled slightly. Another deep-sea archaeon, Methanopyrus kandleri strain 116, later edged past it by reproducing at 122 C under crushing pressure.",
+   "why": "High seafloor pressure keeps water liquid above 100 C, and stiff, tightly packed proteins stop the cell's machinery from unravelling. It breathes iron oxide instead of oxygen, tapping volcanic chemistry.",
+   "tags": [
+    "extremophile",
+    "chemistry"
+   ]
+  },
+  {
+   "name": "Gold-mine loner",
+   "latin": "Candidatus Desulforudis audaxviator",
+   "where": "Fracture water 2.8 kilometres down in the Mponeng gold mine, South Africa",
+   "behavior": "A single bacterial species runs an entire underground ecosystem powered by radioactivity.",
+   "detail": "Discovered in 2008 in water sealed away for millions of years nearly three kilometres underground, this bacterium made up more than 99.9 per cent of all DNA in the sample. It lives in 60 C water with no oxygen, no sunlight and no other species to trade with. Instead, natural radioactive decay of uranium, thorium and potassium in the surrounding rock splits water molecules to make hydrogen, which the bacterium uses for fuel.",
+   "why": "Every other known ecosystem on Earth relies on a community of species and usually on sunlight. This microbe carries all the genes it needs to live completely alone on nuclear-powered rock chemistry.",
+   "tags": [
+    "extremophile",
+    "chemistry",
+    "deep-time"
+   ]
+  },
+  {
+   "name": "Permafrost freezer",
+   "latin": "Planococcus halocryophilus",
+   "where": "Permafrost on Ellesmere Island, Canadian High Arctic",
+   "behavior": "Grows and divides at minus 15 C inside frozen Arctic soil.",
+   "detail": "Isolated from Arctic permafrost and described in 2013, this bacterium reproduces at -15 C, the coldest temperature documented for bacterial growth, and stays metabolically active down to -25 C. It lives inside microscopic veins of super-salty brine trapped between ice crystals that stay liquid well below zero. It survives by packing its cells with antifreeze-like compounds and thickening its outer wall.",
+   "why": "Sub-zero brines are harsh, salty and slow, so almost nothing else competes there. Astrobiologists study it as a stand-in for life in the salty subsurface of Mars or Europa.",
+   "tags": [
+    "extremophile",
+    "dormancy"
+   ]
+  },
+  {
+   "name": "Battery-acid archaeon",
+   "latin": "Picrophilus oshimae",
+   "where": "Hot acidic sulphur springs in Hokkaido, Japan",
+   "behavior": "Thrives in boiling acid stronger than stomach juice, and falls apart in normal water.",
+   "detail": "This archaeon grows best at 60 C and pH 0.7, close to the strength of car battery acid, and can still divide down to pH 0.06. It keeps its own interior much less acidic, around pH 4.6, by pumping protons out across a specialised lipid membrane. It is so dependent on extreme acid that its cells burst and die if placed in mildly acidic water above pH 4.",
+   "why": "Most microbes cannot keep acid from shredding their proteins and membranes, leaving hot sulphur pools nearly empty. Specialising completely for acid gives it a private niche, at the cost of never being able to leave.",
+   "tags": [
+    "extremophile",
+    "chemistry"
+   ]
+  },
+  {
+   "name": "Square archaeon",
+   "latin": "Haloquadratum walsbyi",
+   "where": "Salt flats and evaporation ponds in Spain, Egypt and Australia",
+   "behavior": "A microbe shaped like a razor-thin postage stamp.",
+   "detail": "First spotted in 1980 in a brine pool on Egypt's Sinai Peninsula, this archaeon looks nothing like the usual spheres or rods. Its cells are flat squares two to five micrometres wide and only 0.1 to 0.2 micrometres thick, often joined edge to edge in fragile sheets. Tiny air-filled gas vesicles keep the flat tiles floating at the sunlit surface of brine saturated with salt.",
+   "why": "Being paper-thin gives it a huge surface area relative to its volume, helping it soak up scarce nutrients and light in brutal salt pans. It took scientists 24 years after discovering it to grow it in a lab.",
+   "tags": [
+    "extremophile",
+    "weird-body"
+   ]
+  },
+  {
+   "name": "Ocean oxygen engine",
+   "latin": "Prochlorococcus marinus",
+   "where": "Sunlit tropical and subtropical oceans worldwide",
+   "behavior": "The smallest photosynthetic organism on Earth makes a huge share of the air you breathe.",
+   "detail": "Measuring only 0.5 to 0.7 micrometres across, this marine cyanobacterium slipped through plankton nets and went completely undiscovered until 1988. Scientists now estimate there are around three octillion cells in the oceans, making it the most abundant photosynthetic organism on the planet. Together they produce roughly 10 to 20 per cent of the oxygen in Earth's atmosphere.",
+   "why": "Its tiny size and stripped-down genome let it thrive in nutrient-poor open ocean water where bigger algae starve. Different strains stack at different depths to catch every shade of blue light.",
+   "tags": [
+    "planet-scale",
+    "chemistry"
+   ]
+  },
+  {
+   "name": "Vampire bacterium",
+   "latin": "Bdellovibrio bacteriovorus",
+   "where": "Soil, rivers and oceans worldwide",
+   "behavior": "Rams other bacteria at over a hundred body lengths a second and eats them from inside.",
+   "detail": "This tiny curved bacterium whips its tail to swim at more than 100 body lengths per second, proportionally far faster than a cheetah. It slams into larger bacteria such as E. coli, drills a hole in the outer wall, slips inside and seals the door behind it. Safe inside its dying host, it digests the victim's contents, grows into a long coil, and splits into new hunters that burst the empty shell.",
+   "why": "Eating another bacterium from the inside shields the predator from rival microbes and harsh water. Researchers are testing it as a living antibiotic against drug-resistant infections.",
+   "tags": [
+    "predator",
+    "parasite"
+   ]
+  },
+  {
+   "name": "Wolf-pack bacteria",
+   "latin": "Myxococcus xanthus",
+   "where": "Topsoil worldwide",
+   "behavior": "Hunts in coordinated swarms, then builds towers where most cells die so a few survive.",
+   "detail": "These soil bacteria glide together in ripples and swarms that surround other microbes and flood them with shared digestive enzymes. When food runs out, hundreds of thousands of cells stream into a pile and shape a microscopic fruiting body tower. Around 80 per cent of the cells die during the build, releasing nutrients that help the remaining minority turn into tough, long-lived spores.",
+   "why": "Hunting as a pack lets shared enzymes reach concentrations a lone cell could never manage. The spore tower lifts survivors above the soil so wind or passing animals can carry them to fresh ground.",
+   "tags": [
+    "cooperation",
+    "predator",
+    "dormancy"
+   ]
+  },
+  {
+   "name": "Rain-making bacterium",
+   "latin": "Pseudomonas syringae",
+   "where": "Plant leaves, soil and clouds worldwide",
+   "behavior": "Freezes water on command to burst leaves, and may help trigger rain and snow.",
+   "detail": "Pure water can stay liquid down to -10 C or colder without a seed crystal to start freezing. This bacterium carries a surface protein that lines water molecules into an ice pattern, forcing water to freeze at -2 C. On crops, the ice crystals puncture plant cells so the bacterium can feed; high in the atmosphere, the same trick may nucleate snow and rain, though scientists still debate how large its share of global precipitation really is.",
+   "why": "Making frost gives the bacterium a weapon against tough plant walls, and ski resorts even use killed strains to make artificial snow. Riding updrafts and falling back in rain may double as a long-distance travel system.",
+   "tags": [
+    "planet-scale",
+    "chemistry"
+   ]
+  },
+  {
+   "name": "Plastic-eating bacterium",
+   "latin": "Ideonella sakaiensis",
+   "where": "First found at a bottle recycling plant in Sakai, Japan",
+   "behavior": "Evolved a pair of enzymes to digest polyester drinks bottles as food.",
+   "detail": "Discovered in 2016 in sediment outside a Japanese recycling plant, this bacterium grows on polyethylene terephthalate (PET), the tough plastic used in clear drinks bottles. It secretes one enzyme to break the solid plastic into smaller pieces and a second to split those into simple molecules it burns for energy. On its own it takes weeks to chew through a thin film, far too slow to clear landfills, so engineers are redesigning its enzymes to work much faster.",
+   "why": "Humans have flooded the environment with PET only since the 1940s, yet bacteria evolved to tap this new carbon source within decades. It is a stark example of how fast microbial evolution moves.",
+   "tags": [
+    "chemistry",
+    "evolution"
+   ]
+  },
+  {
+   "name": "Cleanroom survivor",
+   "latin": "Tersicoccus phoenicis",
+   "where": "Spacecraft assembly cleanrooms in Florida and French Guiana",
+   "behavior": "A bacterium found nowhere in nature, only inside sterile rooms built to keep Mars clean.",
+   "detail": "First collected in 2007 from the floor of NASA's cleanroom in Florida during assembly of the Phoenix Mars lander, the same species turned up again in a European Space Agency cleanroom 4,000 kilometres away in French Guiana. Both rooms are scrubbed with strong chemicals, dried out, blasted with ultraviolet light and stripped of nutrients. In 2025 researchers showed it can also enter a deep dormant state that hides it from standard sterile swabs.",
+   "why": "Scientists suspect it arrives in tiny numbers from outside soil or dust and simply outlasts everything else when the room is sterilised. Its toughness is a headache for planetary protection teams trying not to contaminate Mars.",
+   "tags": [
+    "extremophile",
+    "dormancy"
+   ]
+  },
+  {
+   "name": "Botulinum bacterium",
+   "latin": "Clostridium botulinum",
+   "where": "Soil and marine sediments worldwide",
+   "behavior": "Makes the deadliest natural poison on Earth, which humans inject into their faces.",
+   "detail": "In oxygen-free places such as badly canned food or deep wounds, this common soil bacterium produces botulinum neurotoxin. By weight it is the most potent biological toxin known: a few nanograms injected into the bloodstream can kill an adult by blocking nerve signals to the breathing muscles. Yet tiny, precisely diluted doses of the same toxin are sold worldwide as Botox to smooth wrinkles and treat migraines and severe muscle spasms.",
+   "why": "The toxin is so specific to nerve endings that a lethal weapon becomes a precise medical tool at trillionth-of-a-gram doses. Why a soil bacterium needs such an extreme poison is still not fully settled.",
+   "tags": [
+    "deadly",
+    "chemistry"
+   ]
+  },
+  {
+   "name": "Brain-eating amoeba",
+   "latin": "Naegleria fowleri",
+   "where": "Warm freshwater lakes, rivers and hot springs worldwide",
+   "behavior": "Harmless if swallowed, but almost always fatal if pushed up the nose.",
+   "detail": "This free-living amoeba normally hunts bacteria in warm water above 25 C and poses no danger if you drink it. If warm water forces it high into the nasal passages, however, it crawls along the olfactory nerve straight into the brain and digests brain tissue. Infections are very rare, with only a few hundred recorded worldwide since the 1960s, but more than 97 per cent are fatal within about a week.",
+   "why": "Humans are not its natural prey; the amoeba simply treats brain tissue like a rich meal and triggers massive, deadly swelling. Warming waters have pushed cases slightly further north in recent decades.",
+   "tags": [
+    "parasite",
+    "predator",
+    "deadly"
+   ]
+  },
+  {
+   "name": "Eyeball microbe",
+   "latin": "Erythropsidinium (genus)",
+   "where": "Open ocean waters worldwide",
+   "behavior": "A single-celled protist with a built-in lens, cornea and retina.",
+   "detail": "Members of this marine dinoflagellate group carry an organelle called an ocelloid inside their single cell, complete with a curved lens, a cornea-like cover, a dark iris ring and a light-sensing retina. Genetic work in 2015 showed the parts are repurposed from mitochondria and chloroplasts rather than built from animal-style tissues. Researchers think it uses the tiny eye to detect light bent through the transparent bodies of other microbes it harpoons and eats.",
+   "why": "Evolution built a camera-style eye twice: once out of millions of cells in animals, and once out of subcellular parts inside a single cell. How a cell with no brain interprets the signal is still being worked out.",
+   "tags": [
+    "senses",
+    "predator",
+    "weird-body"
+   ]
+  },
+  {
+   "name": "Five-in-one protist",
+   "latin": "Mixotricha paradoxa",
+   "where": "Inside the gut of the Australian giant northern termite",
+   "behavior": "A single-celled microbe rowed through termite guts by a quarter of a million bacteria.",
+   "detail": "This protist has four swimming tails of its own, yet it uses them only as rudders. Its forward thrust comes from about 250,000 spiral bacteria anchored across its surface, beating in synchronised waves like oars on a galley. Counting the rod-shaped bacteria that hold the oars in place, the bacteria digesting wood inside it and a surface partner, one protist is actually a tight team of five different species.",
+   "why": "Cooperating inside a termite's gut lets all five partners share the hard job of digesting wood. It blurs the line between a single organism and a tiny ecosystem.",
+   "tags": [
+    "cooperation",
+    "weird-body"
+   ]
+  },
+  {
+   "name": "Mimivirus",
+   "latin": "Acanthamoeba polyphaga mimivirus",
+   "where": "Freshwater and cooling towers worldwide; first found in Bradford, England",
+   "behavior": "A virus so big and hairy that scientists mistook it for a bacterium for eleven years.",
+   "detail": "Collected in 1992 from amoebae inside a hospital cooling tower in Bradford, it sat in a freezer mislabelled as a bacterium until 2003. Including its fuzzy coat of protein fibres, it measures up to 750 nanometres wide, easily visible under an ordinary light microscope. Its genome of 1.2 million base pairs carries more than 900 genes, including parts of the protein-building kit once thought to exist only in living cells.",
+   "why": "Mimivirus shattered the textbook rule that viruses are always tiny, simple packets of a few genes. Its discovery launched the hunt for giant viruses across every ocean and soil on Earth.",
+   "tags": [
+    "giant",
+    "virus",
+    "edge-of-life",
+    "evolution"
+   ]
+  },
+  {
+   "name": "Permafrost giant",
+   "latin": "Pithovirus sibericum",
+   "where": "Siberian permafrost in Chukotka, Russia",
+   "behavior": "A giant virus frozen for 30,000 years woke up and started infecting again.",
+   "detail": "In 2014 French researchers thawed a 30,000-year-old core of Siberian permafrost and mixed it with modern amoebae. An amphora-shaped virus 1.5 micrometres long, larger than many bacteria, revived, invaded the amoebae and multiplied. It cannot infect humans or animals, but later tests revived even older amoeba viruses from permafrost dated to nearly 48,500 years.",
+   "why": "Thick protein shells and frozen soil preserve viral genomes across tens of millennia. As Arctic permafrost thaws, scientists watch closely for ancient pathogens that could infect animals or people.",
+   "tags": [
+    "giant",
+    "virus",
+    "dormancy",
+    "deep-time"
+   ]
+  },
+  {
+   "name": "Pandoravirus",
+   "latin": "Pandoravirus salinus and relatives",
+   "where": "Coastal sediment in Chile and a pond in Melbourne, Australia",
+   "behavior": "An urn-shaped giant virus whose genes look like almost nothing else on Earth.",
+   "detail": "First described in 2013, these giant viruses reach one micrometre in length and carry up to 2.5 million base pairs of DNA, more than many bacteria and even some tiny single-celled eukaryotes. More than 90 per cent of their genes match nothing in any other known organism, earning them the name Pandora's box. Scientists still argue over whether they shrank down from an extinct fourth domain of cellular life or rapidly invented brand-new genes from scratch.",
+   "why": "Their sheer genetic strangeness shows how much of the microbial world remains unexplored. They sit awkwardly on the border between viruses and cells.",
+   "tags": [
+    "giant",
+    "virus",
+    "edge-of-life",
+    "evolution"
+   ]
+  },
+  {
+   "name": "Virus-hunting virophage",
+   "latin": "Sputnik virophage",
+   "where": "Water-cooling tower in Paris, France, and similar waters worldwide",
+   "behavior": "A tiny virus that infects other viruses and makes them sick.",
+   "detail": "Discovered in 2008 inside an amoeba infected with a giant Mamavirus, Sputnik is only 50 nanometres wide and cannot copy itself in an amoeba on its own. Instead, it waits for the giant virus to build a virus factory inside the amoeba, then hijacks that factory to make copies of itself. The giant virus ends up producing far fewer offspring, many of them deformed and broken.",
+   "why": "Even viruses are big enough to have parasites of their own once they reach giant size. Some virophages even tuck themselves into an amoeba's DNA as an immune defence against giant virus attacks.",
+   "tags": [
+    "virus",
+    "parasite",
+    "hijack"
+   ]
+  },
+  {
+   "name": "Bacteriophages",
+   "latin": "Escherichia virus T4 and relatives",
+   "where": "Everywhere bacteria live, from oceans to human guts",
+   "behavior": "Moon-lander viruses outnumber every other life form and wipe out a third of ocean bacteria daily.",
+   "detail": "There are an estimated 10 to the power of 31 bacteriophages on Earth, more than all other organisms combined and more than stars in the observable universe. Many, like phage T4, look like tiny lunar landers with spider legs that dock onto a bacterium and inject DNA through a spring-loaded tail. In the oceans, phages kill roughly 20 to 40 per cent of all bacteria every single day, bursting them open and recycling nutrients.",
+   "why": "Constant phage attacks keep any single bacterial species from taking over and drive rapid bacterial evolution. Doctors are also reviving phage therapy to treat infections that shrug off antibiotics.",
+   "tags": [
+    "virus",
+    "predator",
+    "parasite",
+    "planet-scale"
+   ]
+  },
+  {
+   "name": "Wasp-domesticated viruses",
+   "latin": "Polydnaviridae (family)",
+   "where": "Inside the genomes of tens of thousands of parasitoid wasp species worldwide",
+   "behavior": "Viruses woven into wasp DNA that wasps fire like biological weapons into caterpillars.",
+   "detail": "Roughly 100 million years ago, an ancestor of braconid wasps absorbed a virus into its own chromosomes and turned it into an organ. Female wasps manufacture billions of virus particles in their ovaries and inject them into a living caterpillar alongside their eggs. Inside the caterpillar the viruses cannot copy themselves; instead their genes shut down the caterpillar's immune system and freeze its growth so the wasp grubs can eat it alive.",
+   "why": "The virus lost its independence, but in return it rides safely inside every wasp egg on Earth. It is one of the tightest symbioses known between an animal and a virus.",
+   "tags": [
+    "virus",
+    "hijack",
+    "cooperation",
+    "parasite"
+   ]
+  },
+  {
+   "name": "Rabies virus",
+   "latin": "Rabies lyssavirus",
+   "where": "Mammals on every continent except Antarctica",
+   "behavior": "Climbs nerves to the brain, makes victims fear water and bite, and kills almost everyone it reaches.",
+   "detail": "After a bite from an infected animal, this bullet-shaped virus travels slowly up peripheral nerves to the brain, staying hidden from the immune system along the way. Once in the brain, it triggers agitation, aggression and violent throat spasms when the victim tries to swallow or even sees water, a symptom called hydrophobia. Saliva packed with virus pools in the mouth ready for the next bite, and once symptoms begin, rabies is over 99 per cent fatal.",
+   "why": "A virus that kills its host quickly must force transmission before death arrives. Turning a mammal's brain into a biting machine is one of nature's bleakest pieces of behavioural hijacking.",
+   "tags": [
+    "virus",
+    "parasite",
+    "hijack",
+    "deadly"
+   ]
+  },
+  {
+   "name": "Human viral DNA",
+   "latin": "Not a species",
+   "where": "Inside the chromosomes of every human and mammal",
+   "behavior": "Eight per cent of your DNA is ancient viruses, and one of them builds the human placenta.",
+   "detail": "Over tens of millions of years, retroviruses infected the sperm and egg cells of our ancestors and stitched their genes permanently into the genome. Roughly eight per cent of human DNA consists of these endogenous retroviruses, far more than the two per cent that codes for standard human proteins. Most are broken fossils, but a viral envelope gene called syncytin was captured by mammals to fuse cells into the outer layer of the placenta.",
+   "why": "A protein a virus used to fuse with host cells turned out to be ideal for fusing mother and foetus tissues together. Without ancient viral infections, human pregnancy would not work as it does.",
+   "tags": [
+    "virus",
+    "hijack",
+    "evolution",
+    "deep-time"
+   ]
+  },
+  {
+   "name": "Origin of mitochondria",
+   "latin": "Not a species",
+   "where": "Inside almost every complex cell on Earth",
+   "behavior": "An ancient bacterium swallowed alive became the power plant inside every animal, plant and fungus.",
+   "detail": "Roughly 1.5 to 2 billion years ago, an archaeal host cell engulfed an oxygen-breathing alphaproteobacterium and failed to digest it. Over millions of years the captive handed most of its genes to the host nucleus and became the mitochondrion, supplying vast amounts of chemical energy. Mitochondria still carry their own tiny ring of bacterial DNA and divide on their own inside your cells.",
+   "why": "Without that one merger, complex multicellular life may never have had enough energy to evolve big bodies and brains. Plants repeated the trick later by swallowing a cyanobacterium to make chloroplasts.",
+   "tags": [
+    "cooperation",
+    "evolution",
+    "deep-time"
+   ]
+  },
+  {
+   "name": "Sea snot",
+   "latin": "Not a species",
+   "where": "Warm coastal seas, notably the Sea of Marmara and Adriatic Sea",
+   "behavior": "Stressed ocean microbes drown entire coastlines in thick, suffocating blankets of slime.",
+   "detail": "Marine mucilage forms when phytoplankton and bacteria under heat and nutrient stress pump out huge amounts of sticky sugars that clump into gelatinous sheets. In 2021, a massive outbreak covered large stretches of Turkey's Sea of Marmara, clogging harbours, ruining fishing nets and smothering corals and shellfish metres below the surface. It is not a single species, but a runaway bloom fuelled by sewage, agricultural runoff and warming water.",
+   "why": "Microbes normally release small amounts of mucus to trap nutrients or protect themselves. When human pollution and heat push whole microbial communities into overdrive, tiny secretions scale up into an ecological blanket.",
+   "tags": [
+    "planet-scale",
+    "chemistry"
+   ]
+  },
+  {
+   "name": "Prions",
+   "latin": "Not a species",
+   "where": "Brains of infected mammals, including sheep, deer, cattle and humans",
+   "behavior": "Not alive and holding no DNA, yet these misfolded proteins spread like an infection and turn brains spongy.",
+   "detail": "Prions are broken, misfolded versions of a normal brain protein called PrP; they contain no genes, no cells and no metabolism, and scientists agree they are not alive. Yet when one prion bumps into a healthy copy of the protein, it forces it to refold into the same damaged shape, setting off a slow chain reaction that kills brain cells. They cause scrapie in sheep, mad cow disease and Creutzfeldt-Jakob disease in humans, and survive boiling and standard hospital sterilisation.",
+   "why": "They prove that an infectious agent does not need genetic code, only a self-copying shape. Because the body's own protein is the raw material, the immune system never sees an invader to fight.",
+   "tags": [
+    "edge-of-life",
+    "deadly"
+   ]
+  }
+ ],
+ "patterns": {
+  "intro": "Microbial extremes are not accidents; they are what happens when life has tiny bodies, astronomical populations and four billion years to experiment with chemistry. Understand the forces behind them and you can build fictional microbes that feel genuinely alien yet biologically grounded.",
+  "sections": [
+   {
+    "h": "The forces behind these extremes",
+    "items": [
+     {
+      "b": "Numbers beat intelligence",
+      "t": "With trillions of cells dividing in hours, microbes explore mutations at a pace animals cannot match. That is how Ideonella evolved to eat plastic bottles within decades of humans inventing them, and how phages drive constant arms races."
+     },
+     {
+      "b": "Chemistry replaces sunlight",
+      "t": "Animals eat plants or other animals, but microbes eat almost anything that gives up electrons. Strain 121 breathes iron at 121 C, Desulforudis lives on radioactive rock splitting water, and cable bacteria wire mud together to bridge fuel and oxygen."
+     },
+     {
+      "b": "Time can be paused",
+      "t": "A microbe does not need to stay active to win. Sub-seafloor bacteria wait out 100 million years in near-stasis, Pithovirus wakes after 30,000 years in ice, and Tersicoccus hides in dormant states inside NASA cleanrooms."
+     },
+     {
+      "b": "The individual is blurry",
+      "t": "Microbes trade genes, merge bodies and act as crowds. Mixotricha is five species swimming as one, mitochondria are swallowed bacteria, and eight per cent of human DNA is recycled ancient viruses."
+     },
+     {
+      "b": "Parasites hack every layer",
+      "t": "From Wolbachia rewriting insect sex ratios to Toxoplasma erasing fear of cats and Sputnik hijacking giant viruses, tiny agents survive by taking over the controls of much larger hosts."
+     },
+     {
+      "b": "Small tricks scale to planets",
+      "t": "Multiply a microscopic habit by octillions of cells and it reshapes the world. Prochlorococcus makes a vast slice of our oxygen, Pseudomonas syringae seeds ice in clouds, and stressed blooms smother seas in mucilage."
+     }
+    ]
+   },
+   {
+    "h": "How to invent a believable one for a fictional world",
+    "items": [
+     {
+      "b": "Start with what it eats and breathes",
+      "t": "Before naming a strange microbe, pick its energy source: radiation, rust, sulphur, salt gradients, plastic or another creature's waste. A real chemical engine makes an extreme habitat feel earned rather than magical."
+     },
+     {
+      "b": "Give it a switch and a crowd trigger",
+      "t": "Like Aliivibrio fischeri waiting for quorum or Myxococcus building spore towers when food fails, microbes rarely do their weirdest trick alone. Tie your fictional microbe's drama to density, temperature, dryness or a sudden chemical cue."
+     },
+     {
+      "b": "Let it hijack a host's existing instinct",
+      "t": "Believable microbial mind-control does not invent complex plots; it nudges one simple dial, like fear, thirst, aggression or sex. Follow Wolbachia, rabies and Toxoplasma: one twisted reflex is enough to upend a society."
+     },
+     {
+      "b": "Blur the border of life and self",
+      "t": "Fictional plagues do not have to be standard germs. Consider a self-folding protein like a prion, a virus that hunts another virus, a symbiotic microbe woven into a species' genome, or a single giant cell acting like an organ."
+     },
+     {
+      "b": "Build in a steep trade-off",
+      "t": "Extreme specialists pay a price for their superpower. Picrophilus bursts in normal water, Strain 121 freezes to a halt at room temperature, and Wolbachia cannot survive outside host cells; a clear weakness makes a fictional microbe far more interesting."
+     },
+     {
+      "b": "Think about what happens when it wakes up",
+      "t": "Deep dormancy is one of the best story engines in microbiology. A microbe sealed in permafrost, salt crust, asteroid dust or a sterile vault for millennia only needs one shift in temperature or water to start dividing again."
+     }
+    ]
+   }
+  ]
+ }
+}

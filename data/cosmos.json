@@ -1,0 +1,447 @@
+{
+ "category": "cosmos",
+ "title": "Space and the cosmos",
+ "intro": "Earth sits in a rare, quiet pocket of the universe where water stays liquid and the sky rarely tries to kill you. Beyond our atmosphere, gravity, heat, pressure and sheer emptiness push matter into states that sound made up: iron rain, diamond hail, city-sized stars that spin 700 times a second, and deserts of space hundreds of millions of light-years wide. These extremes show what physics actually does when nobody turns the dials down.",
+ "types": {
+  "worlds": {
+   "l": "Planets and moons",
+   "c": "#16806c",
+   "d": "Worlds reshaped by runaway heat, crushing pressure or relentless tides, from Venus and Io to glass-rained HD 189733b and two-sun Kepler-16b."
+  },
+  "stars": {
+   "l": "Stars",
+   "c": "#d4620a",
+   "d": "Suns pushed to the edge of age, mass, size or spin, including the Methuselah star, hypergiant Stephenson 2-18, heavy R136a1 and distant Earendel."
+  },
+  "remnants": {
+   "l": "Black holes and remnants",
+   "c": "#6b2fa0",
+   "d": "What is left after stars die or collapse, from billion-tonne neutron star scoops and magnetars to M87* and the singing black hole in Perseus."
+  },
+  "structures": {
+   "l": "Structures, clouds and voids",
+   "c": "#2552b8",
+   "d": "The largest, coldest and emptiest features in space, spanning the Boomerang Nebula, raspberry-scented Sagittarius B2, the Boötes Void and the Great Attractor."
+  },
+  "mysteries": {
+   "l": "Mysteries and signals",
+   "c": "#c92a49",
+   "d": "Odd dips, visitors and radio flashes that still stretch astronomers' models, including Tabby's Star, 'Oumuamua, the Wow! signal and fast radio bursts."
+  }
+ },
+ "entries": [
+  {
+   "name": "Venus: a day longer than its year",
+   "where": "Second planet from the Sun, 108 million km out",
+   "region": "Solar System",
+   "when": "1962 (radar measurements)",
+   "type": "worlds",
+   "what": "Venus takes 243 Earth days to spin once on its axis, but only 225 Earth days to orbit the Sun. It also spins backwards compared with most planets, so the Sun rises in the west and sets in the east, with 117 Earth days between sunrises. Its thick carbon dioxide sky traps heat at 465 °C under 92 times Earth's air pressure, enough to crush a submarine and melt lead.",
+   "why": "Astronomers think a giant early impact, or billions of years of tidal drag between the Sun and Venus's heavy atmosphere, slowed and flipped its spin. A runaway greenhouse effect boiled away any early oceans and locked the planet in permanent furnace conditions.",
+   "tags": ["venus", "rotation", "greenhouse", "heat"]
+  },
+  {
+   "name": "Diamond rain on Neptune and Uranus",
+   "where": "Outer ice giants, 2.9 to 4.5 billion km from the Sun",
+   "region": "Solar System",
+   "when": "1981 (proposed); 2017 (lab-backed)",
+   "type": "worlds",
+   "what": "Deep inside Neptune and Uranus, carbon is thought to fall as solid diamond hail through thousands of kilometres of hot, dense slush. Nobody has seen inside the planets directly, so the idea remains inferred, but in 2017 researchers at the SLAC lab in California fired lasers at plastic to match ice-giant pressures and watched nanodiamonds form in real time. Later experiments in 2022 and 2024 showed oxygen makes diamond formation even easier.",
+   "why": "Both planets are packed with methane under millions of times Earth's air pressure and temperatures of several thousand degrees. Those conditions rip hydrogen atoms off carbon, squeezing the carbon into diamond crystals that sink towards the rocky core.",
+   "tags": ["ice-giants", "diamonds", "pressure", "chemistry"]
+  },
+  {
+   "name": "Io: the volcanic moon",
+   "where": "Innermost large moon of Jupiter",
+   "region": "Solar System",
+   "when": "1979 (Voyager 1)",
+   "type": "worlds",
+   "what": "Io is the most volcanically active body in the Solar System, with more than 400 active volcanoes dotted across a yellow-and-orange sulphur crust. Its biggest eruptions blast plumes up to 500 km into space and pour out lava lakes hundreds of kilometres wide. Fresh lava covers the surface so quickly that Io has almost no visible impact craters.",
+   "why": "Locked in an orbital tug-of-war between Jupiter and neighbouring moons Europa and Ganymede, Io's solid ground bulges up and down by as much as 100 metres every orbit. That constant kneading heats its interior by tidal friction and keeps its mantle molten.",
+   "tags": ["io", "volcanoes", "tides", "jupiter"]
+  },
+  {
+   "name": "Enceladus: the geyser moon",
+   "where": "Moon of Saturn, 500 km wide",
+   "region": "Solar System",
+   "when": "2005 (Cassini spacecraft)",
+   "type": "worlds",
+   "what": "This tiny white moon shoots towering geysers of salty water vapour, ice grains and organic molecules hundreds of kilometres into space from warm 'tiger stripe' cracks near its south pole. The plumes spray around 300 kg of water every second and supply the material for Saturn's entire E ring. NASA's Cassini probe flew straight through the spray and detected hydrogen gas, a chemical food source for microbes on Earth's sea floor.",
+   "why": "Saturn's gravity flexes Enceladus along its slightly stretched orbit, generating enough heat to keep a global liquid ocean under its icy shell. Hydrothermal vents on the rocky seabed likely warm the water and push it up through fractures in the ice.",
+   "tags": ["enceladus", "geysers", "ocean", "saturn"]
+  },
+  {
+   "name": "Olympus Mons",
+   "where": "Tharsis region, Mars",
+   "region": "Solar System",
+   "when": "1971 (Mariner 9)",
+   "type": "worlds",
+   "what": "Mars holds the tallest planetary mountain in the Solar System, a shield volcano rising 21.9 km above the Martian datum and about 25 km above the surrounding plains, nearly three times the height of Mount Everest. Its base is 600 km wide, roughly the size of France, ringed by a cliff up to 8 km tall. Because its slope averages only 5 degrees, a climber standing on its flank would barely feel like they were on a mountain.",
+   "why": "Mars has lower gravity than Earth and no moving tectonic plates. On Earth, drifting crust carries volcanoes away from magma plumes, forming island chains like Hawaii; on Mars, the crust stayed parked over one hot spot and lava piled up for hundreds of millions of years.",
+   "tags": ["mars", "volcano", "mountains", "geology"]
+  },
+  {
+   "name": "Miranda and Verona Rupes",
+   "where": "Innermost major moon of Uranus",
+   "region": "Solar System",
+   "when": "1986 (Voyager 2)",
+   "type": "worlds",
+   "what": "Miranda is only 470 km across, yet its surface looks like mismatched jigsaw pieces stitched together, with grooved canyons, smooth plains and jagged ridges. It boasts Verona Rupes, a sheer ice cliff estimated at 10 to 20 km high, the tallest known cliff in the Solar System. In Miranda's weak gravity, a rock dropped from the top would fall for roughly 12 minutes before hitting the floor at around 200 km/h.",
+   "why": "Scientists still debate how Miranda got so mangled. An older idea held that a giant impact shattered the moon and its pieces fell back together; newer models favour intense tidal heating and rising plumes of warm ice cracking the crust from below.",
+   "tags": ["uranus", "cliffs", "ice", "tectonics"]
+  },
+  {
+   "name": "Kepler-16b: the two-sun planet",
+   "where": "Constellation Cygnus, 245 light-years",
+   "region": "Milky Way",
+   "when": "2011",
+   "type": "worlds",
+   "what": "Kepler-16b was the first confirmed planet orbiting two stars at once, giving its skies double sunsets like Tatooine in Star Wars. It is a cold gas giant about the size and mass of Saturn, circling a pair of stars every 229 days while the stars orbit each other every 41 days. Because one star is orange and the other is a dimmer red dwarf, shadows on any moon there would be double and differently coloured.",
+   "why": "Planets around binary stars were once thought hard to form because two moving suns stir up the surrounding dust disc. Kepler-16b showed that planets can still grow cleanly if they form far enough out from the central pair, and dozens more circumbinary worlds have since been found.",
+   "tags": ["exoplanet", "binary-star", "gas-giant", "kepler"]
+  },
+  {
+   "name": "HD 189733b: sideways glass rain",
+   "where": "Constellation Vulpecula, 64.5 light-years",
+   "region": "Milky Way",
+   "when": "2005",
+   "type": "worlds",
+   "what": "From afar this gas giant looks deep cobalt blue, much like Earth, but its weather is lethal. Winds scream around the planet at up to 8,700 km/h, about seven times the speed of sound, in temperatures near 1,000 °C. Its blue colour comes not from oceans but from high clouds of silicate particles that condense into tiny shards of molten glass, whipping sideways through the sky.",
+   "why": "HD 189733b orbits just 4.6 million km from its star, completing a year in 2.2 Earth days, and is tidally locked with one side always baked. The huge temperature gap between its blazing dayside and cooler nightside drives supersonic winds around the globe.",
+   "tags": ["exoplanet", "glass-rain", "wind", "hot-jupiter"]
+  },
+  {
+   "name": "WASP-76b: iron rain on the nightside",
+   "where": "Constellation Pisces, 640 light-years",
+   "region": "Milky Way",
+   "when": "2013 (iron rain found 2020)",
+   "type": "worlds",
+   "what": "WASP-76b is an ultra-hot Jupiter so close to its star that its sunlit face reaches over 2,400 °C, hot enough to split molecules into atoms and boil iron into vapour. In 2020, astronomers using the Very Large Telescope in Chile detected iron gas along the evening border where day meets night, but none at the morning border. That drop means iron condenses into liquid droplets on the 1,500 °C nightside and falls as molten metal rain.",
+   "why": "Orbiting its star every 1.8 Earth days, the planet is tidally locked so one hemisphere gets thousands of times the radiation Earth receives from the Sun. Extreme winds carry vaporised metals from the furnace side into the dark, where they cool and rain out.",
+   "tags": ["exoplanet", "iron-rain", "ultra-hot", "weather"]
+  },
+  {
+   "name": "55 Cancri e: the magma super-Earth",
+   "where": "Constellation Cancer, 41 light-years",
+   "region": "Milky Way",
+   "when": "2004",
+   "type": "worlds",
+   "what": "Twice the width of Earth and eight times its mass, 55 Cancri e skims so close to its star that a full year lasts just 18 hours. Its dayside hovers around 2,400 °C, hot enough to melt its rocky surface into a glowing ocean of lava, and in 2024 the James Webb Space Telescope found signs of a thick gas blanket likely bubbling out of that magma. Early studies suggested up to a third of its mass might be diamond, though later star measurements made the diamond-planet idea disputed.",
+   "why": "Its star is rich in heavy elements, and the planet either formed close in or migrated inward early on. Tidally locked in a scorching orbit, its rocky mantle continually melts and degasses.",
+   "tags": ["exoplanet", "lava", "super-earth", "jwst"]
+  },
+  {
+   "name": "The Methuselah star (HD 140283)",
+   "where": "Constellation Libra, 200 light-years",
+   "region": "Milky Way",
+   "when": "1912 (aged in 2013)",
+   "type": "stars",
+   "what": "This faint subgiant star briefly sparked headlines for seeming older than the universe itself. A 2013 Hubble study put its age at 14.46 billion years, compared with the universe's 13.8 billion years, though the error margin was plus or minus 800 million years. Later 2021 revisions using sharper Gaia distance data lowered the best estimate to around 12 billion to 13.7 billion years, keeping it inside cosmic history.",
+   "why": "HD 140283 contains less than one per cent of the iron found in the Sun, proving it formed from nearly pristine gas in the first generation or two of stars after the Big Bang. Small, low-metal stars burn their fuel slowly and can outlive the galaxies they started in.",
+   "tags": ["ancient-star", "big-bang", "age", "metal-poor"]
+  },
+  {
+   "name": "UY Scuti and Stephenson 2-18: hypergiant stars",
+   "where": "Constellation Scutum, Milky Way",
+   "region": "Milky Way",
+   "when": "1860 (UY Scuti); 1990 (Stephenson 2-18)",
+   "type": "stars",
+   "what": "The largest known red supergiants are so bloated that if dropped in place of our Sun, their outer layers would swallow Earth, Mars and Jupiter, reaching nearly to Saturn's orbit. Stephenson 2-18 is estimated at up to 2,150 times the Sun's radius, while UY Scuti was once put at 1,700 before newer distance estimates shrank it to around 750 to 900. Distances through thick Milky Way dust are uncertain, so the exact size title remains disputed.",
+   "why": "When a massive star burns through the hydrogen in its core, its outer envelope swells to thousands of times its original width and cools to a deep red. The outer gas is so stretched out that it is thinner than a laboratory vacuum on Earth.",
+   "tags": ["supergiant", "size-record", "red-star", "milky-way"]
+  },
+  {
+   "name": "R136a1: the heaviest known star",
+   "where": "Tarantula Nebula, Large Magellanic Cloud, 163,000 light-years",
+   "region": "Deep space",
+   "when": "2010",
+   "type": "stars",
+   "what": "Sitting in a crowded star cluster in a neighbouring galaxy, R136a1 is the most massive star on record. Early estimates put it above 300 times the Sun's mass, though sharper 2022 imaging from the Gemini South telescope revised it down to roughly 170 to 230 solar masses. Even revised, it shines millions of times brighter than the Sun and blasts off its own outer layers in ferocious winds.",
+   "why": "Stars above 150 solar masses were once thought almost impossible to form because their own light blows away incoming gas. R136a1 likely grew inside an unusually dense nursery, possibly by merging with another massive young star, and will burn out in just a few million years.",
+   "tags": ["massive-star", "wolf-rayet", "magellanic-cloud", "luminous"]
+  },
+  {
+   "name": "Earendel (WHL0137-LS): the farthest known star",
+   "where": "Constellation Cetus, 28 billion light-years away now",
+   "region": "Deep space",
+   "when": "2022 (Hubble Space Telescope)",
+   "type": "stars",
+   "what": "Earendel is the most distant individual star ever spotted, seen as it shone just 900 million years after the Big Bang. Its light travelled for 12.9 billion years to reach Earth, while the expansion of space carried its home galaxy out to 28 billion light-years away today. Observations by the James Webb Space Telescope suggest it is a scorching blue star at least twice as hot as the Sun, possibly with a redder companion.",
+   "why": "Normally a single star at that distance would be millions of times too faint to see. Earendel happens to sit almost exactly on a gravitational-lens crease created by a massive foreground galaxy cluster, which magnifies its light thousands of times.",
+   "tags": ["distant-star", "gravitational-lens", "early-universe", "hubble"]
+  },
+  {
+   "name": "PSR J1748-2446ad: the fastest-spinning star",
+   "where": "Terzan 5 star cluster, Sagittarius, 18,000 light-years",
+   "region": "Milky Way",
+   "when": "2004",
+   "type": "stars",
+   "what": "This millisecond pulsar rotates 716 times every single second, faster than the blades of a kitchen blender. Its equator whips around at nearly 24 per cent of the speed of light, or more than 70,000 km/s. Every rotation sweeps a beam of radio waves past Earth like a lighthouse on fast-forward.",
+   "why": "It is a neutron star, the crushed core of a dead star, that stole gas from a nearby companion star. The infalling stream acted like water hitting a waterwheel, spinning the pulsar up close to the break-up limit where centrifugal force would start tearing it apart.",
+   "tags": ["pulsar", "spin", "neutron-star", "speed"]
+  },
+  {
+   "name": "Przybylski's Star",
+   "where": "Constellation Centaurus, 355 light-years",
+   "region": "Milky Way",
+   "when": "1961",
+   "type": "stars",
+   "what": "On paper this is an ordinary hot star, yet its light shows a bizarre chemical cocktail found nowhere else. It is strangely low in iron and nickel, while rare-earth elements like holmium and lanthanum are thousands of times more abundant than normal. Stranger still, astronomers have reported traces of radioactive elements like promethium and actinium that decay in years or decades, meaning something must keep making them.",
+   "why": "No single explanation has won over everyone. Proposals include strong magnetic fields sorting atoms in the star's crust, heavy debris from a nearby neutron-star merger, or the decay of hypothetical ultra-heavy elements from the 'island of stability' in nuclear physics.",
+   "tags": ["chemistry", "radioactive", "peculiar-star", "mystery"]
+  },
+  {
+   "name": "Neutron star density",
+   "where": "Across the Milky Way (first found in Vulpecula)",
+   "region": "Milky Way",
+   "when": "1967 (first pulsar detected)",
+   "type": "remnants",
+   "what": "When a massive star explodes as a supernova, its core can crush down into a sphere only about 20 km wide that still weighs more than the entire Sun. A single sugar-cube-sized scoop of neutron star matter weighs roughly a billion tonnes, about the mass of Mount Everest. Its surface gravity is hundreds of billions of times stronger than Earth's, squashing any mountain on its crust to a few millimetres high.",
+   "why": "Gravity squeezes protons and electrons together until they merge into neutrons, eliminating almost all the empty space inside atoms. Only quantum degeneracy pressure, which stops neutrons from occupying the same state, holds the star from collapsing all the way into a black hole.",
+   "tags": ["neutron-star", "density", "supernova", "gravity"]
+  },
+  {
+   "name": "Magnetars: the strongest magnets in space",
+   "where": "Across the Milky Way (about 30 known)",
+   "region": "Milky Way",
+   "when": "1979 (first giant flare); 1992 (named)",
+   "type": "remnants",
+   "what": "Magnetars are neutron stars with magnetic fields up to a quadrillion times stronger than Earth's, powerful enough to wipe a credit card from halfway to the Moon and stretch atoms into thin needles. When their rigid crusts snap in a starquake, they unleash blinding bursts of gamma rays. On 27 December 2004, a flare from magnetar SGR 1806-20 hit Earth from 50,000 light-years away and measurably disturbed our upper atmosphere in a tenth of a second.",
+   "why": "If a newborn neutron star spins fast enough at birth, convection inside it can act as a giant dynamo and amplify its magnetic field a thousandfold. The extreme field slowly decays over roughly 10,000 years, making active magnetars brief and rare.",
+   "tags": ["magnetar", "magnetism", "gamma-rays", "starquake"]
+  },
+  {
+   "name": "The sound of a black hole (Perseus cluster)",
+   "where": "Perseus galaxy cluster, 240 million light-years",
+   "region": "Deep space",
+   "when": "2003 (sonified 2022)",
+   "type": "remnants",
+   "what": "People say nobody can hear you scream in space, yet the supermassive black hole at the heart of the Perseus galaxy cluster has been humming a B-flat for hundreds of millions of years. The note sits 57 octaves below middle C, with one wave crest every 10 million years, making it the deepest sound ever detected in the universe. In 2022, NASA pitched the X-ray ripple data up 57 and 58 octaves so human ears could hear the eerie, ghostly drone.",
+   "why": "Unlike empty interstellar space, galaxy clusters are filled with thin, superheated gas that carries pressure waves. Outbursts from the central black hole push cavities into this gas, sending ripples outward that heat the cluster and slow new star formation.",
+   "tags": ["black-hole", "sound", "perseus", "x-ray"]
+  },
+  {
+   "name": "TON 618 and Phoenix A: ultramassive black holes",
+   "where": "Canes Venatici (TON 618) and Phoenix cluster",
+   "region": "Deep space",
+   "when": "1957 (TON 618); 2010 (Phoenix A)",
+   "type": "remnants",
+   "what": "These monsters sit near the upper limit of how heavy a black hole can grow. TON 618, 10.4 billion light-years away, is estimated at 40 to 66 billion times the mass of the Sun, while Phoenix A at the centre of the Phoenix cluster may reach 100 billion solar masses, though both estimates carry large uncertainty. Their event horizons span hundreds of billions of kilometres, dozens of times wider than Neptune's orbit.",
+   "why": "Black holes this big grew through billions of years of swallowing gas and merging with other galaxies' central black holes. As gas spirals in, friction makes TON 618 shine as a quasar as bright as 140 trillion Suns.",
+   "tags": ["black-hole", "quasar", "ultramassive", "record"]
+  },
+  {
+   "name": "M87*: the first photographed black hole",
+   "where": "Messier 87 galaxy, Virgo, 55 million light-years",
+   "region": "Deep space",
+   "when": "2019 (image released)",
+   "type": "remnants",
+   "what": "M87* is a 6.5-billion-solar-mass black hole that became the first black hole ever directly imaged, showing a glowing orange ring of superheated gas around a dark central shadow. The shadow itself is roughly 38 billion km across, more than three times the width of Pluto's orbit. The black hole also launches a narrow jet of plasma at nearly light speed that punches 5,000 light-years straight out of its host galaxy.",
+   "why": "No single dish on Earth is sharp enough to resolve a black hole 55 million light-years away. The Event Horizon Telescope linked eight radio observatories from Antarctica to Hawaii using atomic clocks, turning the whole planet into one virtual telescope.",
+   "tags": ["black-hole", "eht", "jet", "imaging"]
+  },
+  {
+   "name": "Lucy (BPM 37093): the crystallising white dwarf",
+   "where": "Constellation Centaurus, 49 light-years",
+   "region": "Milky Way",
+   "when": "1960s (crystallisation measured 2004)",
+   "type": "remnants",
+   "what": "BPM 37093 is a dead star core about 4,000 km wide made of ultra-dense carbon and oxygen that is slowly freezing from the inside out into a solid crystal. Press reports nicknamed it 'Lucy' after the Beatles song and compared its core to a 10-billion-trillion-trillion-carat diamond, though its atoms are packed far tighter than any gem on Earth. Astronomers mapped its solid interior by timing tiny brightness quakes across its surface.",
+   "why": "Stars like the Sun do not explode when they run out of fuel; they shed their outer layers and leave behind a hot white dwarf. As that ember radiates heat into space over billions of years, its carbon-oxygen plasma eventually freezes solid, a fate our own Sun will share in about 7 billion years.",
+   "tags": ["white-dwarf", "crystal", "diamond", "dead-star"]
+  },
+  {
+   "name": "The Boomerang Nebula: the coldest known place",
+   "where": "Constellation Centaurus, 5,000 light-years",
+   "region": "Milky Way",
+   "when": "1980 (temperature measured 1995)",
+   "type": "structures",
+   "what": "This glowing cloud of gas around a dying star has cooled to 1 kelvin (-272 °C), just one degree above absolute zero. That makes it colder even than the 2.7 kelvin afterglow of the Big Bang that warms empty deep space. It is the only known natural object in the universe colder than the cosmic background itself.",
+   "why": "A dying red giant, likely stirred up by a companion star plunging into its core, has been blasting gas outward at around 500,000 km/h for 1,500 years. Just as compressed gas chills when sprayed from an aerosol can, this rapid expansion drops the cloud's temperature below its surroundings.",
+   "tags": ["nebula", "coldest", "temperature", "dying-star"]
+  },
+  {
+   "name": "Sagittarius B2: the raspberry-flavoured cloud",
+   "where": "Near the Milky Way centre, 26,000 light-years",
+   "region": "Milky Way",
+   "when": "1960s (ethyl formate found 2009)",
+   "type": "structures",
+   "what": "Sagittarius B2 is a colossal gas cloud 150 light-years across weighing three million times as much as the Sun. It holds enough ethyl alcohol to fill roughly 400 trillion trillion pints of beer, and in 2009 astronomers using the IRAM telescope in Spain detected ethyl formate inside it, the molecule that gives raspberries their flavour and rum its smell. You could never drink it, though: the cloud is far thinner than a vacuum and laced with toxic cyanide.",
+   "why": "Dense molecular clouds shield fragile molecules from harsh starlight while cold dust grains act as tiny workbenches where atoms stick and combine. Sagittarius B2 shows that complex organic chemistry happens naturally across the galaxy long before planets form.",
+   "tags": ["molecular-cloud", "chemistry", "organic", "galactic-centre"]
+  },
+  {
+   "name": "APM 08279+5255: the largest water reservoir",
+   "where": "Constellation Lynx, 12 billion light-years",
+   "region": "Deep space",
+   "when": "2011",
+   "type": "structures",
+   "what": "Wrapped around a feeding supermassive black hole 12 billion light-years away is a cloud of water vapour holding 140 trillion times all the water in Earth's oceans. The cloud spans hundreds of light-years and is unusually warm and dense by space standards, sitting at around -53 °C. Because its light took 12 billion years to arrive, we are seeing it when the universe was only 1.6 billion years old.",
+   "why": "Early generations of massive stars forged oxygen and blew it into space, where it bonded with abundant hydrogen to make water. X-rays and infrared light from the 20-billion-solar-mass black hole keep the vast vapour cloud gently warmed and glowing.",
+   "tags": ["water", "quasar", "early-universe", "cloud"]
+  },
+  {
+   "name": "The Boötes Void",
+   "where": "Constellation Boötes, 700 million light-years",
+   "region": "Deep space",
+   "when": "1981",
+   "type": "structures",
+   "what": "Known as the Great Nothing, the Boötes Void is a roughly spherical desert of space 330 million light-years across, big enough to fit more than 3,000 Milky Ways end to end. Only about 60 galaxies have been found inside it, where an average patch of that size would hold roughly 2,000. Astronomer Greg Aldering famously noted that if the Milky Way sat at its centre, humans would not have known other galaxies existed until the 1960s.",
+   "why": "The universe is arranged like a sponge, with galaxies lining filaments and walls around empty bubbles. Computer simulations suggest giant supervoids form when smaller voids merge together while gravity pulls matter steadily towards the denser walls.",
+   "tags": ["void", "emptiness", "cosmic-web", "galaxies"]
+  },
+  {
+   "name": "The Hercules-Corona Borealis Great Wall",
+   "where": "Hercules and Corona Borealis, 10 billion light-years",
+   "region": "Deep space",
+   "when": "2013",
+   "type": "structures",
+   "what": "First spotted as an unusual cluster of gamma-ray bursts, this proposed superstructure stretches roughly 10 billion light-years across, more than a tenth of the entire observable universe. If it is truly one linked system of galaxies, it is far larger than the 1.2-billion-light-year limit above which the universe is supposed to look smooth and uniform. That makes it controversial: several astronomers argue the cluster could be a statistical fluke or a bias in where satellites look.",
+   "why": "Gamma-ray bursts mark the deaths of massive stars, so a dense patch of bursts hints at a huge concentration of galaxies. Whether it is a genuine physical wall or separate structures lined up by chance remains an active debate.",
+   "tags": ["superstructure", "largest", "gamma-ray-bursts", "disputed"]
+  },
+  {
+   "name": "The Great Attractor",
+   "where": "Direction of Hydra and Centaurus, 150 to 250 million light-years",
+   "region": "Deep space",
+   "when": "1987",
+   "type": "structures",
+   "what": "The Milky Way and tens of thousands of neighbouring galaxies are being pulled through space at roughly 600 km/s towards a hidden gravitational centre called the Great Attractor. For decades astronomers could barely see what was there because it sits right behind the Zone of Avoidance, the thick dust band of our own galaxy's disc. X-ray and radio surveys later revealed a massive traffic jam of galaxies centred near the Norma Cluster.",
+   "why": "In 2014, a team led by Brent Tully mapped galaxy flows and showed that the Great Attractor is the central gravitational valley of our home supercluster, Laniakea, spanning 520 million light-years. An even heavier concentration behind it, the Shapley Supercluster, adds to the pull.",
+   "tags": ["gravity", "supercluster", "laniakea", "galaxies"]
+  },
+  {
+   "name": "Hoag's Object: the ring galaxy",
+   "where": "Constellation Serpens, 600 million light-years",
+   "region": "Deep space",
+   "when": "1950 (Arthur Hoag)",
+   "type": "structures",
+   "what": "Hoag's Object is a nearly perfect ring of bright young blue stars, 120,000 light-years wide, floating around a yellow sphere of older stars with a wide empty gap between them. In a strange cosmic coincidence, another tiny ring galaxy is visible straight through the gap in the far background. Even Arthur Hoag first thought it might be a planetary nebula or a gravitational mirage before later spectra proved it was a real galaxy.",
+   "why": "Most ring galaxies form when a smaller galaxy punches through the middle of a spiral galaxy like a stone dropped in a pond. Yet no culprit galaxy sits anywhere near Hoag's Object, so astronomers still debate whether the intruder vanished billions of years ago or the ring grew slowly from captured intergalactic gas.",
+   "tags": ["ring-galaxy", "geometry", "galaxies", "puzzle"]
+  },
+  {
+   "name": "Tabby's Star (KIC 8462852)",
+   "where": "Constellation Cygnus, 1,470 light-years",
+   "region": "Milky Way",
+   "when": "2015",
+   "type": "mysteries",
+   "what": "Found by citizen scientists sifting Kepler telescope data, this ordinary star dims in jagged, unpredictable drops of up to 22 per cent lasting days or weeks. Even a Jupiter-sized planet would block only about 1 per cent of its light. Wild headlines floated an alien 'megastructure' or Dyson swarm, but later observations showed blue light dims more than red light, proving the blocker is fine dust rather than solid opaque plates.",
+   "why": "The leading natural explanations are a swarm of disintegrating exocomets, debris from a shattered orphan moon, or a clumpy ring of dust around the star. None of them neatly explains both the sharp dips and a disputed century-long fading trend, so the case stays open.",
+   "tags": ["exoplanet-hunt", "dust", "dimming", "disputed"]
+  },
+  {
+   "name": "'Oumuamua: the first interstellar visitor",
+   "where": "Passed through the inner Solar System",
+   "region": "Solar System",
+   "when": "19 Oct 2017",
+   "type": "mysteries",
+   "what": "Spotted by the Pan-STARRS telescope in Hawaii as it was already speeding away, 'Oumuamua was the first object confirmed to arrive from outside our Solar System. It tumbled past at up to 315,000 km/h, measured roughly 100 to 400 metres across in an extreme cigar or pancake shape, and gave itself a tiny extra push away from the Sun without showing any visible comet tail. It vanished into the dark within weeks, leaving astronomers with a handful of faint data points.",
+   "why": "Most astronomers favour natural outgassing of invisible hydrogen or nitrogen ice warmed by the Sun, acting like a faint thruster. A controversial minority paper suggested an artificial alien light sail, though most researchers see no need for aliens when natural ices fit the data.",
+   "tags": ["interstellar", "visitor", "comet", "disputed"]
+  },
+  {
+   "name": "The Wow! signal",
+   "where": "Big Ear radio telescope, Ohio (from Sagittarius)",
+   "region": "Milky Way",
+   "when": "15 Aug 1977",
+   "type": "mysteries",
+   "what": "For 72 seconds, Ohio State University's Big Ear radio telescope recorded a narrowband signal 30 times louder than background noise coming from the direction of Sagittarius. Astronomer Jerry Ehman circled the computer printout '6EQUJ5' and wrote 'Wow!' in red pen. It sat right at 1,420 MHz, the frequency emitted by neutral hydrogen and long predicted as a channel for alien broadcasts, and it has never been heard again despite dozens of follow-up searches.",
+   "why": "Its origin is still unproven. A 2017 idea blaming two passing comets was largely rejected because comets do not emit that strongly at 1,420 MHz; in 2024, researchers proposed a rare natural flare when a magnetar pulse lit up a cold cloud of hydrogen gas like a cosmic laser.",
+   "tags": ["radio-signal", "seti", "hydrogen-line", "unexplained"]
+  },
+  {
+   "name": "Fast radio bursts (FRBs)",
+   "where": "Distant galaxies across the sky",
+   "region": "Deep space",
+   "when": "2007 (Lorimer burst)",
+   "type": "mysteries",
+   "what": "Fast radio bursts are flashes of radio waves lasting a few thousandths of a second that release as much energy in a blink as the Sun puts out in days. Astronomers estimate thousands flash across the sky every day from galaxies billions of light-years away. Most appear once and never return, while a small fraction repeat, some on regular schedules like a 16-day or 157-day cycle.",
+   "why": "For over a decade their cause was a complete mystery, with more theories than observed bursts. In 2020, telescopes caught an FRB coming from a magnetar inside our own Milky Way, proving magnetars trigger at least some of them, though astronomers still debate whether colliding stars or other engines make the rest.",
+   "tags": ["radio-burst", "magnetar", "millisecond", "deep-space"]
+  },
+  {
+   "name": "The Cosmic Cold Spot",
+   "where": "Constellation Eridanus, 6 to 10 billion light-years",
+   "region": "Deep space",
+   "when": "2004 (WMAP satellite)",
+   "type": "mysteries",
+   "what": "Across a patch of sky about 20 times the width of the full Moon, the Cosmic Microwave Background (the Big Bang's faint afterglow) is roughly 70 microkelvins colder than average, with its chilliest pocket dropping 140 microkelvins below normal. Standard models of the early universe say a cold patch that big and deep should happen less than one per cent of the time by chance. It stands out like a bruise on the oldest baby picture of the cosmos.",
+   "why": "One leading explanation is a massive supervoid along the line of sight that drains a tiny bit of energy from light passing through it, though galaxy surveys disagree on whether the void is empty enough to explain the whole chill. Wilder ideas range from a rare statistical fluke to a relic scar from a collision with another universe.",
+   "tags": ["cmb", "cold-spot", "early-universe", "disputed"]
+  },
+  {
+   "name": "Planet Nine: the suspected hidden world",
+   "where": "Outer Solar System, 300 to 600 times Earth's distance from the Sun",
+   "region": "Solar System",
+   "when": "2016 (proposed)",
+   "type": "mysteries",
+   "what": "Far beyond Neptune, a group of icy minor planets follow stretched orbits that all point in roughly the same direction and tilt at the same angle. In 2016, astronomers Konstantin Batygin and Mike Brown calculated that an unseen planet five to ten times Earth's mass could shepherd them into that pattern, taking 5,000 to 10,000 years to orbit the Sun. Despite years of sky searches, no telescope has spotted it yet.",
+   "why": "The planet's existence is actively disputed. Critics argue the orbital clustering is an observational bias caused by where telescopes happen to look, while supporters say the statistical odds of coincidence remain tiny; the Vera C. Rubin Observatory is expected to find it or rule it out within a few years.",
+   "tags": ["solar-system", "hidden-planet", "orbits", "disputed"]
+  }
+ ],
+ "patterns": {
+  "intro": "Cosmic extremes are rarely random freak shows. They come from a handful of simple physical rules pushed far past Earth's comfort zone, plus the limits of what telescopes can actually see.",
+  "sections": [
+   {
+    "h": "The forces behind these extremes",
+    "items": [
+     {
+      "b": "Gravity wins in the end",
+      "t": "Pile up enough mass and atoms themselves give way: neutron stars crush Everest into a sugar cube, black holes like TON 618 swallow solar-system-sized volumes, and the Great Attractor drags tens of thousands of galaxies at 600 km/s."
+     },
+     {
+      "b": "Tidal locking splits worlds in two",
+      "t": "Orbit close to a star or giant planet and gravity locks one face inward. That simple lock turns Io into a volcano moon, keeps Enceladus's ocean liquid, and drives sideways glass rain on HD 189733b and iron rain on WASP-76b."
+     },
+     {
+      "b": "Extreme pressure remakes familiar chemistry",
+      "t": "Carbon becomes sinking diamond hail inside Neptune and a frozen star core in Lucy; iron boils into gas on WASP-76b; space dust builds raspberry-scented ethyl formate in Sagittarius B2."
+     },
+     {
+      "b": "Scale bends human intuition",
+      "t": "The Boötes Void is empty enough to hide other galaxies for centuries, Stephenson 2-18's outer layers are thinner than a lab vacuum, and the Perseus black hole hums a note with one wave every 10 million years."
+     },
+     {
+      "b": "Selection bias creates the weirdest records",
+      "t": "We spot hot Jupiters, blinding quasars and gravitationally lensed Earendel first because they are easiest to see. Quiet, average worlds are the hardest to find, so our catalogues naturally skew towards monsters."
+     },
+     {
+      "b": "New instruments rewrite the mysteries",
+      "t": "Sharp distances trimmed UY Scuti and the Methuselah star, colour data ruled out solid alien megastructures at Tabby's Star, and one Milky Way magnetar cracked part of the fast radio burst puzzle."
+     }
+    ]
+   },
+   {
+    "h": "How to invent a believable cosmic extreme for a fictional world",
+    "items": [
+     {
+      "b": "Pick one ordinary substance and change the temperature",
+      "t": "Iron, rock, glass and methane all act like water when you shift the heat and pressure. A world where salt, sulphur or molten tin cycles through clouds feels stranger and more grounded than invented 'unobtainium'."
+     },
+     {
+      "b": "Use orbital geometry to drive the weather",
+      "t": "A backward spin (Venus), a two-sun orbit (Kepler-16b), a tidally locked twilight belt (WASP-76b) or a tug-of-war between moons (Io) gives you built-in seasons, tides and local legends without magic."
+     },
+     {
+      "b": "Give it a dead or dying parent",
+      "t": "Remnants create the wildest neighbourhoods: a planet orbiting a pulsar, a nebula chilled below deep space like the Boomerang, or a ring of shattered moon dust dimming the sky like Tabby's Star."
+     },
+     {
+      "b": "Add a mundane reason nobody agrees on it",
+      "t": "Real cosmic records come with dust clouds in the way (the Great Attractor), wide error bars (TON 618) and rival camps arguing over observational bias (Planet Nine). Let your characters' scientists argue too."
+     },
+     {
+      "b": "Pair one colossal number with a human-scale image",
+      "t": "A sugar cube weighing Mount Everest, a 12-minute drop off Verona Rupes, or a void where you would not know other galaxies exist until the 1960s makes astronomical numbers land instantly."
+     },
+     {
+      "b": "Leave one detail that does not quite fit",
+      "t": "Hoag's Object has no visible collider, Przybylski's Star has short-lived radioactive elements, and 'Oumuamua vanished before anyone got a close look. A small unexplained wrinkle makes a fictional cosmos feel vast and real."
+     }
+    ]
+   }
+  ]
+ }
+}

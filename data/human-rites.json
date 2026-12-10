@@ -1,0 +1,462 @@
+{
+ "category": "rites",
+ "title": "Rites of passage",
+ "intro": "Every human society has to solve the same problems: how to welcome a baby, turn a child into an adult, match couples and decide who belongs to whom. Most places use quiet ceremonies, but some push those transitions to startling extremes of pain, secrecy, endurance or social reinvention. These edge cases show just how far culture can stretch biology and family life.",
+ "types": {
+  "birth": {
+   "l": "Birth and naming",
+   "c": "#2b6cb0",
+   "d": "Rules that shield fragile newborns or bind them to ancestors: keeping Balinese babies off the ground (Nyabutan), Mongolian ugly names, Inuit soul-naming (Atiq) and sympathetic male labour (Couvade)."
+  },
+  "coming": {
+   "l": "Coming of age",
+   "c": "#1f8a5b",
+   "d": "Formal thresholds that turn children into adults with new rights and duties: Xhosa bush school (Ulwaluko), Balinese tooth filing (Mepandes), the Apache Sunrise Dance and the Spartan Agoge."
+  },
+  "ordeal": {
+   "l": "Initiation ordeals",
+   "c": "#c53030",
+   "d": "Deliberate tests of pain, stamina or nerve that prove an initiate can endure hardship: Sateré-Mawé bullet ant gloves, Sepik crocodile scarification, Fulani Sharo flogging and Mount Hiei's thousand-day marathon monks."
+  },
+  "courtship": {
+   "l": "Courtship",
+   "c": "#b83280",
+   "d": "Structured ways for young people to meet, flirt and test compatibility under local rules: Kreung love huts, Bhutanese night visits (Bomena), colonial bundling and Kickapoo whistled courtship."
+  },
+  "marriage": {
+   "l": "Marriage and divorce",
+   "c": "#c05621",
+   "d": "Unusual contracts, taboos and exits around wedlock: the Tidong three-day bathroom ban, Chinese ghost marriage, Indian tree weddings (Kumbh Vivah) and Mauritanian divorce parties."
+  },
+  "kinship": {
+   "l": "Family and kinship",
+   "c": "#5a4b81",
+   "d": "Radical ways to organise households, paternity and inheritance: Mosuo walking marriage, Nyinba fraternal polyandry, Nuer woman-to-woman marriage and Japanese adult son-in-law adoption (Mukoyōshi)."
+  }
+ },
+ "entries": [
+  {
+   "name": "Nyabutan (feet off the ground)",
+   "where": "Bali, Indonesia (Balinese)",
+   "region": "Southeast Asia",
+   "when": "Ongoing",
+   "type": "birth",
+   "what": "For the first 105 days of life, or 210 days in villages that follow a full Balinese Pawukon year, a baby's feet must never touch the bare earth. Relatives pass the infant from arm to arm until the Nyabutan ceremony lowers the child onto soil beside offerings and a silver bracelet. Only then is the baby considered settled in the human world.",
+   "why": "Balinese Hindu belief holds that newborns are still close to the divine realm, whereas the earth is associated with lower spirits. Keeping the child elevated protects that purity until the soul is safely anchored.",
+   "tags": ["birth", "taboo", "hindu", "infancy"]
+  },
+  {
+   "name": "Couvade (male sympathetic labour)",
+   "where": "Amazon Basin and northern Spain (various peoples)",
+   "region": "Worldwide",
+   "when": "Historical to ongoing",
+   "type": "birth",
+   "what": "Before and after his wife gives birth, the father takes to a hammock or bed, fasts, avoids sharp tools and sometimes groans through mock labour pains while the mother returns to daily chores. Ancient writers such as Strabo and Diodorus Siculus recorded it around the Mediterranean, and ethnographers later documented it across South American peoples such as the Kalinago and in parts of the Basque Country into the 19th century.",
+   "why": "Anthropologists link couvade to a belief that a father's physical actions can spiritually harm a newborn, as well as a public way to claim paternity. Sharing the restrictions of birth binds the father visibly to the child's survival.",
+   "tags": ["birth", "fatherhood", "taboo", "cross-cultural"]
+  },
+  {
+   "name": "Protective ugly names (Nergui)",
+   "where": "Mongolia (Mongols)",
+   "region": "East Asia",
+   "when": "Ongoing",
+   "type": "birth",
+   "what": "Parents who have lost earlier children give a newborn an unappealing or evasive name such as Nergui ('No Name'), Khün Bish ('Not a Human'), Khen Bish ('Nobody') or Muunokhoi ('Bad Dog'). In some families a young boy is also dressed as a girl or given a single earring to disguise him further. Such names still appear on modern Mongolian identity cards and passports.",
+   "why": "Traditional belief warned that jealous spirits hunt prized, healthy infants, especially sons. Calling a baby worthless tricks spirits into passing the household by.",
+   "tags": ["naming", "spirits", "infancy", "protection"]
+  },
+  {
+   "name": "Shrine baby tossing",
+   "where": "Maharashtra and Karnataka, India (local Hindu and Muslim families)",
+   "region": "South & West Asia",
+   "when": "Historical to recent",
+   "type": "birth",
+   "what": "Infants under two years old were dropped from the roof of a shrine, roughly 9 to 15 metres high, onto a taut cloth sheet held by men below. Once caught, the child was passed quickly through the crowd back to its mother. Local accounts trace the custom at shrines such as Baba Umer Dargah in Solapur back several centuries, though Indian child-welfare authorities moved to ban it from 2009 onwards.",
+   "why": "Parents who had prayed for a child at the shrine believed the drop granted good health, courage and long life. Both Hindu and Muslim neighbours took part, treating it as a shared local blessing.",
+   "tags": ["birth", "blessing", "shrine", "banned"]
+  },
+  {
+   "name": "Atiq (reincarnation naming)",
+   "where": "Arctic Canada and Greenland (Inuit)",
+   "region": "Americas",
+   "when": "Ongoing",
+   "type": "birth",
+   "what": "A newborn receives the atiq, the name and spiritual identity, of a recently deceased relative or respected elder, regardless of sex. If a girl inherits her late grandfather's name, relatives may address her as 'father' or 'grandfather', and in older practice she might wear boys' clothing and learn hunting skills until puberty.",
+   "why": "Inuit cosmology treats a name as a living soul that carries character, memory and kinship ties across generations. Naming a child after the dead eases grief and keeps the elder's social place alive inside the family.",
+   "tags": ["naming", "ancestors", "kinship", "gender"]
+  },
+  {
+   "name": "Maasai spitting blessing",
+   "where": "Kenya and Tanzania (Maasai)",
+   "region": "Africa",
+   "when": "Ongoing",
+   "type": "birth",
+   "what": "When elders meet a newborn, they spit directly on the baby's head and chest while calling the child 'bad' or 'ugly'. Open praise is strictly avoided, and a Maasai father also spits on his daughter's head and breasts to bless her when she leaves home as a bride.",
+   "why": "In Maasai etiquette, saliva carries reverence and good fortune, whereas compliments are thought to invite envy and misfortune. Insulting a baby while spitting on it acts as a spiritual shield during the fragile first months of life.",
+   "tags": ["birth", "blessing", "taboo", "pastoralist"]
+  },
+  {
+   "name": "Sambia flute initiation",
+   "where": "Eastern Highlands, Papua New Guinea (Sambia)",
+   "region": "Oceania",
+   "when": "Historical (declined late 20th century)",
+   "type": "coming",
+   "what": "Between ages seven and ten, Sambia boys were separated from their mothers and moved into a men's clubhouse for a six-stage initiation lasting over a decade. Elders bled the boys' noses with sharp cane grass to purge female influence and required ritualised oral ingestion of older youths' semen, which they believed boys could not generate naturally.",
+   "why": "Anthropologist Gilbert Herdt documented the system in the 1970s as a warrior society's theory of biology: masculinity was viewed as a finite substance transferred from older men to boys. Once married in their twenties, men shifted to exclusively heterosexual lives; schooling and missionary contact largely ended the rite.",
+   "tags": ["coming-of-age", "secrecy", "warrior", "anthropology"]
+  },
+  {
+   "name": "Mepandes (tooth filing)",
+   "where": "Bali, Indonesia (Balinese)",
+   "region": "Southeast Asia",
+   "when": "Ongoing",
+   "type": "coming",
+   "what": "Teenagers and young adults lie on a decorated pavilion while a priest files down their six upper front teeth with a metal rasp until the pointed canines are flat. The tooth dust is gathered in a yellow coconut and buried at the family shrine. Families often combine several cousins in one ceremony to share the high cost of feasts and priests.",
+   "why": "Sharp canines are linked to animals and to sad ripu, the six inner enemies of lust, greed, anger, intoxication, confusion and jealousy. Flattening the teeth marks the shift from unruly youth to a self-controlled adult and is required before marriage or cremation.",
+   "tags": ["coming-of-age", "body-modification", "hindu", "teeth"]
+  },
+  {
+   "name": "Na'ii'ees (Apache Sunrise Dance)",
+   "where": "Arizona and New Mexico, USA (Western Apache)",
+   "region": "Americas",
+   "when": "Ongoing",
+   "type": "coming",
+   "what": "Over four days after a girl's first menstruation, she runs east at dawn, dances for hours in heavy beaded buckskin and is massaged by a godmother to mould her body into that of Changing Woman, a central deity. Throughout the rite she must drink through a hollow reed or bone tube and use a wooden scratching stick instead of her fingernails.",
+   "why": "During the four days the girl is believed to hold sacred healing power, and sick relatives come to be blessed by her touch. Preparing the feasts and gifts can take years and cost tens of thousands of dollars, binding extended families together around her adulthood.",
+   "tags": ["coming-of-age", "endurance", "ceremony", "matrilineal"]
+  },
+  {
+   "name": "Agoge and Krypteia",
+   "where": "Sparta, Greece (Ancient Spartans)",
+   "region": "Europe",
+   "when": "c. 7th to 3rd century BCE",
+   "type": "coming",
+   "what": "At age seven, Spartan citizen boys entered the agoge, a state-run barracks system where they went barefoot, wore a single cloak all year and were deliberately underfed so they would learn to steal food without getting caught. According to Plutarch and Aristotle, select youths were later sent into the Krypteia, hiding in the hills with only a dagger to ambush and kill enslaved Helots at night.",
+   "why": "Spartan citizens were heavily outnumbered by the enslaved Helots who worked their estates. Historians debate how much later Greek writers exaggerated the brutality, but the system clearly aimed to produce obedient soldiers and keep the Helots in fear.",
+   "tags": ["coming-of-age", "military", "ancient", "endurance"]
+  },
+  {
+   "name": "Ulwaluko (bush school)",
+   "where": "Eastern Cape, South Africa (Xhosa)",
+   "region": "Africa",
+   "when": "Ongoing",
+   "type": "coming",
+   "what": "Teenage boys leave their homes for three to four weeks in winter or summer, living in temporary grass lodges in the bush after ritual circumcision without anaesthetic. Painted in white clay, they use a secret vocabulary (isihlonipho), eat restricted foods and burn their lodges behind them before returning in new blankets as men.",
+   "why": "Without completing Ulwaluko, a Xhosa man traditionally cannot marry, inherit property or speak in community councils. Botched operations at illegal initiation schools cause dozens of deaths each year, prompting South African regulation while elders guard the rite's secrecy.",
+   "tags": ["coming-of-age", "seclusion", "secrecy", "endurance"]
+  },
+  {
+   "name": "Tucandeira (bullet ant gloves)",
+   "where": "Amazonas and Pará, Brazil (Sateré-Mawé)",
+   "region": "Americas",
+   "when": "Ongoing",
+   "type": "ordeal",
+   "what": "Boys as young as twelve push their hands into woven palm gloves lined with dozens of sedated Paraponera clavata bullet ants, whose sting ranks at the top of the Schmidt pain index. Initiates must endure the stings for about ten minutes while dancing, and repeat the ordeal up to 20 times over several months or years before being recognised as warriors.",
+   "why": "The Sateré-Mawé say a man who cannot withstand extreme pain without crying cannot lead or defend his people. The neurotoxin causes shaking, temporary paralysis and hallucinations for up to 24 hours, turning shared agony into proof of self-command.",
+   "tags": ["ordeal", "pain", "venom", "warrior"]
+  },
+  {
+   "name": "Sepik crocodile scarification",
+   "where": "Sepik River, Papua New Guinea (Iatmul and Chambri)",
+   "region": "Oceania",
+   "when": "Ongoing",
+   "type": "ordeal",
+   "what": "Young men are secluded inside the haus tambaran (spirit house) for weeks while elders slice hundreds of short cuts across their backs, chests and shoulders with bamboo blades or razors. Clay and tree oil are rubbed into the bleeding wounds so they heal into raised keloid ridges that resemble crocodile scales.",
+   "why": "Sepik origin stories hold that humans descended from ancestral crocodiles that crawled out of the river. Enduring the cuts without flinching symbolically allows the crocodile spirit to swallow the boy and release him as a man.",
+   "tags": ["ordeal", "scarification", "pain", "ancestors"]
+  },
+  {
+   "name": "Sharo (Fulani flogging test)",
+   "where": "Northern Nigeria and Niger (Fulani)",
+   "region": "Africa",
+   "when": "Ongoing",
+   "type": "ordeal",
+   "what": "Two young men stand bare-chested in a crowded ring while one strikes the other across the torso with a flexible hardwood cane, often drawing blood and leaving permanent scars. The recipient must smile, sing or gaze calmly into a small mirror without wincing, and later returns the blows in a reverse match.",
+   "why": "Fulani herders prize pulaaku, a code of stoicism, modesty and emotional self-control. Surviving Sharo in front of the camp proves a youth can handle hardship and earns him the right to marry.",
+   "tags": ["ordeal", "pain", "stoicism", "pastoralist"]
+  },
+  {
+   "name": "O-Kee-Pa (Mandan suspension ordeal)",
+   "where": "North Dakota, USA (Mandan)",
+   "region": "Americas",
+   "when": "Historical (19th century)",
+   "type": "ordeal",
+   "what": "Recorded in 1832 by the painter George Catlin, this four-day summer rite culminated in fasting youths having wooden skewers driven through the skin of their chests or backs and being hoisted off the lodge floor by rawhide cords until they fainted. Some then dragged heavy buffalo skulls tethered to their legs around the village plaza until the skewers tore loose.",
+   "why": "The ordeal sought spiritual visions, proved a young man's fitness as a warrior and asked the spirits to renew the buffalo herds. The 1837 smallpox epidemic and later US government bans on Indigenous rites ended the traditional ceremony by the late 1880s.",
+   "tags": ["ordeal", "suspension", "pain", "historical"]
+  },
+  {
+   "name": "Mensur (academic fencing scars)",
+   "where": "Germany, Austria and Switzerland (student fraternities)",
+   "region": "Europe",
+   "when": "19th century to ongoing",
+   "type": "ordeal",
+   "what": "Members of traditional Studentenverbindungen fight with sharp, unpointed steel blades (Schläger) from a fixed stance, forbidden to step back or flinch from cuts aimed at the face and scalp. Only the eyes, throat and torso are padded, so a clean strike leaves a permanent cheek scar known as a Schmiss.",
+   "why": "Unlike duels over personal honour, Mensur is treated as a character test proving composure under steel. Once a visible badge of elite status in Imperial Germany, it was banned under the Nazis and briefly after 1945, and is still practised by roughly 400 fraternities today.",
+   "tags": ["ordeal", "scarification", "fencing", "fraternity"]
+  },
+  {
+   "name": "Sennichi Kaihōgyō (marathon monks)",
+   "where": "Mount Hiei, Kyoto, Japan (Tendai Buddhists)",
+   "region": "East Asia",
+   "when": "Ongoing",
+   "type": "ordeal",
+   "what": "Over seven years, a monk walks 30 to 84 kilometres a day along mountain trails in straw sandals, carrying a knife and a hemp rope to end his own life if he fails to finish. In the fifth year comes Dōiri: nine consecutive days without food, water or sleep, chanting mantras upright and rinsing his mouth without swallowing.",
+   "why": "Started in the 9th century by the monk Sōō, the ordeal seeks enlightenment within a single living body. Only about 46 men have completed the full thousand-day cycle since 1885, earning the title of a 'living Buddha'.",
+   "tags": ["ordeal", "endurance", "monastic", "fasting"]
+  },
+  {
+   "name": "Bomena (night hunting)",
+   "where": "Eastern Bhutan (Sharchop and Bumthap)",
+   "region": "South & West Asia",
+   "when": "Historical to declining",
+   "type": "courtship",
+   "what": "Unmarried men walked to a young woman's village after dark, climbed through her bedroom window and whispered to see if she would let them stay until dawn. If she refused, he left quietly; if her parents caught him inside at sunrise, he was expected to marry her or work for her family.",
+   "why": "In steep mountain valleys with few roads, night visits let young people choose partners without formal arranged matches. Rural electrification, mobile phones and legal concerns over consent have made the practice rare since the 2000s.",
+   "tags": ["courtship", "night-visit", "mountain", "declining"]
+  },
+  {
+   "name": "Bundling (clothed courtship in bed)",
+   "where": "Wales, Scotland, New England and the Netherlands (rural communities)",
+   "region": "Europe",
+   "when": "17th to 19th century",
+   "type": "courtship",
+   "what": "A courting couple were tucked into the same bed together fully clothed, sometimes wrapped in separate sacks or divided by a wooden 'bundling board' down the middle of the mattress. Parents slept nearby while the pair talked through the night.",
+   "why": "In freezing farmhouses where firewood and candles were precious, bed was the only warm place to spend an evening. It gave rural couples privacy to test compatibility before marriage, though ministers repeatedly condemned it when premarital pregnancies rose.",
+   "tags": ["courtship", "historical", "rural", "winter"]
+  },
+  {
+   "name": "Kreung love huts",
+   "where": "Ratanakiri, Cambodia (Kreung)",
+   "region": "Southeast Asia",
+   "when": "Ongoing (declining)",
+   "type": "courtship",
+   "what": "When a Kreung girl reaches around 15, her father builds her a small bamboo hut on stilts beside the family house where she may invite boys to spend the night. She can host different suitors over months or years, talking or sleeping with them, until she chooses one to marry.",
+   "why": "Kreung elders say letting a daughter test partners on her own terms produces happier, lasting marriages and almost no divorce. If she becomes pregnant before choosing, the child is welcomed and raised by whichever husband she later picks.",
+   "tags": ["courtship", "autonomy", "village", "indigenous"]
+  },
+  {
+   "name": "Pov Pob (ball-tossing courtship)",
+   "where": "Laos, Vietnam and southern China (Hmong)",
+   "region": "Southeast Asia",
+   "when": "Lunar New Year",
+   "type": "courtship",
+   "what": "Lines of unmarried boys and girls stand facing each other and toss a cloth ball back and forth while singing improvised rhyming couplets. Dropping the ball carries a forfeit: the player must sing a verse or hand over a piece of jewellery or clothing, which is later redeemed with another song.",
+   "why": "Hmong clan rules strictly forbid marrying anyone with the same surname, forcing youths to look beyond their own village. The New Year ball game gathers distant clans in one field so young people can flirt publicly while showing off wit and charm.",
+   "tags": ["courtship", "game", "new-year", "clan"]
+  },
+  {
+   "name": "Kickapoo whistled courtship",
+   "where": "Coahuila, Mexico, and Oklahoma, USA (Kickapoo)",
+   "region": "Americas",
+   "when": "Historical to ongoing",
+   "type": "courtship",
+   "what": "At dusk, young Kickapoo men stand outside the village, cup their hands over their mouths and whistle coded messages to the girls they are courting inside their lodges. The whistles mirror the exact pitch, rhythm and vowel cadence of spoken Kickapoo, letting couples arrange meetings in full earshot of the community without anyone identifying the caller's voice.",
+   "why": "Traditional Kickapoo etiquette barred unmarried men from speaking openly to a girl at her parents' home. Whistled speech offered a discreet channel that only fluent speakers of the local dialect could decode.",
+   "tags": ["courtship", "language", "whistling", "secrecy"]
+  },
+  {
+   "name": "Tidong three-day bathroom ban",
+   "where": "Sabah, Malaysia, and North Kalimantan, Indonesia (Tidong)",
+   "region": "Southeast Asia",
+   "when": "Ongoing (rare)",
+   "type": "marriage",
+   "what": "Right after the wedding ceremony, the bride and groom are forbidden from leaving their house or using the toilet for three full days and nights. Relatives watch over the couple and feed them only tiny rations of food and water to help them endure the 72 hours.",
+   "why": "Tidong tradition warns that breaking the rule brings bad luck, a failed marriage, infertility or the early death of children. Once the three days pass, the couple bathe and resume normal life; most modern Tidong families have shortened or dropped the custom.",
+   "tags": ["marriage", "taboo", "endurance", "luck"]
+  },
+  {
+   "name": "Minghun (Chinese ghost marriage)",
+   "where": "Northern China and Taiwan (Han Chinese)",
+   "region": "East Asia",
+   "when": "Han dynasty to ongoing (rare)",
+   "type": "marriage",
+   "what": "Families arrange a formal wedding for someone who died unmarried, pairing them either with another dead person whose bones are reburied beside them, or with a living spouse who marries a paper effigy or ancestral tablet. In Taiwan, a family may leave a red envelope with cash and a lock of hair on the road; the passer-by who picks it up is invited to become the dead woman's husband.",
+   "why": "Traditional ancestor worship holds that an unmarried spirit lacks a proper place on the family altar and may become a restless ghost. Although banned in mainland China since 1949, underground brokers in rural Shaanxi and Shanxi have still been prosecuted for selling female corpses for thousands of pounds.",
+   "tags": ["marriage", "death", "ancestors", "illegal"]
+  },
+  {
+   "name": "Kujia (Tujia weeping marriage)",
+   "where": "Hunan and Hubei, China (Tujia)",
+   "region": "East Asia",
+   "when": "Ongoing",
+   "type": "marriage",
+   "what": "For up to a month before her wedding, a Tujia bride weeps aloud for an hour each evening, later joined by her mother, grandmother, sisters and aunts in rehearsed crying songs. The lyrics curse the matchmaker, thank her parents and mourn leaving home, and a bride who cannot weep convincingly is teased as uncultured.",
+   "why": "Historically, arranged marriages meant a daughter left her birth village permanently for a stranger's household. Ritual weeping turned private grief into a valued vocal art that showed filial loyalty and let women voice anger without breaking decorum.",
+   "tags": ["marriage", "performance", "song", "grief"]
+  },
+  {
+   "name": "Moorish divorce celebration",
+   "where": "Mauritania (Bidhan / Moorish society)",
+   "region": "Africa",
+   "when": "Ongoing",
+   "type": "marriage",
+   "what": "When a woman's marriage ends in Mauritania, her female relatives and friends throw a lively party with drumming, poetry and dancing to celebrate her return to single life. Far from carrying disgrace, a divorced woman is often seen as more experienced and desirable, and many women marry and divorce several times.",
+   "why": "Rooted in nomadic traditions with strong ties to the mother's family, Moorish society gives women reliable backing from their birth kin. A public party advertises that the woman is free again and strips away the stigma attached to divorce elsewhere.",
+   "tags": ["divorce", "celebration", "women", "nomadic"]
+  },
+  {
+   "name": "Blackening the bride and groom",
+   "where": "Northeast Scotland and Orkney (Scots)",
+   "region": "Europe",
+   "when": "Ongoing",
+   "type": "marriage",
+   "what": "Days before the wedding, friends ambush the bride, the groom or both, tie them up and cover them in a foul mix of treacle, soot, flour, rotten eggs, fish guts and feathers. The soaked couple are then paraded through town on the back of a lorry while banging pots and pans.",
+   "why": "Recorded since at least the early 19th century, the custom may have evolved from an older pre-wedding foot-washing rite that turned into rough practical joking, though its exact origin is disputed. Locals say surviving the public mess proves a couple can weather whatever married life brings.",
+   "tags": ["marriage", "humiliation", "prank", "community"]
+  },
+  {
+   "name": "Kumbh Vivah (marrying a tree or pot)",
+   "where": "Northern and central India (Hindu communities)",
+   "region": "South & West Asia",
+   "when": "Ongoing",
+   "type": "marriage",
+   "what": "A bride or groom whose horoscope shows Mangal Dosha (an unlucky alignment of Mars) first goes through a full Hindu wedding ceremony with a banana tree, a peepal tree, an earthen pot or a silver idol. Immediately afterwards, the tree is chopped down or the pot is smashed, symbolically ending that first marriage so the person can safely wed a human partner.",
+   "why": "Astrologers warn that a Manglik spouse's first partner will suffer misfortune or early death. Marrying a disposable stand-in absorbs the astrological curse without cancelling an arranged match.",
+   "tags": ["marriage", "astrology", "hindu", "ritual"]
+  },
+  {
+   "name": "Tiwi prenatal betrothal",
+   "where": "Tiwi Islands, Northern Territory, Australia (Tiwi)",
+   "region": "Oceania",
+   "when": "Historical (to mid-20th century)",
+   "type": "marriage",
+   "what": "Historically, Tiwi girls were promised in marriage at birth, or even before they were born, to much older men, while older widows remarried immediately at their husband's graveside, often to younger men. Anthropologists C. W. M. Hart and Arnold Pilling documented in the 1920s that every female was legally married from infancy until death.",
+   "why": "Tiwi belief held that spirits impregnated women only if they had a husband, so an unmarried female was a social impossibility. Senior men used infant betrothals and widow remarriages to build lifelong political alliances and secure food from younger wives.",
+   "tags": ["marriage", "alliance", "historical", "indigenous"]
+  },
+  {
+   "name": "Tisese (Mosuo walking marriage)",
+   "where": "Lugu Lake, Yunnan and Sichuan, China (Mosuo)",
+   "region": "East Asia",
+   "when": "Ongoing",
+   "type": "kinship",
+   "what": "Mosuo men and women do not wed or share a home as spouses; instead, a man walks to his partner's house at night and returns to his mother's household before sunrise. Children belong strictly to the mother's clan and are raised by their mother, grandmother and maternal uncles, while fathers have no legal or financial duty to them.",
+   "why": "Matrilineal households keep land, labour and inheritance undivided under a senior woman (dabu) instead of splitting farms among sons. Because partnerships rest on affection rather than property, either person can end a walking marriage simply by refusing to open the door.",
+   "tags": ["kinship", "matrilineal", "marriage", "household"]
+  },
+  {
+   "name": "Nyinba fraternal polyandry",
+   "where": "Humla, northwestern Nepal (Nyinba)",
+   "region": "South & West Asia",
+   "when": "Historical to declining",
+   "type": "kinship",
+   "what": "Two, three or even four brothers marry a single wife together in one wedding and share one house, farm and herd. The eldest brother holds formal authority, while all brothers share sexual access and raise the children together, who often know their biological father but treat all of the brothers as dads.",
+   "why": "High-altitude Himalayan valleys hold very little arable soil; if brothers married separately and divided the family plot, each share would be too small to feed a household. Polyandry keeps the estate intact and pools male labour for farming, herding and long-distance salt trade.",
+   "tags": ["kinship", "polyandry", "land", "himalaya"]
+  },
+  {
+   "name": "Partible paternity",
+   "where": "Amazonia and Venezuela (Barí, Aché and Kulina)",
+   "region": "Americas",
+   "when": "Historical to ongoing",
+   "type": "kinship",
+   "what": "Several lowland South American peoples believe a foetus is formed cumulatively from the semen of more than one man during pregnancy. An expectant mother names a primary husband and one or more secondary fathers, each of whom brings her meat and fish and later helps raise the child.",
+   "why": "Anthropologist Stephen Beckerman's study of 822 Barí pregnancies found that children with a secondary father were significantly more likely to reach age 15 than those with only one. Sharing paternity works as a food-security and childcare safety net where hunters can die young.",
+   "tags": ["kinship", "paternity", "survival", "amazon"]
+  },
+  {
+   "name": "Nuer woman-to-woman marriage",
+   "where": "South Sudan (Nuer)",
+   "region": "Africa",
+   "when": "Historical to ongoing",
+   "type": "kinship",
+   "what": "A wealthy or barren Nuer woman can pay bridewealth in cattle to marry another woman, becoming her legal 'husband' within the clan. The female husband chooses a male relative or friend to father children with her wife, and those children carry the female husband's lineage name and inherit her cattle.",
+   "why": "Documented by E. E. Evans-Pritchard in the 1930s, the custom solves the crisis of dying without heirs in a patrilineal society. Because legal fatherhood is defined by who pays the cattle rather than biology, a childless woman can secure her own lineage and old-age care.",
+   "tags": ["kinship", "lineage", "cattle", "inheritance"]
+  },
+  {
+   "name": "Burrnesha (Albanian sworn virgins)",
+   "where": "Northern Albania, Kosovo and Montenegro (Gheg Albanians)",
+   "region": "Europe",
+   "when": "15th century to nearly extinct",
+   "type": "kinship",
+   "what": "Under the traditional Kanun law code, a woman could swear a lifelong vow of celibacy before twelve village elders, cut her hair, wear men's clothes and take a male name. From that day she was treated legally and socially as a man, allowed to inherit land, carry a rifle, smoke, drink raki and head her household.",
+   "why": "In mountain clans depleted by blood feuds, a household with no surviving men risked losing its land and standing. Becoming a burrnesha also offered an honourable exit from an unwanted arranged marriage without sparking a vendetta; only a handful of elderly sworn virgins remain alive.",
+   "tags": ["kinship", "gender", "vow", "inheritance"]
+  },
+  {
+   "name": "Trobriand maternal-uncle kinship",
+   "where": "Trobriand Islands, Papua New Guinea (Trobrianders)",
+   "region": "Oceania",
+   "when": "Historical to ongoing",
+   "type": "kinship",
+   "what": "Documented by Bronisław Malinowski in the 1910s, Trobriand Islanders traditionally denied that men played any biological role in conception, teaching that an ancestral spirit (baloma) entered the mother's womb. Because a father was regarded as an outsider to his children's clan, a boy inherited land, magic and rank from his mother's brother, while his biological father acted as an affectionate playmate with no legal authority.",
+   "why": "Strict matrilineal descent keeps clan property inside the mother's bloodline and separates discipline from affection. Modern schooling has changed biological beliefs, but the maternal uncle's legal and ceremonial role still shapes island life.",
+   "tags": ["kinship", "matrilineal", "ancestors", "inheritance"]
+  },
+  {
+   "name": "Mukoyōshi (adult son-in-law adoption)",
+   "where": "Japan (Japanese)",
+   "region": "East Asia",
+   "when": "Edo period to ongoing",
+   "type": "kinship",
+   "what": "More than 90 per cent of legal adoptions in Japan, tens of thousands each year, are of adult men in their 20s and 30s rather than children. A family with no sons, or with an unsuited son, adopts a daughter's husband or a promising manager as their legal heir so he takes their surname and inherits the family business.",
+   "why": "Keeping a firm or estate inside the family name matters more than strict bloodline. Major companies such as Suzuki, Kikkoman and centuries-old inns have relied on mukoyōshi to pass leadership to capable outsiders without losing family continuity.",
+   "tags": ["kinship", "adoption", "business", "inheritance"]
+  }
+ ],
+ "patterns": {
+  "intro": "Extreme rites of passage rarely exist for shock value. Almost every one solves a practical anxiety about survival, property, loyalty or who pays the cost of raising children.",
+  "sections": [
+   {
+    "h": "The forces behind extreme rites",
+    "items": [
+     {
+      "b": "Land and inheritance pressure",
+      "t": "When farmland or family businesses cannot be split without ruining everyone, kinship bends to keep the estate whole: Nyinba fraternal polyandry, Mosuo walking marriage, Albanian sworn virgins and Japanese mukoyōshi all protect an undivided household."
+     },
+     {
+      "b": "High infant mortality",
+      "t": "Where babies often died in their first year, societies built spiritual armour around them: Balinese Nyabutan, Mongolian ugly names, Maasai spitting blessings and Indian shrine baby tossing all try to outsmart misfortune."
+     },
+     {
+      "b": "Costly signals of loyalty",
+      "t": "A rite that hurts cannot be faked. Bullet ant gloves, Sepik crocodile scarification, Fulani Sharo and German Mensur prove in public that an initiate can keep composure under pain and will not break in a crisis."
+     },
+     {
+      "b": "Legal fiction over biology",
+      "t": "Kinship is a social contract, not just DNA. Nuer woman-to-woman marriage, Inuit Atiq naming, Trobriand maternal-uncle descent and Amazonian partible paternity all rewrite who counts as a father, mother or heir."
+     },
+     {
+      "b": "Safe valves for courtship and exit",
+      "t": "Strict family rules create pressure, so cultures invent licensed workarounds: Kreung love huts, colonial bundling, Kickapoo whistled courtship and Mauritanian divorce celebrations let people choose or leave partners without tearing the village apart."
+     },
+     {
+      "b": "Workarounds for taboo and fate",
+      "t": "When a spiritual rule blocks normal life, ritual supplies a loophole. Indian Kumbh Vivah marries off a bad horoscope to a tree, and Chinese ghost marriage gives an unmarried dead relative a seat on the family altar."
+     }
+    ]
+   },
+   {
+    "h": "How to invent a believable rite of passage for a fictional world",
+    "items": [
+     {
+      "b": "Start with the resource bottleneck",
+      "t": "Ask what is scarce in your setting: arable terraces, fresh water, hunters, heirs or fuel. Nyinba polyandry came from tiny mountain plots, and New England bundling came from cold winters and scarce firewood."
+     },
+     {
+      "b": "Use the three classic stages",
+      "t": "Anthropologist Arnold van Gennep showed that rites almost always separate the person from normal life, put them in a strange in-between state with special rules, and then bring them back with a new status (like Xhosa Ulwaluko or the Apache Sunrise Dance)."
+     },
+     {
+      "b": "Leave a mark or change a name",
+      "t": "A lasting physical or social sign makes the transition irreversible: filed teeth (Mepandes), crocodile scars (Sepik), a cheek scar (Mensur) or inheriting a dead elder's name (Atiq)."
+     },
+     {
+      "b": "Build in a loophole",
+      "t": "Real people bend strict rules instead of breaking them. Give your culture a respectable escape hatch, like marrying a tree to dodge a curse (Kumbh Vivah) or adopting a grown son-in-law to save a dynasty (Mukoyōshi)."
+     },
+     {
+      "b": "Show who pays and who complains",
+      "t": "Rites are expensive and controversial. Mention families saving for years for an Apache Sunrise Dance, Balinese cousins pooling costs for tooth filing, or young people dropping the Tidong bathroom ban."
+     },
+     {
+      "b": "Make it fade or adapt",
+      "t": "Nothing makes a custom feel real like a generation gap: elders defending secrecy while mobile phones, schools or new laws quietly replace it, just as happened to Bhutan's Bomena and the Sambia men's houses."
+     }
+    ]
+   }
+  ]
+ }
+}

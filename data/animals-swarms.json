@@ -1,0 +1,325 @@
+{
+ "category": "swarms",
+ "title": "Mass spectacles",
+ "intro": "Living things doing something together, in numbers or in rhythm, that looks like weather or magic: skies that pulse, roads that turn red, forests that flash in time.",
+ "entries": [
+  {
+   "name": "Synchronous fireflies",
+   "where": "Elkmont, Great Smoky Mountains, USA; mangrove rivers of Malaysia and Thailand",
+   "what": "Thousands of fireflies flash together in rhythm, so the whole forest or riverbank blinks on and off like a heartbeat. In Southeast Asia, whole trees pulse as one.",
+   "cause": "Each male adjusts his flash to his neighbours' to attract females, so the pattern spreads through the swarm.",
+   "folklore": "In Japan, fireflies are souls of the dead, and one species is named Heike-botaru after the samurai clan destroyed in 1185. In much of Southeast Asia firefly trees are thought to hold spirits.",
+   "tags": [
+    "light",
+    "swarm",
+    "courtship"
+   ]
+  },
+  {
+   "name": "Red crab migration",
+   "where": "Christmas Island, Indian Ocean",
+   "what": "Tens of millions of bright red crabs pour out of the forest and march to the sea, covering roads, homes and cliffs. They spawn on one exact night, timed to the moon and tide.",
+   "cause": "The first rains of the wet season trigger the march, and the moon phase sets the spawning night so eggs hatch on a receding high tide.",
+   "folklore": "Little recorded folklore; the island has no native people. Roads close and locals rake crabs aside.",
+   "tags": [
+    "migration",
+    "swarm"
+   ]
+  },
+  {
+   "name": "Starling murmurations",
+   "where": "Winter roosts across Europe: Rome, Gretna Green, Danish marshes (sort sol, the black sun)",
+   "what": "Hundreds of thousands of starlings swirl at dusk in one shape-shifting cloud that folds, splits and pours like smoke. The Danish name means the black sun.",
+   "cause": "Each bird tracks about seven neighbours, so changes in direction ripple through the flock; it likely protects against falcons.",
+   "folklore": "Roman augurs read the flight of birds to tell the future, and large flocks were seen as messages from the gods.",
+   "tags": [
+    "swarm",
+    "flight"
+   ]
+  },
+  {
+   "name": "Periodical cicadas",
+   "where": "Eastern United States",
+   "what": "After 13 or 17 years underground, billions of red-eyed cicadas emerge in the same few weeks, coating trees and filling the air with a deafening drone. Then they vanish for another generation.",
+   "cause": "Their prime-number life cycles may help them avoid predators that follow shorter cycles; mass emergence overwhelms birds.",
+   "folklore": "Early colonists took them for the locusts of Exodus. A dark W pattern on the wings was read as a sign of coming war.",
+   "tags": [
+    "swarm",
+    "cycles"
+   ]
+  },
+  {
+   "name": "Monarch overwintering",
+   "where": "Fir forests of Michoacán and the State of Mexico, Mexico",
+   "what": "Millions of orange butterflies cover trees so densely that branches bend under them, and their wings sound like rain. They arrive after a journey of up to 4,000 km.",
+   "cause": "Monarchs migrate from Canada and the US to a cool, sheltered forest for the winter, navigating by the sun and the earth's magnetic field.",
+   "folklore": "They arrive around 1 and 2 November, Day of the Dead, and local Mazahua and Purépecha people say they are the souls of the dead returning.",
+   "tags": [
+    "migration",
+    "swarm"
+   ]
+  },
+  {
+   "name": "Spider ballooning (angel hair)",
+   "where": "Worldwide; dramatic events in Wagga Wagga and Goulburn Valley, Australia, after floods",
+   "what": "Fields and fences are blanketed with shining silk, and threads drift down from a clear sky. Millions of tiny spiders travel through the air on their silk.",
+   "cause": "Spiders release silk lines that catch the wind and the earth's electric field, lifting them sometimes kilometres high.",
+   "folklore": "Old English gossamer may come from 'goose summer', the autumn season when it appeared. Falling silk has been taken as angel hair, a sign from heaven, or residue from UFOs.",
+   "tags": [
+    "flight",
+    "migration"
+   ]
+  },
+  {
+   "name": "Jatinga bird phenomenon",
+   "where": "Jatinga village, Dima Hasao, Assam, India",
+   "what": "On foggy, moonless nights late in the monsoon, birds of many species fly toward village lights and crash or land dazed. Villagers once killed them in large numbers.",
+   "cause": "Likely birds disoriented by fog and wind, drawn to lights in a mountain pass. The exact reason this valley is affected is not fully understood.",
+   "folklore": "Villagers believed the birds were spirits flying down from the sky, often called bird suicide by the press.",
+   "tags": [
+    "flight",
+    "death",
+    "mystery"
+   ]
+  },
+  {
+   "name": "The sardine run",
+   "where": "Wild Coast and KwaZulu-Natal, South Africa, May to July",
+   "what": "Billions of pilchards form shoals several kilometres long and tens of metres deep, moving north along the coast. Thousands of dolphins, sharks, whales and diving gannets converge on the shoals, turning the sea into a boiling cauldron.",
+   "cause": "A cool winter current pushes north along the coast, letting cold-water sardines expand into subtropical waters; predators herd them into tight bait balls near the surface.",
+   "folklore": "Locals call it the greatest shoal on Earth. When shoals beach themselves in the frenzy, people wade in with baskets and shirts to scoop up free fish.",
+   "tags": [
+    "migration",
+    "swarm",
+    "ocean"
+   ]
+  },
+  {
+   "name": "Radar-sized mayfly hatches",
+   "where": "Upper Mississippi River and Lake Erie, USA, June and July",
+   "what": "Billions of burrowing mayflies emerge from river mud on warm summer evenings in clouds so dense they show up on weather radar like heavy thunderstorms. They pile ankle-deep under streetlights, make bridges slippery, and die within a day or two.",
+   "cause": "Nymphs spend one to two years in clean riverbed mud before rising together on warm, calm nights so predators cannot eat them all before they mate.",
+   "folklore": "River towns sometimes clear dead mayflies with snowploughs. Because the insects need clean water, their return to Lake Erie in the 1990s was read as a sign the lake was healing.",
+   "tags": [
+    "swarm",
+    "flight",
+    "cycles",
+    "death"
+   ]
+  },
+  {
+   "name": "Desert locust plagues",
+   "where": "East Africa, the Middle East and South Asia",
+   "what": "Normally shy solitary grasshoppers transform in colour and behaviour into swarms of billions that darken the sky and strip every leaf from a field in minutes. A single swarm in Kenya in 2020 was estimated at about 2,400 square km.",
+   "cause": "Unusual rain in desert breeding grounds packs locusts close together; touching each other's hind legs triggers a surge of serotonin that turns them social, brightly coloured and hungry to migrate.",
+   "folklore": "Locusts are the eighth plague of Egypt in Exodus, and across Africa and Asia they have been feared for millennia as divine punishment and bringers of famine.",
+   "tags": [
+    "swarm",
+    "flight",
+    "plague"
+   ]
+  },
+  {
+   "name": "The Serengeti migration",
+   "where": "Serengeti, Tanzania, and Masai Mara, Kenya",
+   "what": "About 1.5 million blue wildebeest, joined by hundreds of thousands of zebras and gazelles, walk a yearly loop of roughly 800 km across the plains. At the Mara River, tens of thousands plunge into crocodile-filled water together, raising clouds of dust and spray.",
+   "cause": "The herds follow seasonal rain and fresh grass, driven by the minerals in the short-grass plains where hundreds of thousands of calves are born within a few weeks.",
+   "folklore": "For pastoralist peoples of East Africa the moving herds marked the turning of the rains and the rhythm of the year.",
+   "tags": [
+    "migration",
+    "swarm",
+    "cycles"
+   ]
+  },
+  {
+   "name": "Bracken Cave bat emergence",
+   "where": "Bracken Cave, near San Antonio, Texas, USA, March to October",
+   "what": "Around 15 to 20 million Mexican free-tailed bats spiral out of a single limestone cave at dusk in a dark ribbon that takes hours to empty and shows up on weather radar. Together they eat an estimated 100 to 200 tonnes of insects in one night.",
+   "cause": "Female bats migrate north from Mexico each spring to raise their pups in the warm, humid cave, leaving in one dense stream to confuse hawks and owls waiting outside.",
+   "folklore": "In Mesoamerican tradition, bats were creatures of the underworld and night; in Texas, guano miners once worked the cave before conservationists turned it into a protected reserve.",
+   "tags": [
+    "swarm",
+    "flight",
+    "migration"
+   ]
+  },
+  {
+   "name": "Bioluminescent bays",
+   "where": "Mosquito Bay, Vieques, Puerto Rico; Gippsland Lakes, Australia; Toyama Bay, Japan",
+   "what": "Every paddle stroke, breaking wave or swimming fish lights the dark water electric blue, leaving glowing trails behind boats. In Mosquito Bay, millions of glowing organisms can pack into a single litre of water.",
+   "cause": "Tiny single-celled algae called dinoflagellates flash blue when disturbed, likely to startle predators or attract larger fish to eat whatever is disturbing them. In Toyama Bay, the glow comes from millions of firefly squid rising to spawn.",
+   "folklore": "Spanish sailors in Puerto Rico reportedly feared the glowing bays as the work of the Devil and tried to block their channels with boulders.",
+   "tags": [
+    "light",
+    "ocean",
+    "swarm"
+   ]
+  },
+  {
+   "name": "Coral mass spawning",
+   "where": "Great Barrier Reef, Australia, mostly November and December",
+   "what": "Over a few nights after a late-spring full moon, hundreds of coral species release trillions of pink and white egg-and-sperm bundles at the same time. The sea fills with an upside-down snowstorm, and slicks of coral spawn drift on the surface for kilometres.",
+   "cause": "Warming sea temperatures, lunar cycles and the timing of sunset synchronise the corals so eggs and sperm meet in open water and overwhelm hungry fish. The event was only discovered by scientists in 1981.",
+   "folklore": "Little recorded folklore, because it happens underwater at night and went unnoticed by western science until the late 20th century.",
+   "tags": [
+    "ocean",
+    "cycles",
+    "courtship"
+   ]
+  },
+  {
+   "name": "Army ant swarms and death spirals",
+   "where": "Rainforests of Central and South America",
+   "what": "Columns of up to half a million blind army ants sweep across the forest floor, tearing apart insects and small animals while flocks of antbirds follow above to catch what flees. Occasionally a lost foraging column loops back on itself into an 'ant mill', marching in a circle until the ants die of exhaustion.",
+   "cause": "Each ant follows the scent trail of the ant ahead of it; normally this keeps the raid organised, but if a trail closes into a loop, no single ant can break the pattern.",
+   "folklore": "Naturalist William Beebe described a giant ant mill in Guyana in 1921 that lasted two days and measured about 365 metres around, turning the death spiral into a popular metaphor for blind conformity.",
+   "tags": [
+    "swarm",
+    "death"
+   ]
+  },
+  {
+   "name": "Bogong moth migration",
+   "where": "Southeastern Australia and the caves of the Australian Alps",
+   "what": "Each spring, billions of brown moths fly up to 1,000 km from hot inland plains to cool granite caves in the Snowy Mountains, tiling the rock walls like roof shingles at up to 17,000 moths per square metre. Occasionally winds blow millions off course into Canberra, coating Parliament House.",
+   "cause": "The moths escape summer heat by entering a dormant state in alpine caves, navigating at night by the earth's magnetic field and the stars. Numbers have dropped sharply in recent decades.",
+   "folklore": "For thousands of years, Aboriginal groups travelled from across the region each summer to gather in the mountains for feasts, ceremonies and trade fuelled by roasted Bogong moths.",
+   "tags": [
+    "migration",
+    "flight",
+    "swarm"
+   ]
+  },
+  {
+   "name": "Snow goose blizzards",
+   "where": "Central and Mississippi flyways, North America; Bosque del Apache, New Mexico",
+   "what": "Flocks of up to a million white geese blanket marshes and fields like fresh snow, then lift off all at once in a deafening roar that blocks out the sky. Their populations have grown so large that they have stripped parts of their Arctic tundra breeding grounds bare.",
+   "cause": "Expanding winter grain farms along their migration routes gave the geese abundant food, letting millions survive winter and travel together in vast, noisy flocks.",
+   "folklore": "Known to hunters and birdwatchers as the 'white tornado', the sudden liftoff of tens of thousands of geese at dawn has become an autumn ritual at wildlife refuges across the American West.",
+   "tags": [
+    "migration",
+    "flight",
+    "swarm"
+   ]
+  },
+  {
+   "name": "Lake Natron flamingos",
+   "where": "Lake Natron, northern Tanzania",
+   "what": "Up to two million lesser flamingos gather on a scorching, blood-red soda lake to breed, turning the shoreline bright pink and filling the air with a constant honking din. Roughly three-quarters of the world's lesser flamingos are born here.",
+   "cause": "The lake's caustic, salty water is deadly to most animals, keeping jackals and hyenas away from the mud nests while feeding the red cyanobacteria the flamingos eat.",
+   "folklore": "Photos of other birds calcified by the alkaline water earned Lake Natron a modern reputation as a lake that turns animals to stone, though the birds died first and were preserved by the salts afterwards.",
+   "tags": [
+    "migration",
+    "courtship",
+    "swarm"
+   ]
+  },
+  {
+   "name": "Mass jellyfish blooms",
+   "where": "Sea of Japan (Nomura's jellyfish); Mediterranean and coastal seas worldwide",
+   "what": "Millions of jellyfish suddenly pack coastal waters, clogging fishing nets and shutting down power station cooling intakes. In Japan, giant Nomura's jellyfish up to two metres wide and 200 kg each have swamped and even capsized small trawlers.",
+   "cause": "Warmer seas, overfishing of their predators and competitors, and artificial structures that give jellyfish polyps places to grow all help trigger sudden population explosions, though the exact mix of causes is still debated.",
+   "folklore": "In Japan, fishermen dread the sudden summer arrival of Echizen kurage as a sea plague that tears nets and spoils entire catches.",
+   "tags": [
+    "swarm",
+    "ocean",
+    "plague"
+   ]
+  },
+  {
+   "name": "Synchronised bamboo flowering and mautam",
+   "where": "Mizoram, northeast India, and western Myanmar",
+   "what": "Every 48 years, vast forests of Melocanna baccifera bamboo flower, drop mountains of pear-sized fruit and then die all at once. Black rat populations explode on the feast, then turn on rice fields and grain stores, causing devastating famine.",
+   "cause": "Mast seeding: flowering together once in half a century overwhelms seed-eating animals so enough bamboo seedlings survive to replace the dying forest.",
+   "folklore": "The Mizo people call it mautam, meaning 'bamboo death'. During the 1958 to 1959 famine, frustration with the government's failure to prepare sparked a 20-year insurgency in Mizoram.",
+   "tags": [
+    "cycles",
+    "plague",
+    "death"
+   ]
+  },
+  {
+   "name": "Pacific salmon runs",
+   "where": "Rivers of Alaska, British Columbia, the Pacific Northwest and Kamchatka",
+   "what": "Millions of salmon leave the ocean and fight their way hundreds of kilometres upriver, leaping waterfalls and turning streams red with their spawning bodies. After laying and fertilising eggs, almost every Pacific salmon dies, feeding bears, eagles and even the riverbank trees.",
+   "cause": "Salmon navigate back to the exact stream where they hatched using the earth's magnetic field at sea and the chemical smell of their home water in rivers.",
+   "folklore": "First Nations along the Pacific Northwest coast hold First Salmon ceremonies to honour the fish, returning bones to the river so the salmon people will come back the next year.",
+   "tags": [
+    "migration",
+    "cycles",
+    "death"
+   ]
+  },
+  {
+   "name": "The vanished Rocky Mountain locust",
+   "where": "Great Plains of North America, 1875",
+   "what": "In 1875 a single swarm estimated at 3.5 trillion insects crossed the American West, roughly 2,900 km long and 180 km wide, eating crops, wool off sheep's backs and even the wooden handles of pitchforks. Within thirty years, the species was completely extinct.",
+   "cause": "Between outbreaks, the locusts retreated to fertile river valleys in the Rockies to lay eggs; when settlers ploughed and irrigated those exact valleys in the late 1800s, they accidentally destroyed the insect's only refuges.",
+   "folklore": "Pioneers called 1874 the Grasshopper Year and told stories of trains stopped by crushed insects greasing the rails. Its sudden disappearance puzzled scientists for a century until entomologists found frozen specimens in Montana glaciers.",
+   "tags": [
+    "swarm",
+    "plague",
+    "mystery"
+   ]
+  }
+ ],
+ "patterns": {
+  "intro": "Mass spectacles look like magic or weather, but most follow a few blunt biological rules: safety in numbers, sudden abundance, and simple local signals copied millions of times. A writer can use the same logic to build a convincing crowd of creatures.",
+  "sections": [
+   {
+    "h": "Why living things act in millions",
+    "items": [
+     {
+      "b": "Swamping the predators.",
+      "t": "If everyone emerges, spawns or hatches on the same night, predators eat their fill and most of the crowd survives. Periodical cicadas, mayfly hatches, coral mass spawning and bamboo mautam all rely on this maths."
+     },
+     {
+      "b": "No leader is needed.",
+      "t": "Starlings track about seven neighbours, fireflies copy the flash beside them, and army ants follow the scent in front. Huge, eerie patterns emerge from one tiny rule repeated a million times."
+     },
+     {
+      "b": "One clock sets the whole crowd off.",
+      "t": "Moonlight, tides, first rains or water temperature act as a starting gun across hundreds of kilometres. Red crabs wait for a receding high tide, and corals watch the late-spring full moon."
+     },
+     {
+      "b": "Following a moving feast or a safe refuge.",
+      "t": "Millions move together because food or shelter exists in only one place at a time. Wildebeest chase the rain, Bogong moths pack into cool alpine caves, and flamingos gather on a caustic lake no predator can cross."
+     },
+     {
+      "b": "Crowding can flip a switch in the body.",
+      "t": "Desert locusts are solitary grasshoppers until rain pushes them together, when touching legs literally rewires their brains and colours into a marching swarm."
+     },
+     {
+      "b": "One-way journeys end in spectacle.",
+      "t": "When a species spends its whole life building toward one final event, the scale becomes staggering. Pacific salmon, mayflies and dying bamboo forests all trade individual survival for one huge pulse of renewal."
+     }
+    ]
+   },
+   {
+    "h": "How to invent a believable mass spectacle",
+    "items": [
+     {
+      "b": "Pick a real trigger from the calendar.",
+      "t": "Tie your swarm to a specific weather shift, moon phase or multi-year cycle: the first frost, a 19-year drought, or the night the river ice breaks. Concrete timing makes a spectacle feel observed rather than convenient."
+     },
+     {
+      "b": "Give it a human side effect.",
+      "t": "Real swarms disrupt daily life in odd, practical ways: snowploughs clearing mayflies, roads closed for red crabs, trains slipping on crushed locusts, or rice famines after bamboo flowers. One mundane consequence sells the scale."
+     },
+     {
+      "b": "Include the followers.",
+      "t": "No huge gathering happens alone. Dolphins and gannets trail the sardine run, antbirds shadow army ants, and bears wait for salmon; adding the predators or scavengers makes the ecology feel complete."
+     },
+     {
+      "b": "Let the rule break occasionally.",
+      "t": "Simple swarm instincts can go eerily wrong: army ants trapped in a death spiral, Bogong moths blown onto Parliament House, or birds crashing into Jatinga's lights. A flaw in the instinct feels more real than perfection."
+     },
+     {
+      "b": "Leave a mark after they go.",
+      "t": "Strong spectacles change the landscape even when the creatures vanish: silk-draped fields, pink coral slicks, stripped tundra or dead fish fertilising a forest. Give locals something to sweep up, harvest or fear when it is over."
+     }
+    ]
+   }
+  ]
+ }
+}
