@@ -1,0 +1,369 @@
+{
+  "category": "land",
+  "title": "Land animals",
+  "intro": "Mammals, reptiles, amphibians and flightless birds that break bones for weapons, carry their dead, get drunk and change sex. Every entry is documented; doubtful or folkloric claims are marked as such.",
+  "entries": [
+    {
+      "name": "Hairy frog",
+      "latin": "Trichobatrachus robustus",
+      "where": "Central Africa, forest streams",
+      "behavior": "Breaks its own toe bones to make claws.",
+      "detail": "When grabbed, the frog seems to snap the tips of its toe bones, which then pierce through the skin as sharp claws. Breeding males also grow hair-like skin strands along their sides. How the claws are retracted, or whether the wound simply heals, is not yet known.",
+      "why": "Hidden weapons surprise predators. The hairs likely help males breathe while guarding eggs underwater.",
+      "tags": ["defense", "extreme-body"]
+    },
+    {
+      "name": "Iberian ribbed newt",
+      "latin": "Pleurodeles waltl",
+      "where": "Spain, Portugal and Morocco, ponds",
+      "behavior": "Pushes its ribs out through its skin as poisoned spikes.",
+      "detail": "When attacked, the newt rotates its ribs forward until the sharp tips break through the skin. The tips pass through poison glands on the way out. The wounds heal quickly afterwards.",
+      "why": "A mouthful of poisoned spikes teaches predators fast. Strong immunity and regeneration make the self-injury affordable.",
+      "tags": ["defense", "extreme-body", "regeneration"]
+    },
+    {
+      "name": "Texas horned lizard",
+      "latin": "Phrynosoma cornutum",
+      "where": "Southwestern USA and Mexico, desert",
+      "behavior": "Squirts blood from its eyes at coyotes.",
+      "detail": "Raising blood pressure in its head, the lizard bursts tiny vessels near the eyes and shoots a jet of blood up to about a meter. The blood contains chemicals that dogs and coyotes find foul. It rarely uses the trick on birds, which are not deterred.",
+      "why": "The response is tuned to canine predators. Ant toxins in its diet probably make the blood distasteful.",
+      "tags": ["defense", "extreme-body"]
+    },
+    {
+      "name": "Eastern hognose snake",
+      "latin": "Heterodon platirhinos",
+      "where": "Eastern North America",
+      "behavior": "Overacts its own death and insists on it.",
+      "detail": "First it flattens its neck like a cobra and hisses. If that fails, it writhes, rolls on its back, opens its mouth, lets the tongue hang, releases musk and sometimes bleeds from the mouth. Turn it right side up and it flips back over.",
+      "why": "Many predators avoid dead prey that might be diseased. Its script is rigid, which is why it gives itself away.",
+      "tags": ["deception", "defense", "death"]
+    },
+    {
+      "name": "Spotted hyena",
+      "latin": "Crocuta crocuta",
+      "where": "Sub-Saharan Africa, savanna",
+      "behavior": "Females give birth through a pseudo-penis.",
+      "detail": "Females have an enlarged clitoris that looks like a penis, through which they mate and give birth. First births are dangerous, and many firstborn cubs suffocate. Cubs are born with teeth and often fight, sometimes to the death.",
+      "why": "High hormone levels in the womb produce female dominance and the unusual anatomy. Why it evolved is still debated.",
+      "tags": ["extreme-body", "sex", "cruelty"]
+    },
+    {
+      "name": "Naked mole-rat",
+      "latin": "Heterocephalus glaber",
+      "where": "East Africa, underground",
+      "behavior": "A mammal colony with a queen, dialects and no need for oxygen.",
+      "detail": "Colonies are ruled by one breeding queen, like ants. Each colony has its own vocal dialect, learned from the queen, which weakens if she dies. They can survive 18 minutes without oxygen by switching to fructose metabolism, rarely get cancer and live over 30 years.",
+      "why": "Crowded tunnels are low in oxygen. Cooperative digging in hard soil makes a huge group necessary.",
+      "tags": ["cooperation", "extreme-body", "communication"]
+    },
+    {
+      "name": "Asian elephant",
+      "latin": "Elephas maximus",
+      "where": "North Bengal, India, tea gardens",
+      "behavior": "Reportedly buries dead calves, legs up, in ditches.",
+      "detail": "A 2024 report described five cases where calves were found buried in irrigation ditches, with herds heard trumpeting nearby. African elephants are also known to touch and inspect the bones of their dead. The burial interpretation comes from indirect evidence and is debated.",
+      "why": "Elephants have strong family bonds and long memories. Whether this is grief or practical concealment is unknown.",
+      "tags": ["death", "parenting"]
+    },
+    {
+      "name": "West African chimpanzee",
+      "latin": "Pan troglodytes verus",
+      "where": "Guinea, Liberia, Ivory Coast, forest",
+      "behavior": "Throws rocks at sacred-looking trees, building cairns.",
+      "detail": "Camera traps caught chimps hurling stones at specific trees, often with a pant hoot display. Stones pile up in hollows like cairns. The behaviour was found only in some groups.",
+      "why": "It may be a display, a way to mark territory or something ritual-like. Its purpose is unknown.",
+      "tags": ["tools", "communication"]
+    },
+    {
+      "name": "Gelada",
+      "latin": "Theropithecus gelada",
+      "where": "Ethiopian highlands",
+      "behavior": "Mothers carry dead infants for days.",
+      "detail": "Mothers carry dead infants, grooming and protecting them, until the body decays. Chimpanzees in Guinea carried dead infants for weeks as they mummified. Group members show interest but rarely interfere.",
+      "why": "It may reflect grief, the bond's slow breaking or uncertainty about death. It is still being researched.",
+      "tags": ["death", "parenting"]
+    },
+    {
+      "name": "Sumatran orangutan",
+      "latin": "Pongo abelii",
+      "where": "Sumatra, Indonesia",
+      "behavior": "Treated a face wound with a medicinal plant.",
+      "detail": "In 2022 a male called Rakus chewed leaves of a vine known for medicinal use and applied the juice to a wound. He then covered it with the paste. The wound closed within days.",
+      "why": "The plant has anti-inflammatory compounds. It is the first recorded case of a wild animal treating a wound with a known medicinal plant.",
+      "tags": ["tools", "regeneration"]
+    },
+    {
+      "name": "White-faced capuchin",
+      "latin": "Cebus capucinus",
+      "where": "Costa Rica, dry forest",
+      "behavior": "Pokes fingers into friends' eye sockets as a bonding ritual.",
+      "detail": "In one population, monkeys slide a finger between a partner's eyeball and eyelid, and hold it there. Other rituals include fingers in each other's nostrils and passing a tuft of hair from mouth to mouth. These rituals appear, spread and vanish over years.",
+      "why": "Risky rituals may test trust. They are social traditions, not instincts.",
+      "tags": ["communication", "play", "cooperation"]
+    },
+    {
+      "name": "Bearded capuchin",
+      "latin": "Sapajus libidinosus",
+      "where": "Brazil, Serra da Capivara",
+      "behavior": "Accidentally makes stone age tools.",
+      "detail": "Capuchins smash stones together and lick the powder, perhaps for minerals. The breakage produces sharp flakes that look like early human tools. The monkeys ignore the flakes.",
+      "why": "This shows tool-like objects can emerge without intent. It complicates archaeology.",
+      "tags": ["tools"]
+    },
+    {
+      "name": "African crested rat",
+      "latin": "Lophiomys imhausi",
+      "where": "East Africa, forest",
+      "behavior": "Paints itself with arrow poison.",
+      "detail": "The rat chews bark of the poison arrow tree and smears the saliva onto special hollow hairs on its flanks. Dogs that attacked rats fell ill or died. The rat appears immune.",
+      "why": "Specialized hairs soak up toxin like a wick. It parts its fur to show a black-and-white warning stripe.",
+      "tags": ["defense", "tools", "extreme-body"]
+    },
+    {
+      "name": "Slow loris",
+      "latin": "Nycticebus",
+      "where": "South and Southeast Asia",
+      "behavior": "A venomous primate with poison in its elbows.",
+      "detail": "A gland on the inner elbow secretes oil that mixes with saliva to make venom. Lorises bite each other in territorial fights, leaving festering wounds. Raising arms over the head may mimic a cobra, but that remains a hypothesis.",
+      "why": "Venom likely evolved for fights and defense. Slow movement makes chemical weapons useful.",
+      "tags": ["defense", "extreme-body", "mimicry"]
+    },
+    {
+      "name": "Star-nosed mole",
+      "latin": "Condylura cristata",
+      "where": "Northeastern North America, wetlands",
+      "behavior": "Identifies and eats prey faster than the eye can follow.",
+      "detail": "Its nose has 22 fleshy rays packed with touch receptors. It can find, identify and swallow prey in a fraction of a second. Underwater, it blows bubbles and sniffs them back in to smell.",
+      "why": "Small prey is barely worth eating, so speed matters. The star is a touch organ more sensitive than a hand.",
+      "tags": ["senses", "hunting", "extreme-body"]
+    },
+    {
+      "name": "Komodo dragon",
+      "latin": "Varanus komodoensis",
+      "where": "Indonesia, islands",
+      "behavior": "Females make babies without males, and they are all sons.",
+      "detail": "Two zoo females in the UK laid eggs that hatched with no male present. All offspring are male, because of how lizard sex chromosomes work. Virgin birth has been confirmed in other large reptiles too.",
+      "why": "Colonizing females can found new populations alone. Sons can later mate with their mothers.",
+      "tags": ["sex", "extreme-body"]
+    },
+    {
+      "name": "Central bearded dragon",
+      "latin": "Pogona vitticeps",
+      "where": "Inland Australia, desert",
+      "behavior": "Heat turns genetic males into egg-laying females.",
+      "detail": "Genetic males incubated at high temperatures hatch as females. Wild populations already contain such sex-reversed females. They lay more eggs than normal females.",
+      "why": "Temperature overrides chromosomes. Climate warming may shift whole populations' sex ratios.",
+      "tags": ["sex", "extreme-body"]
+    },
+    {
+      "name": "Taita African caecilian",
+      "latin": "Boulengerula taitana",
+      "where": "Kenya, soil",
+      "behavior": "Babies peel and eat their mother's skin.",
+      "detail": "Mothers grow a thick, fatty outer skin. Young use special teeth to peel it off and eat it every few days. A Brazilian caecilian was found to feed young a milk-like fluid too.",
+      "why": "Skin is a renewable food source. It may be an ancient form of parental feeding.",
+      "tags": ["parenting", "sacrifice", "extreme-body"]
+    },
+    {
+      "name": "Southern gastric-brooding frog",
+      "latin": "Rheobatrachus silus",
+      "where": "Queensland, Australia (extinct)",
+      "behavior": "Swallowed her eggs and gave birth through her mouth.",
+      "detail": "The mother swallowed fertilised eggs, turned off stomach acid and raised young inside for weeks. Froglets emerged by being vomited out. It was last seen in the wild in 1981.",
+      "why": "Chemicals from the eggs shut down acid production. Scientists have tried to revive it from frozen cells.",
+      "tags": ["parenting", "extreme-body", "sacrifice"]
+    },
+    {
+      "name": "Wood frog",
+      "latin": "Lithobates sylvaticus",
+      "where": "North America to Alaska",
+      "behavior": "Freezes solid all winter and thaws back to life.",
+      "detail": "Up to about two thirds of its body water freezes. Heart and breathing stop. In spring it thaws and hops away.",
+      "why": "Glucose acts as antifreeze inside cells. Ice forms only outside them.",
+      "tags": ["extreme-body", "regeneration"]
+    },
+    {
+      "name": "African spiny mouse",
+      "latin": "Acomys",
+      "where": "Africa and the Middle East, dry land",
+      "behavior": "Lets its skin tear off and grows it back without scars.",
+      "detail": "Its skin tears very easily when grabbed. It regrows skin, hair and even ear cartilage without scarring. The Cairo spiny mouse is also one of very few rodents known to menstruate.",
+      "why": "Escaping beats being eaten. Its regeneration is far beyond other mammals and studied for medicine.",
+      "tags": ["regeneration", "defense", "extreme-body"]
+    },
+    {
+      "name": "Common hippopotamus",
+      "latin": "Hippopotamus amphibius",
+      "where": "Sub-Saharan Africa, rivers",
+      "behavior": "Sweats red sunscreen and sprays dung with its tail.",
+      "detail": "Its skin secretes a red and orange fluid that blocks sunlight. Males spin their tails while defecating, spraying dung to mark territory. The 'blood sweat' may also be antibacterial.",
+      "why": "Hairless skin needs protection. Dung spraying is a cheap territorial message.",
+      "tags": ["extreme-body", "communication"]
+    },
+    {
+      "name": "Meerkat",
+      "latin": "Suricata suricatta",
+      "where": "Southern Africa, desert",
+      "behavior": "The dominant female kills her rivals' babies.",
+      "detail": "Dominant females kill pups of subordinate females and evict pregnant rivals. Subordinates babysit and even wet nurse the dominant's pups. Meerkats have one of the highest rates of lethal violence among mammals.",
+      "why": "Helpers are more useful than competitors. Group survival depends on numbers.",
+      "tags": ["cruelty", "cooperation", "parenting"]
+    },
+    {
+      "name": "Brown antechinus",
+      "latin": "Antechinus stuartii",
+      "where": "Eastern Australia, forest",
+      "behavior": "Males mate until their bodies fall apart, then die.",
+      "detail": "During a short breeding season, males mate for hours at a time. Stress hormones crash their immune systems, causing bleeding and infections. All males die within weeks.",
+      "why": "Food peaks briefly, so breeding is synchronized. Males bet everything on one season.",
+      "tags": ["sex", "sacrifice", "death"]
+    },
+    {
+      "name": "Common wombat",
+      "latin": "Vombatus ursinus",
+      "where": "Southeastern Australia",
+      "behavior": "Poops cubes and stacks them on rocks.",
+      "detail": "Its intestines shape dung into cubes. Wombats leave them on logs and rocks to mark territory. Cubes roll less than round droppings.",
+      "why": "Varying elasticity in the gut wall sculpts corners. It is a signaling system.",
+      "tags": ["communication", "extreme-body"]
+    },
+    {
+      "name": "Armadillo girdled lizard",
+      "latin": "Ouroborus cataphractus",
+      "where": "South Africa, desert",
+      "behavior": "Bites its own tail to become an armored ring.",
+      "detail": "When threatened, it bites its tail and rolls into a spiny ring. It lives in family groups. It eats termites.",
+      "why": "The ring protects its soft belly. Group living is rare in lizards.",
+      "tags": ["defense", "extreme-body"]
+    },
+    {
+      "name": "Thorny devil",
+      "latin": "Moloch horridus",
+      "where": "Australia, desert",
+      "behavior": "Drinks through its skin by standing on wet sand.",
+      "detail": "Channels between its scales draw water toward its mouth. It also has a fake head on its neck. When threatened, it tucks its real head down.",
+      "why": "Capillary action collects water. The false head misleads predators.",
+      "tags": ["extreme-body", "deception", "defense"]
+    },
+    {
+      "name": "Marine iguana",
+      "latin": "Amblyrhynchus cristatus",
+      "where": "Galapagos",
+      "behavior": "Shrinks its skeleton during famine.",
+      "detail": "During El Nino, they shrink by up to about 20 percent in length. They regrow when food returns. They also sneeze salt.",
+      "why": "Smaller bodies need less food. Bone absorption makes the shrinking possible.",
+      "tags": ["extreme-body"]
+    },
+    {
+      "name": "California ground squirrel",
+      "latin": "Otospermophilus beecheyi",
+      "where": "California",
+      "behavior": "Wears rattlesnake perfume and heats its tail at snakes.",
+      "detail": "Squirrels chew shed rattlesnake skins and lick them onto their fur. Facing a rattlesnake, they wave their tail and pump heat into it. Rattlesnakes see infrared.",
+      "why": "The smell disguises them. The hot tail tells the snake they are alert.",
+      "tags": ["deception", "communication", "defense"]
+    },
+    {
+      "name": "Kakapo",
+      "latin": "Strigops habroptila",
+      "where": "New Zealand",
+      "behavior": "A flightless parrot that booms for months.",
+      "detail": "Males dig bowls and boom deep calls. A male named Sirocco famously tried to mate with a zoologist's head on camera. They breed only in years when rimu trees fruit heavily.",
+      "why": "Booms carry far at night. Mast years provide enough food for chicks.",
+      "tags": ["courtship", "communication"]
+    },
+    {
+      "name": "Reindeer",
+      "latin": "Rangifer tarandus",
+      "where": "Arctic",
+      "behavior": "Eat fly agaric mushrooms, reportedly to get high.",
+      "detail": "Reindeer eat toxic fly agaric mushrooms. Siberian accounts say people drank reindeer urine to get intoxicated. Whether reindeer seek a high is folklore.",
+      "why": "They may like the taste or need nutrients. Intoxication is unproven.",
+      "tags": ["intoxication"]
+    },
+    {
+      "name": "Tasmanian wallabies",
+      "latin": "Notamacropus rufogriseus",
+      "where": "Tasmania",
+      "behavior": "Reportedly eat opium poppies and hop in circles.",
+      "detail": "In 2009, a Tasmanian official told parliament that wallabies were eating poppies grown for medicine. They then hopped in circles, flattening crops. The report is anecdotal.",
+      "why": "Poppies contain opioids. Animals may return for the effect.",
+      "tags": ["intoxication"]
+    },
+    {
+      "name": "Brown rat",
+      "latin": "Rattus norvegicus",
+      "where": "Worldwide",
+      "behavior": "Laughs when tickled and plays hide and seek.",
+      "detail": "Tickled rats emit chirps. In a Berlin lab, rats learned hide and seek. They squeaked with joy.",
+      "why": "Play is rewarding. It builds social skills.",
+      "tags": ["play", "communication"]
+    },
+    {
+      "name": "Banded mongoose",
+      "latin": "Mungos mungo",
+      "where": "Uganda",
+      "behavior": "Females start wars to mate with the enemy.",
+      "detail": "Females give birth on the same night. During fights between groups, females mate with rival males. Pups each attach to one adult escort.",
+      "why": "Mating with outsiders avoids inbreeding. Shared births hide whose pups are whose.",
+      "tags": ["sex", "cooperation", "cruelty"]
+    },
+    {
+      "name": "Greater white-toothed shrew",
+      "latin": "Crocidura russula",
+      "where": "Europe and North Africa",
+      "behavior": "Babies form a caravan, each biting the tail ahead.",
+      "detail": "When disturbed, young grab the tail of the sibling ahead. The mother leads the line. The chain moves as one.",
+      "why": "It keeps young together. Predators see one large animal.",
+      "tags": ["parenting", "cooperation", "defense"]
+    },
+    {
+      "name": "Pen-tailed treeshrew",
+      "latin": "Ptilocercus lowii",
+      "where": "Malaysia",
+      "behavior": "Drinks palm wine nightly and never gets drunk.",
+      "detail": "Treeshrews drink fermented palm nectar. They drink heavily. They show no signs of intoxication.",
+      "why": "They metabolize alcohol differently. Nectar is a rich food.",
+      "tags": ["intoxication", "extreme-body"]
+    },
+    {
+      "name": "Common shrew",
+      "latin": "Sorex araneus",
+      "where": "Europe",
+      "behavior": "Shrinks its brain every winter.",
+      "detail": "In winter, shrews shrink their skulls and brains. They regrow in spring. Brain mass drops sharply.",
+      "why": "Smaller organs save energy. It is called Dehnel's phenomenon.",
+      "tags": ["extreme-body"]
+    }
+  ],
+  "patterns": {
+    "intro": "Land animals live closer to their predators and rivals, so extremes there are often about the body as a weapon or a bargain. These patterns help invent creatures that feel grounded.",
+    "sections": [
+      {
+        "h": "The body as weapon",
+        "items": [
+          {"b": "Self-harm as defense", "t": "The hairy frog and ribbed newt break their bodies to make weapons. In fiction, defense can carry a real cost."},
+          {"b": "Borrowed poisons", "t": "The crested rat paints itself with tree poison. The ground squirrel wears snake scent."},
+          {"b": "Exploit predator senses", "t": "The horned lizard targets dogs; the ground squirrel uses infrared."}
+        ]
+      },
+      {
+        "h": "Family, sex and power",
+        "items": [
+          {"b": "Dominance can be cruel", "t": "Meerkat queens kill rivals' pups. Hyena cubs fight to the death."},
+          {"b": "Sex can be rewritten", "t": "Bearded dragons change sex with heat. Komodo dragons breed without males."},
+          {"b": "Parents give their bodies", "t": "Caecilian mothers feed skin; antechinus males die after mating."}
+        ]
+      },
+      {
+        "h": "Minds and rituals",
+        "items": [
+          {"b": "Rituals without clear purpose", "t": "Chimps throw stones at trees; capuchins poke eyes. Mystery is believable."},
+          {"b": "Death draws attention", "t": "Elephants and primates attend dead. Grief is possible."},
+          {"b": "Intoxication and play", "t": "Rats laugh; treeshrews drink. Pleasure is real."}
+        ]
+      }
+    ]
+  }
+}
