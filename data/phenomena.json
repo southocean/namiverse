@@ -368,6 +368,12 @@
    "article": {
     "url": "https://en.wikipedia.org/wiki/Fire_whirl",
     "title": "Fire whirl - Wikipedia"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=kI0xSCh7WaE",
+    "start": 0,
+    "title": "Everything to Know About Snownadoes, Firenadoes, Dust Devils, and Waterspouts | AccuWeather",
+    "kind": "youtube"
    }
   },
   {
@@ -663,6 +669,12 @@
    "article": {
     "url": "https://en.wikipedia.org/wiki/Coal-seam_fire",
     "title": "Coal-seam fire - Wikipedia"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=oMWW5rkCC9w",
+    "start": 0,
+    "title": "How This Fire Burns Underground",
+    "kind": "youtube"
    }
   },
   {
@@ -833,6 +845,12 @@
    "article": {
     "url": "https://en.wikipedia.org/wiki/Brinicle",
     "title": "Brinicle - Wikipedia"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Z7gE-Y4KB18",
+    "start": 0,
+    "title": "The ice crystals here freeze on contact with any surface. #wildlife #shorts #animals #nature #ice",
+    "kind": "youtube"
    }
   },
   {
@@ -2179,6 +2197,186 @@
    },
    "wiki": "Fulgurite",
    "img": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Fulgsdcr.jpg"
+  },
+  {
+   "name": "Uranium decay tracks in a cloud chamber",
+   "type": "earth",
+   "where": "Physics laboratories worldwide; first built at the Cavendish Laboratory, Cambridge, UK, in 1911",
+   "what": "A small piece of uranium ore inside a chilled box filled with alcohol vapour shoots out white streaks every few seconds. Thick, straight trails a few centimetres long mark heavy alpha particles, while thinner, crooked tracks come from fast beta particles. Individual subatomic particles become visible to the naked eye.",
+   "cause": "Charles Thomson Rees Wilson invented the expansion cloud chamber in 1911, winning the 1927 Nobel Prize in Physics, and Alexander Langsdorf Jr. built the continuous diffusion version in 1939. Warm isopropyl alcohol vapour sinks toward a dry-ice-cooled base and turns supersaturated; passing radiation strips electrons from gas molecules, and liquid droplets condense along each ionised path.",
+   "folklore": "No traditional folklore. Museum visitors and online viewers often compare the sudden white streaks from an inert-looking stone to miniature shooting stars or fireworks.",
+   "geo": [
+    52.203,
+    0.119
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=P1FXGXxfcVw",
+    "start": 0,
+    "title": "Uranium Ore in a Cloud Chamber #science #physics",
+    "kind": "youtube"
+   }
+  },
+  {
+   "name": "Sodium black flame",
+   "type": "sky",
+   "where": "Optics laboratories and physics demonstrations worldwide",
+   "what": "Under room light, an alcohol flame fed with table salt glows bright yellow. Placed in front of a low-pressure sodium lamp, that same flame turns pitch black and casts a dark shadow onto a screen behind it, looking like a silhouette of dark fire.",
+   "cause": "A low-pressure sodium lamp emits nearly pure yellow light at the sodium D-line wavelengths of 589.0 and 589.6 nanometres. Cooler ground-state sodium atoms in the burner flame absorb those exact wavelengths and re-emit them in random directions rather than straight toward the viewer, removing light from the beam so the flame appears dark against the bright lamp.",
+   "folklore": "No traditional folklore. Online videos often call it black fire or a flame that eats light like a black hole, though it is the same atomic absorption effect that produces dark Fraunhofer lines in sunlight.",
+   "wiki": "Atomic absorption spectroscopy",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=4l9s-ANxJ8Y",
+    "start": 0,
+    "title": "This Flame Eats Light Like a BLACK HOLE! 🤯 | Black Fire Experiment",
+    "kind": "youtube"
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/FlammenAAS.jpg/960px-FlammenAAS.jpg"
+  },
+  {
+   "name": "NASA auroral sounding rockets",
+   "type": "sky",
+   "where": "Poker Flat Research Range, near Fairbanks, Alaska, USA",
+   "what": "NASA launches suborbital sounding rockets directly into active displays of the northern lights from Alaska, leaving bright arcs and glowing trails of blue, pink and white vapour across the green aurora. The rockets climb hundreds of kilometres into the ionosphere in minutes before falling back to Earth.",
+   "cause": "Researchers time launches to fly instruments through auroral electric fields and particle streams that satellites orbit too high to sample and balloons cannot reach. Several missions release harmless chemical vapour tracers so ground cameras can track upper-atmosphere winds; despite viral headlines, the rockets do not interrupt or extinguish the aurora.",
+   "folklore": "No traditional folklore. Glowing vapour clouds released during Arctic sounding-rocket launches have repeatedly triggered UFO reports across Alaska and northern Scandinavia.",
+   "wiki": "Poker Flat Research Range",
+   "geo": [
+    65.117,
+    -147.434
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=SxSgmPSYCOg",
+    "start": 0,
+    "title": "Northern Lights Interrupted by NASA Rocket Launch | AccuWeather",
+    "kind": "youtube"
+   },
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/44/Poker_Flat_Research_Range_entrance.png"
+  },
+  {
+   "name": "Hollow ice spikes",
+   "type": "water",
+   "where": "Outdoor puddles, birdbaths, pet bowls and domestic freezers in freezing conditions worldwide",
+   "what": "A thin, straight or angled finger of ice grows upward out of a flat frozen water surface, sometimes reaching several centimetres tall and hollow down the centre. Hikers occasionally find them sticking out of frozen puddles after a still, cold night.",
+   "cause": "Water expands by about 9 percent when it freezes. Under the Bally-Dorsey model, ice forms around the edges of a pool first, leaving a tiny triangular hole in the crust; as water freezes underneath, expansion forces liquid up through the hole, where it freezes around the rim into a growing hollow tube, working best in pure water near -7 C according to physicist Kenneth Libbrecht's experiments.",
+   "folklore": "No traditional folklore. Hikers and homeowners who find a single spike sticking out of a flat puddle or ice cube tray often mistake it for a frozen splash or a staged trick.",
+   "wiki": "Ice spike",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=FES_wm0iDzk",
+    "start": 0,
+    "title": "Hiker Discovers Mystery Ice Spike",
+    "kind": "youtube"
+   },
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/58/Ice-Spike_%28cropped%29.jpg"
+  },
+  {
+   "name": "Tacoma Narrows Bridge collapse",
+   "type": "disaster",
+   "where": "Puget Sound, Washington, USA, 7 November 1940",
+   "what": "Only four months after opening in July 1940, the 853-metre central span of the Tacoma Narrows suspension bridge began twisting violently in a steady 64 km/h wind. Over roughly an hour, the roadway corkscrewed until it snapped apart and plunged into Puget Sound; no people died, though a dog trapped in a stalled car was lost.",
+   "cause": "Textbooks long blamed simple forced resonance from rhythmic wind gusts, which engineers now regard as a myth. The real cause was torsional aeroelastic flutter: solid plate girders along the narrow, flexible deck disrupted steady airflow so that each twist reshaped the wind forces and fed more energy back into the next twist.",
+   "folklore": "Drivers nicknamed the undulating span Galloping Gertie before it fell, and some locals drove across it for the roller-coaster ride. Colour film of the twisting deck became one of the most replayed engineering warnings of the 20th century.",
+   "wiki": "Tacoma Narrows Bridge (1940)",
+   "geo": [
+    47.269,
+    -122.551
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=y4cMGHYULko",
+    "start": 0,
+    "title": "The Bridge That Couldn't Handle the Wind",
+    "kind": "youtube"
+   },
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Opening_day_of_the_Tacoma_Narrows_Bridge%2C_Tacoma%2C_Washington.jpg"
+  },
+  {
+   "name": "Clearwater Beach waterspout",
+   "type": "weather",
+   "where": "Clearwater Beach, Florida, USA, 16 June 2023",
+   "what": "At about 16:00 on 16 June 2023, a waterspout spun off the Gulf of Mexico and came ashore near Pier 60 on Clearwater Beach. Its whirling funnel hurled beach umbrellas, chairs and canopies high into the air across the sand, sending two visitors from Kansas to hospital with minor injuries before the vortex broke apart inland.",
+   "cause": "Warm Gulf waters and a passing line of summer thunderstorms created a rising, rotating column of humid air over the sea. Waterspouts that cross onto beaches act as brief landfalling tornadoes, losing strength quickly once cut off from warm water.",
+   "folklore": "Sailors once feared waterspouts as sea serpents or dragons drinking from the ocean, and 18th-century crews sometimes fired cannons at them in hopes of breaking the funnel.",
+   "geo": [
+    27.977,
+    -82.828
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=GrX3NImLhFw",
+    "start": 0,
+    "title": "Waterspout tosses chairs and umbrellas on Florida beach | AccuWeather",
+    "kind": "youtube"
+   }
+  },
+  {
+   "name": "2024 Rancaekek tornado",
+   "type": "disaster",
+   "where": "Rancaekek, West Java, Indonesia, 21 February 2024",
+   "what": "On 21 February 2024, a rotating funnel carved a 3 to 5 kilometre path across Rancaekek and neighbouring districts in West Java, ripping roofs off factories, overturning heavy trucks, uprooting trees, damaging more than 500 buildings and injuring between 33 and 47 people with no reported fatalities. Indonesian agencies publicly disagreed on its classification: national research agency BRIN called it a rare true tornado, while meteorological agency BMKG classified it as a severe local whirlwind known as a puting beliung.",
+   "cause": "Intense tropical convection and strong low-level wind convergence along the Bandung basin spawned a tightly wound vortex. Although a nearby weather station in Jatinangor logged peak winds of 36.8 km/h, post-storm damage surveys estimated far stronger local gusts comparable to an EF2 tornado.",
+   "folklore": "In Indonesia, twisting windstorms are traditionally called angin puting beliung, and rare large funnels near the equator often draw wide alarm because classic tornadoes seldom form in the archipelago.",
+   "geo": [
+    -6.955,
+    107.77
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=885y9yv9t9k",
+    "start": 0,
+    "title": "Rare Large Tornado Rips Trees out of Ground, Destroys Buildings in Indonesia",
+    "kind": "youtube"
+   }
+  },
+  {
+   "name": "San Mateo highway boulder fall",
+   "type": "disaster",
+   "where": "Carretera Central, Cacray sector near San Mateo, Huarochirí, Peru, 2 March 2024",
+   "what": "On 2 March 2024, car-sized boulders broke loose from a steep Andean slope at kilometre 97 to 98 of Peru's Central Highway and slammed onto moving cargo trucks. Dashcam video captured one boulder bouncing across the road and crushing a lorry's trailer, yet all drivers in that incident escaped without fatal or serious injuries.",
+   "cause": "Heavy seasonal rains saturated fractured rock on the sheer canyon walls above the Rimac river valley, loosening huge blocks that gained high kinetic energy as they bounded down the slope onto the narrow mountain highway.",
+   "folklore": "Peruvian media and witnesses described the drivers' survival as a miracle, and Andean travellers have long placed roadside shrines and crosses along steep mountain passes prone to sudden rockfalls.",
+   "geo": [
+    -11.759,
+    -76.3
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=VKMgDMH-I58",
+    "start": 0,
+    "title": "Trucks Crushed by Massive Boulders in Peru Landslide  - Dashcam With Audio",
+    "kind": "youtube"
+   }
+  },
+  {
+   "name": "Butterfly wing nanostructures",
+   "type": "earth",
+   "where": "Tropical forests of Central and South America (famously Morpho butterflies) and insects worldwide",
+   "what": "The bright metallic blue of a Morpho butterfly's wings contains no blue pigment at all. Crushed or soaked in a fluid matching the wing's refractive index, the vivid blue disappears, revealing plain dark brown scales underneath.",
+   "cause": "Under an electron microscope, each wing scale carries parallel ridges lined with tiered, tree-like shelves called lamellae, spaced roughly 200 nanometres apart. This geometry reinforces reflected blue wavelengths through constructive optical interference while cancelling other colours, backed by a dark melanin layer that absorbs stray light so the blue never fades.",
+   "folklore": "In parts of Central and South America, flashing blue Morpho butterflies are treated as good-luck signs or messengers from ancestors, and Victorian collectors prized them as living jewels.",
+   "wiki": "Structural coloration",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=pqh9HEiUORA",
+    "start": 0,
+    "title": "Butterfly wing nanostructures in electron microscope",
+    "kind": "youtube"
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Peacock_feathers_closeup.jpg/960px-Peacock_feathers_closeup.jpg"
+  },
+  {
+   "name": "Blackwater rivers",
+   "type": "water",
+   "where": "Rio Negro in the Amazon Basin, plus peat-forest basins in Southeast Asia and the southern USA",
+   "what": "Rivers such as South America's Rio Negro look pitch black from above and dark tea-coloured in a glass, yet remain remarkably clear because they carry almost no silt. Their main channels are also unusually low in mosquitoes compared with nearby muddy rivers.",
+   "cause": "Rainwater filtering through sandy, nutrient-poor forest soils leaches high loads of tannins and humic acids from decaying leaves. That drives the Rio Negro's pH down to roughly 3.0 to 4.2, creating an acidic, mineral-poor environment that inhibits mosquito larvae and the microbes they feed on, though mosquitoes still breed in nearby jungle puddles.",
+   "folklore": "Early European explorers named the Rio Negro the Black River for its ink-like surface, and where it meets the pale muddy Solimões at Manaus, the two waters run side by side for kilometres without mixing in a sight locals call the Meeting of Waters.",
+   "wiki": "Blackwater river",
+   "geo": [
+    -3.137,
+    -59.903
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=txlsB_ytMCQ",
+    "start": 0,
+    "title": "Black Water 🖤 #spookylakemonth #spookylakes #stem",
+    "kind": "youtube"
+   },
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/e3/LeonSinksBlackWtrMay05.jpg"
   }
  ],
  "patterns": {

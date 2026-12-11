@@ -2261,6 +2261,30 @@
     51.872,
     0.362
    ]
+  },
+  {
+   "name": "South Korean wedding halls (yesikjang)",
+   "where": "South Korea, including Seoul",
+   "region": "East Asia",
+   "when": "Ongoing",
+   "type": "marriage",
+   "what": "Some South Korean wedding halls book couples into consecutive slots, with the ceremony itself lasting about 30 minutes. Guests hand over cash gifts in envelopes at a reception desk and receive tickets for the buffet.,",
+   "why": "While one party is eating, the next can be arriving for its ceremony. Guests from different weddings may share the same buffet room.",
+   "tags": [
+    "weddings",
+    "cash gifts",
+    "buffets",
+    "venues"
+   ],
+   "wiki": "Marriage in Korea",
+   "geo": [
+    37.566,
+    126.978
+   ],
+   "article": {
+    "url": "https://www.koreajoongangdaily.com/kjd-special/why-business-meeting-or-wedding-koreas-unique-wedding-culture/10540509",
+    "title": "Korea JoongAng Daily"
+   }
   }
  ],
  "patterns": {

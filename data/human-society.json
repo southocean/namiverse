@@ -1613,6 +1613,386 @@
     10.526
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Bast%C3%B8y_Prison.jpg/960px-Bast%C3%B8y_Prison.jpg"
+  },
+  {
+   "name": "Elbe hunger stones",
+   "where": "Elbe riverbed at Děčín, Czechia, and farther downstream",
+   "region": "Europe",
+   "when": "Readable marks at Děčín from 1616",
+   "type": "mass",
+   "what": "Low water in the Elbe exposes stones engraved with years and low-water marks. At Děčín the oldest readable year is 1616. The same boulder carries a German warning meaning ‘If you see me, weep’. The date belongs to a water mark, and the warning is a separate inscription.",
+   "why": "Severe low water disrupted river traffic and often accompanied drought on the surrounding farmland. The marks preserve a record from before regular gauge readings.",
+   "tags": [
+    "drought",
+    "inscriptions",
+    "rivers"
+   ],
+   "wiki": "Hunger stone",
+   "geo": [
+    50.783,
+    14.208
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=yW87ol35M3c",
+    "start": 0,
+    "title": "The Hunger Stones | #history #archeology #stories",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://cp.copernicus.org/articles/16/1821/2020/",
+    "title": "Hydrological study"
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Hungerstein_in_Decin_%2821%29.JPG/960px-Hungerstein_in_Decin_%2821%29.JPG"
+  },
+  {
+   "name": "Shenzhen drone food delivery",
+   "where": "Shenzhen Central Park and other designated stops, Shenzhen, China",
+   "region": "East Asia",
+   "when": "Commercial trials from 2021",
+   "type": "money",
+   "what": "Meituan flies meals to fixed collection points in Shenzhen. Customers order in an app and collect the package at a kiosk. The company began commercial-area trials in 2021 and later added a route into Shenzhen Central Park.",
+   "why": "A fixed route lets the company serve a park or office district from nearby restaurants, with orders collected at a shared landing point.",
+   "tags": [
+    "drones",
+    "delivery",
+    "kiosks"
+   ],
+   "wiki": "Meituan",
+   "geo": [
+    22.548,
+    114.082
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=RcLYbyWWalg",
+    "start": 0,
+    "title": "Next Level Food delivery in China! 🤯 #drone #fooddelivery #usa",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://techcrunch.com/2021/12/29/meituan-food-drone-delivery-china/",
+    "title": "TechCrunch on the 2021 trials"
+   }
+  },
+  {
+   "name": "Bangladeshi floating gardens",
+   "where": "Gopalganj, Pirojpur and Barishal districts, Bangladesh",
+   "region": "South & West Asia",
+   "when": "Practised for roughly 200 years",
+   "type": "mass",
+   "what": "Farmers build floating beds from water hyacinth and other aquatic plants. They raise vegetable seedlings and crops on the beds while surrounding fields are flooded.",
+   "why": "The beds rise with the floodwater. As the plant material breaks down, it provides a growing medium and can later be used to fertilise fields.",
+   "tags": [
+    "farming",
+    "floods",
+    "water hyacinth"
+   ],
+   "wiki": "Floating gardening",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=K3Vp2xtu26E",
+    "start": 0,
+    "title": "Why do Bangladeshis use water hyacinths for floating islands? #waterhyacinth #shorts",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.fao.org/giahs/giahs-around-the-world/bangladesh-floating-garden/en",
+    "title": "FAO agricultural heritage profile"
+   },
+   "src": "https://commons.wikimedia.org/wiki/File:Traditional_floating_vegetable_garden_34.jpg",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Traditional_floating_vegetable_garden_34.jpg/960px-Traditional_floating_vegetable_garden_34.jpg"
+  },
+  {
+   "name": "Coal miners’ companion rats",
+   "where": "United States coalfields, including Appalachia",
+   "region": "North America",
+   "when": "Documented from the late 19th century",
+   "type": "mass",
+   "what": "An 1892 mining journal described rats eating scraps left by miners at lunch. In a later oral history, coal miner Wilder Davidson recalled that miners spared rats and believed they sensed an impending roof fall.",
+   "why": "The rats had access to food underground and miners sometimes treated their movements as warnings. Claims that rats reliably detected gas leaks or gave several minutes’ notice of a collapse remain unverified.",
+   "tags": [
+    "coal mining",
+    "rats",
+    "oral history"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=xlhXVlk6gZU",
+    "start": 0,
+    "title": "Believe it or not, miners actually treat rats like coworkers #shorts",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/The_Engineering_and_Mining_Journal_1892-09-24-_Vol_54_Iss_13_%28IA_sim_engineering-18920924_54_13%29.pdf#page=12",
+    "title": "Mining journal, 1892"
+   }
+  },
+  {
+   "name": "Free-grazing duck herding in China",
+   "where": "Poyang Lake, Jiangxi, and other rice-growing parts of China",
+   "region": "East Asia",
+   "when": "Traditional practice, documented in modern field studies",
+   "type": "mass",
+   "what": "Around Poyang Lake, herders take domestic duck flocks into rice paddies and wetlands to feed. A grower in Jilin was reported to have used more than 1,000 ducks in his paddies. The claim of 1,600 years of continuous marches across provincial borders remains unverified.",
+   "why": "Harvested paddies supply spilled grain and other forage. In growing paddies, ducks also eat weeds and insects.",
+   "tags": [
+    "ducks",
+    "rice",
+    "herding"
+   ],
+   "geo": [
+    29.083,
+    116.283
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=PkBPAAK8LeQ",
+    "start": 0,
+    "title": "This ancient profession, known as duck herding, has endured for 1600 years",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5042146/",
+    "title": "Poyang Lake field study"
+   }
+  },
+  {
+   "name": "Pig pancreas soap",
+   "where": "Beijing and other parts of northern China",
+   "region": "East Asia",
+   "when": "Pancreas cleaners recorded by the 6th century",
+   "type": "money",
+   "what": "Chinese makers used ground pig pancreas in cleaners for skin and clothes. Older bathing powders used bean flour, and later yizi recipes used alkali and often fragrance. A Beijing shop specialising in yizi was recorded as opening in 1631.",
+   "why": "The pancreas contains enzymes that break down fats and proteins. Specialist soap shops sold the resulting blocks and scented varieties.",
+   "tags": [
+    "soap",
+    "enzymes",
+    "hygiene"
+   ],
+   "geo": [
+    39.896,
+    116.397
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=c1x31nIqXQo",
+    "start": 0,
+    "title": "This is the process of making soap using pig pancreas",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://study.bjwomen.gov.cn/thought/knowledge/2022/05/20/3928.shtml",
+    "title": "Beijing account of traditional soap"
+   }
+  },
+  {
+   "name": "Pretend-to-work offices",
+   "where": "Dongguan, Guangdong, China",
+   "region": "East Asia",
+   "when": "Reported in 2025",
+   "type": "money",
+   "what": "A Dongguan business rented office desks by the day to people who wanted the routine or appearance of employment. BBC Chinese interviewed a customer paying 30 yuan a day while working on a new e-commerce venture.",
+   "why": "Some customers wanted somewhere to work or look for a job. Others used the office to avoid telling relatives they were unemployed.",
+   "tags": [
+    "unemployment",
+    "offices",
+    "China"
+   ],
+   "geo": [
+    23.021,
+    113.752
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=7McVzI0JOvI",
+    "start": 0,
+    "title": "The Fake Office in Dongguan",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.bbc.com/zhongwen/articles/cy5wp63023zo/simp",
+    "title": "BBC Chinese report"
+   }
+  },
+  {
+   "name": "Moscow Liga Pro table tennis betting",
+   "where": "Moscow, Russia",
+   "region": "Europe",
+   "when": "Widely reported in 2020",
+   "type": "money",
+   "what": "Moscow’s Liga Pro ran successive table tennis matches that overseas bookmakers offered to bettors. A 2020 report described about 40 players, three matches at once and play for up to 20 hours a day. Claims of a wider network of anonymous warehouses employing minimum-wage players remain unverified.",
+   "why": "When major leagues suspended play in 2020, bookmakers could offer bets on a steady stream of short matches that still took place.",
+   "tags": [
+    "betting",
+    "table tennis",
+    "livestreaming"
+   ],
+   "geo": [
+    55.756,
+    37.617
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=_4f52yoExJE",
+    "start": 0,
+    "title": "Inside Russia's creepy sport farms",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.reviewjournal.com/?p=2032132",
+    "title": "Las Vegas Review-Journal report"
+   }
+  },
+  {
+   "name": "Shaodong’s lighter industry",
+   "where": "Shaodong, Hunan, China",
+   "region": "East Asia",
+   "when": "Developed from the 1990s, figures reported in 2025",
+   "type": "money",
+   "what": "A 2025 industry study estimated that Shaodong made about 15 billion lighters a year, roughly 70 per cent of global output. Production was spread across more than 100 local companies. The claim that retail prices stayed at 15 US cents for two decades is unverified.",
+   "why": "Factories in the same city specialise in different components and stages of production. Automation lets them assemble lighters at high volume.",
+   "tags": [
+    "manufacturing",
+    "lighters",
+    "supply chains"
+   ],
+   "wiki": "Shaodong",
+   "geo": [
+    27.258,
+    111.744
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=h7McXnWRCQY",
+    "start": 0,
+    "title": "The 15-Cent Miracle - The Most Ruthless Supply Chain on Earth",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://csis-website-prod.s3.amazonaws.com/s3fs-public/2025-09/250903_McMahon_China_Transition_0.pdf#page=58",
+    "title": "CSIS industry study"
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Binfen_Universal_City_3.jpg/960px-Binfen_Universal_City_3.jpg"
+  },
+  {
+   "name": "China’s April 2013 gold rush",
+   "where": "China",
+   "region": "East Asia",
+   "when": "April 2013",
+   "type": "money",
+   "what": "After gold prices fell in April 2013, shoppers rushed to buy jewellery and bullion. China’s retail sales of gold and jewellery reached 30.3 billion yuan that month, up 72 per cent from April 2012. The China Gold Association disputed the claim that shoppers bought 300 tonnes in ten days.",
+   "why": "The price fall made gold cheaper for retail buyers. Reports nicknamed the shoppers Chinese dama, meaning middle-aged women. The claim that they reversed a Wall Street short-selling campaign remains unverified.",
+   "tags": [
+    "gold",
+    "retail",
+    "markets"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=qO4YEA8ohhg",
+    "start": 0,
+    "title": "How Chinese Aunties Beat Wall Street with Grocery Bags 👵💰",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.piie.com/blogs/china-economic-watch/chinas-demand-gold",
+    "title": "Peterson Institute analysis"
+   }
+  },
+  {
+   "name": "Livestream sale of a Kuaizhou-1A launch",
+   "where": "Taobao Live, China, with launch provider ExPace based in Wuhan",
+   "region": "East Asia",
+   "when": "1 April 2020",
+   "type": "money",
+   "what": "Chinese livestream host Viya advertised a Kuaizhou-1A orbital launch service at 40 million yuan. Contemporary reports said a buyer reserved the service during the broadcast. The offer covered a commercial launch and carried a 500,000-yuan deposit.",
+   "why": "ExPace used the sale to promote its small-satellite launch business to a consumer shopping audience. The reports establish the reservation and advertised price. They leave the final payment unconfirmed.",
+   "tags": [
+    "rockets",
+    "livestream shopping",
+    "satellites"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=YQFfTi1DOE8",
+    "start": 0,
+    "title": "They Sold a ROCKET on Live Steam in China! Find out HOW #chinainsights #businessinchina",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.sixthtone.com/news/1005428",
+    "title": "Sixth Tone report"
+   }
+  },
+  {
+   "name": "Sci-Hub",
+   "where": "Founded in Kazakhstan, used worldwide",
+   "region": "Worldwide",
+   "when": "Founded in 2011",
+   "type": "law",
+   "what": "Kazakh programmer Alexandra Elbakyan founded Sci-Hub in 2011, aged 22, to give readers free access to research papers behind subscription paywalls. In July 2022 the site reported a collection of more than 88 million files.",
+   "why": "Elbakyan wanted researchers with limited library access to be able to read subscription journals. Publishers sued over unauthorised copying and distribution.",
+   "tags": [
+    "research papers",
+    "copyright",
+    "publishing"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=CAfwn4106Z0",
+    "start": 0,
+    "title": "A 22-Year-Old Made 88 Million Scientific Papers Free — Then Turned Them Into An AI",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.nature.com/articles/540507a",
+    "title": "Nature profile"
+   }
+  },
+  {
+   "name": "Chinese mistress dispellers",
+   "where": "China, including Shanghai and Wuxi",
+   "region": "East Asia",
+   "when": "Documented in the 2010s",
+   "type": "money",
+   "what": "Marriage counselling firms in China have sold services intended to end an affair. In a case reported in 2017, a client in Wuxi hired a specialist who approached her husband’s partner without revealing who had hired her. Prices vary by case. The viral $100,000 figure is unverified as a typical fee.",
+   "why": "Some clients paid because they wanted to preserve their marriage and the household’s finances. The firms marketed intervention as part of their counselling business.",
+   "tags": [
+    "marriage",
+    "counselling",
+    "private services"
+   ],
+   "geo": [
+    31.491,
+    120.312
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=KfokysZw3HU",
+    "start": 0,
+    "title": "Chinese wives are paying $100,000 for a Side Chick Breakup Specialist? #china #cheating #breakup",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.newyorker.com/magazine/2017/06/26/chinas-mistress-dispellers",
+    "title": "The New Yorker’s reporting"
+   }
+  },
+  {
+   "name": "Chinese internet addiction boot camps",
+   "where": "China, including Nanning, Guangxi",
+   "region": "East Asia",
+   "when": "Documented from the 2000s",
+   "type": "rules",
+   "what": "Some residential camps took in teenagers sent by their families for heavy gaming or internet use. Military drills and strict discipline featured at some camps. In 2009, 15-year-old Deng Senshan died less than a day after entering a camp in Nanning, prompting a police investigation.",
+   "why": "Operators sold parents a supervised residential programme and promised to change their children’s behaviour. A cure through forced drills remains unsubstantiated.",
+   "tags": [
+    "gaming",
+    "boot camps",
+    "discipline"
+   ],
+   "geo": [
+    22.818,
+    108.366
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=aUra-wcVCp8",
+    "start": 0,
+    "title": "How China Cures Gaming Addiction",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://time.com/2958931/chinas-internet-boot-camps-are-on-the-rise/",
+    "title": "TIME on the camps"
+   }
   }
  ],
  "patterns": {

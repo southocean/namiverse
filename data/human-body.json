@@ -1117,6 +1117,317 @@
     51.502,
     -0.125
    ]
+  },
+  {
+   "name": "Touch-sensing implanted arm prostheses",
+   "where": "Gothenburg, Sweden",
+   "region": "Europe",
+   "when": "2020 study",
+   "type": "adaptation",
+   "what": "Researchers reported on four people with above-elbow amputations who used prosthetic arms anchored to their upper-arm bones. Sensors in the artificial hands sent signals to implanted electrodes. Users could feel contact as a sensation in the missing hand.,",
+   "why": "The prostheses also read signals from residual muscles to drive the hand. The study documented everyday use outside the laboratory, including years of use by some participants.",
+   "tags": [
+    "prosthetics",
+    "touch",
+    "nerves",
+    "amputation"
+   ],
+   "geo": [
+    57.709,
+    11.975
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=JyJ1Cs4JMrs",
+    "start": 0,
+    "title": "These prosthetic arms allow for the feeling of touch",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32348644/",
+    "title": "Clinical study"
+   }
+  },
+  {
+   "name": "Dani Clode's Third Thumb",
+   "where": "Royal Society, London, England",
+   "region": "Europe",
+   "when": "2022 public trial, published in 2024",
+   "type": "adaptation",
+   "what": "The wearer straps a robotic thumb to the little-finger side of the hand. Pressure sensors under the two big toes control its movement. The extra digit can help the wearer pick up and hold objects.",
+   "why": "A five-day public trial tested 596 people aged 3 to 96. Most could move objects with the thumb within their first minute of use.",
+   "tags": [
+    "robotics",
+    "hands",
+    "toes",
+    "augmentation"
+   ],
+   "geo": [
+    51.506,
+    -0.132
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=zdnjccXVpLs",
+    "start": 0,
+    "title": "This third thumb is controlled with your legs",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.cam.ac.uk/stories/third-thumb",
+    "title": "University of Cambridge"
+   }
+  },
+  {
+   "name": "Lilia Stepanova's foot archery",
+   "where": "Hollywood, Los Angeles, United States",
+   "region": "North America",
+   "when": "2006",
+   "type": "limits",
+   "what": "Contortionist Lilia Stepanova performed foot archery on the first series of America's Got Talent in 2006. Balancing upside down on her hands, she held the bow with one foot and drew and released the string with the other.,",
+   "why": "She used both hands to support her body while her feet aimed and shot at the target. The balancing act continued through the release.",
+   "tags": [
+    "contortion",
+    "archery",
+    "balance",
+    "feet"
+   ],
+   "geo": [
+    34.102,
+    -118.327
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=IJG-X-zyCKs",
+    "start": 0,
+    "title": "America's Got Talent - Lilia Stepanova",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.dailymotion.com/video/x7ts5pc",
+    "title": "Audition footage"
+   }
+  },
+  {
+   "name": "Cosmetic keratopigmentation",
+   "where": "Paris, France",
+   "region": "Europe",
+   "when": "Documented in France by 2018",
+   "type": "beauty",
+   "what": "A surgeon places pigment in a ring inside the transparent cornea. The pigment covers the view of the iris and changes the eye's apparent colour. A French team published a case involving two healthy eyes in 2018.,",
+   "why": "The colour change can be permanent. In 2025 the French National Academy of Medicine highlighted risks that include glare, sensitivity to light and narrowing of the field of vision.",
+   "tags": [
+    "eyes",
+    "cornea",
+    "pigment",
+    "cosmetic surgery"
+   ],
+   "wiki": "Corneal tattooing",
+   "geo": [
+    48.857,
+    2.352
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=olkq1ujVZ_M",
+    "start": 0,
+    "title": "The Insane World of Eye Color Changing Surgeries",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12554537/",
+    "title": "Clinical review"
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Tatouage_corn%C3%A9en.jpg/960px-Tatouage_corn%C3%A9en.jpg"
+  },
+  {
+   "name": "OTOF gene therapy for inherited deafness",
+   "where": "Eye and ENT Hospital of Fudan University, Shanghai, China",
+   "region": "East Asia",
+   "when": "2024 trial report",
+   "type": "modification",
+   "what": "Six children with severe or profound deafness caused by variants in both copies of OTOF each received one injection into the inner ear. Five showed measurable hearing improvement by 26 weeks. Their average hearing-response thresholds improved by 40 to 57 decibels across the frequencies tested.",
+   "why": "The therapy supplies a working copy of a gene needed for inner-ear cells to pass sound signals to the auditory nerve. The trial measured benefit for this specific inherited form of deafness.,",
+   "tags": [
+    "hearing",
+    "gene therapy",
+    "otoferlin",
+    "clinical trial"
+   ],
+   "wiki": "Otoferlin",
+   "geo": [
+    31.211,
+    121.449
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=O8HZw4AbttQ",
+    "start": 0,
+    "title": "Scientists Cure Deafness with Single Injection",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38280389/",
+    "title": "The Lancet trial"
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ideogram_human_chromosome_2.svg/960px-Ideogram_human_chromosome_2.svg.png"
+  },
+  {
+   "name": "Widespread cutaneous neurofibromas",
+   "where": "Worldwide",
+   "region": "Worldwide",
+   "when": "Ongoing",
+   "type": "limits",
+   "what": "Neurofibromatosis type 1 can cause benign tumours associated with small nerves in the skin. Some people develop only a few of these growths. Others develop hundreds or even thousands.",
+   "why": "The growths are rare in children and present in almost all adults with the condition. They can increase in number over time and cause itching, pain or difficulties with daily activities.,",
+   "tags": [
+    "neurofibromatosis",
+    "skin",
+    "nerves",
+    "tumours"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Rp-hRUenFhU",
+    "start": 0,
+    "title": "My Body Is Covered In Tumours",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://publications.aap.org/pediatrics/article-lookup/doi/10.1542/peds.2019-0660",
+    "title": "American Academy of Pediatrics clinical report"
+   }
+  },
+  {
+   "name": "Optogenetic control of neurons",
+   "where": "Research laboratories",
+   "region": "Lab",
+   "when": "2005 to present",
+   "type": "modification",
+   "what": "In 2005 researchers showed that brief flashes of light could make selected rodent neurons fire in culture with millisecond precision. Later studies used optogenetics to switch selected cells on or off in living mice.,",
+   "why": "Researchers can change activity in a group of neurons and then measure what happens to behaviour. Karl Deisseroth, Peter Hegemann and Georg Nagel shared the 2026 Nobel Prize in Physiology or Medicine for discoveries concerning light-gated ion channels and optogenetics.",
+   "tags": [
+    "neurons",
+    "light",
+    "mice",
+    "neuroscience"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=c-3inebZX8o",
+    "start": 0,
+    "title": "The 2026 Nobel Prize Sounds Like Sci Fi 🧬 #ScienceShorts #MindBlown #MedicalScience #FutureTech",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16116447/",
+    "title": "2005 study"
+   }
+  },
+  {
+   "name": "Jessica Tawil's exoskeleton-assisted steps",
+   "where": "New York City area, United States",
+   "region": "North America",
+   "when": "October 2025",
+   "type": "adaptation",
+   "what": "Jessica Tawil shared footage of herself standing and taking assisted steps in a powered exoskeleton, nearly 11 years after a car crash left her with paraplegia. She was taking part in a trial of Wandercraft's Eve device.,",
+   "why": "The frame supplied the movement and balance needed for the filmed steps. The video shows walking with the device, and a return to independent walking is unverified.,",
+   "tags": [
+    "exoskeletons",
+    "paraplegia",
+    "mobility",
+    "robotics"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Ybnb7jfMFxk",
+    "start": 0,
+    "title": "Paralyzed woman walks for the first time in 10 years using exoskeleton.",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://lupa.com.ec/verificaciones/mujer-paraplejia-exoesqueleto/",
+    "title": "Lupa's reporting on the original video"
+   }
+  },
+  {
+   "name": "Clive Wearing's seconds-long memory",
+   "where": "St Mary's Hospital, Paddington, London, England",
+   "region": "Europe",
+   "when": "From 1985",
+   "type": "limits",
+   "what": "Herpes encephalitis damaged the memory systems of the English musician and musicologist Clive Wearing in March 1985. He was left with profound amnesia, often losing track of what had just happened within seconds. The familiar seven-second figure describes the severity of his condition. His memory did not run on a fixed timer.,",
+   "why": "Wearing could still play keyboard music, sight-read and conduct. He could finish a piece and then lose the memory of having performed it.,",
+   "tags": [
+    "amnesia",
+    "encephalitis",
+    "music",
+    "memory"
+   ],
+   "wiki": "Clive Wearing",
+   "geo": [
+    51.517,
+    -0.174
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=k_P7Y0-wgos",
+    "start": 0,
+    "title": "The Man With The Seven Second Memory",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.newyorker.com/magazine/2007/09/24/the-abyss",
+    "title": "Oliver Sacks's account"
+   }
+  },
+  {
+   "name": "Erna Sack's C7 singing voice",
+   "where": "Germany and international concert stages",
+   "region": "Europe",
+   "when": "Documented from the 1930s",
+   "type": "limits",
+   "what": "German coloratura soprano Erna Sack could sing as high as C7, an octave above the note usually called soprano high C. Her upper range became a feature of her performing career.",
+   "why": "A published study used a 1936 recording of Sack singing Rossini's 'Una voce poco fa' to illustrate a singer moving from head voice into the whistle register.",
+   "tags": [
+    "singing",
+    "soprano",
+    "pitch",
+    "voice"
+   ],
+   "wiki": "Erna Sack",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=3iaafBO4_TY",
+    "start": 0,
+    "title": "Erna Sack Highest Notes LIVE",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://brockhaus.de/ecs/enzy/article/sack-erna-dorothea-luise",
+    "title": "Brockhaus biography"
+   }
+  },
+  {
+   "name": "Castrati and Alessandro Moreschi's recordings",
+   "where": "Sistine Chapel, Vatican City",
+   "region": "Europe",
+   "when": "Castrato singing from the 16th century, with recordings in 1902 and 1904",
+   "type": "modification",
+   "what": "Boys were castrated before puberty to prevent the usual deepening of the voice. Some went on to sing high parts as adults in Italian churches and opera houses. Alessandro Moreschi of the Sistine Chapel choir recorded solos in 1902 and 1904.,",
+   "why": "Moreschi's are the only known solo recordings of a castrato. They preserve one church singer's voice more than a century after the peak of castrato singing in Italian opera.,",
+   "tags": [
+    "castrati",
+    "recordings",
+    "opera",
+    "choirs"
+   ],
+   "wiki": "Alessandro Moreschi",
+   "geo": [
+    41.903,
+    12.454
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Zav9aE7TFJQ",
+    "start": 0,
+    "title": "A Human Voice Gone Extinct",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://en.wikipedia.org/wiki/Castrato",
+    "title": "Castrato history"
+   },
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/54/Alessandro_Moreschi_1900_ca.jpg"
   }
  ],
  "patterns": {

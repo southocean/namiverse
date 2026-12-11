@@ -1696,6 +1696,234 @@
     -170.0
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Eurypharynx_pelecanoides.jpg/960px-Eurypharynx_pelecanoides.jpg"
+  },
+  {
+   "region": "North America",
+   "wiki": "Fish ladder",
+   "geo": [
+    47.995,
+    -119.64
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=oYRDvpkLPa0",
+    "start": 0,
+    "title": "Salmon Cannon",
+    "kind": "youtube"
+   },
+   "name": "Salmon cannon",
+   "latin": "Oncorhynchus (genus)",
+   "where": "Pacific Northwest rivers, notably Roza Dam and Chief Joseph Dam, Washington, USA",
+   "behavior": "Live migrating salmon are fired through flexible air-pressured tubes over hydroelectric dams.",
+   "detail": "Developed by Washington firm Whooshh Innovations from a pneumatic fruit-sorting system, the device gained public attention in 2014 and was trialled at Chief Joseph Dam on the Columbia River in 2019. Fish enter a soft, misted tube where a small air-pressure difference propels them at 18 to 35 km/h (11 to 22 mph) across distances up to 500 metres in roughly 10 to 30 seconds. Automated cameras can scan and sort fish by species before launch.",
+   "why": "High dams such as Chief Joseph lack fish ladders and block spawning runs completely. Conventional trap-and-haul lorries are slow and stressful, so pneumatic tubes aim to move fish past barriers faster and with less handling.",
+   "tags": [
+    "migration",
+    "engineering",
+    "human-assisted"
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/94/Bonneville_Ladder.jpg"
+  },
+  {
+   "region": "Europe",
+   "wiki": "Common octopus",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=rXM6_AiisB4",
+    "start": 0,
+    "title": "I taught an octopus piano (it took 6 months)",
+    "kind": "youtube"
+   },
+   "name": "Underwater piano-playing octopus",
+   "latin": "Octopus vulgaris",
+   "where": "Captive tank in Sweden (trained by musician Mattias Krantz)",
+   "behavior": "A captive common octopus learned over six months to pull weighted underwater keys to sound notes.",
+   "detail": "In a 2025 project covered by major newspapers, Swedish musician Mattias Krantz rescued a common octopus he named Takoyaki from a fishery and built a 15-key underwater keyboard with levers suited to an octopus's pulling grip. Early visual cues such as flashing lights failed, so Krantz rigged a crab-dispensing lift that rewarded lever pulls. After six months of operant conditioning, the octopus pulled keys on cue while Krantz accompanied on acoustic guitar, though it was responding to food rewards rather than reading or understanding music.",
+   "why": "Octopuses possess large nervous systems with independent nerve clusters in each of their eight arms, giving them unusual dexterity and associative learning ability for an invertebrate.",
+   "tags": [
+    "intelligence",
+    "captivity",
+    "learning"
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Octopus2.jpg/960px-Octopus2.jpg"
+  },
+  {
+   "region": "Central America & Caribbean",
+   "geo": [
+    17.746,
+    -64.703
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=qN2_pOZVwOc",
+    "start": 0,
+    "title": "To become the head of the family, this fish underwent a sex change. #wildlife #shorts #animals #fish",
+    "kind": "youtube"
+   },
+   "name": "Bluehead wrasse sex change",
+   "latin": "Thalassoma bifasciatum",
+   "where": "Coral reefs of the Caribbean Sea and tropical western Atlantic",
+   "behavior": "When the dominant male disappears, the largest female turns into a breeding male within 10 days.",
+   "detail": "Bluehead wrasses live in harems led by one bright blue-headed terminal male over smaller yellow-striped females. Within minutes of the dominant male dying or being removed, the largest female begins defending territory and courting other females. Over the next 8 to 10 days, epigenetic reprogramming switches off oestrogen production (the aromatase gene), dissolves her ovaries, builds functional sperm-producing testes and shifts her colour to blue.",
+   "why": "On crowded reefs, a single large male mates dozens of times a day while small males rarely hold territory. Starting life as a female and switching to male only when large enough maximises lifetime offspring.",
+   "tags": [
+    "sex-change",
+    "genetics",
+    "reef"
+   ]
+  },
+  {
+   "region": "Worldwide",
+   "wiki": "Clione limacina",
+   "geo": [
+    66.55,
+    33.1
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ZHwpXSEifow",
+    "start": 0,
+    "title": "Even though it's called an \"angel,\" it behaves like a demon. #wildlife #shorts #animals #nature",
+    "kind": "youtube"
+   },
+   "name": "Sea angel predation",
+   "latin": "Clione limacina",
+   "where": "Cold waters of the Arctic, North Atlantic and North Pacific oceans",
+   "behavior": "A translucent swimming sea slug splits open its head to fire six hooked tentacles at its prey.",
+   "detail": "At rest, the sea angel looks like a delicate, wing-flapping pelagic snail a few centimetres long. When it meets its sole prey, the shelled sea butterfly (Limacina helicina), it everts three pairs of fleshy buccal cones armed with microscopic suckers and hooks from inside its head. It rotates the victim's shell until the opening faces its mouth, then shoots out chitinous hooks to yank the soft body straight out of the shell and rasp it down with a toothed radula.",
+   "why": "Specialising exclusively on one shelled planktonic prey forced Clione to evolve precision extraction gear rather than crushing jaws, leaving the empty shell behind.",
+   "tags": [
+    "predation",
+    "extreme-body",
+    "arctic"
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Clione_limacina_by_NOAA.jpg/960px-Clione_limacina_by_NOAA.jpg"
+  },
+  {
+   "region": "North America",
+   "wiki": "Giant oarfish",
+   "geo": [
+    22.891,
+    -109.917
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=IOZFMKAjOGU",
+    "start": 0,
+    "title": "'Doomsday fish' washes up on Mexico beach",
+    "kind": "youtube"
+   },
+   "name": "Giant oarfish",
+   "latin": "Regalecus glesne",
+   "where": "Mesopelagic waters worldwide, with rare strandings along coasts such as Baja California Sur, Mexico",
+   "behavior": "The world's longest bony fish, a ribbon-like deep-sea giant that rarely reaches the surface alive.",
+   "detail": "Giant oarfish can grow past 7 to 8 metres long (with unverified historical claims up to 11 metres) and normally live 200 to 1,000 metres down, floating vertically to filter small crustaceans. When one washes ashore in places such as Baja California Sur, viral posts often call it a 'doomsday fish' based on Japanese folklore (Ryugu no tsukai) linking strandings to earthquakes. Statistical studies of strandings and seismic records have found no evidence of any link to earthquakes.",
+   "why": "Oarfish are weak swimmers adapted to still deep water. Marine biologists attribute surface sightings to illness, injury, disorientation or strong ocean currents sweeping them into shallow water.",
+   "tags": [
+    "deep-sea",
+    "giant",
+    "folklore"
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Regalecus_glesne%2C_Naturhistorisches_Museum_Wien.jpg/960px-Regalecus_glesne%2C_Naturhistorisches_Museum_Wien.jpg"
+  },
+  {
+   "region": "North America",
+   "wiki": "Sea otter",
+   "geo": [
+    36.8,
+    -121.9
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=b0Qs5v-JX3c",
+    "start": 0,
+    "title": "Otters love rocks #otter #seaotter #animals",
+    "kind": "youtube"
+   },
+   "name": "Sea otter stone tool use",
+   "latin": "Enhydra lutris",
+   "where": "Coastal kelp forests and estuaries of California, USA (and the North Pacific)",
+   "behavior": "Floats on its back using stones as chest anvils and stashes favourite rocks in an underarm skin pouch.",
+   "detail": "Sea otters dive for clams, crabs and thick-shelled snails, then roll onto their backs to pound the shells against a flat stone balanced on their chest or against stationary shoreline rocks. A May 2024 Science study tracking 196 radio-tagged southern sea otters in California found that regular tool users suffered far less tooth damage and could eat larger, harder-shelled prey. Females used tools far more often than males.",
+   "why": "Sea otters have no blubber and must eat roughly a quarter of their body weight daily to stay warm. Smaller females with weaker jaws rely on stone tools to reach tough prey without fracturing teeth needed for survival.",
+   "tags": [
+    "tool-use",
+    "foraging",
+    "anatomy"
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/02/Sea_Otter_%28Enhydra_lutris%29_%2825169790524%29_crop.jpg"
+  },
+  {
+   "region": "North America",
+   "wiki": "Pomacea maculata",
+   "geo": [
+    26.0,
+    -80.7
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=lMLkc7yW24Y",
+    "start": 0,
+    "title": "Why You Should SMASH These Pink River ‘Pearls’ Immediately #Seethe #interestingfacts",
+    "kind": "youtube"
+   },
+   "name": "Apple snail pink egg masses",
+   "latin": "Pomacea maculata and Pomacea canaliculata",
+   "where": "Native to South America; widely invasive in Florida and the US Gulf Coast",
+   "behavior": "Lays bright bubblegum-pink clusters of hundreds of neurotoxin-laced eggs above the waterline.",
+   "detail": "Unlike Florida's native apple snail, which lays small pale clutches, invasive South American apple snails glue vivid pink egg masses to reeds, rocks and dock pilings out of the water, with one female able to produce thousands of eggs. The bright pink colour comes from defensive perivitellin proteins (PcPV2 and PmPV2) that act as pore-forming neurotoxins, poisoning mammals and deterring birds and insects. Wildlife agencies advise scraping the clutches into the water to drown the embryos without touching them bare-handed, as the snails can also carry rat lungworm parasites.",
+   "why": "Laying eggs above water keeps them safe from fish, while the warning colour and built-in neurotoxin deter land predators. In invaded wetlands, unchecked populations strip native aquatic plants.",
+   "tags": [
+    "toxin",
+    "invasive",
+    "warning-colour"
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/46/Pomacea_insularum_shell_3.jpg"
+  },
+  {
+   "region": "Oceania",
+   "wiki": "Blackspot tuskfish",
+   "geo": [
+    -23.167,
+    150.95
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=AapEjxemARU",
+    "start": 0,
+    "title": "It's beyond belief—this is a fish that can use tools. #wildlife #animals #shorts #shortvideo",
+    "kind": "youtube"
+   },
+   "name": "Blackspot tuskfish tool use",
+   "latin": "Choerodon schoenleinii",
+   "where": "Great Barrier Reef (notably near the Keppel Islands), Queensland, Australia",
+   "behavior": "Carries clams to chosen coral-rock anvils and flicks its head sideways to smash them open.",
+   "detail": "In 2011, a paper in Coral Reefs by Alison Jones, Culum Brown and diver Scott Gardner published the first photographic proof of tool use by a wild fish. Hearing cracking noises near the Keppel Islands, Gardner photographed a 30-centimetre blackspot tuskfish carrying a cockle in its mouth to a specific flat rock, rolling onto its side and repeatedly bashing the shell against the stone until it shattered. A pile of broken shell fragments around the rock showed the fish reused the same anvil.",
+   "why": "Lacking hands or jaws strong enough to crush thick bivalve shells directly, the wrasse uses a fixed external object as an anvil to reach the meat inside.",
+   "tags": [
+    "tool-use",
+    "reef",
+    "intelligence"
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/ChoerodonSchoenlenii2RLS.jpg/960px-ChoerodonSchoenlenii2RLS.jpg"
+  },
+  {
+   "region": "North America",
+   "wiki": "Sonora mud turtle",
+   "geo": [
+    32.222,
+    -110.975
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ZnUrcyl78Po",
+    "start": 0,
+    "title": "An aquatic turtle living in the desert #wildlife #animals #shortvideo",
+    "kind": "youtube"
+   },
+   "name": "Sonoran mud turtle",
+   "latin": "Kinosternon sonoriense",
+   "where": "Desert streams, springs and seasonal pools of the Sonoran Desert, Arizona, USA, and northwestern Mexico",
+   "behavior": "An aquatic turtle that survives desert drought by burrowing into dry soil for months.",
+   "detail": "Although it feeds and mates in water, the Sonoran mud turtle inhabits arid desert washes whose pools frequently bake dry before summer monsoons arrive. When water vanishes, the turtles walk onto land, bury themselves in soil, sand or leaf litter under rocks, and enter aestivation with a slowed metabolism. Studies show they can endure more than 80 days without food or liquid water, drawing on water stored in their bladders and tolerating high blood urea levels until rain refills the pools.",
+   "why": "Enduring drought underground lets an aquatic predator occupy isolated desert waterholes where fish and most other aquatic competitors cannot survive.",
+   "tags": [
+    "desert",
+    "aestivation",
+    "drought"
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Kinosternon_sonoriense1.jpg/960px-Kinosternon_sonoriense1.jpg"
   }
  ],
  "patterns": {

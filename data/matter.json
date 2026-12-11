@@ -1126,6 +1126,182 @@
     "title": "Gulf of Mexico: Methane Hydrate and Bubbles"
    },
    "wiki": "Methane clathrate"
+  },
+  {
+   "name": "Capillary space cup",
+   "where": "International Space Station, low Earth orbit (about 400 km altitude)",
+   "region": "Space",
+   "when": "2008 (prototype) and 2015 (3D-printed flight cups)",
+   "type": "materials",
+   "what": "An open, teardrop-shaped plastic cup lets astronauts sip hot coffee in microgravity without straws, lids or sealed pouches. Instead of floating away in loose blobs, the coffee stays anchored inside the cup and creeps smoothly to the drinker's lips.",
+   "why": "Without gravity to pour liquid downward, surface tension and wetting forces take over. NASA astronaut Don Pettit taped together a Mylar prototype in orbit in 2008, and fluid physicist Mark Weislogel at Portland State University refined the sharp interior corner channel so capillary action wicks liquid steadily to the rim as each sip removes it.",
+   "tags": [
+    "microgravity",
+    "surface tension",
+    "capillary action",
+    "space"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=1Cr1LPv92o8",
+    "start": 0,
+    "title": "How do astronauts drink hot coffee in space? ☕🧑‍🚀 #astronaut #coffee #space #usa",
+    "kind": "youtube"
+   }
+  },
+  {
+   "name": "Storm glass",
+   "where": "Britain and Europe (distributed across British coastal ports from 1859)",
+   "region": "Europe",
+   "when": "1859 (promoted by Rear Admiral Robert FitzRoy)",
+   "type": "reactions",
+   "what": "A sealed glass tube filled with camphor, potassium nitrate, ammonium chloride, ethanol and water shifts between clear liquid, cloudy haze, tiny floating stars and feathery fern-like crystals. After a deadly gale in 1859, Rear Admiral Robert FitzRoy placed storm glasses in British fishing ports with a chart linking crystal shapes to gales, frost and fair weather. Controlled scientific studies have since shown that storm glasses forecast weather no better than random chance.",
+   "why": "Because the glass is hermetically sealed, barometric pressure, humidity and wind cannot reach the liquid inside. The shifting crystal patterns are driven almost entirely by temperature changes altering how much camphor stays dissolved in the alcohol-water mixture.",
+   "tags": [
+    "crystals",
+    "camphor",
+    "solubility",
+    "weather"
+   ],
+   "wiki": "Storm glass",
+   "geo": [
+    51.507,
+    -0.128
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Qlc2mb96in0",
+    "start": 0,
+    "title": "This Weird Glass Predicts The Weather...🤯 #weather #mystery #facts #usa",
+    "kind": "youtube"
+   },
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/00/Storm_Glass_General_View.jpg"
+  },
+  {
+   "name": "Diamond combustion",
+   "where": "Paris, France (first demonstrated by Antoine Lavoisier in 1772)",
+   "region": "Lab",
+   "when": "1772",
+   "type": "reactions",
+   "what": "Despite being the hardest natural mineral on Earth, a diamond can burn away completely and leave no ash behind. Heated to roughly 700 to 800 C in pure oxygen, or dropped red-hot into liquid oxygen, the gem flares bright white and vanishes into carbon dioxide gas.",
+   "why": "Diamond is pure carbon locked in a tight crystal lattice. In 1772, French chemist Antoine Lavoisier focused sunlight through a large magnifying lens onto a diamond inside a sealed jar of oxygen, showing that the vanished stone combined with oxygen to form carbon dioxide with no loss of total mass.",
+   "tags": [
+    "carbon",
+    "combustion",
+    "oxygen",
+    "diamond"
+   ],
+   "wiki": "Diamond",
+   "geo": [
+    48.857,
+    2.352
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=iiVxaOn0H_k",
+    "start": 0,
+    "title": "Diamonds are not forever",
+    "kind": "youtube"
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Diamant_gisements.jpg/960px-Diamant_gisements.jpg"
+  },
+  {
+   "name": "Harvard RoboBee",
+   "where": "Harvard University, Cambridge, Massachusetts, USA",
+   "region": "Lab",
+   "when": "2013 (first tethered flight) and 2019 (untethered flight)",
+   "type": "materials",
+   "what": "Built by Robert Wood's Microrobotics Laboratory at Harvard, the original RoboBee weighs about 80 milligrams, has a 3-centimetre wingspan and flaps its synthetic wings 120 times a second to hover like an insect. In June 2019, a 259-milligram solar-powered version became the lightest vehicle ever to achieve sustained untethered flight.",
+   "why": "Conventional electric motors and gears fail at millimetre scale because friction dominates. Instead, the robot uses thin piezoelectric ceramic strips that bend rapidly under alternating voltage, driving laser-cut carbon-fibre hinges folded together like pop-up paper.",
+   "tags": [
+    "microrobotics",
+    "flight",
+    "piezoelectric",
+    "biomimicry"
+   ],
+   "wiki": "RoboBee",
+   "geo": [
+    42.377,
+    -71.117
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=LtMRqusCy54",
+    "start": 0,
+    "title": "This robot is as tiny as a bee",
+    "kind": "youtube"
+   }
+  },
+  {
+   "name": "Binchotan white charcoal",
+   "where": "Kishu (Wakayama Prefecture), Japan",
+   "region": "East Asia",
+   "when": "Late 17th century (Edo period) to present",
+   "type": "materials",
+   "what": "Made from dense Ubame oak in Japan's Wakayama Prefecture, Kishu Binchotan is a silvery-grey hardwood charcoal that is 95 to 99 percent pure carbon. It is so dense that two sticks ring like metal when struck together, and it burns for hours at steady heat with almost no smoke or odour.",
+   "why": "Traditional clay kilns slowly carbonise the wood over more than two weeks before raising the final firing above 1,000 C. Craftsmen then pull the glowing logs out and smother them in a damp mixture of ash, sand and earth, vitrifying the surface and leaving the pale ash coating that gives white charcoal its name.",
+   "tags": [
+    "charcoal",
+    "carbon",
+    "japan",
+    "high temperature"
+   ],
+   "wiki": "Binchōtan",
+   "geo": [
+    33.728,
+    135.378
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=5zs_h0Dsb4w",
+    "start": 0,
+    "title": "Have you heard of Binchotan? #Seethe #interestingfacts",
+    "kind": "youtube"
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Japanese_Binch%C5%8Dtan_%28Japanese_high-grade_charcoal_produced_from_ubame_oak%29.jpg/960px-Japanese_Binch%C5%8Dtan_%28Japanese_high-grade_charcoal_produced_from_ubame_oak%29.jpg"
+  },
+  {
+   "name": "Asbestos",
+   "where": "Mined and installed in buildings worldwide; banned in more than 50 countries",
+   "region": "Worldwide",
+   "when": "Late 19th century industrial boom; UK ban 1999, US chrysotile ban 2024",
+   "type": "materials",
+   "what": "A group of six natural silicate minerals that resist fire, heat, electricity and chemical corrosion, asbestos was woven into insulation, roofing, brake pads and ship bulkheads across the 20th century. When disturbed, it sheds microscopic needle-like fibres that lodge in human lungs and cause asbestosis, lung cancer and mesothelioma 20 to 50 years after exposure, killing more than 200,000 people a year worldwide according to the World Health Organization.",
+   "why": "Its crystal structure splits lengthwise into flexible, durable fibrils too small to see and too tough for immune cells to clear. Although Britain banned all forms in 1999 and the United States finalised a chrysotile ban in March 2024, millions of tonnes remain inside older buildings worldwide.",
+   "tags": [
+    "mineral",
+    "fireproof",
+    "toxic",
+    "carcinogen"
+   ],
+   "wiki": "Asbestos",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=aF3Ks72Nj1I",
+    "start": 0,
+    "title": "The Deadliest “Miracle Material” on Earth",
+    "kind": "youtube"
+   },
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Asbestos_with_muscovite.png"
+  },
+  {
+   "name": "Lycurgus Cup",
+   "where": "Roman Empire (now in the British Museum, London, UK)",
+   "region": "Europe",
+   "when": "4th century AD (nanoparticles identified 1990)",
+   "type": "light_sound",
+   "what": "This fourth-century Roman carved glass cage cup changes colour completely depending on where the light sits. Lit from the front, it appears opaque jade green; lit from behind, it glows translucent ruby red.",
+   "why": "Electron microscopy in 1990 revealed gold and silver alloy nanoparticles about 50 nanometres wide, roughly 70 percent silver to 30 percent gold, dispersed evenly through the glass at parts-per-million concentrations. Surface plasmon resonance in those metal particles scatters green light back while transmitting red light; historians still debate whether Roman glassmakers controlled the effect deliberately or produced it by chance from metal-contaminated glass.",
+   "tags": [
+    "nanoparticles",
+    "dichroic glass",
+    "roman",
+    "optics"
+   ],
+   "geo": [
+    51.519,
+    -0.127
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Sha_EjsM3AE",
+    "start": 0,
+    "title": "Scientists Crack a 1600 Year Old Ancient Roman Mystery",
+    "kind": "youtube"
+   }
   }
  ],
  "patterns": {

@@ -1110,6 +1110,162 @@
     "url": "https://en.wikipedia.org/wiki/Bogor",
     "title": "Bogor - Wikipedia"
    }
+  },
+  {
+   "name": "Cloud seeding",
+   "where": "Payette River Basin, Idaho, USA (and mountainous or arid regions worldwide)",
+   "region": "North America",
+   "when": "January to March 2017 (SNOWIE field experiment)",
+   "type": "wet",
+   "what": "Aircraft burning silver iodide flares inside winter mountain clouds can trigger measurable snowfall where none was falling before. During the 2017 SNOWIE campaign in Idaho's Sawtooth Mountains, radar and aircraft probes tracked silver iodide plumes turning supercooled droplets into ice crystals and laying down distinct bands of snow on the ground. Outside specific winter mountain clouds, claims that seeding can end major droughts or cause extreme floods remain disputed or unproven.",
+   "why": "Supercooled clouds hold liquid droplets well below 0 C when the air lacks tiny particles for ice to freeze around. Silver iodide has a crystal structure closely matching natural ice, so its microscopic specks seed rapid crystal growth until snowflakes become heavy enough to fall.",
+   "tags": [
+    "cloud seeding",
+    "snow",
+    "silver iodide",
+    "weather modification"
+   ],
+   "wiki": "Cloud seeding",
+   "geo": [
+    44.113,
+    -115.65
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=bqJrY2NTNCI",
+    "start": 0,
+    "title": "How is artificial rain made? #facts",
+    "kind": "youtube"
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Cloud_Seeding.svg/960px-Cloud_Seeding.svg.png"
+  },
+  {
+   "name": "Hurricane Helene's flooded-town fires",
+   "where": "South Pasadena and Pinellas County, Florida, USA",
+   "region": "North America",
+   "when": "26 September 2024",
+   "type": "records",
+   "what": "As Hurricane Helene pushed waist-deep storm surge through coastal streets near Tampa Bay on the night of 26 September 2024, houses in South Pasadena and nearby barrier islands burned while completely surrounded by floodwater. Crews conducting boat rescues could not bring fire engines through the submerged streets, leaving flames to spread in the wind.",
+   "why": "Conductive saltwater short-circuits submerged household wiring, electrical panels and lithium-ion batteries in electric vehicles or golf carts, sparking fires that floodwater cannot easily extinguish. Hurricane-force gusts then fan the flames across dry upper storeys while deep water blocks firefighters.",
+   "tags": [
+    "hurricane",
+    "storm surge",
+    "fire",
+    "flooding"
+   ],
+   "geo": [
+    27.749,
+    -82.746
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=fj92NS3mRCA",
+    "start": 0,
+    "title": "WATCH: Fire Ravages Florida Town Underwater During Helene Flooding",
+    "kind": "youtube"
+   }
+  },
+  {
+   "name": "Hurricane Helene's house-moving storm surge",
+   "where": "Steinhatchee and Keaton Beach, Big Bend, Florida, USA",
+   "region": "North America",
+   "when": "26 September 2024",
+   "type": "wind",
+   "what": "When Category 4 Hurricane Helene came ashore in Florida's Big Bend on 26 September 2024, a wall of Gulf water 3 to 4.5 metres above ground level swept through Steinhatchee and Keaton Beach. The surge lifted whole wooden houses intact off their foundations and floated them down streets, into canals and out toward the Gulf of Mexico.",
+   "why": "Helene's unusually wide wind field drove vast volumes of seawater across the shallow continental shelf of the northeastern Gulf. Because the seabed slopes gently, onshore winds pile water into a deep, fast-moving surge whose buoyancy and force easily exceed the weight of timber-frame coastal homes.",
+   "tags": [
+    "hurricane",
+    "storm surge",
+    "florida",
+    "coastal flooding"
+   ],
+   "geo": [
+    29.679,
+    -83.376
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=qKLdOffd-to",
+    "start": 0,
+    "title": "Homes Float Away in Hurricane Helene's Storm Surge",
+    "kind": "youtube"
+   }
+  },
+  {
+   "name": "Outer Banks oceanfront house collapses",
+   "where": "Rodanthe and Buxton, Cape Hatteras National Seashore, North Carolina, USA",
+   "region": "North America",
+   "when": "May 2020 to 2025 (ongoing)",
+   "type": "records",
+   "what": "Along the narrow barrier islands of North Carolina's Outer Banks, beaches have retreated so far inland that rows of stilted holiday houses stand directly in the breaking surf. Between May 2020 and late 2025, more than 30 unoccupied houses collapsed into the Atlantic Ocean, including five homes in Buxton that fell within 45 minutes during offshore hurricane swells on 30 September 2025.",
+   "why": "Barrier islands naturally migrate landward as sea levels rise and winter nor'easters and offshore hurricanes strip sand from the shore. Houses built decades ago on fixed pilings lose the dunes beneath them until waves snap their supports and scatter timber and septic tanks along kilometres of beach.",
+   "tags": [
+    "erosion",
+    "sea level rise",
+    "barrier island",
+    "north carolina"
+   ],
+   "geo": [
+    35.593,
+    -75.468
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=UmzUX6wyx-g",
+    "start": 0,
+    "title": "Outer Banks House Falls Into Water, Floats Away",
+    "kind": "youtube"
+   }
+  },
+  {
+   "name": "Hurricane Ian's eye at landfall",
+   "where": "Cayo Costa and southwest Florida coast, USA",
+   "region": "North America",
+   "when": "28 September 2022",
+   "type": "wind",
+   "what": "At 15:05 local time on 28 September 2022, Hurricane Ian made landfall at Cayo Costa, Florida, as a Category 4 hurricane with sustained winds of 240 km/h and a central pressure of 941 hPa. Storm chasers including Reed Timmer filmed the sudden calm inside the eye at landfall, ringed by a towering eyewall and a 3.7 to 5.5 metre storm surge that wrecked nearby Fort Myers Beach and Sanibel Island.",
+   "why": "In an intense tropical cyclone, air spiralling rapidly inward cannot reach the exact centre because of angular momentum, so it rises violently in the eyewall instead. Dry air sinks gently down the middle of the vortex, clearing clouds and dropping winds to near calm until the far side of the eyewall arrives.",
+   "tags": [
+    "hurricane",
+    "eye",
+    "category 4",
+    "florida"
+   ],
+   "wiki": "Hurricane Ian",
+   "geo": [
+    26.672,
+    -82.247
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=eEy3kFtsbak",
+    "start": 0,
+    "title": "Reed Timmer enters the eye of Hurricane Ian | AccuWeather",
+    "kind": "youtube"
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Ian_2022-09-28_1256Z.jpg/960px-Ian_2022-09-28_1256Z.jpg"
+  },
+  {
+   "name": "Great Smog of London",
+   "where": "London, United Kingdom",
+   "region": "Europe",
+   "when": "5 to 9 December 1952",
+   "type": "records",
+   "what": "For five days in December 1952, a yellow-black fog of trapped coal smoke blanketed London so thickly that visibility dropped to a few metres, buses needed people walking ahead with flares, and indoor theatres cancelled shows because audiences could not see the stage. Initial government reports counted about 4,000 deaths, while later epidemiological studies raised the toll to between 10,000 and 12,000 people.",
+   "why": "A stagnant high-pressure system parked a lid of warm air over freezing ground-level air in a temperature inversion. With no wind to disperse it, sulphur-rich smoke from millions of domestic coal fires, power stations and factories built up in the damp Thames valley, prompting Britain's Clean Air Act of 1956.",
+   "tags": [
+    "smog",
+    "air pollution",
+    "temperature inversion",
+    "london"
+   ],
+   "wiki": "Great Smog of London",
+   "geo": [
+    51.507,
+    -0.128
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=HKNomEHujZ0",
+    "start": 0,
+    "title": "Thousands of People Died in the Deadly 1952 London Smog",
+    "kind": "youtube"
+   },
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/02/Nelson%27s_Column_during_the_Great_Smog_of_1952.jpg"
   }
  ],
  "patterns": {

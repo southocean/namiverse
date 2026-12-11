@@ -1195,6 +1195,171 @@
     -99.133
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Ustilago_maydis_J1b.jpg/960px-Ustilago_maydis_J1b.jpg"
+  },
+  {
+   "name": "Kangina grape preservation",
+   "where": "Kalakan district, Kabul province, Afghanistan",
+   "region": "South & West Asia",
+   "when": "Ongoing, from the autumn harvest into winter",
+   "type": "unlikely",
+   "what": "Growers enclose fresh grapes between two shallow discs made from mud and straw. They seal the rims and store the containers in a dark room. Growers in Kalakan report that the grapes can stay fresh for up to six months.",
+   "why": "The sealed containers let growers keep part of the autumn harvest for the winter market without a refrigerator.",
+   "tags": [
+    "grapes",
+    "clay",
+    "preservation"
+   ],
+   "wiki": "Kangina",
+   "geo": [
+    34.763,
+    69.176
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=7u2JDPx3Ar4",
+    "start": 0,
+    "title": "STORING FRESH GRAPES UP TO 6 MONTHS (#2. THINGS I MAKE WITH CLAY FROM MY LAND)",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.afp.com/en/afghan-tradition-keeps-grapes-fresh-winter-treat",
+    "title": "AFP report from Kalakan"
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Kangina.png/960px-Kangina.png"
+  },
+  {
+   "name": "Vietnamese lotus-scented tea",
+   "where": "Quảng An, West Lake, Hanoi, Vietnam",
+   "region": "Southeast Asia",
+   "when": "Ongoing, during the summer lotus season",
+   "type": "unlikely",
+   "what": "In one Hanoi method, green tea leaves sit inside a fresh lotus flower overnight and pick up its scent. Another method uses the fragrant anthers. A kilogram of tea made that way can take the anthers from 1,000 or more flowers.",
+   "why": "Tea makers around West Lake use locally grown lotus flowers. The anther method lets them scent a batch repeatedly.",
+   "tags": [
+    "tea",
+    "lotus",
+    "scenting"
+   ],
+   "wiki": "Vietnamese lotus tea",
+   "geo": [
+    21.064,
+    105.828
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=lkoP3C6NbnE",
+    "start": 0,
+    "title": "Tea made from lotus flowers 🪷 #satisfying",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://nongthon.vietnamtourism.gov.vn/from-west-lake-lotus-to-a-cup-of-tea-preserving-the-flavour-of-old-hanoi/?lang=en",
+    "title": "Vietnam tourism account"
+   },
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/35/Vietnameselotustea.jpg"
+  },
+  {
+   "name": "Zeer pot evaporative refrigerator",
+   "where": "Northern Nigeria",
+   "region": "Africa",
+   "when": "Promoted in northern Nigeria from the late 1990s",
+   "type": "unlikely",
+   "what": "A small earthenware pot sits inside a larger porous pot, with wet sand in the gap. Water evaporates through the outer pot and draws heat from the produce inside. By 2005, Mohammed Bah Abba’s project had distributed nearly 100,000 coolers.",
+   "why": "Evaporation works best in dry air. The pots extend the time growers and market sellers can keep vegetables without electricity.",
+   "tags": [
+    "cooling",
+    "clay",
+    "preservation"
+   ],
+   "wiki": "Pot-in-pot refrigerator",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=6JYpJC_cqQk",
+    "start": 0,
+    "title": "This fridge runs without electricity! 😳 #natural #fridge #usa",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.rolex.org/rolex-awards/applied-technology/mohammed-bah-abba",
+    "title": "Rolex Awards profile"
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Tonkrugk%C3%BChler%2C_Clay_pot_cooler%2C_Canari_Frigo.JPG/960px-Tonkrugk%C3%BChler%2C_Clay_pot_cooler%2C_Canari_Frigo.JPG"
+  },
+  {
+   "name": "Nemo’s Garden underwater farm",
+   "where": "Bay of Noli, Liguria, Italy",
+   "region": "Europe",
+   "when": "Project started in 2012",
+   "type": "unlikely",
+   "what": "Land crops including basil grow inside air-filled domes anchored roughly 6 to 10 metres below the sea surface. Divers enter the domes from underneath to tend the plants.",
+   "why": "Sunlight reaches the shallow domes. Seawater evaporates and condenses inside them, making fresh water available to the experimental growing system.",
+   "tags": [
+    "underwater",
+    "farming",
+    "basil"
+   ],
+   "wiki": "Nemo's Garden (Noli)",
+   "geo": [
+    44.201,
+    8.418
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=bJmaUKfoPD0",
+    "start": 0,
+    "title": "They Built a Farm 26 Feet Underwater. #Farming #NemosGarden #vegetables",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.nemosgarden.com/the-project/",
+    "title": "Nemo’s Garden project description"
+   }
+  },
+  {
+   "name": "China’s gutter oil scandal",
+   "where": "China, including Zhejiang, Henan and Shandong",
+   "region": "East Asia",
+   "when": "Major raids and prosecutions, 2011 to 2013",
+   "type": "danger",
+   "what": "Suppliers processed grease from restaurant waste and sold it back into the food supply as cooking oil. In 2011 police detained 32 people and seized more than 100 tonnes in raids on a network operating across 14 provinces.",
+   "why": "Waste grease was cheap and could be passed off as ordinary cooking oil. In 2013 a Chinese court sentenced one supplier to life imprisonment.",
+   "tags": [
+    "cooking oil",
+    "fraud",
+    "food safety"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=q7U8QyL_gss",
+    "start": 0,
+    "title": "just over a decade ago, people in China would purify this oil and put it back on the table",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.scmp.com/article/978993/32-detained-raids-kitchen-oil-network",
+    "title": "Contemporary raid report"
+   }
+  },
+  {
+   "name": "Bamboo salt",
+   "where": "South Korea",
+   "region": "East Asia",
+   "when": "Traditional method, commercially produced today",
+   "type": "extravagance",
+   "what": "Korean jugyeom is sea salt roasted inside bamboo stalks sealed with clay. One version is roasted nine times. In the final firing the salt can melt and cool into purple-tinged lumps. The often-repeated claim that the nine-firing method is 1,300 years old is unverified.",
+   "why": "The repeated firing produces a distinctively coloured seasoning. Korean makers also sell it as a traditional remedy.",
+   "tags": [
+    "salt",
+    "bamboo",
+    "roasting"
+   ],
+   "wiki": "Bamboo salt",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ZFf63AEModE",
+    "start": 0,
+    "title": "production method of bamboo salt, which has been around for at least 1,300 years, is quite intricate",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://patents.google.com/patent/KR950002615A/en",
+    "title": "Korean process patent"
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bamboo_salt_container%2C_La_Ha_-_Vietnam_Museum_of_Ethnology_-_Hanoi%2C_Vietnam_-_DSC02929.JPG/960px-Bamboo_salt_container%2C_La_Ha_-_Vietnam_Museum_of_Ethnology_-_Hanoi%2C_Vietnam_-_DSC02929.JPG"
   }
  ],
  "patterns": {

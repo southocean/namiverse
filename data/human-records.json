@@ -860,6 +860,212 @@
     1.3
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/1/12/Statue_of_Dame_Julian_crop.jpg"
+  },
+  {
+   "name": "William Rankin's thunderstorm parachute descent",
+   "where": "Near Ahoskie, North Carolina, United States",
+   "region": "North America",
+   "when": "1959",
+   "type": "survival",
+   "what": "US Marine pilot William Rankin ejected from an F8U Crusader at about 47,000 feet (14,300 metres) after its engine failed. He landed in a tree about 40 minutes after leaving the aircraft.",
+   "why": "The 40 minutes include his free fall. Once his parachute opened inside the storm, Rankin reported being swept repeatedly upwards and downwards in darkness, hail and rain.",
+   "tags": [
+    "parachuting",
+    "thunderstorms",
+    "aviation",
+    "survival"
+   ],
+   "wiki": "William Rankin",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=0cqQzcChFG0",
+    "start": 0,
+    "title": "William Rankin, The Man Who Rode The Thunder",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://time.com/archive/6870942/heroes-the-nightmare-fall/",
+    "title": "Time's 1959 report"
+   }
+  },
+  {
+   "name": "AeroVelo Atlas human-powered helicopter",
+   "where": "Ontario Soccer Centre, Vaughan, Ontario, Canada",
+   "region": "North America",
+   "when": "13 June 2013",
+   "type": "project",
+   "what": "Todd Reichert pedalled the four-rotor Atlas helicopter inside a sports hall. It stayed up for 64.11 seconds and reached about 3.3 metres.,",
+   "why": "It was the first aircraft to meet the Sikorsky Prize rules for a human-powered helicopter. The flight had to last at least 60 seconds, reach 3 metres and remain within a 10-metre square. The prize was US$250,000.",
+   "tags": [
+    "helicopters",
+    "human power",
+    "engineering",
+    "flight"
+   ],
+   "wiki": "AeroVelo Atlas",
+   "geo": [
+    43.772,
+    -79.603
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=nsDd1ofDtQE",
+    "start": 0,
+    "title": "This human-powered helicopter won $250,000",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.aerovelo.com/mission-log/2015/8/9/aerovelo-officially-awarded-ahs-sikorsky-prize",
+    "title": "AeroVelo's flight report"
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/AeroVelo_Atlas_top_view.jpg/960px-AeroVelo_Atlas_top_view.jpg"
+  },
+  {
+   "name": "Graham Siggins's 51-cube blindfold solve",
+   "where": "Melbourne Convention and Exhibition Centre, Melbourne, Australia",
+   "region": "Oceania",
+   "when": "July 2019",
+   "type": "mind",
+   "what": "Graham Siggins solved 51 of 54 scrambled 3×3 cubes in 59 minutes and 6 seconds at the 2019 World Cube Association championship. The time included memorising all 54 before putting on the blindfold.,",
+   "why": "His other attempt was 50 out of 54 in exactly one hour. The 51-cube result won the multi-blind event.",
+   "tags": [
+    "speedcubing",
+    "memory",
+    "blindfold",
+    "competition"
+   ],
+   "wiki": "Speedcubing",
+   "geo": [
+    -37.826,
+    144.954
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=j_yK8yPLhv0",
+    "start": 0,
+    "title": "WCA World Championship 2019 Multi Blindfold 51/54 in 59:06 | First Place #rubikscube #viral #shorts",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.worldcubeassociation.org/competitions/WC2019/results/podiums",
+    "title": "Official results"
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Feliks_Zemdegs_at_Swisscubing_Cup_Final_2018.jpg/960px-Feliks_Zemdegs_at_Swisscubing_Cup_Final_2018.jpg"
+  },
+  {
+   "name": "S2000 airborne wind power station",
+   "where": "Yibin High-Tech Zone, Sichuan, China",
+   "region": "East Asia",
+   "when": "January 2026",
+   "type": "project",
+   "what": "A tethered helium airship about 60 metres long lifted wind turbines to a reported altitude of 2,000 metres during a test in Yibin. The developer reported 385 kilowatt-hours of generation during the trial, which included a grid connection test.,",
+   "why": "A cable carried electricity down from the airborne turbines. The developer's claim of a world first was specifically for a megawatt-class airborne system designed for urban use.",
+   "tags": [
+    "wind power",
+    "helium",
+    "airships",
+    "engineering"
+   ],
+   "wiki": "Airborne wind energy",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Ndf1zmUUJQ8",
+    "start": 0,
+    "title": "China Launches World's First Flying Power Station",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.enghunan.gov.cn/hneng/News/FMEH/202601/t20260115_33892968.html",
+    "title": "Hunan government report"
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Airborne_wind_generator-en.svg/960px-Airborne_wind_generator-en.svg.png"
+  },
+  {
+   "name": "SpaceX's first Super Heavy booster catch",
+   "where": "Starbase launch tower, Boca Chica, Texas, United States",
+   "region": "North America",
+   "when": "13 October 2024",
+   "type": "project",
+   "what": "About seven minutes after liftoff on Starship's fifth test flight, the roughly 71-metre Super Heavy booster returned to the launch site. Two arms on the tower caught the descending booster above the ground.,",
+   "why": "It was the first Super Heavy caught by the tower. SpaceX carried out the test as part of its plan to recover and reuse both stages of Starship.",
+   "tags": [
+    "rockets",
+    "reusability",
+    "flight test",
+    "launch tower"
+   ],
+   "geo": [
+    25.998,
+    -97.155
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=F1pmGMSPlW4",
+    "start": 0,
+    "title": "Catching A Falling Building",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.spacex.com/launches/starship-flight-5/",
+    "title": "SpaceX flight report"
+   }
+  },
+  {
+   "name": "Liang Shi's 30 Gaokao attempts",
+   "where": "Chengdu No. 8 Middle School, Chengdu, Sichuan, China",
+   "region": "East Asia",
+   "when": "1983 to 2026",
+   "type": "obsession",
+   "what": "Sichuan businessman Liang Shi began attempting China's university entrance process in 1983, when it still had a preliminary round. He made his reported 30th attempt in June 2026, aged 59, at Chengdu No. 8 Middle School.,",
+   "why": "Liang has named Sichuan University as his preferred destination. In 2026 he scored 423, which was 32 points below Sichuan's undergraduate threshold for his subject track.,",
+   "tags": [
+    "exams",
+    "Gaokao",
+    "education",
+    "persistence"
+   ],
+   "wiki": "Gaokao",
+   "geo": [
+    30.684,
+    104.078
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=YMHsilu5yYQ",
+    "start": 0,
+    "title": "59 year old Liang Shi is taking the Gaokao for the 30th time. Hate him or love him? #china #gaokao",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://news.sina.cn/2022-06-10/detail-imizirau7602490.d.html",
+    "title": "Liang's account of his early attempts"
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/2021%E9%99%95%E8%A5%BF%E9%AB%98%E8%80%83%E5%87%86%E8%80%83%E8%AF%81%E6%AD%A3%E9%9D%A2.jpg/960px-2021%E9%99%95%E8%A5%BF%E9%AB%98%E8%80%83%E5%87%86%E8%80%83%E8%AF%81%E6%AD%A3%E9%9D%A2.jpg"
+  },
+  {
+   "name": "Julia Butterfly Hill's 738-day tree-sit",
+   "where": "Luna redwood, near Stafford, California, United States",
+   "region": "North America",
+   "when": "10 December 1997 to 18 December 1999",
+   "type": "body",
+   "what": "Julia Butterfly Hill lived for 738 days on a platform about 55 metres (180 feet) up a coast redwood called Luna. The tree is estimated to be about 1,000 years old.,",
+   "why": "Hill stayed in the canopy while she and other campaigners negotiated with the logging company. She came down after an agreement protected Luna and a buffer of nearly three acres around it.",
+   "tags": [
+    "tree-sit",
+    "redwoods",
+    "protest",
+    "conservation"
+   ],
+   "wiki": "Julia Butterfly Hill",
+   "geo": [
+    40.438,
+    -124.053
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=qDRLqqsfq-E",
+    "start": 0,
+    "title": "🦋 She lived 738 days in a tree, 180 feet up and won. The story of Julia Hill.",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://thenonviolenceproject.wisc.edu/2023/10/31/living-in-a-1000-year-old-tree-julia-butterfly-hill-during-californias-redwood-timber-wars/",
+    "title": "University of Wisconsin–Madison"
+   },
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Julia_Butterfly_Hill%2C_2006.png"
   }
  ],
  "patterns": {

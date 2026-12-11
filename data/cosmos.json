@@ -1200,6 +1200,33 @@
    },
    "wiki": "V838 Monocerotis",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/V838_Monocerotis_light_echo_%28HST%2C_September_2006%29.jpg/960px-V838_Monocerotis_light_echo_%28HST%2C_September_2006%29.jpg"
+  },
+  {
+   "name": "IceCube Neutrino Observatory",
+   "where": "Amundsen-Scott South Pole Station, Antarctica",
+   "region": "Antarctica",
+   "when": "2010 (completed); 2013 (first cosmic neutrinos); 2023 (Milky Way map)",
+   "type": "mysteries",
+   "what": "Buried 1,450 to 2,450 metres beneath the South Pole, IceCube turns one cubic kilometre of ancient Antarctic ice into a telescope wired with 5,160 spherical light sensors on 86 vertical cables. It catches faint blue flashes of Cherenkov light produced on the rare occasions a cosmic neutrino strikes an atom in the ice, identifying high-energy neutrinos from deep space in 2013, tracing one to the distant blazar TXS 0506+056 in 2018, and mapping neutrino emission from the Milky Way in 2023.",
+   "why": "Neutrinos carry no electric charge and almost no mass, so trillions pass straight through Earth every second without interacting. Only an enormous, pitch-dark block of ultra-clear glacial ice can catch enough rare collisions to trace cosmic particle accelerators across billions of light-years.",
+   "tags": [
+    "neutrinos",
+    "antarctica",
+    "cherenkov",
+    "telescope"
+   ],
+   "wiki": "IceCube Neutrino Observatory",
+   "geo": [
+    -89.99,
+    -63.453
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=IXM50SbyxTg",
+    "start": 0,
+    "title": "Physicist Wins Nobel Prize For Detecting Ghost Particles",
+    "kind": "youtube"
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/IceCube_Neutrino_Observatory_in_2023_02.jpg/960px-IceCube_Neutrino_Observatory_in_2023_02.jpg"
   }
  ],
  "patterns": {

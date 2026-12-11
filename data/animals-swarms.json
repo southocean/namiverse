@@ -476,6 +476,12 @@
    "article": {
     "url": "https://en.wikipedia.org/wiki/Lake_Natron",
     "title": "Lake Natron - Wikipedia"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=2v-bfXH4C84",
+    "start": 0,
+    "title": "These toxins are a natural dye for flamingos. #wildlife #shorts #birds #nature #video #pink",
+    "kind": "youtube"
    }
   },
   {
@@ -611,6 +617,31 @@
     "url": "https://en.wikipedia.org/wiki/Mictyris_longicarpus",
     "title": "Mictyris longicarpus (Soldier crab) - Wikipedia"
    }
+  },
+  {
+   "region": "Southeast Asia",
+   "wiki": "Oecophylla smaragdina",
+   "geo": [
+    3.139,
+    101.687
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=RUAZ35rw36Y",
+    "start": 0,
+    "title": "Within hours, this group of workers built a completely waterproof shelter #wildlife #shorts #animals",
+    "kind": "youtube"
+   },
+   "name": "Weaver ant silk-sewn nests",
+   "where": "Tropical forests and orchards of South and Southeast Asia and northern Australia",
+   "what": "Workers link legs and waists into living chains to haul distant tree leaves together, then hold mature larvae in their jaws and squeeze them gently to sew the overlapping edges into football-sized waterproof canopy nests with larval silk.",
+   "cause": "Each worker pulls in step with its neighbours to overcome the spring of live foliage, while larvae sacrifice their individual cocoon silk to bind the shared fortress for the colony.",
+   "folklore": "Citrus growers in southern China have placed weaver ant nests in orchards for over 1,700 years, making them the oldest documented biological pest control. Across Southeast Asia and northern Australia, their tart larvae and formic-acid-rich adults are also eaten or used in traditional remedies, and rapid nest repairs are read in local lore as a sign of approaching monsoon rain.",
+   "tags": [
+    "architecture",
+    "cooperation",
+    "tool-use"
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Red_Weaver_Ant%2C_Oecophylla_smaragdina.jpg/960px-Red_Weaver_Ant%2C_Oecophylla_smaragdina.jpg"
   }
  ],
  "patterns": {

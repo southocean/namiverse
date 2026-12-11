@@ -684,6 +684,12 @@
    "article": {
     "url": "https://en.wikipedia.org/wiki/Stegodyphus_lineatus",
     "title": "Stegodyphus lineatus - Wikipedia"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=xfnk-qd8BsI",
+    "start": 0,
+    "title": "These vampire spiderlings turned their own mother and relatives into food on their plates.#wildlife",
+    "kind": "youtube"
    }
   },
   {
@@ -778,7 +784,13 @@
     "title": "Agaonidae - Wikipedia"
    },
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Blastophaga_psenes_female_displaying_the_unique_habitus_of_agaonid_wasps_-_Oo_1055603.jpg/960px-Blastophaga_psenes_female_displaying_the_unique_habitus_of_agaonid_wasps_-_Oo_1055603.jpg",
-   "src": "https://commons.wikimedia.org/wiki/File:Blastophaga_psenes_female_displaying_the_unique_habitus_of_agaonid_wasps_-_Oo_1055603.jpg"
+   "src": "https://commons.wikimedia.org/wiki/File:Blastophaga_psenes_female_displaying_the_unique_habitus_of_agaonid_wasps_-_Oo_1055603.jpg",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=AQfCSRf0fO8",
+    "start": 0,
+    "title": "A Brother Did THAT to His Sister — Inside a Fig?! #wildlife #shorts #insects #animals #fruit #video",
+    "kind": "youtube"
+   }
   },
   {
    "name": "Alcon blue butterfly",
@@ -801,6 +813,12 @@
    "article": {
     "url": "https://en.wikipedia.org/wiki/Phengaris_alcon",
     "title": "Phengaris alcon - Wikipedia"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=qvbjyqWOi8U",
+    "start": 0,
+    "title": "A group of butterflies raised by ants #wildlife #animals #shortvideo",
+    "kind": "youtube"
    }
   },
   {
@@ -1461,6 +1479,104 @@
    },
    "wiki": "Antlion",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Distoleon_tetragrammicus01.jpg/960px-Distoleon_tetragrammicus01.jpg"
+  },
+  {
+   "region": "Lab",
+   "wiki": "Drosophila melanogaster",
+   "geo": [
+    40.343,
+    -74.655
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=fRzfg_SFRFg",
+    "start": 0,
+    "title": "Fruit Fly Brain",
+    "kind": "youtube"
+   },
+   "name": "Fruit fly brain connectome",
+   "latin": "Drosophila melanogaster",
+   "where": "International FlyWire Consortium, led from Princeton University, New Jersey, USA",
+   "behavior": "The first complete synapse-by-synapse wiring map of an adult animal's whole brain.",
+   "detail": "Published across a package of papers in Nature in October 2024, the FlyWire project mapped 139,255 neurons and more than 50 million chemical synapses in a single adult female fruit fly brain. Researchers combined AI segmentation of millions of electron microscopy images with extensive manual proofreading by scientists and citizen volunteers, identifying thousands of distinct cell types across the central brain and optic lobes.",
+   "why": "Despite being smaller than a poppy seed, a fruit fly brain runs flight, vision, courtship and memory. A complete wiring diagram lets neuroscientists simulate how specific sensory signals turn into behaviour.",
+   "tags": [
+    "brain",
+    "science",
+    "mapping"
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Drosophila_melanogaster_Proboscis.jpg/960px-Drosophila_melanogaster_Proboscis.jpg"
+  },
+  {
+   "region": "Worldwide",
+   "wiki": "Mantis",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=7FUXTPXoBps",
+    "start": 0,
+    "title": "Even though his head was eaten, he still completed the mating act and became a father. #wildlife",
+    "kind": "youtube"
+   },
+   "name": "Praying mantis headless mating",
+   "latin": "Tenodera sinensis (and related Mantodea)",
+   "where": "Temperate and tropical habitats worldwide",
+   "behavior": "A male praying mantis whose head is bitten off by a female keeps mating until sperm transfer finishes.",
+   "detail": "In mantises, the brain in the head actually inhibits copulation reflexes, while nerves in the abdominal ganglion run the mechanics of mating. When a female bites off the male's head, that inhibition disappears and his body can clasp and transfer sperm even more vigorously. Field studies show sexual cannibalism is far from universal, occurring in roughly 13% to 28% of wild encounters depending on species and how hungry the female is.",
+   "why": "Radioactive-tracer studies show nutrients from an eaten male go directly into the female's developing eggs, letting her lay more offspring. For a male unlikely to find another mate, dying during copulation can increase his own genetic return.",
+   "tags": [
+    "cannibalism",
+    "mating",
+    "nervous-system"
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Mantis_%28European%29.jpg/960px-Mantis_%28European%29.jpg"
+  },
+  {
+   "region": "North America",
+   "wiki": "Monarch butterfly",
+   "geo": [
+    42.444,
+    -76.502
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=amLgU9n1504",
+    "start": 0,
+    "title": "It's not eating these leaves — it's actually a defense mechanism. #wildlife #shorts #animals #palnts",
+    "kind": "youtube"
+   },
+   "name": "Milkweed caterpillar leaf trenching",
+   "latin": "Danaus plexippus",
+   "where": "Milkweed habitats across North America",
+   "behavior": "Chews a trench across toxic milkweed leaves to drain pressurised sticky latex before eating.",
+   "detail": "When bitten, milkweed leaves ooze pressurised white latex packed with sticky gums and toxic cardiac glycosides that can glue small insects shut. Young monarch caterpillars disarm the trap by chewing a neat arc or straight cut across the leaf veins, severing the latex canals and letting sap bleed out behind the cut. Once the isolated downstream patch stops oozing, the caterpillar feeds safely and stores the remaining cardiac glycosides in its own tissues.",
+   "why": "Mutations in the caterpillar's sodium-potassium pumps make it immune to the plant's heart-stopping toxins. Sequestering those chemicals turns the adult monarch butterfly poisonous to birds, advertised by its bright orange-and-black wings.",
+   "tags": [
+    "toxin",
+    "arms-race",
+    "feeding"
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Monarch_Butterfly_Danaus_plexippus_Male_2664px.jpg/960px-Monarch_Butterfly_Danaus_plexippus_Male_2664px.jpg"
+  },
+  {
+   "region": "Lab",
+   "geo": [
+    1.348,
+    103.683
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=rkHuw3XJqFc",
+    "start": 0,
+    "title": "Why Scientists Put A 3D-Printed Scuba Suit On A Cockroach?",
+    "kind": "youtube"
+   },
+   "name": "Scuba-suited cyborg cockroaches",
+   "latin": "Gromphadorhina portentosa",
+   "where": "Nanyang Technological University, Singapore, and Waseda University, Japan",
+   "behavior": "Remote-controlled cockroaches fitted with 3D-printed oxygen suits can walk underwater for up to three hours.",
+   "detail": "In a June 2026 Nature Communications study led by Hirotaka Sato at NTU Singapore and Shinjiro Umezu at Waseda University, engineers fitted steering-electrode Madagascar hissing cockroaches with flexible, waterproof 3D-printed diving shells. A miniature chemical oxygen generator using hydrogen peroxide and a manganese dioxide sponge feeds pure oxygen through micro-tubes straight to the insect's abdominal breathing holes (spiracles). The biohybrid insects survived and crawled underwater or in oxygen-starved spaces for up to three hours.",
+   "why": "Cyborg insects can squeeze through earthquake rubble without the heavy batteries and motors small robots need, but normally drown when water blocks their spiracles. The chemical scuba suit extends them into flooded disaster zones.",
+   "tags": [
+    "cyborg",
+    "robotics",
+    "underwater"
+   ]
   }
  ],
  "patterns": {

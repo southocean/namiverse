@@ -112,6 +112,12 @@
    "article": {
     "url": "https://en.wikipedia.org/wiki/Common_cuckoo",
     "title": "Common cuckoo - Wikipedia"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=UEN_LkKn_DA",
+    "start": 0,
+    "title": "She Loved Them Selflessly — But NONE Were Hers… They Were MONSTERS! #shorts #animals #wildlife",
+    "kind": "youtube"
    }
   },
   {
@@ -427,6 +433,12 @@
    "article": {
     "url": "https://en.wikipedia.org/wiki/Long-tailed_manakin",
     "title": "Long-tailed manakin - Wikipedia"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=FuNRQ-Qdgn8",
+    "start": 0,
+    "title": "This dance can only be completed through the cooperation of mentor and student. #wildlife #shorts",
+    "kind": "youtube"
    }
   },
   {
@@ -1242,6 +1254,82 @@
     151.21
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Cacatua_galerita_Tas_2.jpg"
+  },
+  {
+   "region": "East Asia",
+   "geo": [
+    33.953,
+    131.285
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Pfr_ApvqKMg",
+    "start": 0,
+    "title": "Japan's Most Famous School Pelican #shorts  #viral  #unexpected",
+    "kind": "youtube"
+   },
+   "name": "Katta-kun the kindergarten-visiting pelican",
+   "latin": "Pelecanus onocrotalus",
+   "where": "Tokiwa Park and Meiko Kindergarten, Ube, Yamaguchi Prefecture, Japan",
+   "behavior": "A free-flying park pelican commuted 800 metres to spend his days among kindergarten children.",
+   "detail": "Hatched in an incubator at Tokiwa Park in July 1985 and hand-raised by keepers, the great white pelican Katta-kun grew up unafraid of people. Starting in 1989, he regularly flew roughly 800 metres to nearby Meiko Kindergarten, where he walked across the playground, joined children during outdoor activities and peered at his reflection in glass doors. He became a national television fixture, inspired a 1995 animated film funded by local residents, and died at Tokiwa Park in July 2008 aged 23.",
+   "why": "Hand-rearing imprinted him strongly on humans rather than wild flocks. With no fear of crowds and steady attention at the school, the short flight became a daily routine.",
+   "tags": [
+    "imprinting",
+    "urban",
+    "social"
+   ]
+  },
+  {
+   "region": "Africa",
+   "wiki": "Secretarybird",
+   "geo": [
+    -2.333,
+    34.833
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=oBCuDMkradk",
+    "start": 0,
+    "title": "Secretary Bird vs African Cobra",
+    "kind": "youtube"
+   },
+   "name": "Secretary bird snake-stomping strike",
+   "latin": "Sagittarius serpentarius",
+   "where": "Open grasslands and savannas of sub-Saharan Africa",
+   "behavior": "Kills venomous snakes with downward kicks delivering five times its own body weight in 15 milliseconds.",
+   "detail": "Unlike most birds of prey, the long-legged secretary bird hunts mostly on foot. In a 2016 Current Biology study using a force plate and rubber snakes, researchers from Royal Holloway and the Royal Veterinary College measured peak kick forces of 195 newtons, roughly five times the bird's body weight. Each contact lasted just 15 milliseconds, about ten times faster than a human blink.",
+   "why": "Because 15 milliseconds is too brief for nerve feedback to correct a kick mid-strike, the bird relies on pre-planned ballistic aim to stun or crush a cobra's head before the snake can bite back.",
+   "tags": [
+    "hunting",
+    "biomechanics",
+    "speed"
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Secretary_bird_Mara_for_WC.jpg/960px-Secretary_bird_Mara_for_WC.jpg"
+  },
+  {
+   "region": "Oceania",
+   "wiki": "Greater lophorina",
+   "geo": [
+    -4.27,
+    138.95
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=f45lCZAhBw8",
+    "start": 0,
+    "title": "Every Bird-of-Paradise Has Its Own Courtship Dance#wildlife #animals #shorts #video",
+    "kind": "youtube"
+   },
+   "name": "Superb bird-of-paradise courtship dance",
+   "latin": "Lophorina superba",
+   "where": "Mountain rainforests of New Guinea",
+   "behavior": "Spreads ultra-black feathers that absorb 99.95% of light to turn his body into a glowing blue-on-black disc.",
+   "detail": "Before courting, the male scrubs a branch or forest-floor display spot clean and calls to attract a female. When she arrives, he snaps his velvety black cape forward into a wide oval disc marked by an iridescent blue-green breast shield and crown, then hops rhythmically in tight circles around her while clicking his tail feathers. Microscopic barbule arrays trap incoming light so completely that the black feathers absorb up to 99.95% of direct light, removing depth cues.",
+   "why": "In New Guinea's fruit-rich forests with few predators, females are highly selective and reject many suitors. The ultra-black backdrop makes the neon-blue markings appear to float flat in mid-air, maximising visual contrast.",
+   "tags": [
+    "courtship",
+    "optics",
+    "colour"
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Paradisaeidae_-_Lophorina_superba.JPG/960px-Paradisaeidae_-_Lophorina_superba.JPG"
   }
  ],
  "patterns": {

@@ -1361,6 +1361,128 @@
     -111.17
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Grasshopper_mouse_HD.16.jpg/960px-Grasshopper_mouse_HD.16.jpg"
+  },
+  {
+   "region": "North America",
+   "wiki": "Green iguana",
+   "geo": [
+    25.762,
+    -80.192
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=TEx7X-JsULk",
+    "start": 0,
+    "title": "Iguanas Fall From Trees During Florida Cold Snap | AccuWeather",
+    "kind": "youtube"
+   },
+   "name": "Cold-stunned Florida iguanas",
+   "latin": "Iguana iguana",
+   "where": "South Florida, USA (introduced from Central and South America)",
+   "behavior": "During winter cold snaps, invasive green iguanas stiffen in their sleep and drop out of trees.",
+   "detail": "Green iguanas are cold-blooded tropical reptiles that roost high in branches overnight. When Florida temperatures fall below 10 degrees C they turn sluggish, and below roughly 4 to 7 degrees C they enter a torpor-like state, lose their grip and fall onto lawns and pavements. Most are not dead; once the sun warms them, they thaw out and scramble away, though prolonged freezes can kill them.",
+   "why": "Introduced via the pet trade, the lizards thrive in South Florida's warm climate but lack physiological defences against sudden winter fronts. Local weather offices now routinely issue falling-iguana advisories during cold snaps.",
+   "tags": [
+    "cold",
+    "invasive",
+    "torpor"
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Iguana_iguana_%28male_resting%29.jpg/960px-Iguana_iguana_%28male_resting%29.jpg"
+  },
+  {
+   "region": "North America",
+   "geo": [
+    46.872,
+    -113.994
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Si-O-YwdYHc",
+    "start": 0,
+    "title": "By its gift for changing color, this rabbit made good its escape. #wildlife #rabbit #shorts",
+    "kind": "youtube"
+   },
+   "name": "Snowshoe hare seasonal camouflage",
+   "latin": "Lepus americanus",
+   "where": "Boreal and mountain forests of Canada and the northern USA",
+   "behavior": "Moults from brown to white each autumn and back to brown each spring on a strict daylight clock.",
+   "detail": "Twice a year, snowshoe hares replace their entire coat to match winter snow and summer forest floor, hiding from lynx, coyotes and raptors. Because the start of the moult is triggered by day length (photoperiod) rather than temperature or snowfall, shorter snow seasons under climate change now leave white hares exposed on bare brown ground. Long-term field studies in Montana led by L. Scott Mills found that hares show almost no flexibility in autumn moult timing and do not change their hiding behaviour to compensate.",
+   "why": "For millennia, day length was a reliable calendar for winter snow cover. In coastal pockets of the Pacific Northwest with little snow, some populations have evolved to stay brown year-round, but most northern populations cannot adapt as fast as snow seasons are shrinking.",
+   "tags": [
+    "camouflage",
+    "moult",
+    "climate-mismatch"
+   ]
+  },
+  {
+   "region": "North America",
+   "wiki": "Arctic ground squirrel",
+   "geo": [
+    68.628,
+    -149.595
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=256Td3AQyzo",
+    "start": 0,
+    "title": "The coldest mammal on Earth",
+    "kind": "youtube"
+   },
+   "name": "Arctic ground squirrel supercooling",
+   "latin": "Urocitellus parryii",
+   "where": "Arctic tundra of Alaska, northern Canada and Siberia",
+   "behavior": "Drops its core body temperature to -2.9 degrees C during hibernation without freezing solid.",
+   "detail": "In a landmark 1989 study in Science, biologist Brian Barnes of the University of Alaska Fairbanks implanted radio thermometers in hibernating Arctic ground squirrels whose underground burrows fell to -16 to -18 degrees C. Their abdominal temperatures dropped to -2.9 degrees C while their blood remained liquid, despite having no specialised antifreeze proteins. Every two to three weeks the squirrels spontaneously rewarm to roughly 37 degrees C for 12 to 24 hours before sinking back into subzero torpor.",
+   "why": "Supercooling is the lowest natural core temperature recorded in any mammal. Letting body temperature fall below freezing slashes metabolic energy burn through an eight-month Arctic winter, though the animal must clear ice-nucleating particles from its blood to avoid lethal freezing.",
+   "tags": [
+    "cold",
+    "hibernation",
+    "physiology"
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Spermophilus_parryii_%28eating_mushroom%29.jpg/960px-Spermophilus_parryii_%28eating_mushroom%29.jpg"
+  },
+  {
+   "region": "Africa",
+   "wiki": "Verreaux's sifaka",
+   "geo": [
+    -20.067,
+    44.657
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=XNbzzsX8mcI",
+    "start": 0,
+    "title": "Their Version of AIR CONDITIONING — 6 Degrees Cooler! #shorts #animals #wildlife #monkey #nature",
+    "kind": "youtube"
+   },
+   "name": "Verreaux's sifaka tree-hugging",
+   "latin": "Propithecus verreauxi",
+   "where": "Dry deciduous forests of western and southern Madagascar, including Kirindy Forest and Beza Mahafaly",
+   "behavior": "Descends from the canopy during heatwaves to press its belly against cool tree trunks.",
+   "detail": "Verreaux's sifakas spend almost all their lives in trees to avoid ground predators such as fossas and dogs. During late dry-season heatwaves when air temperatures climb above 30 degrees C, field researchers documented them dropping to the forest floor to wrap their arms and bellies around the bases of large tree trunks. Data loggers showed those trunk bases stay roughly 3 to 6 degrees C cooler than the surrounding air and upper branches.",
+   "why": "Sifakas have few sweat glands and risk overheating in arid Malagasy midday heat. Pressing thinly furred bellies against cool, shaded wood dumps body heat by conduction, mirroring a strategy also seen in Australian koalas.",
+   "tags": [
+    "thermoregulation",
+    "heat",
+    "primates"
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/44/Verreauxs_Sifika_Kirindy_Madagascar.jpg"
+  },
+  {
+   "region": "Worldwide",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Z58x9DsIbTQ",
+    "start": 0,
+    "title": "Cows eat nails and wire while grazing #Seethe",
+    "kind": "youtube"
+   },
+   "name": "Cow magnets",
+   "latin": "Bos taurus",
+   "where": "Dairy and beef cattle farms worldwide",
+   "behavior": "Farmers feed cattle a 7.5-centimetre stomach magnet that stays inside for life to catch swallowed nails and wire.",
+   "detail": "Cattle graze quickly without sorting feed with their lips and routinely swallow stray baling wire, fence staples and nails. Heavy metal drops into the reticulum, the second stomach chamber, where strong churning contractions can drive sharp steel through the stomach wall or into the heart sac, causing fatal hardware disease (traumatic reticuloperitonitis). To prevent this, farmers administer a smooth 7.5-centimetre (3-inch) cylindrical magnet by balling gun around age one; it settles permanently in the reticulum and traps ferrous scrap flat against its sides.",
+   "why": "One inexpensive magnet prevents a common, painful and often lethal injury without requiring stomach surgery, and remains harmlessly inside the cow for life.",
+   "tags": [
+    "farming",
+    "anatomy",
+    "veterinary"
+   ]
   }
  ],
  "patterns": {

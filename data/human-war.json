@@ -1196,6 +1196,54 @@
     -0.128
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/USS_West_Mahomet_%28ID-3681%29_cropped.jpg/960px-USS_West_Mahomet_%28ID-3681%29_cropped.jpg"
+  },
+  {
+   "name": "Sea-Based X-Band Radar",
+   "where": "Pacific Ocean, United States missile-defence fleet",
+   "region": "North America",
+   "when": "At sea since the 2000s",
+   "type": "projects",
+   "what": "An offshore oil platform was converted to carry a ballistic-missile tracking radar under a white spherical cover. The US Missile Defense Agency lists the structure at 280 feet, or about 85 metres, from keel to top.",
+   "why": "Putting the radar on a mobile platform lets the agency use it at sea for missile-defence tests and tracking.",
+   "tags": [
+    "radar",
+    "missile defence",
+    "offshore platforms"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=qrUobeSjVA4",
+    "start": 0,
+    "title": "This 85m \"golf ball\" detects missiles",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.mda.mil/global/documents/pdf/sbx.pdf",
+    "title": "Missile Defense Agency fact sheet"
+   }
+  },
+  {
+   "name": "Mongolian whistling arrows",
+   "where": "Mongolia and the Eurasian steppe",
+   "region": "East Asia",
+   "when": "Described in 13th-century Mongol accounts",
+   "type": "weapons",
+   "what": "Medieval Mongol accounts describe arrows that made a whistling sound in flight. The Secret History of the Mongols records them among the kinds of arrows used in the steppe.",
+   "why": "Written accounts associate sounding arrows with signals and hunting. The claim that Mongol armies routinely used them to panic enemy horses remains unverified.",
+   "tags": [
+    "archery",
+    "Mongols",
+    "signals"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=cccb9lpUHkE",
+    "start": 0,
+    "title": "The method of creating whistling arrowheads with metal tubes is a distinctive Mongolian technique",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.researchgate.net/publication/339230707_MONGOL_ARCHERY_EQUIPMENT_THROUGH_THE_PRISM_OF_THE_SECRET_HISTORY_OF_THE_MONGOLS",
+    "title": "Study of Mongol archery equipment"
+   }
   }
  ],
  "patterns": {

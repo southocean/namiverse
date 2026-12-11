@@ -1145,6 +1145,37 @@
    ],
    "wiki": "India–South Korea relations",
    "img": "https://upload.wikimedia.org/wikipedia/commons/e/e4/India_South_Korea_Locator.png"
+  },
+  {
+   "name": "Caoxian's coffin industry",
+   "where": "Cao County, Shandong, China",
+   "region": "East Asia",
+   "when": "Documented in the 2020s",
+   "type": "modern",
+   "what": "Factories in Cao County make coffins for Japanese funerals using lightweight paulownia. The county is a major centre for processing that wood.",
+   "why": "In 2024 a manufacturer told Japan's consulate in Qingdao that the county supplied about 60 to 70 per cent of the coffins used in Japan. The consulate also cited a television estimate of 90 per cent. The exact share is uncertain.",
+   "tags": [
+    "coffins",
+    "cremation",
+    "paulownia",
+    "manufacturing"
+   ],
+   "wiki": "Cao County",
+   "geo": [
+    34.826,
+    115.542
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=5Opdk9Pm_BY",
+    "start": 0,
+    "title": "China is the world’s largest exporter of coffins, supplying countries like Japan, United States.",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.chinadailyhk.com/hk/article/289356",
+    "title": "China Daily's factory report"
+   },
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/7a/ChinaHezeCao.png"
   }
  ],
  "patterns": {

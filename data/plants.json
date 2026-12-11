@@ -1405,6 +1405,134 @@
     -60.02
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Catasetum-saccatum.jpg"
+  },
+  {
+   "region": "Africa",
+   "wiki": "Synsepalum dulcificum",
+   "geo": [
+    6.688,
+    -1.624
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Nv09ida3HpQ",
+    "start": 0,
+    "title": "Miracle Berry TASTE TRIP! | SOUR TO SWEET?!",
+    "kind": "youtube"
+   },
+   "name": "Miracle berry",
+   "latin": "Synsepalum dulcificum",
+   "where": "Humid tropical lowlands of West Africa, including Ghana, Nigeria and Cameroon",
+   "behavior": "Contains a protein that temporarily makes sour and acidic foods taste sweet.",
+   "detail": "The small red fruit is barely sweet on its own, but its pulp contains a glycoprotein called miraculin that binds to human sweet taste receptors. Under neutral conditions it does nothing, yet when acid from lemons, limes or vinegar lowers the pH in the mouth, the bound protein changes shape and triggers intense sweetness. The effect lasts roughly 15 minutes to 2 hours, usually around 30 to 60 minutes.",
+   "why": "The plant grows in strongly acidic forest soils (pH 4.5 to 5.8) and has been used locally for centuries to sweeten sour palm wine and fermented maize porridge. Its evolutionary benefit to the plant is less certain, though altering fruit taste may encourage birds or mammals to disperse the seeds.",
+   "tags": [
+    "taste",
+    "chemistry",
+    "fruit"
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/MiracleBerry.jpg/960px-MiracleBerry.jpg"
+  },
+  {
+   "region": "South & West Asia",
+   "wiki": "Socotra",
+   "geo": [
+    12.463,
+    53.824
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=4DGfMoykVm0",
+    "start": 0,
+    "title": "The Most Alien Island on Earth: Socotra",
+    "kind": "youtube"
+   },
+   "name": "Socotra's endemic flora",
+   "latin": "Dracaena cinnabari (flagship species)",
+   "where": "Socotra Archipelago, Yemen, Indian Ocean",
+   "behavior": "More than a third of the island's plant species grow nowhere else on Earth.",
+   "detail": "Designated a UNESCO World Heritage Site in 2008, Socotra holds roughly 825 to 835 native plant species, of which about 37% (over 300 species) are strictly endemic. Its flagship is the dragon's blood tree (Dracaena cinnabari), an umbrella-crowned tree that bleeds dark red resin when cut, harvested for centuries for dye and medicine. Listed as Vulnerable by the IUCN, its stands such as Firmihin forest are threatened by drying mists and grazing feral goats.",
+   "why": "Millions of years of geographic isolation in a hot, arid ocean climate drove Socotra's plants to evolve extreme water-saving shapes, from swollen bottle trunks to dense mist-catching canopies.",
+   "tags": [
+    "island",
+    "endemic",
+    "desert"
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Socotra_satview.jpg/960px-Socotra_satview.jpg"
+  },
+  {
+   "region": "Africa",
+   "wiki": "Lodoicea",
+   "geo": [
+    -4.329,
+    55.738
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=BtL1hpd3Yks",
+    "start": 0,
+    "title": "Butt Nut, behind the scenes at the National Museum of Natural History",
+    "kind": "youtube"
+   },
+   "name": "Coco de mer seed",
+   "latin": "Lodoicea maldivica",
+   "where": "Praslin and Curieuse islands, Seychelles (notably Vallee de Mai)",
+   "behavior": "Produces the largest and heaviest seed in the plant kingdom.",
+   "detail": "Growing naturally on only two granitic islands in the Seychelles, the coco de mer palm bears a distinctive two-lobed seed up to 50 centimetres across. Mature seeds commonly weigh 15 to 25 kilograms, and the whole unhusked fruit can exceed 30 to 40 kilograms. Unlike ocean-drifting coconuts, the fresh seed is too dense to float and sinks in seawater.",
+   "why": "Packing huge nutrient reserves into a single seed lets a young palm survive for years on the shady, nutrient-poor forest floor beneath its parent canopy. The tree's large funnel-shaped leaves even channel rain and leaf litter straight down the trunk to nourish the seedling below.",
+   "tags": [
+    "record",
+    "seed",
+    "island"
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Female_coco_de_mer_growth.jpg/960px-Female_coco_de_mer_growth.jpg"
+  },
+  {
+   "region": "Europe",
+   "wiki": "Phaseolus vulgaris",
+   "geo": [
+    42.698,
+    23.322
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=zj7qw28DZAo",
+    "start": 0,
+    "title": "This Bean Leaf Taught Scientists to Trap Bed Bugs 🫘",
+    "kind": "youtube"
+   },
+   "name": "Kidney bean leaf bed-bug trap",
+   "latin": "Phaseolus vulgaris",
+   "where": "Traditional Balkan folk remedy (Bulgaria and Serbia); studied in California and Kentucky, USA",
+   "behavior": "Microscopic hooked leaf hairs impale bed bugs' feet within seconds, pinning them in place.",
+   "detail": "For centuries in the Balkans, people scattered fresh kidney bean leaves around beds at night and burned the bug-laden leaves each morning. In April 2013, researchers from UC Irvine and the University of Kentucky published high-speed video and electron micrographs in the Journal of the Royal Society Interface showing the leaves do not simply tangle bugs like Velcro. Instead, sharp hooked hairs called trichomes pierce directly through the insects' foot joints like barbless fishhooks, and struggling only impales more legs.",
+   "why": "Bean plants evolved hooked trichomes to defend against small plant-eating pests such as aphids and leafhoppers, not blood-feeding bed bugs. Their size and sharpness happen by chance to match bed bug feet, inspiring attempts at pesticide-free synthetic traps.",
+   "tags": [
+    "trap",
+    "microstructure",
+    "folk-remedy"
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Snijboon_peulen_Phaseolus_vulgaris.jpg/960px-Snijboon_peulen_Phaseolus_vulgaris.jpg"
+  },
+  {
+   "region": "Southeast Asia",
+   "geo": [
+    12.239,
+    109.197
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=H0WMf9hGk7Y",
+    "start": 0,
+    "title": "The Most Suffering Tree on Earth Makes the World’s Most Expensive Spice #Seethe #interestingfacts",
+    "kind": "youtube"
+   },
+   "name": "Agarwood (oud)",
+   "latin": "Aquilaria (genus)",
+   "where": "Tropical forests and plantations of Southeast Asia, including Vietnam, Cambodia, Malaysia and Indonesia",
+   "behavior": "Pale, almost odourless trees only produce dark aromatic resin worth up to $100,000 per kilogram when wounded and infected by mould.",
+   "detail": "Healthy Aquilaria heartwood is light, soft and nearly scentless. Only when the trunk is damaged by insects, lightning or boring tools and colonised by fungi does the tree flood the infected tissue with a dense, dark oleoresin known as agarwood or oud. While low-grade plantation chips sell for tens to a few thousand dollars per kilogram, rare wild sinking-grade wood and ancient Kyara blocks trade for $50,000 to over $100,000 per kilogram, driving wild Aquilaria species onto CITES trade restrictions.",
+   "why": "The resin is a chemical defence meant to seal off and slow fungal spread inside the wound. Because natural infection occurs in only a tiny fraction of wild trees, extreme scarcity turned a tree's immune response into one of the world's costliest raw materials.",
+   "tags": [
+    "resin",
+    "fungus",
+    "luxury"
+   ]
   }
  ],
  "patterns": {

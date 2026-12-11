@@ -1291,6 +1291,266 @@
     33.855,
     134.018
    ]
+  },
+  {
+   "name": "Shanghai Tower tuned mass damper",
+   "where": "Shanghai Tower, Pudong, Shanghai, China",
+   "region": "East Asia",
+   "when": "Since the tower’s completion in 2015",
+   "type": "odd",
+   "what": "A suspended mass of about 1,000 tonnes hangs near the top of the 632-metre tower. During strong winds it moves relative to the building, reducing the motion people feel on the upper floors.",
+   "why": "The mass is tuned to the tower’s sway. Magnets and conductive plates dissipate energy as the mass and the building move relative to one another.",
+   "tags": [
+    "skyscrapers",
+    "wind",
+    "engineering"
+   ],
+   "wiki": "Shanghai Tower",
+   "geo": [
+    31.235,
+    121.501
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=r6cYo72Oqys",
+    "start": 0,
+    "title": "This Golden Disc Protects Shanghai Skyscraper From MEGA-STORMS! 🌪️😳",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.structuremag.org/article/feeling-at-home-in-the-clouds/",
+    "title": "Structural engineering account"
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/20191114_Shanghai_Tower_%282%29.jpg/960px-20191114_Shanghai_Tower_%282%29.jpg"
+  },
+  {
+   "name": "Huangshan’s stone stairways",
+   "where": "Huangshan Scenic Area, Anhui, China",
+   "region": "East Asia",
+   "when": "Built over centuries, still in use",
+   "type": "odd",
+   "what": "Stone stairways climb between the steep granite peaks of Huangshan. A film archived by UNESCO gives a reported total of more than 60,000 steps across the mountain paths. That figure is an estimate for the network.",
+   "why": "The paths give walkers access to ridges and summits in a range where steep rock faces often leave little room for a level trail.",
+   "tags": [
+    "stairs",
+    "granite",
+    "mountains"
+   ],
+   "wiki": "Huangshan",
+   "geo": [
+    30.133,
+    118.167
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=XVPOLGZTjqo",
+    "start": 0,
+    "title": "Would You Climb 60,000 Steps for This View? 🌄 | Mount Huangshan China #Hiking #adventure #usa",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://whc.unesco.org/en/documents/8738",
+    "title": "UNESCO World Heritage film"
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Huangshan_pic_4.jpg/960px-Huangshan_pic_4.jpg"
+  },
+  {
+   "name": "Medina mosque courtyard umbrellas",
+   "where": "Prophet’s Mosque, Medina, Saudi Arabia",
+   "region": "South & West Asia",
+   "when": "Installed by 2010",
+   "type": "odd",
+   "what": "The courtyards of the Prophet’s Mosque have 250 retractable umbrellas. Each canopy measures about 25.5 metres across when open and folds around a central column.",
+   "why": "The canopies give worshippers shade in the open courtyards, where people gather when the mosque is busy.",
+   "tags": [
+    "mosques",
+    "shade",
+    "retractable roofs"
+   ],
+   "wiki": "Medina Haram Piazza",
+   "geo": [
+    24.468,
+    39.611
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=zR2YBzTCcYU",
+    "start": 0,
+    "title": "World Largest Umbrella ☂️- Medina square canopy",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.sl-rasch.com/en/projects/u-26-piazza/",
+    "title": "Project designer’s account"
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Al-Masjed_Al-Nabawi_5.JPG/960px-Al-Masjed_Al-Nabawi_5.JPG"
+  },
+  {
+   "name": "Prophet’s Mosque retractable umbrellas",
+   "where": "Prophet’s Mosque, Medina, Saudi Arabia",
+   "region": "South & West Asia",
+   "when": "Installed by 2010",
+   "type": "odd",
+   "what": "There are 250 folding umbrellas around the mosque. Together they shade about 143,000 square metres, or about 35 acres. The designer’s figure puts the viral claim of 37 acres a little high.",
+   "why": "The adjoining canopies shade broad stretches of the outdoor prayer area. When folded, each umbrella occupies a narrow column in the courtyard.",
+   "tags": [
+    "mosques",
+    "canopies",
+    "shade"
+   ],
+   "geo": [
+    24.468,
+    39.611
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=vLLQCXGsFiw",
+    "start": 0,
+    "title": "These umbrellas cover 37 acres of land",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.sl-rasch.com/en/projects/u-26-piazza/",
+    "title": "SL Rasch project description"
+   }
+  },
+  {
+   "name": "FLIP research platform",
+   "where": "Based at Scripps Institution of Oceanography, San Diego, California, United States",
+   "region": "North America",
+   "when": "Launched in 1962, retired from US research service in 2023",
+   "type": "water",
+   "what": "FLIP was a 108-metre research platform that could rotate 90 degrees at sea. About 17 metres of its bow remained above water. Some rooms had doors and fittings on two surfaces so they could be used in either position.",
+   "why": "Most of the vertical hull sat below the waves, giving scientists a steady platform for measuring sound and water movement. The marine engineering company DEEP acquired FLIP after its US retirement.",
+   "tags": [
+    "oceanography",
+    "research platforms",
+    "ballast"
+   ],
+   "geo": [
+    32.867,
+    -117.255
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=nAoH5fwOEuM",
+    "start": 0,
+    "title": "This ship stands vertically on the water #ships",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://scripps.ucsd.edu/ships/flip/technical",
+    "title": "Scripps technical description"
+   }
+  },
+  {
+   "name": "Aventine Keyhole",
+   "where": "Piazza dei Cavalieri di Malta, Rome, Italy",
+   "region": "Europe",
+   "when": "Avenue and entrance in their present setting since the 18th century",
+   "type": "odd",
+   "what": "A keyhole in the gate to the Villa del Priorato di Malta frames the dome of St Peter’s Basilica. The view looks down a hedge-lined avenue on Rome’s Aventine Hill.",
+   "why": "The gate, avenue and distant dome line up from the pavement. The Order of Malta’s grounds lie in the foreground, Rome in between and Vatican City at the far end.",
+   "tags": [
+    "Rome",
+    "sightlines",
+    "architecture"
+   ],
+   "geo": [
+    41.883,
+    12.478
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=VRqM8R3XV0U",
+    "start": 0,
+    "title": "The Keyhole That Sees the Vatican But Never Opens",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.orderofmalta.int/government/st-peter-basilica-through-the-keyhole/",
+    "title": "Order of Malta description"
+   }
+  },
+  {
+   "name": "Changsha’s 28-hour apartment tower",
+   "where": "Changsha, Hunan, China",
+   "region": "East Asia",
+   "when": "June 2021",
+   "type": "odd",
+   "what": "Broad Group assembled a 10-storey residential building on site in 28 hours and 45 minutes. The clock covered lifting and joining factory-made modules. The modules had already been manufactured before they arrived.",
+   "why": "The factory completed much of the work in advance. On site, cranes stacked the units and workers bolted them together.",
+   "tags": [
+    "prefabrication",
+    "housing",
+    "construction"
+   ],
+   "geo": [
+    28.228,
+    112.939
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=vRjGVS1FIwk",
+    "start": 0,
+    "title": "10-storey residential building in China constructed in a day",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://ukgbc.org/wp-content/uploads/2021/10/China-Case-Studies-narrative.pdf#page=13",
+    "title": "UK Green Building Council case study"
+   }
+  },
+  {
+   "name": "Naka Cave’s snakeskin rock formations",
+   "where": "Phu Langka National Park, Bueng Kan, Thailand",
+   "region": "Southeast Asia",
+   "when": "Present-day natural feature",
+   "type": "odd",
+   "what": "Weathered sandstone near Naka Cave is broken into rounded polygons that resemble scales. Nearby boulders are known locally as snake heads.",
+   "why": "Weathering along cracks shaped the rock surfaces. Their appearance has become associated with local stories about the naga, a serpent in Southeast Asian tradition.",
+   "tags": [
+    "sandstone",
+    "weathering",
+    "folklore"
+   ],
+   "geo": [
+    17.952,
+    104.104
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=qwGXJB2eaYI",
+    "start": 0,
+    "title": "Naga Cave Formation Explained",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://thailand.go.th/public/visit-thailand-detail/explore-naka-cave---the-legendary-naga-realm-of-bueng-kan-the-path-to-faith",
+    "title": "Thailand government visitor guide"
+   }
+  },
+  {
+   "name": "Miniatur Wunderland",
+   "where": "Speicherstadt, Hamburg, Germany",
+   "region": "Europe",
+   "when": "Open since August 2001",
+   "type": "odd",
+   "what": "The world’s largest model railway has nearly 17 kilometres of track and around 1,320 trains, according to the museum’s published figures. Its model airport has aircraft that taxi, take off and land.",
+   "why": "The exhibition grew section by section inside Hamburg’s former warehouse district. Computer controls coordinate trains, vehicles, aircraft and lighting across the displays.",
+   "tags": [
+    "model railways",
+    "miniatures",
+    "airports"
+   ],
+   "wiki": "Miniatur Wunderland",
+   "geo": [
+    53.544,
+    9.989
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=IxAlbvEmcCg",
+    "start": 0,
+    "title": "The Worlds Largest Miniature Simulation 🤯",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://press.miniatur-wunderland.com/facts-figures/",
+    "title": "Miniatur Wunderland facts and figures"
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Miniatur_wunderland.jpg/960px-Miniatur_wunderland.jpg"
   }
  ],
  "patterns": {

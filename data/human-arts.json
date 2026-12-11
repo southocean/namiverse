@@ -1277,6 +1277,439 @@
     136.964
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Fakefood1.JPG/960px-Fakefood1.JPG"
+  },
+  {
+   "name": "Drottningholm Court Theatre's stage machinery",
+   "where": "Drottningholm, Sweden",
+   "region": "Europe",
+   "when": "1766 to present",
+   "type": "stage",
+   "what": "The court theatre retains hand-operated stage machinery from 1766. Ropes and wheeled frames beneath the stage move several painted wings together, so stagehands can change the scene in seconds.",
+   "why": "The original machinery can still make waves roll and clouds travel across the stage. Performances use a system built for an 18th-century royal audience.",
+   "tags": [
+    "theatre",
+    "scenery",
+    "stagecraft",
+    "mechanics"
+   ],
+   "wiki": "Drottningholm Palace Theatre",
+   "geo": [
+    59.323,
+    17.885
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=EdRUdoKfPvo",
+    "start": 0,
+    "title": "Drottningholms slottsteater",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://drottningholmsslottsteater.squarespace.com/aboutthebuilding",
+    "title": "Theatre building and machinery"
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Stockholm_Sweden_Royal-Domain-of_Drottningholm_Drottningholms-Slottsteater-02.jpg/960px-Stockholm_Sweden_Royal-Domain-of_Drottningholm_Drottningholms-Slottsteater-02.jpg"
+  },
+  {
+   "name": "Full Grown's tree-grown chairs",
+   "where": "Wirksworth, Derbyshire, England",
+   "region": "Europe",
+   "when": "2010s to present",
+   "type": "craft",
+   "what": "Gavin and Alice Munro train young branches around frames and graft them where they meet. The chairs grow upside down. A willow chair takes about six to nine years to grow, then another year to dry.,",
+   "why": "The grafts fuse while the tree is alive. The makers harvest the legs, seat and back as one piece of wood.",
+   "tags": [
+    "trees",
+    "grafting",
+    "furniture",
+    "willow"
+   ],
+   "wiki": "Tree shaping",
+   "geo": [
+    53.083,
+    -1.573
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=9uq6cC8xKlk",
+    "start": 0,
+    "title": "This Is What Happens When You Let a Tree GROW a Chair! 🤯🌳",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.derbyshiremakes.co.uk/whats-on/cromford/meet-the-makers",
+    "title": "Derbyshire Makes"
+   },
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/23/Needle_n_thread.jpg"
+  },
+  {
+   "name": "Buddha-shaped moulded gourds",
+   "where": "China, including Tianjin",
+   "region": "East Asia",
+   "when": "Documented in the 2000s and 2010s",
+   "type": "craft",
+   "what": "Growers enclose a young gourd in a mould while it is still on the vine. The fruit fills the recesses as it grows and keeps the raised detail once its shell hardens. Tianjin craftsperson Zhao Wei showed a 30-centimetre mould-grown Buddha head in 2017.,",
+   "why": "One published Chinese design uses the whole fruit to form a seated Guanyin on a lotus. Qing imperial workshops used the same growing principle to make decorated vessels.,",
+   "tags": [
+    "gourds",
+    "moulding",
+    "sculpture",
+    "horticulture"
+   ],
+   "geo": [
+    39.084,
+    117.201
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=joyLvrif0K4",
+    "start": 0,
+    "title": "The Secret to Expensive Buddha Gourds! 😳💰",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.ihchina.cn/project_details/23578/",
+    "title": "China's intangible cultural heritage register"
+   }
+  },
+  {
+   "name": "Assassin's teapot",
+   "where": "Modern examples, with origin uncertain",
+   "region": "Worldwide",
+   "when": "Modern examples documented by 2017",
+   "type": "craft",
+   "what": "A divided vessel holds two liquids and pours them through one spout. Separate air vents let the pourer choose which chamber flows by covering one vent with a finger.",
+   "why": "Two different drinks can appear to come from the same pot. The familiar story that assassins used the design to poison a guest is unverified.",
+   "tags": [
+    "teapots",
+    "vessels",
+    "air pressure",
+    "illusion"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=UMauG6z0zfc",
+    "start": 0,
+    "title": "Why the Assassin's Teapot Disappeared",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.schneier.com/blog/archives/2017/07/an_assassins_te.html",
+    "title": "Demonstration and explanation"
+   }
+  },
+  {
+   "name": "Guangzhou's underwater lion dance",
+   "where": "Grandview Mall Aquarium, Guangzhou, China",
+   "region": "East Asia",
+   "when": "Chinese New Year, documented in 2025 and 2026",
+   "type": "stage",
+   "what": "Performers animate a southern Chinese lion costume underwater during the aquarium's Chinese New Year show. In February 2026 the dance took place inside a display tank more than 40 metres wide.,",
+   "why": "The lion dance is a Chinese New Year performance associated with good fortune. The 2026 aquarium show also drew on the flying figures in the Dunhuang murals and the Yingge dance of eastern Guangdong.",
+   "tags": [
+    "lion dance",
+    "aquarium",
+    "Chinese New Year",
+    "Guangdong"
+   ],
+   "wiki": "Grandview Mall Aquarium",
+   "geo": [
+    23.135,
+    113.321
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=VAkGKpRbTzY",
+    "start": 0,
+    "title": "Come to Guangdong for the Chinese New Year: Underwater Lion Dance performs in Guangzhou",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.newsgd.com/node_1509dfce78/9e4e11b3f6.shtml",
+    "title": "GDToday's 2025 festival guide"
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/%E6%AD%A3%E4%BD%B3%E6%A5%B5%E5%9C%B0%E6%B5%B7%E6%B4%8B%E4%B8%96%E7%95%8C_entrance_view_2019.jpg/960px-%E6%AD%A3%E4%BD%B3%E6%A5%B5%E5%9C%B0%E6%B5%B7%E6%B4%8B%E4%B8%96%E7%95%8C_entrance_view_2019.jpg"
+  },
+  {
+   "name": "The Wizard of Oz at Sphere",
+   "where": "Sphere, Las Vegas Valley, Nevada, United States",
+   "region": "North America",
+   "when": "Opened 28 August 2025",
+   "type": "stage",
+   "what": "Sphere adapted the 1939 film for an indoor wraparound screen of about 15,000 square metres. During the tornado scene, wind blows through the auditorium and low-frequency effects make the seats vibrate.,",
+   "why": "To fill the much wider screen, the production extended images beyond the edges of the original film frames. The wind and seat effects are timed to events on screen.,",
+   "tags": [
+    "cinema",
+    "screen",
+    "wind",
+    "special effects"
+   ],
+   "wiki": "The Wizard of Oz at Sphere",
+   "geo": [
+    36.121,
+    -115.162
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=0qUorHpUdlc",
+    "start": 0,
+    "title": "The Wizard of Oz Comes to Life at The Sphere Las Vegas A Futuristic 4D Experience You Can’t Miss 🌪️✨",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.thesphere.com/shows/wizard-of-oz-experience/4d",
+    "title": "Sphere's effects guide"
+   },
+   "src": "https://commons.wikimedia.org/wiki/File:Producers_and_Sphere_executives_at_yellow_carpet_premiere_of_the_Wizard_of_Oz_at_Sphere.jpg",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Producers_and_Sphere_executives_at_yellow_carpet_premiere_of_the_Wizard_of_Oz_at_Sphere.jpg/960px-Producers_and_Sphere_executives_at_yellow_carpet_premiere_of_the_Wizard_of_Oz_at_Sphere.jpg"
+  },
+  {
+   "name": "Fan Shisan's flying-sword drone display",
+   "where": "Qinggangshu village, Pidu district, Chengdu, China",
+   "region": "East Asia",
+   "when": "December 2025",
+   "type": "stage",
+   "what": "More than 30 sword-shaped drones lifted off over a field near Chengdu and flew in formation. The demonstration presented hand gestures as cues for the group. Local reporting also describes programmed flight paths.,",
+   "why": "Fan Shisan's team used the formation to recreate a scene from Chinese martial-arts fantasy in which flying swords gather at a person's command. The footage does not establish how much of the flight was directed live.,",
+   "tags": [
+    "drones",
+    "formation",
+    "gestures",
+    "martial-arts fiction"
+   ],
+   "geo": [
+    30.839,
+    103.955
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=eAmMbYSf-Y8",
+    "start": 0,
+    "title": "China just showed off a drone-swarm that can be controlled by hands!",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://m.thepaper.cn/newsDetail_forward_32131937",
+    "title": "Chengdu Release"
+   }
+  },
+  {
+   "name": "HTX Studio's bioluminescent piano",
+   "where": "Hangzhou, China",
+   "region": "East Asia",
+   "when": "Shown in January 2026",
+   "type": "craft",
+   "what": "HTX Studio built a piano with a tank of bioluminescent algae. Pressing any of its 68 keys releases bubbles at a corresponding position in the tank. The movement makes the algae flash as the bubbles rise.,",
+   "why": "The team spent three years on four prototypes. It tried smoke, lasers and paint in water before settling on living organisms to trace the notes.",
+   "tags": [
+    "piano",
+    "bioluminescence",
+    "algae",
+    "instrument design"
+   ],
+   "geo": [
+    30.274,
+    120.155
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=esY3iS4l3Xs",
+    "start": 0,
+    "title": "We Spent Three Years Building a Piano That Lets You See Music",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.youtube.com/watch?v=esY3iS4l3Xs",
+    "title": "Build film"
+   }
+  },
+  {
+   "name": "Helen Wonjila's table foot juggling",
+   "where": "Pasadena Civic Auditorium, Pasadena, California, United States",
+   "region": "North America",
+   "when": "July 2024",
+   "type": "stage",
+   "what": "At her America's Got Talent audition, Helen Wonjila lay on her back and spun a four-legged wooden table above her with her feet. The routine also used cloth props and hoops.,",
+   "why": "The table has a wide top and four projecting legs. Wonjila kept it turning overhead, balancing and guiding it with the soles of her feet.",
+   "tags": [
+    "foot juggling",
+    "circus",
+    "balance",
+    "tables"
+   ],
+   "geo": [
+    34.145,
+    -118.144
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=S044MauSiIw",
+    "start": 0,
+    "title": "how many things can this woman juggle with her feet?!",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.youtube.com/watch?v=MljSIcVT1Hs",
+    "title": "Official audition footage"
+   }
+  },
+  {
+   "name": "Jumpei Nagata's Eightring routine",
+   "where": "Fort Wayne, Indiana, United States",
+   "region": "North America",
+   "when": "June 2019",
+   "type": "stage",
+   "what": "Jumpei Nagata performed with rigid figure-eight props in the individual championships at the 2019 International Jugglers' Association festival. He moved the loops past one another so their outlines appeared to join and separate.,",
+   "why": "By holding part of a prop apparently still while the rest moves, Nagata makes the rigid figure look as if it floats or changes shape.",
+   "tags": [
+    "juggling",
+    "figure eights",
+    "optical illusion",
+    "performance"
+   ],
+   "geo": [
+    41.08,
+    -85.139
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=EfoCm6WuRhI",
+    "start": 0,
+    "title": "Jumpei Nagata IJA 2019 Championships Individuals【Eightring/エイトリング】shelter & Alone",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.youtube.com/watch?v=EfoCm6WuRhI",
+    "title": "Routine footage"
+   }
+  },
+  {
+   "name": "DARIUSTWIN's Memento Mori light painting",
+   "where": "Made by a studio based in southern California, United States",
+   "region": "North America",
+   "when": "2026",
+   "type": "craft",
+   "what": "Darren Pearson made the stop-motion short Memento Mori from 777 long-exposure photographs over nine months. He drew figures with light while the camera shutter was open, then changed the drawing for the next frame.",
+   "why": "Pearson planned scenes around tides, full moons and a lunar eclipse. The moving sky and water are part of the photographs in which the animated figures appear.,",
+   "tags": [
+    "light painting",
+    "stop motion",
+    "photography",
+    "long exposure"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=dYEKINLnKco",
+    "start": 0,
+    "title": "Memento Mori 💀🪽 9 months of light painting, frame by frame. Watch in 4K via the linked video!",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://dariustwin.com/blogs/light-journal/light-painting-short-film-trilogy",
+    "title": "Pearson's production account"
+   }
+  },
+  {
+   "name": "Hemmo Honkonen's musical console table",
+   "where": "Helsinki, Finland",
+   "region": "Europe",
+   "when": "Shown in 2026",
+   "type": "craft",
+   "what": "Finnish designer Hemmo Honkonen made a wooden console table that plays a short acoustic melody as its drawer moves. The table belongs to his Audible Furniture work.,",
+   "why": "The movement of the drawer supplies the energy for the sound. Honkonen uses the same idea in a wider series of furniture that makes sound mechanically as people use it.",
+   "tags": [
+    "furniture",
+    "acoustics",
+    "woodwork",
+    "mechanisms"
+   ],
+   "geo": [
+    60.17,
+    24.938
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ABK87epD4KQ",
+    "start": 0,
+    "title": "This Console Table Plays Music When You Open the Drawer 🎶🪵",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://gridvids.com/history-seeker/this-console-table-plays-music-when-you-open-the-drawer",
+    "title": "Video description and footage"
+   }
+  },
+  {
+   "name": "Juci porcelain stapling",
+   "where": "China",
+   "region": "East Asia",
+   "when": "Historical craft still practised",
+   "type": "craft",
+   "what": "A juci repairer fits broken porcelain pieces together and drills shallow holes on both sides of the break. Small metal staples bridge the crack. The holes stop short of the vessel's inner surface.,",
+   "why": "Drilling through a thin wall can crack the piece or leave a hole that leaks. A careful repair can hold water again, with the line of staples still visible.,",
+   "tags": [
+    "porcelain",
+    "repair",
+    "metal staples",
+    "ceramics"
+   ],
+   "wiki": "Conservation and restoration of ceramic objects",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Oovk1keTOnY",
+    "start": 0,
+    "title": "The Ancient Secret to Fixing Broken Porcelain #Seethe #interestingfacts",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://en.chinaculture.org/2017-04/01/content_980119_4.htm",
+    "title": "China Culture's workshop report"
+   },
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/12/Ceramics_conservation.jpg"
+  },
+  {
+   "name": "Prisencolinensinainciusol",
+   "where": "Italy",
+   "region": "Europe",
+   "when": "1972 release",
+   "type": "music",
+   "what": "Adriano Celentano released a song in November 1972 built from invented syllables that mimic the sound of American English. The phrase 'all right' is one of its few recognisable English expressions. The single reached number one in Belgium in 1973.,",
+   "why": "Celentano said he wanted a song about the inability to communicate. He used the sound and rhythm of a familiar language to carry lyrics with almost no literal meaning.",
+   "tags": [
+    "pop music",
+    "invented language",
+    "rhythm",
+    "charts"
+   ],
+   "wiki": "Prisencolinensinainciusol",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=LmYVbFKTi9Q",
+    "start": 0,
+    "title": "How an Italian Singer Faked Singing In English 🎤🇮🇹",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://www.newyorker.com/culture/sasha-frere-jones/stop-making-sense",
+    "title": "The New Yorker"
+   }
+  },
+  {
+   "name": "The Silver Swan automaton",
+   "where": "The Bowes Museum, Barnard Castle, England",
+   "region": "Europe",
+   "when": "1773",
+   "type": "craft",
+   "what": "James Cox's London workshop made this life-size clockwork swan with about 2,000 moving parts. It turns its head, preens and lifts a silver fish from a pool whose rotating glass rods look like moving water.",
+   "why": "Three clockwork mechanisms drive the water and fish, the music, and the head and neck. The museum credits John Joseph Merlin with the head and neck mechanism. The claim that this particular swan inspired the first computer is unverified.,",
+   "tags": [
+    "automata",
+    "clockwork",
+    "silver",
+    "mechanics"
+   ],
+   "wiki": "Silver Swan (automaton)",
+   "geo": [
+    54.543,
+    -1.915
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=pwdNtfs7ibA",
+    "start": 0,
+    "title": "The 1773 \"Steampunk Robot\" Silver Swan That Inspired the First Computer",
+    "kind": "youtube"
+   },
+   "article": {
+    "url": "https://thebowesmuseum.org.uk/collections/the-silver-swan/",
+    "title": "The Bowes Museum"
+   },
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/ca/The_Silver_Swan%2C_Bowes_Museum_-_geograph.org.uk_-_1467117.jpg"
   }
  ],
  "patterns": {

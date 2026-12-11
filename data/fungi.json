@@ -781,6 +781,54 @@
     45.52,
     -122.68
    ]
+  },
+  {
+   "region": "North America",
+   "geo": [
+    43.677,
+    -70.371
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=GhYyl4_ylXc",
+    "start": 0,
+    "title": "This book is growing mushrooms!!",
+    "kind": "youtube"
+   },
+   "name": "Paper-digesting oyster mushrooms",
+   "latin": "Pleurotus ostreatus",
+   "where": "Demonstrated by North Spore in Westbrook, Maine, USA (species native worldwide)",
+   "behavior": "Oyster mushroom mycelium can digest the pages of a printed book and fruit straight out of the paper.",
+   "detail": "Because paper is made from wood pulp, it is rich in cellulose and lignin. When a paperback is pasteurised in boiling water or steam to kill rival moulds and then layered with oyster mushroom grain spawn, white mycelium binds the pages into a solid block and sprouts full mushroom clusters. Growers warn that book-grown mushrooms must not be eaten because fungi readily absorb heavy metals and chemical residues from printing inks and binding glues.",
+   "why": "In the wild, oyster mushrooms are aggressive white-rot fungi equipped with enzymes that dismantle tough dead wood. Paper is simply processed wood fibre, making it an easy food source once competing microbes are removed.",
+   "tags": [
+    "decomposition",
+    "enzymes",
+    "cultivation"
+   ]
+  },
+  {
+   "region": "East Asia",
+   "geo": [
+    39.0,
+    83.0
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=qVQpo8P6ckU",
+    "start": 0,
+    "title": "This mushroom, dug out from the sandy soil, is called the Xinjiang mushroom or tail mushroom #shorts",
+    "kind": "youtube"
+   },
+   "name": "Xinjiang underground sand mushroom",
+   "latin": "Agaricus sinodeliciosus",
+   "where": "Arid basins and margins of the Taklamakan Desert, Xinjiang, China",
+   "behavior": "Fruits entirely beneath desert sand, growing up to 2 kilograms before foragers dig it out.",
+   "detail": "Formally described as a species in 2015, Agaricus sinodeliciosus grows hidden beneath sandy, saline soil near desert reeds and tamarisks rather than emerging into open air. Local foragers spot subtle cracked mounds on the desert crust and dig up to 30 centimetres down to unearth the thick, white mushrooms. Large specimens can reach 2 kilograms, though foragers report that smaller, denser fruiting bodies have better flavour and texture.",
+   "why": "Fruiting underground shields the developing mushroom and its spores from scorching desert sunlight, dry winds and wide day-night temperature swings.",
+   "tags": [
+    "desert",
+    "underground",
+    "foraging"
+   ]
   }
  ],
  "patterns": {
