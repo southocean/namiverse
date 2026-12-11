@@ -69,6 +69,8 @@ const chips = (id, list, on) => `<div class="sub" id="${id}">${list.map(([k,l,n]
 /* "I know this" checker: saved in this browser (localStorage), keyed by data file and entry name. */
 const KEY = 'hnu-known';
 const known = new Set(JSON.parse(localStorage.getItem(KEY) || '[]'));
+/* Competitions moved from Sports to Festivals keep their ✓ */
+for (const id of [...known]) if (['World Toe Wrestling Championship','Yukigassen (competitive snowball fighting)','Tuna tossing','World Nettle Eating Championship','World Worm Charming Championships','Finnish Hobbyhorse Championships'].includes(id.slice(13)) && id.startsWith('human-sports|')) { known.delete(id); known.add('festivals|' + id.slice(13)); localStorage.setItem(KEY, JSON.stringify([...known])); }
 const saveKnown = () => localStorage.setItem(KEY, JSON.stringify([...known]));
 const kid = (file, e) => file + '|' + e.name;
 
@@ -83,12 +85,19 @@ const imgOf = e => e.img || ytThumb(e);
 const hookOf = e => e.behavior || ((e.what || e.detail || '').match(/^.*?[.!?](\s|$)/) || [e.what || e.detail || ''])[0].trim();
 const APPROX = '<span class="approx" title="No real photo of this was found: the picture only illustrates the idea">Illustrative photo</span>';
 const credit = e => e.src ? `<a class="cr" href="${esc(e.src)}" target="_blank" rel="noopener">${esc(srcLabel(e.src))}</a>` : e.wiki ? `<a class="cr" href="https://en.wikipedia.org/wiki/${encodeURIComponent(e.wiki.replace(/ /g,'_'))}" target="_blank" rel="noopener">Wikipedia</a>` : '';
+/* Size scale for festivals and competitions, by people attending one edition (participants plus spectators). */
+const SIZES = [['1','Under 1k',0,'Under 1,000 people'],['2','1k–10k',1e3,'1,000 to 10,000 people'],['3','10k–100k',1e4,'10,000 to 100,000 people'],['4','100k–1M',1e5,'100,000 to a million people'],['5','1M–10M',1e6,'1 to 10 million people'],['6','10M+',1e7,'Over 10 million people']];
+const people = n => '~' + (n >= 1e6 ? +(n / 1e6).toPrecision(2) + 'M' : n >= 1e3 ? +(n / 1e3).toPrecision(2) + 'k' : String(+n.toPrecision(2))) + ' people';
+const sizeOf = e => e.crowd ? SIZES.reduce((a, z) => e.crowd >= z[2] ? z : a, SIZES[0]) : null;
+const sizeBadge = e => { const z = sizeOf(e); if (!z) return ''; const n = SIZES.indexOf(z) + 1;
+  return `<span class="szb" title="${esc(e.crowdText || z[3])}"><i class="dots">${SIZES.map((_, j) => `<b${j < n ? ' class="on"' : ''}></b>`).join('')}</i>${esc(people(e.crowd))}</span>`; };
+const badges = e => (e.comp || e.crowd) ? `<div class="badges">${e.comp ? '<span class="compb">🏆 Competition</span>' : ''}${sizeBadge(e)}</div>` : '';
 function card(e, T, file, score) {
   const t = T && T[e.type];
   const id = kid(file, e), on = known.has(id);
   const meta = [e.where, e.when].filter(Boolean).join(' · ');
   const photo = imgOf(e) ? `<figure class="ph${e.img ? '' : ' yt'}"><img src="${esc(imgOf(e))}" alt="${esc(e.name)}" loading="lazy" decoding="async" onerror="${e.img ? "this.closest('figure').remove()" : ytErr}">${e.video ? '<span class="play" aria-hidden="true">▶</span>' : ''}${e.img && e.approx ? APPROX : ''}</figure>` : '';
-  return `<article class="card${on ? ' known' : ''}" data-id="${esc(id)}" tabindex="0" role="button" aria-label="Open ${esc(e.name)}">${photo}<div class="cb"><div class="top">${t ? `<span class="tag solid" style="background:${t.c}">${esc(t.l)}</span>` : '<span></span>'}${score ? `<span class="score" title="Novelty score of its video, out of 100">${score}</span>` : ''}<button class="know" aria-pressed="${on}" aria-label="I know this" title="${on ? 'Known: click to unmark' : 'Mark as known'}">✓</button></div><h3>${esc(e.name)}</h3>${meta ? `<div class="meta">${esc(meta)}</div>` : ''}<p class="hook">${esc(hookOf(e))}</p>${!imgOf(e) && e.video ? '<span class="vid">▶ video</span>' : ''}</div></article>`;
+  return `<article class="card${on ? ' known' : ''}" data-id="${esc(id)}" tabindex="0" role="button" aria-label="Open ${esc(e.name)}">${photo}<div class="cb"><div class="top">${t ? `<span class="tag solid" style="background:${t.c}">${esc(t.l)}</span>` : '<span></span>'}${score ? `<span class="score" title="Novelty score of its video, out of 100">${score}</span>` : ''}<button class="know" aria-pressed="${on}" aria-label="I know this" title="${on ? 'Known: click to unmark' : 'Mark as known'}">✓</button></div><h3>${esc(e.name)}</h3>${meta ? `<div class="meta">${esc(meta)}</div>` : ''}${badges(e)}<p class="hook">${esc(hookOf(e))}</p>${!imgOf(e) && e.video ? '<span class="vid">▶ video</span>' : ''}</div></article>`;
 }
 
 /* Enlarged view: full text, video (YouTube first) and a source to read. */
@@ -173,7 +182,7 @@ function openItem(list, i, onKnow) {
     e.article ? `<a class="chip" href="${esc(e.article.url)}" target="_blank" rel="noopener">Read: ${esc(e.article.title || srcLabel(e.article.url))}</a>` : '',
     e.wiki ? `<a class="chip" href="https://en.wikipedia.org/wiki/${encodeURIComponent(e.wiki.replace(/ /g,'_'))}" target="_blank" rel="noopener">Wikipedia</a>` : ''].join('');
   dlg.innerHTML = `<div class="ibox${v && v.frame && v.tall ? ' tallv' : ''}"><div class="ibar"><i class="grab" aria-hidden="true"></i><button class="nav" data-go="-1" aria-label="Previous" ${i ? '' : 'disabled'}>‹</button><span>${list.length > 1 ? `${i + 1} / ${list.length}` : ''}</span><button class="nav" data-go="1" aria-label="Next" ${i < list.length - 1 ? '' : 'disabled'}>›</button><button class="know" aria-pressed="${on}" aria-label="I know this" title="${on ? 'Known: click to unmark' : 'Mark as known'}">✓</button><button class="nav x" aria-label="Close">×</button></div>
-  ${media}<div class="ib">${sec ? `<div class="isec">${esc(sec)}</div>` : ''}${t ? `<span class="tag solid" style="background:${t.c}">${esc(t.l)}</span>` : ''}<h2>${esc(e.name)}</h2>${e.latin ? `<div class="lat">${esc(e.latin)}</div>` : ''}<div class="meta">${esc([e.where, e.when].filter(Boolean).join(' · '))}</div>
+  ${media}<div class="ib">${sec ? `<div class="isec">${esc(sec)}</div>` : ''}${t ? `<span class="tag solid" style="background:${t.c}">${esc(t.l)}</span>` : ''}<h2>${esc(e.name)}</h2>${e.latin ? `<div class="lat">${esc(e.latin)}</div>` : ''}<div class="meta">${esc([e.where, e.when].filter(Boolean).join(' · '))}</div>${badges(e)}${e.crowdText ? `<p class="crowd"><b>Crowd:</b> ${esc(e.crowdText)}</p>` : ''}
   ${e.geo || e.month ? `<div class="glance">${e.geo ? `<div class="mini" data-geo="${e.geo.join(',')}"></div>` : ''}${e.month ? yearBar(e) : ''}</div>` : ''}
   ${e.behavior ? `<p class="hook">${esc(e.behavior)}</p>` : ''}${e.detail || e.what ? `<p>${esc(e.detail || e.what)}</p>` : ''}${e.origin ? `<p class="why"><b>How it began:</b> ${esc(e.origin)}</p>` : ''}${e.why ? `<p class="why"><b>${esc(whyLabel)}:</b> ${esc(e.why)}</p>` : ''}${e.cause ? `<p class="why"><b>Cause:</b> ${esc(e.cause)}</p>` : ''}${e.folklore ? `<p class="why"><b>Folklore:</b> ${esc(e.folklore)}</p>` : ''}
   ${(e.tags||[]).length ? `<div>${e.tags.map(x => `<span class="tag">${esc(x)}</span>`).join('')}</div>` : ''}${links ? `<div class="links">${links}</div>` : ''}${v && v.frame && e.img ? '' : ''}</div></div>`;
@@ -214,13 +223,16 @@ const merc = ([lon, lat]) => [lon, 180 / Math.PI * Math.log(Math.tan(Math.PI / 4
 const inRing = ([x, y], ring) => { let c = false; for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) { const [xi, yi] = ring[i], [xj, yj] = ring[j];
   if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) c = !c; } return c; };
 const polys = f => f.geometry ? (f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates) : [];
-const inCountry = (pt, f) => polys(f).some(p => inRing(pt, p[0]) && !p.slice(1).some(h => inRing(pt, h)));
+const wraps = r => { let lo = 180, hi = -180; for (const [x] of r) { if (x < lo) lo = x; if (x > hi) hi = x; } return hi - lo > 180; };  /* rings across the date line break the ray test */
+const inCountry = (pt, f) => polys(f).some(p => !wraps(p[0]) && inRing(pt, p[0]) && !p.slice(1).some(h => inRing(pt, h)));
 async function miniMap(el, [lat, lng]) {
   let F; try { F = await world(); } catch { el.remove(); return; }
   if (!el.isConnected) return;
   const pt = [lng, lat];
   const box = BOXES.find(b => lng >= b.x0 && lng <= b.x1 && lat >= b.y0 && lat <= b.y1) || {n: 'World', x0: -180, y0: -60, x1: 180, y1: 80};
-  let home = F.find(f => inCountry(pt, f));
+  /* several shapes can claim the point (Russia's ring crosses the date line and "contains" its neighbours): take the smallest */
+  const bbox = f => { const c = polys(f).flatMap(p => p[0]); const xs = c.map(v => v[0]), ys = c.map(v => v[1]); return (Math.max(...xs) - Math.min(...xs)) * (Math.max(...ys) - Math.min(...ys)); };
+  let home = F.filter(f => inCountry(pt, f)).sort((a, b) => bbox(a) - bbox(b))[0];
   if (!home) {  /* a coast or an island too small for the 110m shapes: take the nearest country within ~4 degrees */
     let best = 16; for (const f of F) for (const p of polys(f)) for (const [x, y] of p[0]) { const d = (x - lng) ** 2 + (y - lat) ** 2; if (d < best) { best = d; home = f; } }
   }
@@ -266,9 +278,9 @@ dlg.addEventListener('keydown', ev => { if (dlg._wi != null) { if (ev.key === 'A
    (novelty score of the item's video in the watch list), newest added (data/added.json, from git history),
    A to Z, or festivals coming up next by month. */
 const KF = [['all','All'],['todo','Unknown'],['known','Known']];
-const SORTS = [['suggested','Suggested'],['novelty','Novelty'],['new','Added'],['az','Name'],['month','Coming up']];
+const SORTS = [['suggested','Suggested'],['novelty','Novelty'],['new','Added'],['az','Name'],['month','Coming up'],['crowd','Size']];
 /* Sorts with a direction: the arrow flips them. st.up false = the natural way (highest novelty, newest, A first). */
-const DIRS = {novelty: ['High to low', 'Low to high'], new: ['Newest first', 'Oldest first'], az: ['A to Z', 'Z to A']};
+const DIRS = {crowd: ['Largest first', 'Smallest first'], novelty: ['High to low', 'Low to high'], new: ['Newest first', 'Oldest first'], az: ['A to Z', 'Z to A']};
 const dirBtn = () => DIRS[st.s] ? `<button class="chip dir" id="dir" aria-label="${DIRS[st.s][+st.up]}" title="${DIRS[st.s][+st.up]}: click to flip">${st.up !== (st.s === 'az') ? '↑' : '↓'}</button>` : '';
 let scoresMemo;
 const scoresP = () => scoresMemo ??= load('watchlist').then(d => { const m = {}; (d?.videos || []).forEach(v => { if (v.item && !(m[v.item] >= v.score)) m[v.item] = v.score; }); return m; });
@@ -279,6 +291,7 @@ function sortList(L, file, E, {scores, added}) {
     return x == null ? (y == null ? 0 : 1) : y == null ? -1 : sg * (y - x); });
   if (st.s === 'new') return by((a, b) => { const x = added?.[kid(file, a)] || '9', y = added?.[kid(file, b)] || '9';
     return sg * (y < x ? -1 : y > x ? 1 : pos.get(b) - pos.get(a)); });
+  if (st.s === 'crowd') return by((a, b) => { const x = a.crowd, y = b.crowd; return x == null ? (y == null ? 0 : 1) : y == null ? -1 : sg * (y - x); });
   if (st.s === 'az') return by((a, b) => sg * a.name.localeCompare(b.name));
   if (st.s === 'month') {  /* days until the next time it happens; the day comes from "when" (e.g. "Around 5 Dec"), else mid-month */
     const now = new Date(); now.setHours(0, 0, 0, 0);
@@ -307,15 +320,16 @@ async function collection(scope, sub, head) {
   main.innerHTML = head + `<div class="sthead"><h2 class="st">${esc(title)}</h2>${onGlobe ? `<a class="chip globe-link" href="#globe-${scope.k}-${k}">${GLOBE_ICON} See ${onGlobe} on the globe</a>` : ''}</div><p class="intro">${esc(intro)} ${E.length} entries.</p>
   <div class="tools"><input id="q" type="search" placeholder="Search ${esc(label.toLowerCase())}…" aria-label="Search" value="${esc(st.q)}"><span class="count" id="count"></span></div>
   ${filt.length > 1 ? chips('fl', filt, v => st.f === v).replace('class="sub"', 'class="sub scroll"') : ''}
+  ${E.some(e => e.crowd || e.comp) ? `<div class="sub scroll" id="szf">${E.some(e => e.comp) ? `<button class="chip" data-c="1" aria-pressed="${!!st.c}">🏆 Competitions <small>${E.filter(e => e.comp).length}</small></button>` : ''}${SIZES.filter(z => E.some(e => sizeOf(e) === z)).map(z => `<button class="chip" data-z="${z[0]}" aria-pressed="${st.z === z[0]}" title="${esc(z[3])}">${esc(z[1])} <small>${E.filter(e => sizeOf(e) === z).length}</small></button>`).join('')}</div>` : ''}
   ${regions.length > 1 ? `<div id="regs"></div>` : ''}
   <div class="prog"><div class="pk"><div class="bar"><i id="pbar"></i></div><span id="ptext"></span></div><div class="sub seg" id="kf" role="group" aria-label="Show">${KF.map(([v,l]) => `<button class="chip" data-v="${v}" aria-pressed="${st.k===v}">${l} <small></small></button>`).join('')}</div>
-  <span class="sortw"><label class="sort"><span>Sort</span><select id="sort">${SORTS.filter(([v]) => v !== 'month' || E.some(e => e.month)).map(([v,l]) => `<option value="${v}" ${st.s===v?'selected':''}>${l}</option>`).join('')}</select></label><span id="dirw">${dirBtn()}</span></span></div>
+  <span class="sortw"><label class="sort"><span>Sort</span><select id="sort">${SORTS.filter(([v]) => (v !== 'month' || E.some(e => e.month)) && (v !== 'crowd' || E.some(e => e.crowd))).map(([v,l]) => `<option value="${v}" ${st.s===v?'selected':''}>${l}</option>`).join('')}</select></label><span id="dirw">${dirBtn()}</span></span></div>
   <div class="grid" id="grid"></div>${k === 'disasters' ? '' : patterns(d.patterns, ptitle || 'Patterns behind ' + d.title.toLowerCase())}`;
   let shown = [];
-  if (st.s === 'month' && !E.some(e => e.month)) st.s = 'suggested';
+  if ((st.s === 'month' && !E.some(e => e.month)) || (st.s === 'crowd' && !E.some(e => e.crowd))) st.s = 'suggested';
   const extra = {scores: await (st.s === 'novelty' ? scoresP() : null), added: await (st.s === 'new' ? load('added') : null)};
   const draw = () => {
-    const L = E.filter(e => (!st.f || (typed ? e.type === st.f : (e.tags||[]).includes(st.f))) && (!st.r || e.region === st.r || UMB[st.r]?.includes(e.region)) && (st.k === 'all' || (st.k === 'known') === known.has(kid(file, e))) && hit(e));
+    const L = E.filter(e => (!st.f || (typed ? e.type === st.f : (e.tags||[]).includes(st.f))) && (!st.r || e.region === st.r || UMB[st.r]?.includes(e.region)) && (!st.c || e.comp) && (!st.z || sizeOf(e)?.[0] === st.z) && (st.k === 'all' || (st.k === 'known') === known.has(kid(file, e))) && hit(e));
     document.getElementById('count').textContent = L.length === E.length ? '' : `${L.length} shown`;
     sortList(L, file, E, extra);
     shown = L;
@@ -358,6 +372,10 @@ async function collection(scope, sub, head) {
   document.getElementById('dirw').onclick = e => { if (!e.target.closest('#dir')) return; st.up = !st.up; savePref(); document.getElementById('dirw').innerHTML = dirBtn(); draw(); };
   const fl = document.getElementById('fl');
   if (fl) fl.onclick = e => { const b = e.target.closest('[data-v]'); if (!b) return; st.f = st.f === b.dataset.v ? null : b.dataset.v; fl.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', c.dataset.v === st.f)); draw(); };
+  const szf = document.getElementById('szf');
+  if (szf) szf.onclick = e => { const b = e.target.closest('button'); if (!b) return;
+    if (b.dataset.c) st.c = !st.c; else st.z = st.z === b.dataset.z ? null : b.dataset.z;
+    szf.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', c.dataset.c ? !!st.c : c.dataset.z === st.z)); draw(); };
   const rg = document.getElementById('regs');
   if (rg) {
     /* Umbrella regions (Asia, Americas) open a second row with their parts */
@@ -588,7 +606,7 @@ function route() {
   const scope = SCOPES.find(s => s.k === tk) || SCOPES[0];
   tabs.forEach(a => a.setAttribute('aria-current', a.dataset.tab === scope.k ? 'page' : 'false'));
   document.documentElement.style.setProperty('--acc', scope.acc);
-  st.q = ''; st.f = null; st.r = null;
+  st.q = ''; st.f = null; st.r = null; st.z = null; st.c = false;
   if (!scope.subs) subbar.innerHTML = '';
   intoView(tabs.find(a => a.dataset.tab === scope.k));
   document.body.classList.toggle('on-globe', scope.k === 'globe');

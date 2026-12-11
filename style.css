@@ -339,3 +339,13 @@ dialog.item{overflow:visible}
 .subreg{margin-top:-4px}
 .subreg .chip{font-size:.85em}
 .ph .approx{position:absolute;left:8px;bottom:8px;font-size:10.5px;font-weight:600;color:#fff;background:rgba(0,0,0,.55);padding:2px 7px;border-radius:999px;font-style:italic}
+
+/* Festival size scale and competition badge */
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 8px}
+.szb,.compb{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--ink)}
+.compb{background:color-mix(in srgb,#d4a017 22%,transparent);border-color:color-mix(in srgb,#d4a017 55%,var(--line))}
+.szb .dots{display:inline-flex;gap:2px;align-items:flex-end}
+.szb .dots b{width:4px;border-radius:1px;background:var(--line)}
+.szb .dots b:nth-child(1){height:4px}.szb .dots b:nth-child(2){height:6px}.szb .dots b:nth-child(3){height:8px}.szb .dots b:nth-child(4){height:10px}.szb .dots b:nth-child(5){height:12px}.szb .dots b:nth-child(6){height:14px}
+.szb .dots b.on{background:var(--acc)}
+.ib .crowd{color:var(--mute);font-size:14px;margin:0 0 10px}

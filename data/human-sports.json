@@ -471,68 +471,6 @@
    }
   },
   {
-   "name": "World Toe Wrestling Championship",
-   "where": "Derbyshire and Staffordshire, England",
-   "region": "Europe",
-   "when": "Annual, summer",
-   "type": "absurd",
-   "what": "Barefoot competitors lock big toes inside a wooden frame called a toedium and try to pin their opponent's foot flat against the side board in best-of-three bouts, alternating right and left feet. A nurse inspects every foot beforehand for fungal infections, and broken toes and sprained ankles are surprisingly common. Bouts are overseen by a referee in front of cheering pub crowds.",
-   "why": "Four drinkers invented it in a Staffordshire pub in 1976 because they wanted a sport Britain could finally dominate, only for a Canadian visitor to win the inaugural title. Organisers even applied to the International Olympic Committee in 1997, and were politely turned down.",
-   "tags": [
-    "pub-game",
-    "wrestling",
-    "feet",
-    "quirky"
-   ],
-   "wiki": "Toe wrestling",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Toedium.jpg/960px-Toedium.jpg",
-   "geo": [
-    53.099,
-    -1.842
-   ],
-   "video": {
-    "url": "https://www.youtube.com/watch?v=JMAZ1xmz4mQ",
-    "start": 0,
-    "kind": "youtube",
-    "title": "Derbyshire Town Hosts The 2026 World Toe Wrestling Championships - Mike’s Missions"
-   },
-   "article": {
-    "url": "https://en.wikipedia.org/wiki/Toe_wrestling",
-    "title": "Toe wrestling - Wikipedia"
-   }
-  },
-  {
-   "name": "Yukigassen (competitive snowball fighting)",
-   "where": "Sobetsu, Hokkaido, Japan; also Finland and Norway",
-   "region": "East Asia",
-   "when": "Winter",
-   "type": "absurd",
-   "what": "Two teams of seven players battle on a 40-metre snow court dotted with bunkers, armed with exactly 90 machine-moulded snowballs per three-minute set. Any player struck by a snowball is out immediately, and a team wins by capturing the rival flag or finishing with more players standing. Helmets with face shields are mandatory because top throwers fire snowballs at baseball-like speeds.",
-   "why": "The town of Sobetsu created the sport in 1988 to boost winter tourism and give childhood snowball fights a strict rulebook. International championships now draw teams from Scandinavia, Russia and North America.",
-   "tags": [
-    "snow",
-    "team",
-    "tactics",
-    "winter"
-   ],
-   "wiki": "Yukigassen",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/F9EHlNL5roI.jpg/960px-F9EHlNL5roI.jpg",
-   "geo": [
-    42.553,
-    140.883
-   ],
-   "video": {
-    "url": "https://m.youtube.com/shorts/1gnWn3atnWA",
-    "start": 0,
-    "kind": "short",
-    "title": "Japan turned snowball fights into a real sport #shorts"
-   },
-   "article": {
-    "url": "https://sv.wikipedia.org/wiki/Yukigassen",
-    "title": "Yukigassen - Wikipedia"
-   }
-  },
-  {
    "name": "Extreme ironing",
    "where": "Leicester, England; worldwide",
    "region": "Worldwide",
@@ -561,36 +499,6 @@
    "article": {
     "url": "https://en.wikipedia.org/wiki/Extreme_ironing",
     "title": "Extreme ironing - Wikipedia"
-   }
-  },
-  {
-   "name": "Tuna tossing",
-   "where": "Port Lincoln, South Australia",
-   "region": "Oceania",
-   "when": "Annual, January",
-   "type": "absurd",
-   "what": "Competitors spin like Olympic hammer throwers and hurl a 9 kg bluefin tuna as far as possible down a grass field. The world record stands at 37.23 metres, set by former Olympic hammer thrower Sean Carlin in 1998. Since 2007, organisers have used a weighted polyurethane replica fish for most heats to avoid wasting real tuna.",
-   "why": "Started in 1979 as the centrepiece of the Tunarama festival to honour local fishermen who used to heave tuna off boats onto trucks by hand. After a brief pause in 2024 over rising costs, the town revived the event in 2025.",
-   "tags": [
-    "throwing",
-    "fish",
-    "coastal",
-    "working-craft"
-   ],
-   "wiki": "Tunarama",
-   "geo": [
-    -34.726,
-    135.859
-   ],
-   "video": {
-    "url": "https://www.youtube.com/watch?v=L-jyi0hlvTE",
-    "start": 0,
-    "kind": "youtube",
-    "title": "World Tuna Toss Championships 2026"
-   },
-   "article": {
-    "url": "https://www.atlasobscura.com/articles/how-to-win-a-tuna-throwing-contest",
-    "title": "Tunarama Festival Tuna Toss - Atlas Obscura"
    }
   },
   {
@@ -1128,59 +1036,6 @@
    }
   },
   {
-   "name": "World Nettle Eating Championship",
-   "where": "Marshwood, Dorset, England",
-   "region": "Europe",
-   "when": "Every June",
-   "type": "absurd",
-   "what": "Competitors sit for one hour stripping and eating raw stinging-nettle leaves from 60-centimetre stalks. Judges measure the bare stalks at the end, and winners regularly consume more than 20 metres of nettles despite swollen, blackened tongues.",
-   "why": "The contest reportedly began in 1986 after two local farmers argued over who had the longest stinging nettles in their fields, turning the boast into a pub dare.",
-   "tags": [
-    "eating-contest",
-    "nettles",
-    "england",
-    "absurd"
-   ],
-   "video": {
-    "url": "https://www.youtube.com/watch?v=rc6pFA9gHD8",
-    "start": 0,
-    "kind": "youtube",
-    "title": "World Nettle Eating Championship sees plucky contestants eat painful plants"
-   },
-   "wiki": "World Nettle Eating Championship",
-   "geo": [
-    50.793,
-    -2.851
-   ]
-  },
-  {
-   "name": "World Worm Charming Championships",
-   "where": "Willaston, Cheshire, England",
-   "region": "Europe",
-   "when": "Every June",
-   "type": "absurd",
-   "what": "Competitors have 30 minutes to coax as many earthworms as possible out of a three-metre-square patch of soil using only vibrations. Digging, water, and stimulants are banned, so players bang garden forks, play instruments, or tap the turf to mimic rain or predators.",
-   "why": "The championship began in 1980 at a village school fete after a local resident's son discovered he could bring worms to the surface by twanging a pitchfork.",
-   "tags": [
-    "worms",
-    "england",
-    "absurd",
-    "competition"
-   ],
-   "video": {
-    "url": "https://www.youtube.com/watch?v=X9gbqbyCiOg",
-    "start": 0,
-    "kind": "youtube",
-    "title": "The World Worm Charming Championships in Willaston 🪱"
-   },
-   "wiki": "Worm charming",
-   "geo": [
-    53.066,
-    -2.489
-   ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Florida_worm_charming_example.webm/250px-Florida_worm_charming_example.webm.jpg"
-  },
-  {
    "name": "SpoGomi World Cup",
    "where": "Tokyo, Japan",
    "region": "East Asia",
@@ -1204,32 +1059,6 @@
     35.676,
     139.65
    ]
-  },
-  {
-   "name": "Finnish Hobbyhorse Championships",
-   "where": "Seinäjoki, Finland",
-   "region": "Europe",
-   "when": "Annual since 2012",
-   "type": "absurd",
-   "what": "Hundreds of competitors, mostly teenage girls, perform strict dressage routines and leap over show-jumping fences exceeding a meter high while riding handmade stuffed horse heads on wooden sticks. Judges score posture, rhythm, and faults just like equestrian events.",
-   "why": "The subculture grew in Finland as an affordable, athletic alternative to horse riding, drawing thousands of spectators and spawning international imitators.",
-   "tags": [
-    "hobbyhorse",
-    "finland",
-    "equestrian"
-   ],
-   "video": {
-    "url": "https://www.youtube.com/watch?v=GcTYV7GxDfg",
-    "start": 0,
-    "kind": "youtube",
-    "title": "Hobbyhorse enthusiasts trot to Finland for championships | AFP"
-   },
-   "wiki": "Hobby horsing",
-   "geo": [
-    62.79,
-    22.84
-   ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Esteit%C3%A4keppihevosella2020.jpg/960px-Esteit%C3%A4keppihevosella2020.jpg"
   }
  ],
  "patterns": {

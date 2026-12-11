@@ -1,0 +1,737 @@
+{
+  "La Tomatina": {
+    "crowd": 22000,
+    "crowdText": "22,000 capped participants (2026)",
+    "comp": false
+  },
+  "El Colacho (baby jumping)": {
+    "crowd": 3000,
+    "crowdText": "several thousand spectators in a village of under 200",
+    "comp": false
+  },
+  "Las Fallas": {
+    "crowd": 1500000,
+    "crowdText": "about 1.5 million visitors (2024–2025)",
+    "comp": false
+  },
+  "Els Enfarinats": {
+    "crowd": 1000,
+    "crowdText": "about 30 core participants plus hundreds to around 1,000 spectators",
+    "comp": false
+  },
+  "Batalla del Vino": {
+    "crowd": 10000,
+    "crowdText": "about 8,000–10,000 participants",
+    "comp": false
+  },
+  "Near-death festival": {
+    "crowd": 8000,
+    "crowdText": "about 4,000+ visitors doubling the town of ~4,000",
+    "comp": false
+  },
+  "Cascamorras": {
+    "crowd": 16000,
+    "crowdText": "about 12,000–20,000 participants and spectators",
+    "comp": false
+  },
+  "Running of the bulls": {
+    "crowd": 1800000,
+    "crowdText": "about 1.8 million event attendees (2025)",
+    "comp": false
+  },
+  "Cooper's Hill cheese rolling": {
+    "crowd": 15000,
+    "crowdText": "about 15,000 spectators (2024–2025)",
+    "comp": true
+  },
+  "Up Helly Aa": {
+    "crowd": 6000,
+    "crowdText": "about 1,000 guizers and 5,000+ spectators",
+    "comp": false
+  },
+  "Ottery tar barrels": {
+    "crowd": 17000,
+    "crowdText": "about 14,000–20,000 spectators",
+    "comp": false
+  },
+  "The Burryman": {
+    "crowd": null,
+    "crowdText": "hundreds of locals and visitors along the town route (no official count)",
+    "comp": false
+  },
+  "Haxey Hood": {
+    "crowd": 1500,
+    "crowdText": "hundreds to a few thousand players and spectators",
+    "comp": true
+  },
+  "Ashbourne Shrovetide football": {
+    "crowd": 3000,
+    "crowdText": "over 2,000–3,000 players and spectators",
+    "comp": true
+  },
+  "Gurning championship": {
+    "crowd": 500,
+    "crowdText": "hundreds packed into Egremont Market Hall (thousands at the wider Crab Fair)",
+    "comp": true
+  },
+  "Bog snorkelling": {
+    "crowd": 1000,
+    "crowdText": "130–200 competitors plus hundreds to ~1,000 spectators",
+    "comp": true
+  },
+  "Lewes Bonfire Night": {
+    "crowd": 40000,
+    "crowdText": "about 40,000 revellers and spectators (2024–2025)",
+    "comp": false
+  },
+  "Wife carrying": {
+    "crowd": 5000,
+    "crowdText": "several thousand spectators and visitors",
+    "comp": true
+  },
+  "Air guitar world championship": {
+    "crowd": 3500,
+    "crowdText": "about 3,500 spectators at the finals",
+    "comp": true
+  },
+  "Battle of the Oranges": {
+    "crowd": 120000,
+    "crowdText": "about 120,000 visitors and 3,000+ throwers (2025)",
+    "comp": false
+  },
+  "Palio di Siena": {
+    "crowd": 30000,
+    "crowdText": "about 20,000–30,000+ spectators in and around Piazza del Campo",
+    "comp": true
+  },
+  "Calcio Storico": {
+    "crowd": 5520,
+    "crowdText": "5,520 seated spectators per match in Piazza Santa Croce",
+    "comp": true
+  },
+  "Corsa dei Ceri": {
+    "crowd": 100000,
+    "crowdText": "tens of thousands, up to about 100,000 spectators",
+    "comp": false
+  },
+  "Busójárás": {
+    "crowd": 110000,
+    "crowdText": "up to 110,000 visitors over 6 days, including 2,500+ busós (2024)",
+    "comp": false
+  },
+  "Kukeri (Surva)": {
+    "crowd": 50000,
+    "crowdText": "over 12,000 masked participants (2025) plus tens of thousands of spectators",
+    "comp": false
+  },
+  "Krampus runs": {
+    "crowd": null,
+    "crowdText": "hundreds to thousands per town run across Austria and Bavaria",
+    "comp": false
+  },
+  "Carnival of Binche": {
+    "crowd": 150000,
+    "crowdText": "over 150,000 visitors (2025)",
+    "comp": false
+  },
+  "Kattenstoet (cat parade)": {
+    "crowd": 55000,
+    "crowdText": "about 55,000 spectators (2024)",
+    "comp": false
+  },
+  "Morgestraich": {
+    "crowd": 120000,
+    "crowdText": "about 100,000+ spectators and 20,000 participants",
+    "comp": false
+  },
+  "Sechseläuten": {
+    "crowd": 80000,
+    "crowdText": "about 50,000–100,000 spectators plus ~3,500 guild marchers",
+    "comp": false
+  },
+  "Rouketopolemos (rocket war)": {
+    "crowd": 5000,
+    "crowdText": "several thousand locals and tourists on the hillsides",
+    "comp": false
+  },
+  "Flour war": {
+    "crowd": 3000,
+    "crowdText": "thousands of visitors and hundreds of flour-throwers",
+    "comp": false
+  },
+  "São João": {
+    "crowd": 350000,
+    "crowdText": "about 200,000–500,000 revellers across Porto",
+    "comp": false
+  },
+  "Festa dos Tabuleiros": {
+    "crowd": 1000000,
+    "crowdText": "about 1 million visitors over 10 days (2023)",
+    "comp": false
+  },
+  "Śmigus-dyngus": {
+    "crowd": null,
+    "crowdText": "nationwide Easter Monday tradition practiced by millions across Poland",
+    "comp": false
+  },
+  "Maslenitsa": {
+    "crowd": 4750000,
+    "crowdText": "nationwide holiday; 4.75 million in Moscow alone (2018, last standalone tally)",
+    "comp": false
+  },
+  "Elfstedentocht": {
+    "crowd": 1750000,
+    "crowdText": "16,731 skaters and ~1.5–2 million spectators (1997, most recent edition)",
+    "comp": true
+  },
+  "Þorrablót": {
+    "crowd": null,
+    "crowdText": "nationwide midwinter feasts across Iceland (no single-venue count)",
+    "comp": false
+  },
+  "Surströmming premiere": {
+    "crowd": 1300,
+    "crowdText": "about 1,200–1,350 at the largest party in Alfta (plus small gatherings across northern Sweden)",
+    "comp": false
+  },
+  "Puck Fair": {
+    "crowd": 100000,
+    "crowdText": "up to about 100,000 visitors over 3 days",
+    "comp": false
+  },
+  "Fête des Lumières": {
+    "crowd": 2000000,
+    "crowdText": "over 2 million visitors across 4 nights (2025)",
+    "comp": false
+  },
+  "Fête du Citron": {
+    "crowd": 200000,
+    "crowdText": "about 200,000 visitors, 116,000 ticketed (2025)",
+    "comp": false
+  },
+  "Oktoberfest": {
+    "crowd": 7400000,
+    "crowdText": "7.4 million visitors (2026 record; 6.5 million in 2025)",
+    "comp": false
+  },
+  "Kırkpınar oil wrestling": {
+    "crowd": 20000,
+    "crowdText": "tens of thousands of spectators and ~800 wrestlers (2025)",
+    "comp": true
+  },
+  "Oberammergau Passion Play": {
+    "crowd": 412000,
+    "crowdText": "over 412,000 spectators across 110 performances (2022)",
+    "comp": false
+  },
+  "Noche de Rábanos": {
+    "crowd": 18393,
+    "crowdText": "18,393 visitors (2025)",
+    "comp": true
+  },
+  "Tultepec pyrotechnic festival": {
+    "crowd": 100000,
+    "crowdText": "over 100,000 visitors (50,000–70,000 on peak toritos night)",
+    "comp": false
+  },
+  "Day of the Dead parade": {
+    "crowd": 1450000,
+    "crowdText": "about 1.45–1.5 million spectators (2025)",
+    "comp": false
+  },
+  "Danza de los Voladores": {
+    "crowd": 200000,
+    "crowdText": "about 200,000 visitors at Cumbre Tajín (daily performances draw smaller crowds)",
+    "comp": false
+  },
+  "Giant kites of Sumpango": {
+    "crowd": 110000,
+    "crowdText": "about 100,000–125,000 visitors",
+    "comp": false
+  },
+  "Tinku": {
+    "crowd": 5000,
+    "crowdText": "about 3,000–6,000 participants and spectators from ~80 communities",
+    "comp": false
+  },
+  "Fiesta de las Ñatitas": {
+    "crowd": 12000,
+    "crowdText": "about 12,000+ devotees and visitors at La Paz General Cemetery",
+    "comp": false
+  },
+  "Takanakuy": {
+    "crowd": 5000,
+    "crowdText": "several thousand locals and visitors in Santo Tomás",
+    "comp": false
+  },
+  "Inti Raymi": {
+    "crowd": 45000,
+    "crowdText": "over 45,000 spectators on festival day (2024)",
+    "comp": false
+  },
+  "Boi-Bumbá": {
+    "crowd": 120000,
+    "crowdText": "over 120,000 visitors to Parintins (2025; 35,000-seat Bumbódromo)",
+    "comp": true
+  },
+  "Parrandas": {
+    "crowd": 30000,
+    "crowdText": "most of the town of ~28,000 plus thousands of visitors",
+    "comp": false
+  },
+  "Año Viejo": {
+    "crowd": null,
+    "crowdText": "nationwide New Year's Eve tradition celebrated by millions across Ecuador",
+    "comp": false
+  },
+  "Groundhog Day": {
+    "crowd": 35000,
+    "crowdText": "30,000–40,000+ people (2025 Sunday peak; ~10,000 in 2024)",
+    "comp": false
+  },
+  "Burning Man": {
+    "crowd": 62000,
+    "crowdText": "about 60,000–64,000 attendees (2026; 72,181 in 2025)",
+    "comp": false
+  },
+  "Nathan's hot dog contest": {
+    "crowd": 35000,
+    "crowdText": "about 30,000–40,000 spectators at Coney Island",
+    "comp": true
+  },
+  "Frozen Dead Guy Days": {
+    "crowd": 12000,
+    "crowdText": "about 12,000 attendees (2025; ~10,000 in 2024)",
+    "comp": false
+  },
+  "Mike the Headless Chicken": {
+    "crowd": 10000,
+    "crowdText": "about 10,000 attendees",
+    "comp": false
+  },
+  "Bathtub race": {
+    "crowd": 10000,
+    "crowdText": "thousands to ~10,000+ spectators over Bathtub Weekend",
+    "comp": true
+  },
+  "Fèt Gede": {
+    "crowd": null,
+    "crowdText": "historically thousands at Port-au-Prince cemeteries; sharply reduced recently due to insecurity",
+    "comp": false
+  },
+  "Hadaka Matsuri": {
+    "crowd": 30000,
+    "crowdText": "about 30,000 total attendees, including 9,000–10,000 loincloth participants",
+    "comp": false
+  },
+  "Hōnen Matsuri": {
+    "crowd": 100000,
+    "crowdText": "tens of thousands, up to ~200,000 in peak years",
+    "comp": false
+  },
+  "Nakizumo (crying sumo)": {
+    "crowd": 1000,
+    "crowdText": "100–160 babies plus hundreds to ~1,000 spectators at Sensoji Temple",
+    "comp": true
+  },
+  "Onbashira": {
+    "crowd": 174000,
+    "crowdText": "174,000 in COVID-scaled 2022 edition (over 930,000 at Upper Shrine alone in 2016)",
+    "comp": false
+  },
+  "Namahage": {
+    "crowd": 6000,
+    "crowdText": "capped at 1,800–2,000 per day across 3 days (~6,000 total)",
+    "comp": false
+  },
+  "Danjiri Matsuri": {
+    "crowd": 450000,
+    "crowdText": "about 400,000–500,000 visitors",
+    "comp": false
+  },
+  "Nozawa fire festival": {
+    "crowd": 4800,
+    "crowdText": "capped at about 4,800 villagers and overnight guests",
+    "comp": false
+  },
+  "Kanto Matsuri": {
+    "crowd": 1220000,
+    "crowdText": "about 1.22 million visitors (2024)",
+    "comp": false
+  },
+  "Omizutori": {
+    "crowd": 50000,
+    "crowdText": "thousands nightly over 14 nights (heaviest on March 12)",
+    "comp": false
+  },
+  "Sapporo Snow Festival": {
+    "crowd": 2539000,
+    "crowdText": "2,539,000 visitors (2026)",
+    "comp": false
+  },
+  "Boryeong Mud Festival": {
+    "crowd": 1690000,
+    "crowdText": "about 1.69 million visitors (2025)",
+    "comp": false
+  },
+  "Hwacheon ice festival": {
+    "crowd": 1600000,
+    "crowdText": "about 1.6 million visitors (2026; 1.86 million in 2025)",
+    "comp": false
+  },
+  "Jindo sea parting": {
+    "crowd": 80000,
+    "crowdText": "about 80,000 visitors (2025)",
+    "comp": false
+  },
+  "Pingxi sky lanterns": {
+    "crowd": 100000,
+    "crowdText": "tens of thousands to over 100,000 visitors",
+    "comp": false
+  },
+  "Yanshui beehive fireworks": {
+    "crowd": 100000,
+    "crowdText": "tens to hundreds of thousands of visitors",
+    "comp": false
+  },
+  "Bombing Master Handan": {
+    "crowd": 10000,
+    "crowdText": "thousands to tens of thousands of spectators across Taitung sessions",
+    "comp": false
+  },
+  "Ghost grappling": {
+    "crowd": 10000,
+    "crowdText": "thousands of spectators at Toucheng",
+    "comp": true
+  },
+  "Burning the King Boat": {
+    "crowd": 50000,
+    "crowdText": "tens of thousands of devotees and visitors (2024)",
+    "comp": false
+  },
+  "Cheung Chau bun festival": {
+    "crowd": 40000,
+    "crowdText": "about 40,000 visitors on the main day (2025)",
+    "comp": false
+  },
+  "Dai water splashing": {
+    "crowd": 2226300,
+    "crowdText": "2.23 million tourists across Xishuangbanna (2025)",
+    "comp": false
+  },
+  "Songkran": {
+    "crowd": null,
+    "crowdText": "nationwide holiday; ~15.8 million domestic and foreign tourist trips (2024)",
+    "comp": false
+  },
+  "Phi Ta Khon": {
+    "crowd": 170000,
+    "crowdText": "over 170,000 tourists (2025)",
+    "comp": false
+  },
+  "Monkey Buffet": {
+    "crowd": 5000,
+    "crowdText": "thousands of human spectators and ~2,000–3,000 macaques",
+    "comp": false
+  },
+  "Bun Bang Fai rocket festival": {
+    "crowd": 50000,
+    "crowdText": "about 50,000+ participants and spectators",
+    "comp": true
+  },
+  "Phuket Vegetarian Festival": {
+    "crowd": 634000,
+    "crowdText": "over 634,000 tourist visits (2025)",
+    "comp": false
+  },
+  "Yi Peng": {
+    "crowd": 185000,
+    "crowdText": "over 184,800 visitors (2025)",
+    "comp": false
+  },
+  "Taunggyi balloon festival": {
+    "crowd": 300000,
+    "crowdText": "up to 300,000+ attendees",
+    "comp": true
+  },
+  "Pasola": {
+    "crowd": 5000,
+    "crowdText": "thousands of villagers and visitors around the field",
+    "comp": false
+  },
+  "Ma'nene": {
+    "crowd": null,
+    "crowdText": "family and village-level rituals across Toraja (dozens to hundreds per village)",
+    "comp": false
+  },
+  "Ogoh-ogoh": {
+    "crowd": null,
+    "crowdText": "island-wide across Bali; tens of thousands at Denpasar's main parade",
+    "comp": false
+  },
+  "Kasada": {
+    "crowd": 10000,
+    "crowdText": "thousands of Tengger worshippers and tourists at Mount Bromo",
+    "comp": false
+  },
+  "Perang Pandan": {
+    "crowd": 1000,
+    "crowdText": "several hundred to ~1,000 villagers and visitors in Tenganan",
+    "comp": false
+  },
+  "Thaipusam": {
+    "crowd": 2500000,
+    "crowdText": "about 2.5 million devotees and visitors at Batu Caves (2026)",
+    "comp": false
+  },
+  "Pahiyas": {
+    "crowd": 4000000,
+    "crowdText": "estimated 4–5 million visitors across the festival period",
+    "comp": false
+  },
+  "MassKara": {
+    "crowd": 500000,
+    "crowdText": "100,000+ daily on peak days (160,000 at peak concert in 2024; 51,500 on opening night 2025)",
+    "comp": false
+  },
+  "Moriones": {
+    "crowd": 7000,
+    "crowdText": "over 7,000 visitors during Holy Week (2024) plus local residents",
+    "comp": false
+  },
+  "Chém lợn": {
+    "crowd": 2000,
+    "crowdText": "historically thousands of villagers; moved behind closed doors in recent years",
+    "comp": false
+  },
+  "Lathmar Holi": {
+    "crowd": 100000,
+    "crowdText": "tens to hundreds of thousands of devotees in Barsana (2024–2025)",
+    "comp": false
+  },
+  "Gotmar Mela": {
+    "crowd": 10000,
+    "crowdText": "thousands to ~10,000+ participants and onlookers (350–450+ injured most years)",
+    "comp": false
+  },
+  "Kumbh Mela": {
+    "crowd": 660000000,
+    "crowdText": "over 660 million visits over 45 days (2025 Maha Kumbh)",
+    "comp": false
+  },
+  "Thrissur Pooram": {
+    "crowd": 1000000,
+    "crowdText": "over 1 million spectators (2024–2025)",
+    "comp": false
+  },
+  "Hornbill Festival": {
+    "crowd": 243316,
+    "crowdText": "243,316 visitors (2026; 214,493 in 2025)",
+    "comp": false
+  },
+  "Kambala": {
+    "crowd": 15000,
+    "crowdText": "10,000–20,000 per coastal meet (over 200,000 at Bengaluru Kambala)",
+    "comp": true
+  },
+  "Gai Jatra": {
+    "crowd": 50000,
+    "crowdText": "tens of thousands of participants and spectators across Kathmandu Valley",
+    "comp": false
+  },
+  "Kukur Tihar": {
+    "crowd": null,
+    "crowdText": "nationwide annual holiday celebrated across Nepal",
+    "comp": false
+  },
+  "Bisket Jatra": {
+    "crowd": 50000,
+    "crowdText": "tens of thousands packing Bhaktapur's squares and streets",
+    "comp": false
+  },
+  "Chaharshanbe Suri": {
+    "crowd": null,
+    "crowdText": "nationwide fire festival celebrated by millions across Iran",
+    "comp": false
+  },
+  "Buzkashi": {
+    "crowd": 5000,
+    "crowdText": "thousands of spectators at major national or regional matches",
+    "comp": true
+  },
+  "Camel wrestling": {
+    "crowd": 20000,
+    "crowdText": "about 20,000 spectators at Selçuk",
+    "comp": true
+  },
+  "Hamar bull jumping": {
+    "crowd": 200,
+    "crowdText": "about 100–300 villagers and guests per ceremony",
+    "comp": false
+  },
+  "Argungu Fishing Festival": {
+    "crowd": 60000,
+    "crowdText": "40,000–50,000+ fishermen plus thousands of spectators (2026)",
+    "comp": true
+  },
+  "Crépissage of Djenné": {
+    "crowd": 35000,
+    "crowdText": "nearly the whole town of ~35,000 residents",
+    "comp": false
+  },
+  "Gerewol": {
+    "crowd": 1000,
+    "crowdText": "hundreds to a few thousand nomadic Wodaabe participants",
+    "comp": true
+  },
+  "Imilchil marriage festival": {
+    "crowd": 10000,
+    "crowdText": "several thousand to tens of thousands of Amazigh attendees and visitors",
+    "comp": false
+  },
+  "Sun festival": {
+    "crowd": 4000,
+    "crowdText": "about 4,000 visitors (October 2025)",
+    "comp": false
+  },
+  "Kuomboka": {
+    "crowd": 200000,
+    "crowdText": "about 200,000–250,000 spectators (2024)",
+    "comp": false
+  },
+  "Famadihana": {
+    "crowd": 500,
+    "crowdText": "hundreds to ~1,000 relatives and villagers per family ceremony",
+    "comp": false
+  },
+  "Mwaka Kogwa": {
+    "crowd": 5000,
+    "crowdText": "thousands of locals and visitors in Makunduchi",
+    "comp": false
+  },
+  "Aboakyer": {
+    "crowd": 50000,
+    "crowdText": "tens of thousands of locals and visitors in Winneba",
+    "comp": true
+  },
+  "Voodoo Day": {
+    "crowd": 740668,
+    "crowdText": "740,668 participants at Vodun Days (2026; 435,250 in 2025)",
+    "comp": false
+  },
+  "Nagol land diving": {
+    "crowd": 300,
+    "crowdText": "a few hundred villagers and visiting tourists per jump",
+    "comp": false
+  },
+  "Henley-on-Todd": {
+    "crowd": 3500,
+    "crowdText": "about 3,000–4,000 spectators (2025; cancelled in 2024)",
+    "comp": true
+  },
+  "Beer Can Regatta": {
+    "crowd": 12000,
+    "crowdText": "thousands, benchmarked around 12,000 spectators (22,000 in 1974)",
+    "comp": true
+  },
+  "Parkes Elvis Festival": {
+    "crowd": 26000,
+    "crowdText": "about 26,000 visitors (2026)",
+    "comp": false
+  },
+  "Cockroach races": {
+    "crowd": 2000,
+    "crowdText": "about 2,000 spectators at Story Bridge Hotel",
+    "comp": true
+  },
+  "Goroka Show": {
+    "crowd": 45000,
+    "crowdText": "about 40,000–50,000 attendees and ~150 sing-sing groups (2024)",
+    "comp": false
+  },
+  "Tapati Rapa Nui": {
+    "crowd": 8000,
+    "crowdText": "about 3,000–12,000 participants and visitors",
+    "comp": true
+  },
+  "Antarctic Midwinter": {
+    "crowd": 1050,
+    "crowdText": "about 1,000–1,100 winter-over personnel across all Antarctic bases",
+    "comp": false
+  },
+  "Jarramplas": {
+    "crowd": 10000,
+    "crowdText": "over 10,000 visitors in Piornal (2024–2025)",
+    "comp": false
+  },
+  "Akutai Matsuri (Cursing Festival)": {
+    "crowd": 1000,
+    "crowdText": "hundreds to ~1,000+ participants following 13 tengu priests",
+    "comp": false
+  },
+  "Bolas de Fuego (Balls of Fire)": {
+    "crowd": 5000,
+    "crowdText": "thousands of spectators and hundreds of fireball throwers (2024–2025)",
+    "comp": false
+  },
+  "Feast of the Snake Catchers (Festa dei Serpari)": {
+    "crowd": 25000,
+    "crowdText": "about 20,000–30,000 visitors in a village of ~200",
+    "comp": false
+  },
+  "Scoppio del Carro": {
+    "crowd": 10000,
+    "crowdText": "several thousand to ~10,000 spectators in Piazza del Duomo",
+    "comp": false
+  },
+  "Mari Lwyd": {
+    "crowd": 1000,
+    "crowdText": "hundreds to ~1,000 at Chepstow (smaller groups in other Welsh towns)",
+    "comp": false
+  },
+  "Igbo-Ora Twins Festival": {
+    "crowd": 5000,
+    "crowdText": "thousands of twins, families, and spectators (2024–2025)",
+    "comp": false
+  },
+  "The Gävle Goat": {
+    "crowd": 10000,
+    "crowdText": "thousands at inauguration (~52,000 pedestrian passages over opening weekend)",
+    "comp": false
+  },
+  "Touloulou Masked Balls": {
+    "crowd": 2500,
+    "crowdText": "about 2,000–3,000 revellers per Saturday night ball",
+    "comp": false
+  },
+  "World Toe Wrestling Championship": {
+    "crowd": 500,
+    "crowdText": "about 200–1,000 spectators",
+    "comp": true
+  },
+  "Yukigassen (competitive snowball fighting)": {
+    "crowd": 28400,
+    "crowdText": "about 27,000 spectators and 1,400 athletes in Sobetsu",
+    "comp": true
+  },
+  "Tuna tossing": {
+    "crowd": 22500,
+    "crowdText": "about 20,000–25,000 visitors at Tunarama Festival",
+    "comp": true
+  },
+  "World Nettle Eating Championship": {
+    "crowd": 500,
+    "crowdText": "several hundred to ~1,000 spectators",
+    "comp": true
+  },
+  "World Worm Charming Championships": {
+    "crowd": 2000,
+    "crowdText": "hundreds of competitors and up to ~2,000 attendees",
+    "comp": true
+  },
+  "Finnish Hobbyhorse Championships": {
+    "crowd": 2000,
+    "crowdText": "about 1,900–2,000 visitors and competitors (2024)",
+    "comp": true
+  }
+}
