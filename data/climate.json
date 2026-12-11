@@ -43,7 +43,7 @@
   {
    "name": "Furnace Creek, Death Valley",
    "where": "California, USA",
-   "region": "Americas",
+   "region": "North America",
    "when": "Summer (record 10 Jul 1913)",
    "type": "heat",
    "what": "Furnace Creek holds the official World Meteorological Organization air temperature record at 56.7 C, logged on 10 July 1913. That 1913 reading is disputed by several climate historians, who suspect observer error or heat radiated from nearby surfaces, especially after the WMO disqualified Libya's 58 C claim from 1922 in 2012. Even without 1913, modern calibrated sensors at Furnace Creek reached 54.4 C in both August 2020 and July 2021.",
@@ -254,7 +254,7 @@
   {
    "name": "Klinck Station, Greenland Ice Sheet",
    "where": "Central Greenland",
-   "region": "Americas",
+   "region": "North America",
    "when": "Winter (record 22 Dec 1991)",
    "type": "cold",
    "what": "An automated weather station at Klinck, near the crest of the Greenland Ice Sheet, logged -69.6 C on 22 December 1991. The reading sat unnoticed in an archive for nearly thirty years until the World Meteorological Organization verified it in 2020 as the coldest temperature ever recorded in the Northern Hemisphere, beating both Verkhoyansk and Oymyakon by almost two degrees.",
@@ -347,7 +347,7 @@
   {
    "name": "Tutunendo and Lloró, Chocó",
    "where": "Chocó Department, Colombia",
-   "region": "Americas",
+   "region": "South America",
    "when": "Ongoing (year-round)",
    "type": "wet",
    "what": "Deep in Colombia's Pacific rainforest, Tutunendo averages roughly 11,770 mm of rain a year, and nearby Lloró has been estimated at up to 13,300 mm, though sparse and short-lived rain gauges keep its exact ranking against Mawsynram disputed. Unlike India's seasonal monsoon, rain here falls almost every day of the year, with more than 300 wet days annually and relentless humidity.",
@@ -378,7 +378,7 @@
   {
    "name": "Mount Baker snowfall record",
    "where": "Washington State, USA",
-   "region": "Americas",
+   "region": "North America",
    "when": "Winter 1998 to 1999",
    "type": "wet",
    "what": "During the 1998 to 1999 winter, Mount Baker Ski Area recorded 28.96 metres of snowfall, the highest single-season snowfall ever officially measured anywhere on Earth. Lift towers, buildings and pine trees vanished beneath drifts as tall as a nine-storey block. Even in an average winter, the area gets more than 16 metres of snow.",
@@ -502,7 +502,7 @@
   {
    "name": "Atacama Desert",
    "where": "Northern Chile and southern Peru",
-   "region": "Americas",
+   "region": "South America",
    "when": "Ongoing (driest stretch 1903 to 1918)",
    "type": "dry",
    "what": "The Atacama is the driest non-polar desert on Earth. Parts of its hyper-arid core around Quillagua and Yungay average less than 1 mm of rain a year, and the coastal city of Arica went 173 consecutive months without measurable rain between 1903 and 1918. Some soils are so sterile and salt-baked that NASA uses them to test Mars rovers.",
@@ -719,7 +719,7 @@
   {
    "name": "Mount Washington summit",
    "where": "New Hampshire, USA",
-   "region": "Americas",
+   "region": "North America",
    "when": "Ongoing (record 12 Apr 1934)",
    "type": "wind",
    "what": "Though only 1,917 metres high, Mount Washington has some of the foulest weather on the planet. On 12 April 1934 observers clocked a wind gust of 372 km/h, the world surface record for six decades; hurricane-force winds blow on more than 100 days a year, and the observatory building is anchored to bedrock with heavy steel chains.",
@@ -834,7 +834,7 @@
   {
    "name": "Spearfish 2-minute temperature jump",
    "where": "South Dakota, USA",
-   "region": "Americas",
+   "region": "North America",
    "when": "22 Jan 1943",
    "type": "swings",
    "what": "At 7:30 am on 22 January 1943 in Spearfish, the temperature stood at -20 C; two minutes later it was +7 C, a 27 C leap that remains the fastest verified temperature rise in history. Within two hours it reached +12 C, then plunged back to -20 C in just 27 minutes. The sudden shock cracked plate-glass shop windows and instantly frosted car windscreens, stranding drivers in the street.",
@@ -990,7 +990,7 @@
   {
    "name": "Vivian record hailstone",
    "where": "South Dakota, USA",
-   "region": "Americas",
+   "region": "North America",
    "when": "23 Jul 2010",
    "type": "records",
    "what": "On 23 July 2010, a supercell thunderstorm dropped a jagged chunk of ice onto Vivian, South Dakota, measuring 20.3 cm across and weighing 0.88 kg, wider than a bowling ball and the largest officially verified hailstone in the United States. The heaviest hailstone ever reported worldwide was a 1.02 kg stone in Gopalganj, Bangladesh, in April 1986, though its documentation is less complete than Vivian's.",
@@ -1052,7 +1052,7 @@
   {
    "name": "Megaflash lightning",
    "where": "Southern USA and La Plata Basin (Argentina, Uruguay, Brazil)",
-   "region": "Americas",
+   "region": "North America",
    "when": "2020 (verified 2022)",
    "type": "records",
    "what": "New geostationary lightning mappers revealed single lightning bolts far larger than meteorologists once thought possible. In April 2020, one horizontal flash streaked 768 km across Texas, Louisiana and Mississippi, roughly the distance from London to Hamburg; two months later, a single flash over Uruguay and northern Argentina lasted 17.1 seconds.",

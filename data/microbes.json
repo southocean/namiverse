@@ -207,7 +207,10 @@
    "article": {
     "url": "https://en.wikipedia.org/wiki/Planococcus_(bacterium)",
     "title": "Planococcus (bacterium) - Wikipedia"
-   }
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Permafrost_in_Mongolia.jpg/960px-Permafrost_in_Mongolia.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Permafrost_in_Mongolia.jpg",
+   "approx": true
   },
   {
    "name": "Battery-acid archaeon",
@@ -338,7 +341,6 @@
     "evolution"
    ],
    "wiki": "Pseudideonella sakaiensis",
-   "noimg": true,
    "geo": [
     34.573,
     135.483
@@ -346,7 +348,9 @@
    "article": {
     "url": "https://en.wikipedia.org/wiki/Ideonella_sakaiensis",
     "title": "Ideonella sakaiensis - Wikipedia"
-   }
+   },
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Ideonella_Sakaiensis_Eating_Plastics.png",
+   "src": "https://commons.wikimedia.org/wiki/File:Ideonella_Sakaiensis_Eating_Plastics.png"
   },
   {
    "name": "Cleanroom survivor",
@@ -495,7 +499,6 @@
     "deep-time"
    ],
    "wiki": "Pithovirus",
-   "noimg": true,
    "geo": [
     68.0,
     166.0
@@ -503,7 +506,9 @@
    "article": {
     "url": "https://en.wikipedia.org/wiki/Alphapithovirus",
     "title": "Alphapithovirus - Wikipedia"
-   }
+   },
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Pithovirus_sibericum_sketch.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Pithovirus_sibericum_sketch.jpg"
   },
   {
    "name": "Pandoravirus",

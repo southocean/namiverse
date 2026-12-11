@@ -18,6 +18,9 @@ const SCOPES = [
   {k:'next', l:"What's next", ring:0, acc:'#a8792a', art:'globe'}
 ];
 const ANIMAL_FILES = ['sky','land','water','insects','parasites'];
+const UMB = {'Asia': ['East Asia', 'Southeast Asia', 'South & West Asia'], 'Americas': ['North America', 'Central America & Caribbean', 'South America']};
+const UP = Object.fromEntries(Object.entries(UMB).flatMap(([u, l]) => l.map(r => [r, u])));
+const RORD = ['Europe', 'Africa', 'Asia', 'Americas', 'Oceania', 'Antarctica', 'Worldwide', 'Solar System', 'Milky Way', 'Deep space', 'Space', 'Lab'];
 const PTYPES = {sky:{l:'Sky and light',c:'#44619a'}, weather:{l:'Weather',c:'#2a7fb8'}, earth:{l:'Earth',c:'#8a5a2b'}, water:{l:'Water',c:'#138a8a'}, sound:{l:'Sound',c:'#7a4bc2'}, disaster:{l:'Disasters',c:'#c0392b'}};
 
 const rings = n => `<svg class="rings" viewBox="0 0 24 24" aria-hidden="true">${[3,2,1].map(i => `<circle cx="12" cy="12" r="${i*3.6}" ${i===n ? (i===1 ? 'fill="currentColor"' : 'fill="none" stroke="currentColor" stroke-width="2.8"') : 'fill="none" stroke="currentColor" stroke-width="1.2" opacity=".5"'}/>`).join('')}</svg>`;
@@ -52,6 +55,8 @@ const pref = JSON.parse(localStorage.getItem('hnu-view') || '{}');
 const st = {q:'', f:null, r:null, k: pref.k || 'all', s: pref.s === 'strange' ? 'novelty' : pref.s || 'suggested', up: !!pref.up};
 const savePref = () => localStorage.setItem('hnu-view', JSON.stringify({k: st.k, s: st.s, up: st.up}));
 const subbar = document.getElementById('subbar');
+/* Phones keep only the section row stuck to the top: the bar rises by the tab row's height */
+if (window.ResizeObserver) new ResizeObserver(() => document.documentElement.style.setProperty('--tabs-h', tabsEl.offsetHeight + 'px')).observe(tabsEl);
 const intoView = el => el && el.parentElement.scrollWidth > el.parentElement.clientWidth && el.parentElement.scrollTo({left: el.offsetLeft - 16, behavior: 'smooth'});
 
 function patterns(p, title) {
@@ -76,12 +81,13 @@ const imgOf = e => e.img || ytThumb(e);
 
 /* Compact card: photo, name, place and a one-line hook. Click it for the full view. */
 const hookOf = e => e.behavior || ((e.what || e.detail || '').match(/^.*?[.!?](\s|$)/) || [e.what || e.detail || ''])[0].trim();
+const APPROX = '<span class="approx" title="No real photo of this was found: the picture only illustrates the idea">Illustrative photo</span>';
 const credit = e => e.src ? `<a class="cr" href="${esc(e.src)}" target="_blank" rel="noopener">${esc(srcLabel(e.src))}</a>` : e.wiki ? `<a class="cr" href="https://en.wikipedia.org/wiki/${encodeURIComponent(e.wiki.replace(/ /g,'_'))}" target="_blank" rel="noopener">Wikipedia</a>` : '';
 function card(e, T, file, score) {
   const t = T && T[e.type];
   const id = kid(file, e), on = known.has(id);
   const meta = [e.where, e.when].filter(Boolean).join(' · ');
-  const photo = imgOf(e) ? `<figure class="ph${e.img ? '' : ' yt'}"><img src="${esc(imgOf(e))}" alt="${esc(e.name)}" loading="lazy" decoding="async" onerror="${e.img ? "this.closest('figure').remove()" : ytErr}">${e.video ? '<span class="play" aria-hidden="true">▶</span>' : ''}</figure>` : '';
+  const photo = imgOf(e) ? `<figure class="ph${e.img ? '' : ' yt'}"><img src="${esc(imgOf(e))}" alt="${esc(e.name)}" loading="lazy" decoding="async" onerror="${e.img ? "this.closest('figure').remove()" : ytErr}">${e.video ? '<span class="play" aria-hidden="true">▶</span>' : ''}${e.img && e.approx ? APPROX : ''}</figure>` : '';
   return `<article class="card${on ? ' known' : ''}" data-id="${esc(id)}" tabindex="0" role="button" aria-label="Open ${esc(e.name)}">${photo}<div class="cb"><div class="top">${t ? `<span class="tag solid" style="background:${t.c}">${esc(t.l)}</span>` : '<span></span>'}${score ? `<span class="score" title="Novelty score of its video, out of 100">${score}</span>` : ''}<button class="know" aria-pressed="${on}" aria-label="I know this" title="${on ? 'Known: click to unmark' : 'Mark as known'}">✓</button></div><h3>${esc(e.name)}</h3>${meta ? `<div class="meta">${esc(meta)}</div>` : ''}<p class="hook">${esc(hookOf(e))}</p>${!imgOf(e) && e.video ? '<span class="vid">▶ video</span>' : ''}</div></article>`;
 }
 
@@ -162,7 +168,7 @@ function openItem(list, i, onKnow) {
   const {e, file, T, sec} = list[i], t = T && T[e.type], id = kid(file, e), on = known.has(id);
   const v = e.video && embed(e.video), whyLabel = e.behavior ? 'Why' : 'Why it exists';
   const media = v && v.frame ? `<div class="vwrap${v.tall ? ' tall' : ''}"><iframe src="${esc(v.frame)}" title="${esc(e.video.title || e.name)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe></div>`
-    : e.img ? `<figure class="ph big"><img src="${esc(e.img)}" alt="${esc(e.name)}">${credit(e)}</figure>` : '';
+    : e.img ? `<figure class="ph big"><img src="${esc(e.img)}" alt="${esc(e.name)}">${e.approx ? APPROX : ''}${credit(e)}</figure>` : '';
   const links = [v ? `<a class="chip" href="${esc(v.open)}" target="_blank" rel="noopener">▶ ${v.frame ? 'Open on ' + esc(v.site) : 'Watch on ' + esc(v.site)}${e.video.start ? ` at ${Math.floor(e.video.start/60)}:${String(Math.floor(e.video.start%60)).padStart(2,'0')}` : ''}</a>` : '',
     e.article ? `<a class="chip" href="${esc(e.article.url)}" target="_blank" rel="noopener">Read: ${esc(e.article.title || srcLabel(e.article.url))}</a>` : '',
     e.wiki ? `<a class="chip" href="https://en.wikipedia.org/wiki/${encodeURIComponent(e.wiki.replace(/ /g,'_'))}" target="_blank" rel="noopener">Wikipedia</a>` : ''].join('');
@@ -301,7 +307,7 @@ async function collection(scope, sub, head) {
   main.innerHTML = head + `<div class="sthead"><h2 class="st">${esc(title)}</h2>${onGlobe ? `<a class="chip globe-link" href="#globe-${scope.k}-${k}">${GLOBE_ICON} See ${onGlobe} on the globe</a>` : ''}</div><p class="intro">${esc(intro)} ${E.length} entries.</p>
   <div class="tools"><input id="q" type="search" placeholder="Search ${esc(label.toLowerCase())}…" aria-label="Search" value="${esc(st.q)}"><span class="count" id="count"></span></div>
   ${filt.length > 1 ? chips('fl', filt, v => st.f === v).replace('class="sub"', 'class="sub scroll"') : ''}
-  ${regions.length > 1 ? `<div class="sub scroll" id="regs">${['All',...regions].map(r => `<button class="chip" data-v="${esc(r)}" aria-pressed="${(r==='All'&&!st.r)||st.r===r}">${esc(r === 'All' ? 'All regions' : r)}</button>`).join('')}</div>` : ''}
+  ${regions.length > 1 ? `<div id="regs"></div>` : ''}
   <div class="prog"><div class="pk"><div class="bar"><i id="pbar"></i></div><span id="ptext"></span></div><div class="sub seg" id="kf" role="group" aria-label="Show">${KF.map(([v,l]) => `<button class="chip" data-v="${v}" aria-pressed="${st.k===v}">${l} <small></small></button>`).join('')}</div>
   <span class="sortw"><label class="sort"><span>Sort</span><select id="sort">${SORTS.filter(([v]) => v !== 'month' || E.some(e => e.month)).map(([v,l]) => `<option value="${v}" ${st.s===v?'selected':''}>${l}</option>`).join('')}</select></label><span id="dirw">${dirBtn()}</span></span></div>
   <div class="grid" id="grid"></div>${k === 'disasters' ? '' : patterns(d.patterns, ptitle || 'Patterns behind ' + d.title.toLowerCase())}`;
@@ -309,7 +315,7 @@ async function collection(scope, sub, head) {
   if (st.s === 'month' && !E.some(e => e.month)) st.s = 'suggested';
   const extra = {scores: await (st.s === 'novelty' ? scoresP() : null), added: await (st.s === 'new' ? load('added') : null)};
   const draw = () => {
-    const L = E.filter(e => (!st.f || (typed ? e.type === st.f : (e.tags||[]).includes(st.f))) && (!st.r || e.region === st.r) && (st.k === 'all' || (st.k === 'known') === known.has(kid(file, e))) && hit(e));
+    const L = E.filter(e => (!st.f || (typed ? e.type === st.f : (e.tags||[]).includes(st.f))) && (!st.r || e.region === st.r || UMB[st.r]?.includes(e.region)) && (st.k === 'all' || (st.k === 'known') === known.has(kid(file, e))) && hit(e));
     document.getElementById('count').textContent = L.length === E.length ? '' : `${L.length} shown`;
     sortList(L, file, E, extra);
     shown = L;
@@ -353,7 +359,18 @@ async function collection(scope, sub, head) {
   const fl = document.getElementById('fl');
   if (fl) fl.onclick = e => { const b = e.target.closest('[data-v]'); if (!b) return; st.f = st.f === b.dataset.v ? null : b.dataset.v; fl.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', c.dataset.v === st.f)); draw(); };
   const rg = document.getElementById('regs');
-  if (rg) rg.onclick = e => { const b = e.target.closest('[data-v]'); if (!b) return; st.r = b.dataset.v === 'All' ? null : b.dataset.v; rg.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', (c.dataset.v==='All'&&!st.r) || c.dataset.v===st.r)); draw(); };
+  if (rg) {
+    /* Umbrella regions (Asia, Americas) open a second row with their parts */
+    const top = [...new Set(regions.map(r => UP[r] || r))].sort((a, b) => RORD.indexOf(a) - RORD.indexOf(b));
+    const paint = () => {
+      const u = UP[st.r] || st.r, kids = UMB[u] ? UMB[u].filter(r => regions.includes(r)) : [];
+      const chip = (v, l, on) => `<button class="chip" data-v="${esc(v)}" aria-pressed="${on}">${esc(l)}</button>`;
+      rg.innerHTML = `<div class="sub scroll">${chip('All', 'All regions', !st.r)}${top.map(r => chip(r, UMB[r] ? r + ' ▾' : r, u === r)).join('')}</div>`
+        + (kids.length > 1 ? `<div class="sub scroll subreg">${chip(u, 'All of ' + u, st.r === u)}${kids.map(r => chip(r, r, st.r === r)).join('')}</div>` : '');
+    };
+    paint();
+    rg.onclick = e => { const b = e.target.closest('[data-v]'); if (!b) return; st.r = b.dataset.v === 'All' ? null : b.dataset.v; paint(); draw(); };
+  }
   const q = document.getElementById('q');
   q.addEventListener('input', () => { st.q = q.value.trim().toLowerCase(); draw(); });
   draw();

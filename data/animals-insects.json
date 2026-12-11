@@ -773,11 +773,12 @@
     "sacrifice"
    ],
    "wiki": "Fig wasp",
-   "noimg": true,
    "article": {
     "url": "https://en.wikipedia.org/wiki/Agaonidae",
     "title": "Agaonidae - Wikipedia"
-   }
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Blastophaga_psenes_female_displaying_the_unique_habitus_of_agaonid_wasps_-_Oo_1055603.jpg/960px-Blastophaga_psenes_female_displaying_the_unique_habitus_of_agaonid_wasps_-_Oo_1055603.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Blastophaga_psenes_female_displaying_the_unique_habitus_of_agaonid_wasps_-_Oo_1055603.jpg"
   },
   {
    "name": "Alcon blue butterfly",

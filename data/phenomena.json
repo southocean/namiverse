@@ -186,7 +186,10 @@
    "article": {
     "url": "https://en.wikipedia.org/wiki/Hessdalen_lights",
     "title": "Hessdalen lights - Wikipedia"
-   }
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Hessdalen_-_Fo30141603210113.jpg/960px-Hessdalen_-_Fo30141603210113.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Hessdalen_-_Fo30141603210113.jpg",
+   "approx": true
   },
   {
    "name": "STEVE",
@@ -305,11 +308,13 @@
    "cause": "Not confirmed. The leading idea is spontaneous burning of marsh gas (methane with phosphine) from rotting plants, but it has never been fully reproduced in the field, and reports have become rare.",
    "folklore": "Known as Jack-o'-lantern, ignis fatuus (foolish fire), corpse candles in Wales and hinkypunk in the West Country. In Japan the similar kitsunebi (fox fire) were lanterns of foxes, and Swedes saw them as souls of the unbaptised.",
    "wiki": "Will-o'-the-wisp",
-   "noimg": true,
    "article": {
     "url": "https://en.wikipedia.org/wiki/Will-o%27-the-wisp",
     "title": "Will-o'-the-wisp - Wikipedia"
-   }
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Will-o-the-wisp_and_snake_by_Hermann_Hendrich_1823.jpg/960px-Will-o-the-wisp_and_snake_by_Hermann_Hendrich_1823.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Will-o-the-wisp_and_snake_by_Hermann_Hendrich_1823.jpg",
+   "approx": true
   },
   {
    "name": "Raining animals",
@@ -326,7 +331,10 @@
    "article": {
     "url": "https://en.wikipedia.org/wiki/Rain_of_animals",
     "title": "Rain of animals - Wikipedia"
-   }
+   },
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Rain_of_frogs.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Rain_of_frogs.jpg",
+   "approx": true
   },
   {
    "name": "Blood rain",
@@ -576,11 +584,13 @@
    "cause": "Called cryoseisms: water in saturated ground freezes quickly after a sudden temperature drop, expands, and cracks soil or rock with a bang.",
    "folklore": "Little recorded folklore, but the sudden bang with no visible source fits tales of house spirits and night knockings.",
    "wiki": "Cryoseism",
-   "noimg": true,
    "article": {
     "url": "https://en.wikipedia.org/wiki/Cryoseism",
     "title": "Cryoseism - Wikipedia"
-   }
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Frozen_Lake_Cracks_and_Bubbles_%288289012974%29.jpg/960px-Frozen_Lake_Cracks_and_Bubbles_%288289012974%29.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Frozen_Lake_Cracks_and_Bubbles_(8289012974).jpg",
+   "approx": true
   },
   {
    "name": "Fairy circles",
@@ -633,7 +643,9 @@
     "url": "https://en.wikipedia.org/wiki/Gas_emission_crater",
     "title": "Gas emission crater - Wikipedia"
    },
-   "wiki": "Gas emission crater"
+   "wiki": "Gas emission crater",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/e0/%D0%AF%D0%BC%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B0%D1%82%D0%BE%D1%80_%28%D0%BB%D0%B5%D1%82%D0%BE%29.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BC%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B0%D1%82%D0%BE%D1%80_(%D0%BB%D0%B5%D1%82%D0%BE).jpg"
   },
   {
    "name": "Burning coal seams",

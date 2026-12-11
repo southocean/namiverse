@@ -109,7 +109,10 @@
    "article": {
     "url": "https://en.wikipedia.org/wiki/Pandora_(fungus)",
     "title": "Pandora (fungus) - Wikipedia"
-   }
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/A_Formica_rufa_sideview.jpg/960px-A_Formica_rufa_sideview.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:A_Formica_rufa_sideview.jpg",
+   "approx": true
   },
   {
    "name": "Caterpillar fungus",

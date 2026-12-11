@@ -974,7 +974,7 @@
   {
    "name": "The Ophiuchus Supercluster Explosion",
    "where": "Ophiuchus galaxy cluster, 390 million light-years away",
-   "region": "Ophiuchus",
+   "region": "Deep space",
    "when": "Reported in 2020",
    "type": "remnants",
    "what": "An eruption from the central supermassive black hole of the Ophiuchus cluster carved a cavity in surrounding hot gas roughly 15 Milky Way galaxies wide. Scientists think it is the most energetic known explosion since the Big Bang, releasing about five times more energy than the previous record holder.",
@@ -997,7 +997,7 @@
   {
    "name": "Porphyrion's 23-Million-Light-Year Jets",
    "where": "7.5 billion light-years from Earth",
-   "region": "Draco",
+   "region": "Deep space",
    "when": "Reported in 2024",
    "type": "structures",
    "what": "Two opposing jets fired from a single supermassive black hole span about 23 million light-years from tip to tip, roughly 140 times the width of the Milky Way. It is the largest known black hole jet system in the universe.",
@@ -1020,7 +1020,7 @@
   {
    "name": "Quaoar's Impossible Ring",
    "where": "Kuiper Belt, beyond Neptune",
-   "region": "Outer Solar System",
+   "region": "Solar System",
    "when": "Announced in 2023",
    "type": "worlds",
    "what": "The dwarf planet candidate Quaoar carries a dense ring orbiting about 4,100 kilometers from its center, well outside its classical Roche limit. According to standard planetary physics, particles at that distance should have clumped together into a moon within decades.",
@@ -1043,7 +1043,7 @@
   {
    "name": "KELT-9b: The Star-Hot Exoplanet",
    "where": "670 light-years away",
-   "region": "Cygnus",
+   "region": "Milky Way",
    "when": "Discovered in 2016",
    "type": "worlds",
    "what": "KELT-9b is the hottest known exoplanet, with a dayside temperature around 4,300 degrees Celsius, hotter than most stars in the galaxy. It circles its star in a polar orbit every 36 hours, giving the planet two summers and two winters every day and a half.",
@@ -1066,7 +1066,7 @@
   {
    "name": "Wolf-Rayet 140's Cosmic Tree Rings",
    "where": "5,600 light-years away",
-   "region": "Cygnus",
+   "region": "Milky Way",
    "when": "Imaged by JWST in 2022",
    "type": "stars",
    "what": "Two massive stars orbiting each other produce a fresh shell of carbon-rich dust every time they swing close, roughly every 7.9 years. The James Webb Space Telescope revealed at least 17 nested, expanding rings stretching over trillions of kilometers like cosmic tree rings.",
@@ -1089,7 +1089,7 @@
   {
    "name": "Iapetus's Equatorial Mountain Wall",
    "where": "Orbiting Saturn",
-   "region": "Saturnian System",
+   "region": "Solar System",
    "when": "Discovered by Cassini in 2004",
    "type": "worlds",
    "what": "A dramatic ridge of mountains up to 20 kilometers high runs almost straight along the equator of Saturn's moon Iapetus for roughly 1,300 kilometers. Combined with the moon's two-toned black-and-white hemispheres, the ridge makes Iapetus look like a giant walnut.",
@@ -1112,7 +1112,7 @@
   {
    "name": "Hyperion: The Sponge Moon",
    "where": "Orbiting Saturn",
-   "region": "Saturnian System",
+   "region": "Solar System",
    "when": "Close-up imaged by Cassini in 2005",
    "type": "worlds",
    "what": "Saturn's irregularly shaped moon Hyperion is riddled with deep, sharp-edged craters that make it look like a floating sea sponge. Roughly 40 percent of its interior is thought to be empty space, and it tumbles chaotically with no predictable day or night.",
@@ -1135,7 +1135,7 @@
   {
    "name": "The Methane Seas of Titan",
    "where": "Saturn's largest moon",
-   "region": "Saturnian System",
+   "region": "Solar System",
    "when": "Mapped by Cassini from 2004 to 2017",
    "type": "worlds",
    "what": "Titan is the only world besides Earth known to hold stable bodies of liquid on its surface, with rivers, lakes, and seas clustered near its north pole. The largest, Kraken Mare, stretches roughly 1,000 kilometers across and is filled with freezing liquid methane and ethane.",
@@ -1158,7 +1158,7 @@
   {
    "name": "Saturn's North Polar Hexagon",
    "where": "North pole of Saturn",
-   "region": "Saturnian System",
+   "region": "Solar System",
    "when": "Discovered by Voyager in 1981",
    "type": "worlds",
    "what": "A persistent, six-sided jet stream roughly 30,000 kilometers wide encircles Saturn's north pole, with each straight side wider than Earth. Winds inside the geometric wave whip around at more than 300 kilometers per hour.",
@@ -1181,7 +1181,7 @@
   {
    "name": "The light echo of V838 Monocerotis",
    "where": "Monoceros constellation",
-   "region": "Milky Way, about 20,000 light-years away",
+   "region": "Milky Way",
    "when": "Outburst observed in 2002",
    "type": "stars",
    "what": "In early 2002, this star briefly became one of the brightest in the Milky Way. Over the following years, Hubble images captured a giant, glowing shell that seemed to expand faster than light. The star itself was not exploding outward that fast; instead, its flash was illuminating layers of pre-existing dust at different distances.",

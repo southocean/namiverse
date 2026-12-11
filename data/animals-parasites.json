@@ -212,7 +212,6 @@
     "cruelty"
    ],
    "wiki": "Hymenoepimecis argyraphaga",
-   "noimg": true,
    "geo": [
     9.9,
     -84.133
@@ -220,7 +219,10 @@
    "article": {
     "url": "https://en.wikipedia.org/wiki/Hymenoepimecis_argyraphaga",
     "title": "Hymenoepimecis argyraphaga - Wikipedia"
-   }
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Baeus_sp_-_spider_egg_parasitoid_wasp_-_Oklahoma_-_Flickr_-_Thomas_Shahan_3.jpg/960px-Baeus_sp_-_spider_egg_parasitoid_wasp_-_Oklahoma_-_Flickr_-_Thomas_Shahan_3.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Baeus_sp_-_spider_egg_parasitoid_wasp_-_Oklahoma_-_Flickr_-_Thomas_Shahan_3.jpg",
+   "approx": true
   },
   {
    "name": "Tongue-eating louse",
@@ -607,7 +609,6 @@
     "body-snatching"
    ],
    "wiki": "Spirometra erinaceieuropaei",
-   "noimg": true,
    "geo": [
     52.175,
     0.141
@@ -615,7 +616,10 @@
    "article": {
     "url": "https://en.wikipedia.org/wiki/Sparganosis",
     "title": "Sparganosis - Wikipedia"
-   }
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Scolex_of_tapeworm.jpg/960px-Scolex_of_tapeworm.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Scolex_of_tapeworm.jpg",
+   "approx": true
   },
   {
    "name": "Salmon jellyfish parasite",
@@ -733,11 +737,13 @@
     "death"
    ],
    "wiki": "Lymantria dispar multicapsid nuclear polyhedrosis virus",
-   "noimg": true,
    "article": {
     "url": "https://en.wikipedia.org/wiki/Lymantria_dispar_multicapsid_nuclear_polyhedrosis_virus",
     "title": "Lymantria dispar multicapsid nuclear polyhedrosis virus - Wikipedia"
-   }
+   },
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Gypsy_moth_caterpillar_killed_by_virus.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Gypsy_moth_caterpillar_killed_by_virus.jpg",
+   "approx": true
   },
   {
    "name": "Duck spiny-headed worm",
@@ -759,7 +765,10 @@
    "article": {
     "url": "https://en.wikipedia.org/wiki/Polymorphus",
     "title": "Polymorphus - Wikipedia"
-   }
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Acanthocephala_sp.%2C_ninfa.jpg/960px-Acanthocephala_sp.%2C_ninfa.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Acanthocephala_sp.,_ninfa.jpg",
+   "approx": true
   },
   {
    "name": "Wolbachia",

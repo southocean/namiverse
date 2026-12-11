@@ -8,6 +8,7 @@ Usage: python tools/photos.py [data/file.json ...]   (default: every data file w
 - `--apply`: first read tools/wiki-titles/*.json ({file: {name: {wiki, commons}}}, reviewed titles):
   a changed `wiki` replaces the old match; entries still without a photo then try a Wikimedia Commons
   search with the `commons` phrase and store `src` (the Commons file page) for the credit link.
+- `approx: true` marks a stand-in photo that only illustrates the idea (no real photo found); the site labels it.
 - `noimg: true` marks an entry whose found photo was judged wrong; it is skipped until you remove the flag.
 - Writes tools/photo-matches.tsv (file, name, matched title, has image) for review, over all data files.
 """

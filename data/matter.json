@@ -874,7 +874,6 @@
     "exotic chemistry"
    ],
    "wiki": "Diamond anvil cell",
-   "noimg": true,
    "geo": [
     49.929,
     11.586
@@ -882,7 +881,10 @@
    "article": {
     "url": "https://www.science.org/doi/10.1126/sciadv.1600341",
     "title": "Terapascal static pressure generation with ultrahigh yield strength nanodiamond"
-   }
+   },
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/50/Researcher_using_diamond_anvil_cell.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Researcher_using_diamond_anvil_cell.jpg",
+   "approx": true
   },
   {
    "name": "Carbyne (linear acetylenic carbon)",
@@ -907,7 +909,7 @@
   {
    "name": "Gold-Colored Metallic Water",
    "where": "Institute of Organic Chemistry and Biochemistry, Prague",
-   "region": "Czech Republic",
+   "region": "Lab",
    "when": "2021",
    "type": "states",
    "what": "Pure water is normally an electrical insulator, and turning it metallic was long thought to require crushing pressures found only inside giant planets. In 2021, researchers turned a thin film of water into a shiny, gold-colored metal for a few seconds at ordinary lab pressures.",
@@ -934,7 +936,7 @@
   {
    "name": "A Boy and His Atom",
    "where": "IBM Research Almaden, San Jose, California",
-   "region": "North America",
+   "region": "Lab",
    "when": "2013",
    "type": "records",
    "what": "IBM physicists created the world's smallest stop-motion movie by arranging individual carbon monoxide molecules on a copper surface into 242 frames. Each frame measures just 45 by 25 nanometers, showing a stick-figure boy bouncing a single-molecule ball.",
@@ -961,7 +963,7 @@
   {
    "name": "Ulexite (TV Rock)",
    "where": "Evaporite basins in California, Nevada, and Chile",
-   "region": "Global",
+   "region": "Worldwide",
    "when": "Described in 1849",
    "type": "materials",
    "what": "Polished slabs of the borate mineral ulexite act as natural fiber-optic cables. When placed over printed text, the mineral projects a crisp, bright image of the words directly onto its upper surface as if they were printed on top.",
@@ -984,7 +986,7 @@
   {
    "name": "Hackmanite tenebrescence",
    "where": "Ilimaussaq complex, Greenland (type locality)",
-   "region": "Also found in Afghanistan, Myanmar, and Canada",
+   "region": "Worldwide",
    "when": "First described in 1901",
    "type": "materials",
    "what": "Hackmanite is a rare variety of the mineral sodalite that visibly changes color when exposed to ultraviolet light. Freshly mined or shaded stones look pale gray or white, but sunlight or a UV lamp turns them deep purple or pink. Once returned to normal light or darkness, the crystal fades back to pale, and the cycle can repeat indefinitely.",
@@ -1011,7 +1013,7 @@
   {
    "name": "Walking oil droplets",
    "where": "Fluid dynamics labs (first shown in Paris, studied widely at MIT)",
-   "region": "Global laboratory phenomenon",
+   "region": "Lab",
    "when": "Discovered in 2005",
    "type": "reactions",
    "what": "When a tiny droplet of silicone oil is dropped onto a vertically vibrating bath of the same oil, it can bounce endlessly instead of merging. Under the right vibration frequency, the droplet begins gliding across the surface, steered by the ripples from its own past bounces. Remarkably, these macroscopic droplets mimic quantum behaviors such as quantized orbits and tunneling.",
@@ -1034,7 +1036,7 @@
   {
    "name": "The Kaye effect",
    "where": "Fluid mechanics laboratories (and everyday showers)",
-   "region": "Global phenomenon",
+   "region": "Worldwide",
    "when": "First reported in 1963",
    "type": "reactions",
    "what": "When a thin stream of shampoo or liquid soap is poured onto a puddle of the same liquid, the stream can suddenly leap back upward in a separate arching jet. The leaping stream lasts only a fraction of a second before collapsing, then repeats unpredictably. High-speed video reveals the falling thread skidding cleanly off a tiny dimple in the pool.",
@@ -1057,7 +1059,7 @@
   {
    "name": "Navajun pyrite cubes",
    "where": "Navajun, La Rioja, Spain",
-   "region": "Northern Spain",
+   "region": "Europe",
    "when": "Mined commercially since the 1960s",
    "type": "materials",
    "what": "In a single marl deposit in northern Spain, iron pyrite grows naturally into razor-sharp, mirror-smooth metallic cubes that look machine-milled. Many cubes grow interlocked with neighbors, leaving crisp right-angled sockets when separated. They require no cutting or polishing to display near-perfect geometry.",
@@ -1084,7 +1086,7 @@
   {
    "name": "Quantum locking (superconducting flux pinning)",
    "where": "Physics laboratories worldwide",
-   "region": "Global laboratory phenomenon",
+   "region": "Lab",
    "when": "Explained in the 1950s; demonstrated with high-temperature superconductors since the late 1980s",
    "type": "states",
    "what": "A thin superconducting disk cooled with liquid nitrogen can lock itself in midair at any angle above or even upside down beneath a magnetic track. Unlike ordinary magnets that repel and flip over, a locked disk resists being pushed closer or pulled away. Give it a nudge, and it glides smoothly around a circular track while suspended in space.",
@@ -1106,7 +1108,7 @@
   {
    "name": "Methane hydrate (fire ice)",
    "where": "Deep-sea ocean floors and Arctic permafrost",
-   "region": "Global continental margins",
+   "region": "Worldwide",
    "when": "First discovered in nature in the 1960s",
    "type": "materials",
    "what": "Methane hydrate looks like ordinary snowy ice, yet it bursts into bright orange flames when touched with a match. It forms naturally in vast deposits along cold, high-pressure ocean floors and beneath Arctic permafrost. Scientists estimate that Earth's hydrate deposits lock away a huge share of the planet's organic carbon.",

@@ -38,7 +38,7 @@
   {
    "name": "Alex Honnold's free solo of El Capitan",
    "where": "Yosemite National Park, United States",
-   "region": "Americas",
+   "region": "North America",
    "when": "2017",
    "type": "body",
    "what": "Alex Honnold climbed the 900-meter vertical granite face of El Capitan without a rope, harness, or safety gear in 3 hours and 56 minutes. One slip on holds as thin as a coin edge would have been fatal.",
@@ -58,7 +58,7 @@
   {
    "name": "Philippe Petit's Twin Towers high-wire walk",
    "where": "New York City, United States",
-   "region": "Americas",
+   "region": "North America",
    "when": "1974",
    "type": "body",
    "what": "Philippe Petit walked back and forth eight times on a steel cable strung 417 meters above the street between the roofs of the World Trade Center. He spent 45 minutes on the wire, lying down and kneeling while police waited on both roofs.",
@@ -92,7 +92,10 @@
    "geo": [
     56.462,
     -2.971
-   ]
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Empty_Food_plate_with_minimal_food_wastage.jpg/960px-Empty_Food_plate_with_minimal_food_wastage.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Empty_Food_plate_with_minimal_food_wastage.jpg",
+   "approx": true
   },
   {
    "name": "Cliff Young's 875-kilometer run in gumboots",
@@ -111,7 +114,10 @@
    "geo": [
     -35.281,
     149.13
-   ]
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Arctic_Warriors%2C_ultramarathon_tough_140920-A-OZ559-003.jpg/960px-Arctic_Warriors%2C_ultramarathon_tough_140920-A-OZ559-003.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Arctic_Warriors,_ultramarathon_tough_140920-A-OZ559-003.jpg",
+   "approx": true
   },
   {
    "name": "Yiannis Kouros's 24-hour run",
@@ -136,7 +142,7 @@
   {
    "name": "Martin Strel's Amazon River swim",
    "where": "Atalaya, Peru to Belém, Brazil",
-   "region": "Americas",
+   "region": "South America",
    "when": "2007",
    "type": "body",
    "what": "Slovenian swimmer Martin Strel swam 5,268 kilometers down the Amazon River in 66 days, averaging roughly 80 kilometers a day. He endured piranhas, whirlpools, sunburn, and severe blood pressure spikes.",
@@ -190,7 +196,10 @@
    "geo": [
     35.376,
     139.917
-   ]
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Pi-unrolled-720.gif",
+   "src": "https://commons.wikimedia.org/wiki/File:Pi-unrolled-720.gif",
+   "approx": true
   },
   {
    "name": "Shakuntala Devi's 13-digit multiplication",
@@ -255,7 +264,7 @@
   {
    "name": "Timur Gareyev's 48-board blindfold chess",
    "where": "Las Vegas, United States",
-   "region": "Americas",
+   "region": "North America",
    "when": "2016",
    "type": "mind",
    "what": "Uzbek-American grandmaster Timur Gareyev played 48 simultaneous chess games while blindfolded, winning 35, drawing 7, and losing 6 over nearly 20 hours. He rode a stationary exercise bike for most of the match.",
@@ -275,7 +284,7 @@
   {
    "name": "Kim Peek's eidetic reading",
    "where": "Salt Lake City, United States",
-   "region": "Americas",
+   "region": "North America",
    "when": "1951 to 2009",
    "type": "mind",
    "what": "Kim Peek could read two pages of a book at the same time, scanning the left page with his left eye and the right page with his right eye in about ten seconds. He memorized over 9,000 books, plus postal codes, highway maps, and calendar dates.",
@@ -375,7 +384,7 @@
   {
    "name": "Edward Leedskalnin's Coral Castle",
    "where": "Homestead, United States",
-   "region": "Americas",
+   "region": "North America",
    "when": "1923 to 1951",
    "type": "project",
    "what": "Latvian immigrant Edward Leedskalnin, who weighed just 45 kilograms, quarried, carved, and stacked over 1,000 tons of oolite limestone into a walled sculpture garden alone. His largest monolith weighs 27 tons, and a 9-ton stone gate pivoted at the push of a finger.",
@@ -409,7 +418,9 @@
    "geo": [
     30.753,
     76.81
-   ]
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Rock_Garden_Memory_Stone%2C_Chandigarh%2C_India.jpg/960px-Rock_Garden_Memory_Stone%2C_Chandigarh%2C_India.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Rock_Garden_Memory_Stone,_Chandigarh,_India.jpg"
   },
   {
    "name": "William Minor's Oxford English Dictionary slips",
@@ -428,7 +439,10 @@
    "geo": [
     51.367,
     -0.779
-   ]
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Oxford_English_Dictionary_2nd.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Oxford_English_Dictionary_2nd.jpg",
+   "approx": true
   },
   {
    "name": "Yacouba Sawadogo's desert forest",
@@ -467,7 +481,10 @@
    "geo": [
     45.188,
     5.724
-   ]
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Cessna_150M_Commuter_AN1559987.jpg/960px-Cessna_150M_Commuter_AN1559987.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Cessna_150M_Commuter_AN1559987.jpg",
+   "approx": true
   },
   {
    "name": "Roman Opalka's painted numbers",
@@ -492,7 +509,7 @@
   {
    "name": "On Kawara's Date Paintings",
    "where": "New York City, United States",
-   "region": "Americas",
+   "region": "North America",
    "when": "1966 to 2013",
    "type": "obsession",
    "what": "Japanese conceptual artist On Kawara painted the current date in crisp white lettering on a dark monochrome canvas nearly 3,000 times across 48 years. If a painting was not finished before midnight on that day, he destroyed it.",
@@ -506,12 +523,14 @@
    "geo": [
     40.713,
     -74.006
-   ]
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/On_Kawara%2C_June_19%2C_1967_from_Today_Series%2C_No._108%2C_1966_-_Black_Power_in_the_United_States_%2C_1967_%283785168562%29.jpg/960px-On_Kawara%2C_June_19%2C_1967_from_Today_Series%2C_No._108%2C_1966_-_Black_Power_in_the_United_States_%2C_1967_%283785168562%29.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:On_Kawara,_June_19,_1967_from_Today_Series,_No._108,_1966_-_Black_Power_in_the_United_States_,_1967_(3785168562).jpg"
   },
   {
    "name": "Robert Shields's 37.5-million-word diary",
    "where": "Dayton, United States",
-   "region": "Americas",
+   "region": "North America",
    "when": "1972 to 1997",
    "type": "obsession",
    "what": "Former minister and teacher Robert Shields typed a record of his life in five-minute intervals for 25 years, producing 37.5 million words that filled 94 cardboard boxes. He slept no more than two hours at a time so he could log his dreams and bodily functions.",
@@ -565,7 +584,10 @@
    "geo": [
     18.52,
     73.857
-   ]
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Long_fingernails_in_Qing_%28from_a_book_published_in_1906%29.png",
+   "src": "https://commons.wikimedia.org/wiki/File:Long_fingernails_in_Qing_(from_a_book_published_in_1906).png",
+   "approx": true
   },
   {
    "name": "Tran Van Hay's 6.8-meter hair",
@@ -584,12 +606,15 @@
    "geo": [
     10.012,
     105.081
-   ]
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/A_man_with_very_long_hair._Engraving._Wellcome_V0007412.jpg/960px-A_man_with_very_long_hair._Engraving._Wellcome_V0007412.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:A_man_with_very_long_hair._Engraving._Wellcome_V0007412.jpg",
+   "approx": true
   },
   {
    "name": "Roy Sullivan's seven lightning strikes",
    "where": "Shenandoah National Park, United States",
-   "region": "Americas",
+   "region": "North America",
    "when": "1942 to 1977",
    "type": "survival",
    "what": "Park ranger Roy Sullivan survived seven separate documented lightning strikes over 35 years, losing a toenail, eyebrows, and hair, and catching fire multiple times. He began carrying a can of water in his truck to put himself out.",
@@ -643,12 +668,15 @@
    "geo": [
     32.75,
     129.878
-   ]
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Atomic_cloud_over_Hiroshima.jpg/960px-Atomic_cloud_over_Hiroshima.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Atomic_cloud_over_Hiroshima.jpg",
+   "approx": true
   },
   {
    "name": "Juliane Koepcke's Amazon jungle walk",
    "where": "Ucayali, Peru",
-   "region": "Americas",
+   "region": "South America",
    "when": "1971",
    "type": "survival",
    "what": "At age 17, Juliane Koepcke fell 3,000 meters still strapped to her airplane seat after lightning tore apart LANSA Flight 508 over the Peruvian rainforest. With a broken collarbone and maggot-infested wounds, she walked 11 days down streams until lumbermen found her.",
@@ -662,12 +690,15 @@
    "geo": [
     -9.35,
     -74.95
-   ]
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Amazonas_peruano_1980_11.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Amazonas_peruano_1980_11.jpg",
+   "approx": true
   },
   {
    "name": "Phineas Gage's tamping iron",
    "where": "Cavendish, United States",
-   "region": "Americas",
+   "region": "North America",
    "when": "1848",
    "type": "survival",
    "what": "An accidental blasting explosion drove a 1.1-meter iron rod completely through railroad foreman Phineas Gage's left cheek and out the top of his skull. He remained conscious, spoke to doctors within minutes, and lived for another 12 years.",
@@ -701,12 +732,15 @@
    "geo": [
     4.633,
     168.717
-   ]
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Taryn_Rose_Fishing_Boat_Docked_in_Salmon_Harbor_Marina.jpg/960px-Taryn_Rose_Fishing_Boat_Docked_in_Salmon_Harbor_Marina.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Taryn_Rose_Fishing_Boat_Docked_in_Salmon_Harbor_Marina.jpg",
+   "approx": true
   },
   {
    "name": "John Francis's 17-year vow of silence",
    "where": "Marin County, United States",
-   "region": "Americas",
+   "region": "North America",
    "when": "1973 to 1990",
    "type": "vow",
    "what": "After witnessing an oil spill in San Francisco Bay, John Francis gave up motorized vehicles for 22 years and stopped speaking for 17 years. During his silence he walked across the United States, played the banjo, and earned a PhD in environmental studies.",
@@ -720,7 +754,10 @@
    "geo": [
     37.974,
     -122.531
-   ]
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Backpackers_following_a_dirt_trail_%28Unsplash%29.jpg/960px-Backpackers_following_a_dirt_trail_%28Unsplash%29.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Backpackers_following_a_dirt_trail_(Unsplash).jpg",
+   "approx": true
   },
   {
    "name": "Diogenes of Sinope's barrel life",
@@ -745,7 +782,7 @@
   {
    "name": "Christopher Thomas Knight (The North Pond Hermit)",
    "where": "Rome, Maine, United States",
-   "region": "Americas",
+   "region": "North America",
    "when": "1986 to 2013",
    "type": "vow",
    "what": "Christopher Thomas Knight walked into the Maine woods at age 20 and lived completely alone in a hidden tent for 27 years, surviving sub-zero winters without ever lighting a fire. In nearly three decades he spoke only one word to another human being.",
@@ -759,7 +796,10 @@
    "geo": [
     44.582,
     -69.856
-   ]
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Canoeing_in_the_Maine_Woods%2C_Maine_%28NYPL_b12647398-62913%29.tiff/lossy-page1-960px-Canoeing_in_the_Maine_Woods%2C_Maine_%28NYPL_b12647398-62913%29.tiff.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Canoeing_in_the_Maine_Woods,_Maine_(NYPL_b12647398-62913).tiff",
+   "approx": true
   },
   {
    "name": "Irom Sharmila's 16-year hunger strike",

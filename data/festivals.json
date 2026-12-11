@@ -1211,7 +1211,7 @@
   {
    "name": "Noche de Rábanos",
    "where": "Oaxaca, Mexico",
-   "region": "Americas",
+   "region": "North America",
    "when": "23 Dec",
    "month": 12,
    "type": "invented",
@@ -1237,7 +1237,7 @@
   {
    "name": "Tultepec pyrotechnic festival",
    "where": "Tultepec, Mexico",
-   "region": "Americas",
+   "region": "North America",
    "when": "Around 8 Mar",
    "month": 3,
    "type": "vow",
@@ -1263,7 +1263,7 @@
   {
    "name": "Day of the Dead parade",
    "where": "Mexico City, Mexico",
-   "region": "Americas",
+   "region": "North America",
    "when": "Late Oct to 2 Nov",
    "month": 11,
    "type": "dead",
@@ -1289,7 +1289,7 @@
   {
    "name": "Danza de los Voladores",
    "where": "Papantla, Mexico",
-   "region": "Americas",
+   "region": "North America",
    "when": "Year round, big in June",
    "month": 6,
    "type": "season",
@@ -1315,7 +1315,7 @@
   {
    "name": "Giant kites of Sumpango",
    "where": "Sumpango, Guatemala",
-   "region": "Americas",
+   "region": "Central America & Caribbean",
    "when": "1 Nov",
    "month": 11,
    "type": "dead",
@@ -1341,7 +1341,7 @@
   {
    "name": "Tinku",
    "where": "Macha, Bolivia",
-   "region": "Americas",
+   "region": "South America",
    "when": "Early May",
    "month": 5,
    "type": "season",
@@ -1367,7 +1367,7 @@
   {
    "name": "Fiesta de las Ñatitas",
    "where": "La Paz, Bolivia",
-   "region": "Americas",
+   "region": "South America",
    "when": "8 Nov",
    "month": 11,
    "type": "dead",
@@ -1394,7 +1394,7 @@
   {
    "name": "Takanakuy",
    "where": "Chumbivilcas, Peru",
-   "region": "Americas",
+   "region": "South America",
    "when": "25 Dec",
    "month": 12,
    "type": "chaos",
@@ -1421,7 +1421,7 @@
   {
    "name": "Inti Raymi",
    "where": "Cusco, Peru",
-   "region": "Americas",
+   "region": "South America",
    "when": "24 Jun",
    "month": 6,
    "type": "story",
@@ -1447,7 +1447,7 @@
   {
    "name": "Boi-Bumbá",
    "where": "Parintins, Brazil",
-   "region": "Americas",
+   "region": "South America",
    "when": "Last weekend of Jun",
    "month": 6,
    "type": "story",
@@ -1473,7 +1473,7 @@
   {
    "name": "Parrandas",
    "where": "Remedios, Cuba",
-   "region": "Americas",
+   "region": "Central America & Caribbean",
    "when": "24 Dec",
    "month": 12,
    "type": "accident",
@@ -1499,7 +1499,7 @@
   {
    "name": "Año Viejo",
    "where": "Ecuador",
-   "region": "Americas",
+   "region": "South America",
    "when": "31 Dec",
    "month": 12,
    "type": "chaos",
@@ -1526,7 +1526,7 @@
   {
    "name": "Groundhog Day",
    "where": "Punxsutawney, USA",
-   "region": "Americas",
+   "region": "North America",
    "when": "2 Feb",
    "month": 2,
    "type": "invented",
@@ -1553,7 +1553,7 @@
   {
    "name": "Burning Man",
    "where": "Nevada, USA",
-   "region": "Americas",
+   "region": "North America",
    "when": "Late Aug",
    "month": 8,
    "type": "accident",
@@ -1580,7 +1580,7 @@
   {
    "name": "Nathan's hot dog contest",
    "where": "Coney Island, USA",
-   "region": "Americas",
+   "region": "North America",
    "when": "4 Jul",
    "month": 7,
    "type": "invented",
@@ -1607,7 +1607,7 @@
   {
    "name": "Frozen Dead Guy Days",
    "where": "Colorado, USA",
-   "region": "Americas",
+   "region": "North America",
    "when": "Mar",
    "month": 3,
    "type": "invented",
@@ -1633,7 +1633,7 @@
   {
    "name": "Mike the Headless Chicken",
    "where": "Fruita, USA",
-   "region": "Americas",
+   "region": "North America",
    "when": "Jun",
    "month": 6,
    "type": "invented",
@@ -1658,7 +1658,7 @@
   {
    "name": "Bathtub race",
    "where": "Nanaimo, Canada",
-   "region": "Americas",
+   "region": "North America",
    "when": "Jul",
    "month": 7,
    "type": "invented",
@@ -1684,7 +1684,7 @@
   {
    "name": "Fèt Gede",
    "where": "Haiti",
-   "region": "Americas",
+   "region": "Central America & Caribbean",
    "when": "1 to 2 Nov",
    "month": 11,
    "type": "dead",
@@ -3119,7 +3119,6 @@
    "what": "A country town fills with thousands of Elvis impersonators.",
    "origin": "A local couple started it in 1993 because their restaurant was called Gracelands.",
    "wiki": "Parkes Elvis Festival",
-   "noimg": true,
    "geo": [
     -33.137,
     148.176
@@ -3127,7 +3126,10 @@
    "article": {
     "url": "https://en.wikipedia.org/wiki/Parkes_Elvis_Festival",
     "title": "Parkes Elvis Festival - Wikipedia"
-   }
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Budapest%2C_Elvis_Presley_park%2C_7.jpg/960px-Budapest%2C_Elvis_Presley_park%2C_7.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Budapest,_Elvis_Presley_park,_7.jpg",
+   "approx": true
   },
   {
    "name": "Cockroach races",
@@ -3234,7 +3236,7 @@
   {
    "name": "Akutai Matsuri (Cursing Festival)",
    "where": "Kasama, Ibaraki, Japan",
-   "region": "Asia",
+   "region": "East Asia",
    "when": "Third Sunday of December",
    "month": 12,
    "type": "chaos",
@@ -3256,7 +3258,7 @@
   {
    "name": "Bolas de Fuego (Balls of Fire)",
    "where": "Nejapa, El Salvador",
-   "region": "Central America",
+   "region": "Central America & Caribbean",
    "when": "August 31",
    "month": 8,
    "type": "vow",

@@ -227,7 +227,7 @@
   {
    "name": "La Rinconada",
    "where": "Puno, Peru",
-   "region": "Americas",
+   "region": "South America",
    "when": "Mid 20th century to ongoing",
    "type": "cold",
    "what": "Perched at 5,100 metres beside an Andean glacier, La Rinconada is the highest permanent settlement on Earth. Between 30,000 and 50,000 people live in corrugated metal shacks with no running water, no sewage system and air holding roughly half the oxygen found at sea level. Many miners work under the 'cachorreo' system: 30 days unpaid for the mine, followed by one day to keep whatever gold ore they can carry out.",
@@ -351,7 +351,7 @@
   {
    "name": "Alert",
    "where": "Nunavut, Canada",
-   "region": "Americas",
+   "region": "North America",
    "when": "Since 1950, ongoing",
    "type": "cold",
    "what": "Sitting at 82.5 degrees north, just 817 kilometres from the North Pole, Alert is the northernmost permanently inhabited place on Earth. About 55 rotating military personnel and weather staff live there year-round in heated buildings linked by enclosed walkways, enduring four months of total darkness and temperatures that drop below minus 40 C. There are no civilian residents, no roads and no trees, only gravel, ice and a runway.",
@@ -383,7 +383,7 @@
   {
    "name": "Uros floating islands",
    "where": "Lake Titicaca, Peru, Uros people",
-   "region": "Americas",
+   "region": "South America",
    "when": "Centuries old, ongoing",
    "type": "water",
    "what": "Between 1,200 and 2,000 Uros people live on roughly 120 artificial islands hand-woven from totora reeds, floating at 3,812 metres above sea level. Each island is anchored by eucalyptus stakes and ropes, and residents must lay fresh reeds on top every two to three weeks as the submerged bottom rots away. Houses, boats, watchtowers and even a floating school are built from the same reeds.",
@@ -728,7 +728,7 @@
   {
    "name": "Supai",
    "where": "Arizona, USA, Havasupai Tribe",
-   "region": "Americas",
+   "region": "North America",
    "when": "Centuries old, ongoing",
    "type": "remote",
    "what": "Tucked at the bottom of a side gorge of the Grand Canyon, this village of about 200 Havasupai residents has no roads and no cars. Everything from groceries to building supplies arrives by helicopter or on foot down a steep 13-kilometre trail. It is the only place left in the United States where the postal service still delivers mail by mule train.",
@@ -914,7 +914,7 @@
   {
    "name": "Santa Cruz del Islote",
    "where": "Bolivar, Colombia",
-   "region": "Americas",
+   "region": "South America",
    "when": "Mid 19th century to ongoing",
    "type": "crowded",
    "what": "This tiny artificial coral island off Colombia's Caribbean coast covers just 0.012 square kilometres, roughly the size of two football pitches, yet holds around 90 to 115 houses packed shoulder to shoulder. Popular articles often claim 1,200 residents, though censuses and local counts put the true number closer to 500 to 800, still making it one of the most densely populated islands on Earth. There are no cars, no police station and no room for a cemetery, so the dead are buried on a nearby island.",
@@ -945,7 +945,7 @@
   {
    "name": "Whittier",
    "where": "Alaska, USA",
-   "region": "Americas",
+   "region": "North America",
    "when": "Since 1956, ongoing",
    "type": "odd",
    "what": "Almost the entire town of about 260 people lives under one roof inside Begich Towers, a 14-storey Cold War concrete block. The building contains apartments, the post office, a grocery store, a clinic, a police station and a basement church, with an underground tunnel to the school so children avoid winter gales and 6 metres of annual snow. The town is reached by sea or through a 4-kilometre single-lane road-and-rail tunnel that switches traffic direction every 30 minutes and closes at night.",
@@ -976,7 +976,7 @@
   {
    "name": "Monowi",
    "where": "Nebraska, USA",
-   "region": "Americas",
+   "region": "North America",
    "when": "Population 1 since 2004, ongoing",
    "type": "odd",
    "what": "Monowi is the only incorporated municipality in the United States with a population of one. Since her husband Rudy died in 2004, Elsie Eiler has been the sole resident, serving as mayor, town clerk, treasurer, bartender at the Monowi Tavern and librarian of a 5,000-book library left in Rudy's memory. Every year she approves her own liquor licence and pays about 500 US dollars in municipal taxes to herself to keep the town's four streetlights on and water running.",
@@ -1007,7 +1007,7 @@
   {
    "name": "Slab City",
    "where": "California, USA",
-   "region": "Americas",
+   "region": "North America",
    "when": "1960s to ongoing",
    "type": "odd",
    "what": "Built on the concrete foundations of a demolished Second World War Marine base in the Sonoran Desert, this squatter settlement calls itself 'The Last Free Place'. There is no mains water, electricity, sewage, rubbish collection or local government; residents rely on solar panels, generators and water tanks. Around 150 people endure summers above 45 C, while several thousand winter nomads, retirees, drifters and artists roll in each autumn, alongside landmarks like Salvation Mountain.",
@@ -1038,7 +1038,7 @@
   {
    "name": "Arcosanti",
    "where": "Arizona, USA",
-   "region": "Americas",
+   "region": "North America",
    "when": "Since 1970, ongoing",
    "type": "odd",
    "what": "Rising out of the high desert 110 kilometres north of Phoenix, this cluster of concrete vaults, amphitheatres and greenhouses was designed to house 5,000 people in a compact, car-free 'arcology' blending architecture and ecology. More than half a century later, less than 5 percent of the original plan has been built, and only about 50 to 80 residents and workshop students live there. Much of the project is funded by casting and selling bronze and ceramic windbells on site.",
@@ -1216,7 +1216,7 @@
   {
    "name": "Shani Shingnapur (The Doorless Village)",
    "where": "Shani Shingnapur, Maharashtra, India",
-   "region": "Asia",
+   "region": "South & West Asia",
    "when": "Traditional, ongoing",
    "type": "odd",
    "what": "For generations, homes, shops, and even a commercial bank branch in this Indian village were built with open frames and no front doors or locks. Residents keep valuables inside unlocked rooms and rely on curtains for privacy.",

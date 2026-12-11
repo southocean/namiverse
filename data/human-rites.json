@@ -126,7 +126,10 @@
    "article": {
     "url": "https://www.amicusmongolia.com/mongolian-names.html",
     "title": "Mongolian Naming Traditions and Protective Names (Nergui) - Amicus Mongolia"
-   }
+   },
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Traditional_ger_housing_for_a_nomadic_herding_family%2C_Western_Mongolia.jpg/960px-Traditional_ger_housing_for_a_nomadic_herding_family%2C_Western_Mongolia.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Traditional_ger_housing_for_a_nomadic_herding_family,_Western_Mongolia.jpg",
+   "approx": true
   },
   {
    "name": "Shrine baby tossing",
@@ -161,7 +164,7 @@
   {
    "name": "Atiq (reincarnation naming)",
    "where": "Arctic Canada and Greenland (Inuit)",
-   "region": "Americas",
+   "region": "North America",
    "when": "Ongoing",
    "type": "birth",
    "what": "A newborn receives the atiq, the name and spiritual identity, of a recently deceased relative or respected elder, regardless of sex. If a girl inherits her late grandfather's name, relatives may address her as 'father' or 'grandfather', and in older practice she might wear boys' clothing and learn hunting skills until puberty.",
@@ -285,7 +288,7 @@
   {
    "name": "Na'ii'ees (Apache Sunrise Dance)",
    "where": "Arizona and New Mexico, USA (Western Apache)",
-   "region": "Americas",
+   "region": "North America",
    "when": "Ongoing",
    "type": "coming",
    "what": "Over four days after a girl's first menstruation, she runs east at dawn, dances for hours in heavy beaded buckskin and is massaged by a godmother to mould her body into that of Changing Woman, a central deity. Throughout the rite she must drink through a hollow reed or bone tube and use a wooden scratching stick instead of her fingernails.",
@@ -304,7 +307,10 @@
    "article": {
     "url": "https://en.wikipedia.org/wiki/Apache_Crown_Dance",
     "title": "Apache Crown Dance and Sunrise Ceremony - Wikipedia"
-   }
+   },
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Naiche_ChiriApache_hidepainting_1900_OHS.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:Naiche_ChiriApache_hidepainting_1900_OHS.jpg",
+   "approx": true
   },
   {
    "name": "Agoge and Krypteia",
@@ -372,7 +378,7 @@
   {
    "name": "Tucandeira (bullet ant gloves)",
    "where": "Amazonas and Pará, Brazil (Sateré-Mawé)",
-   "region": "Americas",
+   "region": "South America",
    "when": "Ongoing",
    "type": "ordeal",
    "what": "Boys as young as twelve push their hands into woven palm gloves lined with dozens of sedated Paraponera clavata bullet ants, whose sting ranks at the top of the Schmidt pain index. Initiates must endure the stings for about ten minutes while dancing, and repeat the ordeal up to 20 times over several months or years before being recognised as warriors.",
@@ -466,7 +472,7 @@
   {
    "name": "O-Kee-Pa (Mandan suspension ordeal)",
    "where": "North Dakota, USA (Mandan)",
-   "region": "Americas",
+   "region": "North America",
    "when": "Historical (19th century)",
    "type": "ordeal",
    "what": "Recorded in 1832 by the painter George Catlin, this four-day summer rite culminated in fasting youths having wooden skewers driven through the skin of their chests or backs and being hoisted off the lodge floor by rawhide cords until they fainted. Some then dragged heavy buffalo skulls tethered to their legs around the village plaza until the skewers tore loose.",
@@ -677,7 +683,7 @@
   {
    "name": "Kickapoo whistled courtship",
    "where": "Coahuila, Mexico, and Oklahoma, USA (Kickapoo)",
-   "region": "Americas",
+   "region": "North America",
    "when": "Historical to ongoing",
    "type": "courtship",
    "what": "At dusk, young Kickapoo men stand outside the village, cup their hands over their mouths and whistle coded messages to the girls they are courting inside their lodges. The whistles mirror the exact pitch, rhythm and vowel cadence of spoken Kickapoo, letting couples arrange meetings in full earshot of the community without anyone identifying the caller's voice.",
@@ -984,7 +990,7 @@
   {
    "name": "Partible paternity",
    "where": "Amazonia and Venezuela (Barí, Aché and Kulina)",
-   "region": "Americas",
+   "region": "South America",
    "when": "Historical to ongoing",
    "type": "kinship",
    "what": "Several lowland South American peoples believe a foetus is formed cumulatively from the semen of more than one man during pregnancy. An expectant mother names a primary husband and one or more secondary fathers, each of whom brings her meat and fish and later helps raise the child.",
@@ -1261,7 +1267,7 @@
   {
    "name": "Rutuchikuy (Andean first haircut)",
    "where": "Peru and Bolivia (Quechua and Aymara)",
-   "region": "Americas",
+   "region": "South America",
    "when": "Ongoing",
    "type": "birth",
    "what": "A toddler's hair is left uncut until age two or three, then plaited into dozens of tiny braids tied with coloured ribbons. At a lively party, guests queue to snip off one braid each with scissors and place cash on a tray beside the child, with chosen godparents (padrinos) expected to cut the first lock and make the largest gift. The collected money starts the child's savings or buys livestock.",
@@ -1413,7 +1419,7 @@
   {
    "name": "Quinceañera",
    "where": "Mexico and Latin America (Latino communities)",
-   "region": "Americas",
+   "region": "North America",
    "when": "Ongoing",
    "type": "age",
    "what": "When a girl turns 15, families stage a wedding-scale celebration with a Catholic thanksgiving mass, a sweeping ballgown, a choreographed waltz with 14 male escorts (chambelanes) and the ritual swap from flat shoes to high heels. In 2016, a video invitation to Rubí Ibarra García's quinceañera in rural San Luis Potosí went viral and drew about 30,000 strangers to a village of 200 people. Big-city parties can cost £15,000 to £40,000 or more.",
@@ -1657,7 +1663,7 @@
   {
    "name": "La Recibida (graduation egg-and-flour ambush)",
    "where": "Argentina (Argentine university graduates)",
-   "region": "Americas",
+   "region": "South America",
    "when": "Ongoing",
    "type": "achieve",
    "what": "The moment an Argentine university student passes their final exam and steps outside the faculty doors, friends and relatives ambush them with raw eggs, flour, ketchup, vinegar, shaving foam and confetti. They cut up the graduate's clothes and parade them in the back of a pick-up truck holding a painted cardboard frame announcing their new degree. Several universities now designate outdoor 'mess zones' and urge students to donate food instead of throwing it.",
@@ -1751,7 +1757,7 @@
   {
    "name": "Mexican Tornaboda and La Víbora de la Mar",
    "where": "Mexico (Mexicans)",
-   "region": "Americas",
+   "region": "North America",
    "when": "Ongoing",
    "type": "marriage",
    "what": "Traditional Mexican weddings stretch across two or three days, funded by a team of sponsors (padrinos) who each cover a specific item such as the rings, lasso, music or cake. At the reception, guests form a fast human chain called La Víbora de la Mar (the sea snake) that sprints under a bridge made by the bride and groom standing on chairs, trying to knock the couple over, before everyone returns the next day for the tornaboda, an after-party serving spicy chilaquiles to cure hangovers.",

@@ -131,7 +131,7 @@
   {
    "name": "Kiviak",
    "where": "Northern Greenland, Inuit",
-   "region": "Americas",
+   "region": "North America",
    "when": "Winter (prepared in summer)",
    "type": "ferment",
    "what": "Up to 500 whole little auks, small Arctic seabirds, stuffed raw with feathers and beaks intact into a hollowed-out seal skin. The skin is sewn shut, coated in seal fat to keep out air and flies, and weighted under rocks for 3 to 18 months until the birds ferment into a soft, pungent paste. Eaters peel back the feathers outdoors and eat the meat raw; a botched batch can carry lethal botulism, as in a 2013 outbreak in Siorapaluk that killed two people.",
@@ -161,7 +161,7 @@
   {
    "name": "Igunaq",
    "where": "Arctic Canada and Alaska, Inuit and Iñupiat",
-   "region": "Americas",
+   "region": "North America",
    "when": "Winter (prepared in summer)",
    "type": "ferment",
    "what": "Walrus, seal or whale meat and blubber cut into slabs, sewn into skin pouches or buried in gravel pits in summer, left to ferment through autumn and frozen solid by winter. The ageing breaks down tough fibres and gives the meat a sharp, cheesy tang eaten raw in thin slices. Warmer Arctic summers have increased the danger of botulism when pits fail to stay cool enough.",
@@ -192,7 +192,7 @@
   {
    "name": "Chicha de jora (chewed maize beer)",
    "where": "Andes, Peru and Bolivia",
-   "region": "Americas",
+   "region": "South America",
    "when": "Ongoing (since pre-Inca times)",
    "type": "ferment",
    "what": "A cloudy, mildly alcoholic maize beer traditionally started by women chewing toasted corn flour and spitting the moistened balls into warm water. Enzymes in human saliva (amylase) break down corn starch into simple sugars that wild yeasts can ferment over several days. Most modern chicha uses malted sprouted grain instead, though chewed batches are still made in some rural Andean villages.",
@@ -310,7 +310,7 @@
   {
    "name": "Unripe ackee",
    "where": "Jamaica",
-   "region": "Americas",
+   "region": "Central America & Caribbean",
    "when": "Ongoing",
    "type": "danger",
    "what": "Jamaica's national fruit (Blighia sapida) has glossy black seeds and creamy yellow arils, but before the pod splits open naturally on the tree it contains high levels of hypoglycin A. Eating unripe ackee causes Jamaican vomiting sickness, which crashes blood sugar levels and can lead to seizures, coma and death within hours. The United States banned imports of canned ackee for decades until strict toxin testing began in 2000.",
@@ -341,7 +341,7 @@
   {
    "name": "Bitter cassava",
    "where": "Amazonia and the Caribbean, Indigenous peoples",
-   "region": "Americas",
+   "region": "South America",
    "when": "Ongoing (for thousands of years)",
    "type": "danger",
    "what": "Raw bitter cassava roots (Manihot esculenta) are loaded with cyanogenic glycosides that release lethal hydrogen cyanide in the human gut. Amazonian peoples perfected a multi-day detoxification sequence: grating the root, pressing out the poisonous juice in woven cylindrical tubes called tipiti, fermenting the mash and roasting it dry on clay griddles. Shortcuts during famines or displacement still cause konzo, a permanent paralysis of the legs documented across parts of central Africa as well.",
